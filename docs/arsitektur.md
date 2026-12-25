@@ -33,6 +33,8 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 - **Strategi di modul bersifat pilihan** di skema supaya versi lama tetap sah. Modul baru wajib mengisinya.
 
 - **Satu isi, tiga format cetak.** RPP, RPM, dan modul ajar disusun dari modul yang sama. Urutan bagiannya di `skema/format.ts`, tata letaknya di `web/pdf/dokumen.ts`. Berkas PDF dibuat di browser dengan pdfmake, jadi hasilnya sama di semua perangkat dan server tidak terbebani. `npm run pdf -- <id modul>` membuat berkas yang sama untuk diperiksa agent. Hurufnya hanya memuat aksara Latin, jadi modul beraksara Arab atau Jawa butuh huruf tambahan. Identitas sekolah dan guru hanya disimpan di perangkat pengguna.
+- **Satu isi, tiga format cetak.** RPP, RPM, dan modul ajar disusun dari modul yang sama oleh `skema/format.ts`. PDF dibuat browser lewat jendela cetak. Identitas sekolah dan guru hanya disimpan di perangkat pengguna.
+- **Sinkronisasi satu arah tanpa kunci.** Aplikasi sekolah mengambil sendiri isi yang berubah. Aturannya di [sinkronisasi.md](sinkronisasi.md).
 - **Speaking memakai Whisper di Workers AI.** Rekaman diubah menjadi teks, lalu halaman membandingkannya dengan kalimat latihan. Rekaman dan teksnya tidak disimpan. AI tidak memberi nilai, karena penelitian di `isi/riset` mencatat umpan balik pengucapannya lemah. Izin orang tua diurus tiap guru di luar aplikasi.
 - **Jatah AI dipakai bersama.** API hanya menerima rekaman dari halaman sendiri, paling lama satu menit, dan dibatasi 60 rekaman per menit untuk satu alamat internet di satu lokasi Cloudflare.
 
@@ -42,4 +44,4 @@ Dicek 25 Desember 2026: 100.000 permintaan API dan 5 juta baris D1 dibaca per ha
 
 ## Belum dibuat
 
-API perubahan untuk ekosistem sekolah beserta kunci aksesnya, masuk dengan Google, bantuan kecil Gemini, dan mode mengajar.
+Bagian penerima di aplikasi sekolah, masuk dengan Google, bantuan kecil Gemini, dan mode mengajar.

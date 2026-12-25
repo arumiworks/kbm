@@ -32,6 +32,10 @@ Setiap Senin GitHub mencari artikel dua tahun terakhir di DOAJ dan Crossref, lal
 
 Tugas untuk agent visual ada di [visual/DAFTAR.md](visual/DAFTAR.md), lengkap dengan prompt Inggris. Alurnya ada di [visual/README.md](visual/README.md).
 
+## Untuk aplikasi lain
+
+Cara mengambil isi yang berubah ada di [docs/sinkronisasi.md](docs/sinkronisasi.md).
+
 ## Dokumen
 
 - [Format modul](docs/format-modul.md)

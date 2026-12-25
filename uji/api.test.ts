@@ -158,3 +158,31 @@ describe('speaking', () => {
     catat.mockRestore()
   })
 })
+
+describe('sinkronisasi', () => {
+  const cerna = async (x: unknown) => [...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(JSON.stringify(x))))].map((b) => b.toString(16).padStart(2, '0')).join('')
+  it('mendaftar semua isi dengan sidik yang bisa diperiksa penerima', async () => {
+    const { r, isi } = await ambil('/sinkron')
+    expect(r.headers.get('Cache-Control')).toBe('public, max-age=60')
+    expect(isi.isi.map((b: any) => b.jenis)).toEqual(['modul', 'modul', 'modul', 'modul', 'speaking', 'speaking', 'ujian'])
+    for (const b of isi.isi) {
+      const { isi: balasan } = await ambil(b.alamat.replace('/api/v1', ''))
+      expect(await cerna(b.jenis === 'modul' ? balasan.isi : balasan), b.id).toBe(b.sidik)
+      expect(b.layak).toBe(false)
+    }
+  })
+  it('menjawab 304 selama tidak ada perubahan', async () => {
+    const etag = (await ambil('/sinkron')).r.headers.get('ETag')!
+    const lagi = () => app.request('/api/v1/sinkron', { headers: { 'If-None-Match': etag } }, env)
+    expect((await lagi()).status).toBe(304)
+    await env.DB.prepare("UPDATE modul SET status = 'terbit' WHERE id = 'ipa-d-7-suhu'").run()
+    const r = await lagi()
+    expect(r.status).toBe(200)
+    expect(((await r.json()) as any).isi.filter((b: any) => b.layak).map((b: any) => b.id)).toEqual(['ipa-d-7-suhu'])
+    await env.DB.prepare("UPDATE modul SET status = 'contoh' WHERE id = 'ipa-d-7-suhu'").run()
+  })
+  it('memberi JSON Schema untuk setiap jenis', async () => {
+    for (const j of ['modul', 'ujian', 'speaking']) expect((await ambil(`/skema/${j}`)).isi.type).toBe('object')
+    expect((await ambil('/skema/constructor')).r.status).toBe(404)
+  })
+})
