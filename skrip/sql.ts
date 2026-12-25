@@ -1,0 +1,40 @@
+import type { Isi } from './isi.ts'
+import { urutVersi } from '../skema/modul.ts'
+
+const q = (v: string | number | null | undefined) => (v == null ? 'NULL' : typeof v === 'number' ? String(v) : `'${v.replaceAll("'", "''")}'`)
+const nilai = (...v: Parameters<typeof q>[0][]) => `(${v.map(q).join(', ')})`
+
+/** Perintah SQL yang membuat D1 sama persis dengan folder isi. Draf tidak ikut. */
+export function buatSql({ acuan, modul }: Isi): string[] {
+  const tampil = modul.filter((m) => m.meta.status !== 'draf')
+  const sql: string[] = []
+  for (const a of acuan)
+    sql.push(
+      `INSERT INTO acuan (id, judul, jenis, mapel, tahun, digantikan_oleh, catatan) VALUES ${nilai(a.id, a.judul, a.jenis, JSON.stringify(a.mapel), a.tahun, a.digantikanOleh, a.catatan)} ` +
+        'ON CONFLICT (id) DO UPDATE SET judul=excluded.judul, jenis=excluded.jenis, mapel=excluded.mapel, tahun=excluded.tahun, digantikan_oleh=excluded.digantikan_oleh, catatan=excluded.catatan',
+    )
+  for (const { meta, versi } of tampil) {
+    const keluar = versi.filter((v) => urutVersi(v.versi, meta.versiTerbit) <= 0)
+    const kini = keluar.find((v) => v.versi === meta.versiTerbit)!
+    const catat = (v: string) => meta.perubahan.find((p) => p.versi === v)!
+    const { isi } = kini
+    sql.push(
+      `INSERT INTO modul (id, judul, ringkasan, mapel, kelas, fase, jenjang, pertemuan, status, versi, diperbarui) VALUES ${nilai(meta.id, isi.judul, isi.ringkasan, isi.mapel, isi.kelas, isi.fase, JSON.stringify(isi.jenjang), isi.alokasi.pertemuan, meta.status, kini.versi, catat(kini.versi).tanggal)} ` +
+        'ON CONFLICT (id) DO UPDATE SET judul=excluded.judul, ringkasan=excluded.ringkasan, mapel=excluded.mapel, kelas=excluded.kelas, fase=excluded.fase, jenjang=excluded.jenjang, pertemuan=excluded.pertemuan, status=excluded.status, versi=excluded.versi, diperbarui=excluded.diperbarui',
+    )
+    for (const v of keluar) {
+      const c = catat(v.versi)
+      const [a, b, t] = v.versi.split('.').map(Number)
+      sql.push(
+        `INSERT INTO modul_versi (modul_id, versi, mayor, minor, tambalan, tanggal, catatan, penulis, peninjau, sidik, isi) VALUES ${nilai(meta.id, v.versi, a, b, t, c.tanggal, c.catatan, c.penulis, c.peninjau, v.sidik, JSON.stringify(v.isi))} ` +
+          'ON CONFLICT (modul_id, versi) DO UPDATE SET tanggal=excluded.tanggal, catatan=excluded.catatan, penulis=excluded.penulis, peninjau=excluded.peninjau, sidik=excluded.sidik, isi=excluded.isi',
+      )
+    }
+    sql.push(`DELETE FROM modul_versi WHERE modul_id=${q(meta.id)} AND versi NOT IN ${nilai(...keluar.map((v) => v.versi))}`)
+    sql.push(`DELETE FROM modul_acuan WHERE modul_id=${q(meta.id)}`)
+    for (const a of new Set(isi.acuan)) sql.push(`INSERT INTO modul_acuan (modul_id, acuan_id) VALUES ${nilai(meta.id, a)}`)
+  }
+  sql.push(tampil.length ? `DELETE FROM modul WHERE id NOT IN ${nilai(...tampil.map((m) => m.meta.id))}` : 'DELETE FROM modul')
+  sql.push(acuan.length ? `DELETE FROM acuan WHERE id NOT IN ${nilai(...acuan.map((a) => a.id))}` : 'DELETE FROM acuan')
+  return sql
+}

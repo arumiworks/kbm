@@ -1,0 +1,47 @@
+# Panduan untuk agent
+
+Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi ekosistem sekolah mengambil isinya lewat API.
+
+## Yang harus diketahui dulu
+
+- **Folder `isi/` adalah sumbernya.** D1 hanya salinan yang ditulis ulang setiap penerbitan. Jangan mengubah data langsung di D1.
+- **Versi yang sudah terbit tidak boleh diubah.** Buat versi baru dengan `npm run modul:naik`.
+- **Agent menulis, guru menyetujui.** Jangan mengisi `peninjau` atau mengubah status menjadi `terbit`, kecuali pemilik repositori menyebut nama guru yang sudah memeriksa.
+- **Kunci jawaban tidak pernah keluar lewat API umum.** Uji otomatis menjaganya. Jangan melemahkan uji itu.
+- **Tidak ada data murid** di repositori ini, termasuk di contoh.
+
+## Pilih skill sesuai pekerjaan
+
+| Pekerjaan | Baca |
+|---|---|
+| Membuat modul baru | `.claude/skills/buat-modul/SKILL.md` |
+| Memperbarui modul yang sudah ada | `.claude/skills/perbarui-modul/SKILL.md` |
+| Memeriksa modul sebelum diajukan | `.claude/skills/tinjau-modul/SKILL.md` |
+| Peraturan atau capaian berubah | `.claude/skills/perbarui-acuan/SKILL.md` |
+| Mengubah kode aplikasi | `docs/arsitektur.md` |
+| Mengubah tampilan atau teks antarmuka | `DESIGN.md`, mulai dari "Penyesuaian untuk Pusat Modul" |
+
+## Perintah
+
+| Perintah | Gunanya |
+|---|---|
+| `npm run dev` | Menjalankan aplikasi di komputer sendiri |
+| `npm run modul:baru` | Membuat kerangka modul |
+| `npm run modul:naik` | Membuat versi baru dari versi terakhir |
+| `npm run cek:isi` | Memeriksa semua modul dan acuan |
+| `npm run uji:semua` | Semua pemeriksaan yang juga dijalankan GitHub |
+
+## Cara bekerja
+
+1. Buat cabang baru. Jangan langsung ke `main`, karena setiap perubahan di `main` langsung terbit.
+2. Satu pull request untuk satu modul atau satu perubahan aplikasi.
+3. Jalankan `npm run uji:semua` sebelum mengajukan.
+4. Tulis di pull request apa yang belum bisa kamu pastikan.
+
+## Kode
+
+- Nama berkas, variabel, dan komentar memakai bahasa Indonesia. Istilah teknis yang umum tetap apa adanya.
+- `skema/` dipakai API, halaman, dan skrip. Ubah bentuk data hanya di sana.
+- Perubahan tabel selalu lewat berkas baru di `migrasi/`. Jangan mengubah migrasi lama.
+- Gambar disimpan di bucket B2 privat dan disajikan lewat `/bahan/`. Jangan menambah R2 atau layanan lain yang meminta kartu pembayaran.
+- Gemini hanya untuk bantuan kecil bagi guru, seperti menyederhanakan satu kalimat. Jangan memakainya untuk menulis modul utuh.

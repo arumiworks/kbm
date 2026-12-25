@@ -1,0 +1,186 @@
+{
+  "judul": "Wudu yang benar dan hemat air",
+  "ringkasan": "Murid mempraktikkan wudu sesuai rukunnya dan menjaga air saat bersuci.",
+  "mapel": "fikih",
+  "jenjang": [
+    "mts"
+  ],
+  "kelas": 7,
+  "fase": "D",
+  "alokasi": {
+    "pertemuan": 2,
+    "menitPerPertemuan": 80
+  },
+  "acuan": [
+    "cp-madrasah-9941-2025",
+    "kurikulum-madrasah-1503-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Fikih ibadah: murid memahami dan mempraktikkan cara bersuci dari hadas kecil.",
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menyebutkan rukun wudu menurut mazhab Syafi'i secara berurutan."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid mempraktikkan wudu dengan benar."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menjelaskan alasan menghemat air saat berwudu."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal arti hadas dan najis.",
+      "Murid sudah terbiasa berwudu di rumah atau madrasah."
+    ],
+    "asesmenAwal": [
+      "Minta murid menuliskan urutan wudu yang biasa mereka lakukan, tanpa dinilai."
+    ],
+    "dimensi": [
+      "keimanan",
+      "kemandirian",
+      "kewargaan"
+    ],
+    "praktikPedagogis": "Demonstrasi dan praktik berpasangan: satu murid berwudu, temannya mengamati dengan daftar periksa.",
+    "kemitraan": "Orang tua mengamati satu kali wudu di rumah dan memberi catatan singkat.",
+    "lingkungan": "Tempat wudu madrasah yang tidak licin, dengan jalur terpisah untuk murid laki-laki dan perempuan.",
+    "teknologi": "Tidak wajib. Guru boleh memakai pengatur waktu di ponsel.",
+    "alatBahan": [
+      "Daftar periksa wudu untuk tiap pasangan",
+      "Gelas takar atau botol 600 mililiter",
+      "Handuk kecil"
+    ],
+    "topikKbc": "Cinta Allah dan Rasul, serta cinta lingkungan"
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Rukun wudu dan alasannya",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan urutan wudu yang mereka tulis dengan milik teman sebangku."
+        },
+        {
+          "tahap": "memahami",
+          "menit": 30,
+          "kegiatan": "Murid membaca terjemah Surah Al-Ma'idah ayat 6 dari mushaf yang dipakai madrasah, lalu mencocokkannya dengan enam rukun wudu.",
+          "dibantu": "Sediakan kartu bergambar untuk setiap rukun.",
+          "menantang": "Cari satu perbedaan pendapat ulama tentang mengusap kepala dan sebutkan sumbernya."
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyusun kartu rukun dan sunah wudu dalam dua kolom, lalu menjelaskan pilihannya."
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menandai langkah yang selama ini sering terlewat."
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Guru membagikan daftar periksa untuk praktik pertemuan kedua."
+        }
+      ]
+    },
+    {
+      "judul": "Praktik wudu dengan air secukupnya",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menjelaskan aturan aman di tempat wudu dan membagi pasangan."
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Guru memperagakan wudu dengan satu botol air 600 mililiter."
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 40,
+          "kegiatan": "Murid berwudu bergantian. Temannya mengisi daftar periksa dan memberi satu masukan yang sopan.",
+          "dibantu": "Guru mendampingi langkah demi langkah.",
+          "menantang": "Perkirakan air yang dihemat satu kelas dalam sehari."
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 15,
+          "kegiatan": "Murid menulis perasaan setelah berwudu dengan tenang dan satu kebiasaan yang akan diubah."
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid membaca doa setelah wudu bersama-sama."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Baca daftar periksa teman sebaya dan cocokkan dengan pengamatan guru."
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "pertanyaan": "Urutkan rukun wudu: membasuh kaki sampai mata kaki, niat, mengusap sebagian kepala, membasuh muka, membasuh tangan sampai siku.",
+        "kunci": "Niat, membasuh muka, membasuh tangan sampai siku, mengusap sebagian kepala, membasuh kaki sampai mata kaki. Rukun keenam adalah tertib, yaitu berurutan."
+      },
+      {
+        "tujuan": "T2",
+        "pertanyaan": "Temanmu membasuh tangan hanya sampai pergelangan setelah membasuh muka. Apa yang perlu diperbaiki?",
+        "kunci": "Basuhan tangan harus sampai siku. Ia mengulang dari membasuh tangan, lalu melanjutkan secara berurutan."
+      },
+      {
+        "tujuan": "T3",
+        "pertanyaan": "Mengapa air tetap perlu dihemat walaupun kerannya mengalir deras?",
+        "kunci": "Berlebihan dalam memakai air tidak dianjurkan, dan air dibutuhkan orang lain serta lingkungan. Terima jawaban lain yang beralasan."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Praktik wudu",
+        "perluBantuan": "Ada rukun yang terlewat",
+        "cukup": "Semua rukun dilakukan, urutannya sempat diingatkan",
+        "mahir": "Semua rukun dilakukan berurutan tanpa bantuan"
+      },
+      {
+        "kriteria": "Menghemat air",
+        "perluBantuan": "Keran dibiarkan terbuka",
+        "cukup": "Keran ditutup setelah diingatkan",
+        "mahir": "Memakai air secukupnya atas kemauan sendiri"
+      }
+    ],
+    "remedial": [
+      "Praktikkan satu rukun setiap kali dengan kartu bergambar, lalu gabungkan."
+    ],
+    "pengayaan": [
+      "Buat poster ajakan menghemat air untuk tempat wudu madrasah."
+    ],
+    "refleksiGuru": [
+      "Apakah murid merasa nyaman saat dipraktikkan dan diamati?",
+      "Apakah waktu praktik cukup untuk semua pasangan?"
+    ],
+    "refleksiMurid": [
+      "Langkah wudu mana yang akan kuperbaiki mulai hari ini?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Daftar periksa wudu",
+      "jenis": "lkpd",
+      "isi": "Beri tanda pada langkah yang sudah benar:\n1. Berniat\n2. Membasuh seluruh muka\n3. Membasuh kedua tangan sampai siku\n4. Mengusap sebagian kepala\n5. Membasuh kedua kaki sampai mata kaki\n6. Dilakukan berurutan\nMasukan untuk temanku: ..."
+    }
+  ],
+  "gambar": [],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru fikih.",
+    "Al-Qur'an, Surah Al-Ma'idah ayat 6"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

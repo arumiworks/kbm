@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" font-size="22">
+  <rect width="640" height="300" fill="#fff"/>
+  <g stroke="#0a0a0a" stroke-width="2" fill="none">
+    <path fill="#d4d4d4" d="M20 20h240v70H20zM20 115h240v70H20zM20 210h240v70H20z"/>
+    <path d="M20 20h480v70H20zM260 20v70M20 115h480v70H20zM140 115v70M260 115v70M380 115v70M20 210h480v70H20zM80 210v70M140 210v70M200 210v70M260 210v70M320 210v70M380 210v70M440 210v70"/>
+  </g>
+  <g fill="#0a0a0a"><text x="530" y="62">1/2</text><text x="530" y="157">2/4</text><text x="530" y="252">4/8</text></g>
+</svg>

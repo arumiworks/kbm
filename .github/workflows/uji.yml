@@ -1,0 +1,38 @@
+name: Uji
+on:
+  pull_request:
+  workflow_call:
+permissions:
+  contents: read
+concurrency:
+  group: uji-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+env:
+  WRANGLER_SEND_METRICS: 'false'
+jobs:
+  uji:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Periksa isi modul
+        run: npm run cek:isi
+      - name: Pastikan versi terbit tidak berubah
+        if: github.event_name == 'pull_request'
+        env:
+          DASAR: ${{ github.event.pull_request.base.sha }}
+        run: npm run cek:versi -- "$DASAR"
+      - name: Periksa tipe
+        run: npm run cek
+      - name: Jalankan uji
+        run: npm run uji
+      - name: Bangun halaman
+        run: npm run build

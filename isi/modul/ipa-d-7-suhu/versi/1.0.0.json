@@ -1,0 +1,191 @@
+{
+  "judul": "Suhu dan cara mengukurnya",
+  "ringkasan": "Murid membuktikan bahwa indra tidak cukup untuk mengukur suhu, lalu memakai termometer dan mengubah satuannya.",
+  "mapel": "ipa",
+  "jenjang": [
+    "smp",
+    "mts"
+  ],
+  "kelas": 7,
+  "fase": "D",
+  "alokasi": {
+    "pertemuan": 2,
+    "menitPerPertemuan": 80
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Elemen Pemahaman IPA: murid memahami suhu dan pengukurannya dalam peristiwa sehari-hari.",
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan mengapa suhu diukur dengan termometer, bukan dengan perabaan."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid mengukur suhu air dengan termometer dan mencatat hasilnya dengan benar."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid mengubah suhu dari Celsius ke Fahrenheit dan Kelvin."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membaca skala pada penggaris.",
+      "Murid bisa mengalikan dan menjumlahkan pecahan sederhana."
+    ],
+    "asesmenAwal": [
+      "Tanya murid: apakah lantai keramik lebih dingin daripada tikar di ruangan yang sama? Minta alasannya."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kolaborasi",
+      "kemandirian"
+    ],
+    "praktikPedagogis": "Penyelidikan terbimbing: murid menguji dugaan, mengukur, lalu membandingkan hasil antarkelompok.",
+    "kemitraan": "Petugas UKS diminta menunjukkan cara memakai termometer badan, kalau bersedia.",
+    "lingkungan": "Laboratorium atau kelas dengan meja kelompok. Lantai harus kering dan jalur berjalan bebas.",
+    "teknologi": "Lembar data bersama di gawai guru untuk mengumpulkan hasil tiap kelompok. Bisa diganti papan tulis.",
+    "alatBahan": [
+      "Termometer alkohol, satu untuk tiap kelompok",
+      "Tiga wadah berisi air dingin, air biasa, dan air hangat paling tinggi 40 derajat Celsius",
+      "Kain lap"
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Bisakah tangan mengukur suhu?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak suhu ruang kelas dan menuliskan tebakannya."
+        },
+        {
+          "tahap": "memahami",
+          "menit": 25,
+          "kegiatan": "Murid mencelupkan tangan kiri ke air dingin dan tangan kanan ke air hangat selama 30 detik, lalu keduanya ke air biasa. Mereka mencatat rasa di tiap tangan.",
+          "dibantu": "Sediakan tabel catatan yang tinggal diisi."
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Kelompok mengukur suhu ketiga wadah dengan termometer. Mata sejajar dengan permukaan cairan termometer, dan ujungnya tidak menyentuh dasar wadah.",
+          "dibantu": "Guru mendampingi pembacaan pertama.",
+          "menantang": "Ukur suhu air biasa setiap 2 menit dan gambar grafiknya."
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan rasa di tangan dengan angka termometer, lalu menulis kesimpulan."
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelompok merapikan alat dan mengeringkan meja."
+        }
+      ]
+    },
+    {
+      "judul": "Satu suhu, tiga satuan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menampilkan ramalan cuaca kota lain dalam Fahrenheit dan bertanya apakah kota itu panas."
+        },
+        {
+          "tahap": "memahami",
+          "menit": 25,
+          "kegiatan": "Murid membandingkan titik beku dan titik didih air pada tiga skala, lalu menurunkan cara mengubah Celsius ke Fahrenheit dan Kelvin.",
+          "dibantu": "Pakai garis bilangan berdampingan untuk ketiga skala."
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Kelompok mengubah hasil pengukuran pertemuan pertama ke Fahrenheit dan Kelvin, lalu saling memeriksa.",
+          "menantang": "Cari suhu yang angkanya sama pada Celsius dan Fahrenheit."
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kapan mereka akan memakai termometer di luar sekolah."
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid mengerjakan satu soal keluar kelas."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Amati posisi mata dan ujung termometer saat murid mengukur.",
+      "Periksa satuan pada setiap catatan."
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "pertanyaan": "Dua murid memegang air yang sama. Yang satu merasa hangat, yang lain merasa dingin. Jelaskan mengapa.",
+        "kunci": "Tangan mereka sebelumnya berada pada suhu yang berbeda. Rasa di kulit dipengaruhi suhu sebelumnya, jadi tidak bisa menjadi alat ukur."
+      },
+      {
+        "tujuan": "T2",
+        "pertanyaan": "Sebutkan dua hal yang harus diperhatikan saat membaca termometer dalam air.",
+        "kunci": "Mata sejajar dengan permukaan cairan termometer, dan ujung termometer tidak menyentuh wadah. Jawaban lain yang tepat: tunggu sampai angkanya tetap."
+      },
+      {
+        "tujuan": "T3",
+        "pertanyaan": "Ubah 25 derajat Celsius ke Fahrenheit dan Kelvin.",
+        "kunci": "25 x 9/5 + 32 = 77 derajat Fahrenheit. 25 + 273 = 298 Kelvin."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Mengukur suhu",
+        "perluBantuan": "Cara memegang atau membaca termometer belum tepat",
+        "cukup": "Pengukuran benar setelah diingatkan",
+        "mahir": "Pengukuran benar dan dicatat dengan satuan"
+      },
+      {
+        "kriteria": "Mengubah satuan",
+        "perluBantuan": "Rumus belum dipakai dengan benar",
+        "cukup": "Benar untuk satu satuan",
+        "mahir": "Benar untuk Fahrenheit dan Kelvin"
+      }
+    ],
+    "remedial": [
+      "Baca lima gambar termometer, lalu urutkan dari suhu terendah."
+    ],
+    "pengayaan": [
+      "Selidiki mengapa lantai keramik terasa lebih dingin daripada tikar, padahal suhunya sama."
+    ],
+    "refleksiGuru": [
+      "Apakah semua murid sempat memegang termometer?",
+      "Langkah mana yang butuh waktu lebih lama?"
+    ],
+    "refleksiMurid": [
+      "Apa dugaanku yang ternyata berbeda dari hasil pengukuran?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "LKPD 1: Rasa dan angka",
+      "jenis": "lkpd",
+      "isi": "1. Tulis rasa di tangan kiri dan kanan saat masuk ke air biasa.\n2. Ukur suhu tiap wadah dan catat dalam derajat Celsius.\n3. Apakah rasa di tanganmu cocok dengan angkanya? Jelaskan."
+    },
+    {
+      "judul": "Bacaan: Tiga skala suhu",
+      "jenis": "bacaan",
+      "isi": "Air membeku pada 0 derajat Celsius, 32 derajat Fahrenheit, dan 273 Kelvin. Air mendidih pada 100 derajat Celsius, 212 derajat Fahrenheit, dan 373 Kelvin, pada tekanan udara biasa.\nF = C x 9/5 + 32\nK = C + 273"
+    }
+  ],
+  "gambar": [],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

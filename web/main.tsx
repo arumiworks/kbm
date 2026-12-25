@@ -1,0 +1,36 @@
+import { StrictMode } from 'react'
+import { createRoot } from 'react-dom/client'
+import { BrowserRouter, Link, NavLink, Route, Routes, useParams } from 'react-router'
+import './gaya.css'
+import { Acuan } from './halaman/Acuan.tsx'
+import { Katalog } from './halaman/Katalog.tsx'
+import { Modul } from './halaman/Modul.tsx'
+
+/** key membuat tab dan isi mulai lagi saat modul atau versinya berganti. */
+function ModulBaru() {
+  const { id, versi } = useParams()
+  return <Modul key={`${id}@${versi}`} />
+}
+
+createRoot(document.getElementById('akar')!).render(
+  <StrictMode>
+    <BrowserRouter>
+      <header className="kepala">
+        <div className="wadah">
+          <Link className="logo" to="/">Pusat Modul</Link>
+          <nav aria-label="Menu utama"><NavLink to="/" end>Katalog</NavLink><NavLink to="/acuan">Acuan</NavLink></nav>
+        </div>
+      </header>
+      <main className="wadah">
+        <Routes>
+          <Route path="/" element={<Katalog />} />
+          <Route path="/acuan" element={<Acuan />} />
+          <Route path="/modul/:id" element={<ModulBaru />} />
+          <Route path="/modul/:id/versi/:versi" element={<ModulBaru />} />
+          <Route path="*" element={<><h1>Halaman tidak ditemukan. <span className="dua">Alamatnya mungkin salah.</span></h1><p style={{ marginTop: 24 }}><Link to="/">Buka katalog modul</Link></p></>} />
+        </Routes>
+      </main>
+      <footer className="kaki"><div className="wadah kecil">Modul berlisensi terbuka. Lisensinya tertulis di setiap modul.</div></footer>
+    </BrowserRouter>
+  </StrictMode>,
+)

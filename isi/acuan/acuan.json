@@ -1,0 +1,51 @@
+[
+  {
+    "id": "standar-proses-1-2026",
+    "judul": "Permendikdasmen 1/2026 tentang Standar Proses",
+    "jenis": "standar",
+    "mapel": [],
+    "tahun": 2026,
+    "digantikanOleh": null,
+    "dicek": { "tanggal": "2026-12-25", "lewat": "naskah resmi" },
+    "catatan": "Dokumen perencanaan paling sedikit memuat tujuan, langkah, dan penilaian. Pengalaman belajar: memahami, mengaplikasi, merefleksi."
+  },
+  {
+    "id": "cp-046-2025",
+    "judul": "Keputusan BSKAP 046/H/KR/2025 tentang Capaian Pembelajaran",
+    "jenis": "capaian",
+    "mapel": ["pancasila", "bindo", "mat", "ipas", "ipa", "ips", "bing", "pjok", "seni", "informatika", "kka"],
+    "tahun": 2025,
+    "digantikanOleh": null,
+    "dicek": { "tanggal": "2026-12-25", "lewat": "laman resmi" },
+    "catatan": "Yang dibaca adalah siaran pers tentang perubahannya, belum lampiran capaian per mata pelajaran."
+  },
+  {
+    "id": "cp-agama-020-2026",
+    "judul": "Keputusan BKPDM 020/2026 tentang perubahan Capaian Pembelajaran Agama dan Budi Pekerti",
+    "jenis": "capaian",
+    "mapel": ["agama"],
+    "tahun": 2026,
+    "digantikanOleh": null,
+    "dicek": { "tanggal": "2026-12-25", "lewat": "laman resmi" }
+  },
+  {
+    "id": "kurikulum-madrasah-1503-2025",
+    "judul": "KMA 1503/2025 tentang Pedoman Kurikulum Madrasah",
+    "jenis": "kurikulum",
+    "mapel": [],
+    "tahun": 2025,
+    "digantikanOleh": null,
+    "dicek": { "tanggal": "2026-12-25", "lewat": "ulasan pihak lain" },
+    "catatan": "Cocokkan dengan naskah resmi sebelum modul madrasah berstatus terbit."
+  },
+  {
+    "id": "cp-madrasah-9941-2025",
+    "judul": "Keputusan Dirjen Pendis 9941/2025 tentang Capaian Pembelajaran PAI dan Bahasa Arab madrasah",
+    "jenis": "capaian",
+    "mapel": ["quran", "akidah", "fikih", "ski", "arab"],
+    "tahun": 2025,
+    "digantikanOleh": null,
+    "dicek": { "tanggal": "2026-12-25", "lewat": "ulasan pihak lain" },
+    "catatan": "Ulasannya menulis dua nomor berbeda, 9941 dan 9441. Pastikan nomor dan isinya di naskah resmi."
+  }
+]

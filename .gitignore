@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.wrangler/
+.contoh.sql
+.sinkron.sql
+.dev.vars
+worker-configuration.d.ts
+*.log

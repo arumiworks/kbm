@@ -1,0 +1,42 @@
+---
+name: buat-modul
+description: Membuat modul ajar baru di folder isi/modul untuk SD, MI, SMP, atau MTs. Pakai saat diminta membuat modul ajar, RPP, RPM, LKPD, atau bahan ajar yang belum ada di repositori.
+---
+
+# Membuat modul baru
+
+RPP, RPM, dan modul ajar berasal dari satu modul yang sama. Jangan membuat berkas terpisah untuk tiap format.
+
+## Langkah
+
+1. **Pastikan belum ada.** Cari topiknya di `isi/modul/`. Kalau ada, pakai skill `perbarui-modul`.
+2. **Tentukan kelas, mata pelajaran, dan topik.** Kalau salah satunya tidak disebut dan tidak bisa disimpulkan, tanyakan.
+3. **Baca acuannya.** Buka `isi/acuan/acuan.json`, pilih acuan yang belum diganti. Cari teks capaian di naskah resmi. Kalau tidak bisa membukanya, tulis itu di pull request. Jangan mengarang kutipan capaian.
+4. **Buat kerangka.**
+   ```bash
+   npm run modul:baru -- mat 4 pecahan-senilai "Nama penulis"
+   ```
+5. **Isi berkas versinya.** Bentuknya dijelaskan di `docs/format-modul.md`. Contoh lengkap: `isi/modul/mat-b-4-pecahan-senilai/versi/1.0.0.json`.
+6. **Jalankan `npm run cek:isi`** sampai lolos.
+7. **Periksa sendiri** dengan skill `tinjau-modul`.
+8. **Ajukan pull request.** Status tetap `draf` sampai guru memeriksanya.
+
+## Mutu isi
+
+- Mulai dari tujuan, lalu soal, baru kegiatan. Setiap tujuan harus punya soal.
+- Tujuan memakai kata kerja yang bisa diamati: menunjukkan, menghitung, menjelaskan. Hindari "memahami" sebagai tujuan.
+- Kegiatan ditulis sebagai apa yang dilakukan murid, bukan "guru menjelaskan materi".
+- Pakai alat yang mudah didapat di sekolah mana pun. Sebut pengganti kalau alatnya khusus.
+- Isi `dibantu` dan `menantang` pada langkah yang paling menentukan, tidak harus di semua langkah.
+- Hitung ulang setiap kunci jawaban.
+- Kalimat pendek, sapaan sesuai usia, contoh dari berbagai daerah.
+- Kegiatan yang memakai panas, bahan kimia, atau air harus menyebut cara amannya.
+
+## Madrasah
+
+- Modul umum untuk MI dan MTs boleh memakai `topikKbc`.
+- Mata pelajaran agama: sebut mazhab atau sumbernya, dan jangan menulis teks Al-Qur'an atau hadis dari ingatan. Arahkan guru ke mushaf dan kitab yang dipakai madrasah.
+
+## Hak cipta
+
+Tulis dengan kalimat sendiri. Jangan menyalin buku teks, soal terbitan, atau gambar dari internet. Setiap gambar mencatat sumber dan lisensinya, disimpan di `isi/bahan/` sebagai `.webp` atau `.svg`, paling besar 200 KB. GitHub Actions mengirimnya ke B2 saat terbit, jadi jangan mengunggah sendiri. Gambar yang sudah ada tidak boleh diganti: tambahkan dengan nama baru.

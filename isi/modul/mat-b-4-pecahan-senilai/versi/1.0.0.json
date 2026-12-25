@@ -1,0 +1,196 @@
+{
+  "judul": "Pecahan senilai",
+  "ringkasan": "Murid menemukan bahwa satu bagian yang sama besar bisa ditulis dengan beberapa pecahan.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 2,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Elemen Bilangan: murid mengenal pecahan senilai dengan bantuan gambar dan lambang.",
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menunjukkan dua pecahan yang senilai dengan kertas lipat atau gambar."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menentukan pecahan senilai dengan mengalikan pembilang dan penyebut dengan bilangan yang sama."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal arti pembilang dan penyebut.",
+      "Murid hafal perkalian sampai 10 x 10 atau bisa memakai tabel perkalian."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan gambar lingkaran yang setengahnya diarsir. Minta murid menulis pecahannya.",
+      "Minta murid menyebut mana yang lebih besar, 1/2 atau 1/4, dan alasannya."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kolaborasi",
+      "komunikasi"
+    ],
+    "praktikPedagogis": "Penemuan terbimbing: murid melipat dan membandingkan dulu, baru menyimpulkan aturannya.",
+    "kemitraan": "Orang tua diminta mencari satu contoh pembagian makanan di rumah untuk dibahas di pertemuan kedua.",
+    "lingkungan": "Meja disusun untuk kelompok berempat supaya kertas lipat mudah dibandingkan.",
+    "teknologi": "Tidak wajib. Kalau ada proyektor, tampilkan gambar garis bilangan.",
+    "alatBahan": [
+      "Kertas berbentuk persegi panjang, 4 lembar untuk tiap murid",
+      "Pensil warna",
+      "Garis bilangan 0 sampai 1 di papan tulis"
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Menemukan bagian yang sama besar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membagi satu kertas menjadi 2 bagian dan kertas lain menjadi 4 bagian, lalu bertanya cara mendapat bagian yang sama besar."
+        },
+        {
+          "tahap": "memahami",
+          "menit": 25,
+          "kegiatan": "Murid melipat kertas menjadi 2, 4, dan 8 bagian, lalu mengarsir setengahnya. Mereka menumpuk kertas itu dan mencatat pecahan yang luasnya sama.",
+          "dibantu": "Beri kertas yang garis lipatnya sudah digambar.",
+          "menantang": "Minta murid menebak pecahan dengan penyebut 16 sebelum melipat."
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 20,
+          "kegiatan": "Kelompok mengisi LKPD 1 dan menjelaskan satu temuan kepada kelompok sebelah.",
+          "dibantu": "Pasangkan dengan teman yang sudah paham dan pakai kertas lipatnya lagi."
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal yang sudah jelas dan satu yang masih membingungkan."
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Guru merangkum temuan murid dan mengingatkan tugas mencari contoh di rumah."
+        }
+      ]
+    },
+    {
+      "judul": "Aturan pecahan senilai",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dua murid menceritakan contoh pembagian makanan dari rumah."
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menyusun 1/2, 2/4, 3/6, dan 4/8 dalam satu baris, lalu mencari pola pada pembilang dan penyebutnya.",
+          "dibantu": "Tuliskan tanda kali di antara dua pecahan supaya polanya terlihat."
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyesuaikan resep: takaran 1/2 gelas harus ditulis dengan sendok takar seperempat dan seperdelapan.",
+          "menantang": "Minta murid menyesuaikan takaran 3/4 gelas."
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan kepada teman sebangku mengapa pembilang dan penyebut harus dikali bilangan yang sama."
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab dua soal keluar kelas."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Amati apakah murid menumpuk kertas dengan tepi yang tepat sebelum membandingkan.",
+      "Baca catatan refleksi pertemuan pertama untuk menentukan kelompok pertemuan kedua."
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "pertanyaan": "Gambar dua persegi panjang yang sama besar. Tunjukkan bahwa 1/3 senilai dengan 2/6.",
+        "kunci": "Kedua gambar terarsir sama luas: 1 dari 3 bagian dan 2 dari 6 bagian."
+      },
+      {
+        "tujuan": "T2",
+        "pertanyaan": "Lengkapi: 2/5 = .../10",
+        "kunci": "4/10, karena pembilang dan penyebut sama-sama dikali 2."
+      },
+      {
+        "tujuan": "T2",
+        "pertanyaan": "Dina menulis 1/2 = 2/3 karena keduanya ditambah 1. Apakah Dina benar? Jelaskan.",
+        "kunci": "Tidak. Pecahan senilai didapat dengan mengalikan atau membagi dengan bilangan yang sama, bukan menambah. 1/2 = 2/4."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menunjukkan pecahan senilai",
+        "perluBantuan": "Bagian yang diarsir belum sama besar",
+        "cukup": "Gambar benar, tetapi alasannya belum lengkap",
+        "mahir": "Gambar benar dan alasannya jelas"
+      },
+      {
+        "kriteria": "Menentukan pecahan senilai",
+        "perluBantuan": "Masih menambah pembilang dan penyebut",
+        "cukup": "Benar untuk bilangan kecil",
+        "mahir": "Benar dan bisa menjelaskan aturannya"
+      }
+    ],
+    "remedial": [
+      "Ulangi dengan dua kertas saja, 1/2 dan 2/4, lalu minta murid bercerita apa yang sama."
+    ],
+    "pengayaan": [
+      "Cari tiga pecahan yang senilai dengan 3/4 dan letakkan di garis bilangan."
+    ],
+    "refleksiGuru": [
+      "Apakah semua murid sempat melipat dan membandingkan sendiri?",
+      "Kekeliruan apa yang paling sering muncul?"
+    ],
+    "refleksiMurid": [
+      "Bagian mana yang membuatku paham?",
+      "Apa yang masih ingin kutanyakan?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "LKPD 1: Kertas lipat",
+      "jenis": "lkpd",
+      "isi": "1. Lipat kertas pertama menjadi 2 bagian sama besar. Arsir 1 bagian.\n2. Lipat kertas kedua menjadi 4 bagian sama besar. Arsir sampai luasnya sama dengan kertas pertama.\n3. Lakukan lagi dengan 8 bagian.\n4. Tulis pecahan untuk setiap kertas. Apa yang sama? Apa yang berbeda?"
+    },
+    {
+      "judul": "Bacaan: Bagian yang sama besar",
+      "jenis": "bacaan",
+      "isi": "Setengah kue tetap setengah, walaupun dipotong lagi menjadi dua. Potongannya menjadi 2 dari 4, tetapi banyaknya kue tidak berubah. Pecahan yang menunjukkan bagian sama besar disebut pecahan senilai."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "pecahan-setengah.svg",
+      "alt": "Tiga persegi panjang sama besar. Yang pertama dibagi 2 dan 1 bagian diarsir, yang kedua dibagi 4 dan 2 bagian diarsir, yang ketiga dibagi 8 dan 4 bagian diarsir. Luas arsirannya sama.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}
