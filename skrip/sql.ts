@@ -52,8 +52,8 @@ export function buatSql({ acuan, modul, ujian, riset, speaking, peta, capaian, s
     const { isi } = kini
     const s = isi.strategi
     sql.push(
-      `INSERT INTO modul (id, judul, ringkasan, mapel, kelas, fase, jenjang, pertemuan, status, versi, diperbarui, mode, pendekatan, daerah) VALUES ${nilai(meta.id, isi.judul, isi.ringkasan, isi.mapel, isi.kelas, isi.fase, JSON.stringify(isi.jenjang), isi.alokasi.pertemuan, meta.status, kini.versi, catat(kini.versi).tanggal, s?.mode.pilihan, JSON.stringify(s?.pendekatan ?? []), s?.konteksLokal && (s.konteksLokal.kabupaten ?? s.konteksLokal.provinsi))} ` +
-        'ON CONFLICT (id) DO UPDATE SET judul=excluded.judul, ringkasan=excluded.ringkasan, mapel=excluded.mapel, kelas=excluded.kelas, fase=excluded.fase, jenjang=excluded.jenjang, pertemuan=excluded.pertemuan, status=excluded.status, versi=excluded.versi, diperbarui=excluded.diperbarui, mode=excluded.mode, pendekatan=excluded.pendekatan, daerah=excluded.daerah',
+      `INSERT INTO modul (id, judul, ringkasan, mapel, kelas, fase, jenjang, pertemuan, status, versi, diperbarui, mode, pendekatan, daerah, inti, varian, cocok) VALUES ${nilai(meta.id, isi.judul, isi.ringkasan, isi.mapel, isi.kelas, isi.fase, JSON.stringify(isi.jenjang), isi.alokasi.pertemuan, meta.status, kini.versi, catat(kini.versi).tanggal, s?.mode.pilihan, JSON.stringify(s?.pendekatan ?? []), s?.konteksLokal && (s.konteksLokal.kabupaten ?? s.konteksLokal.provinsi), meta.inti, meta.varian?.nama, meta.varian?.cocok)} ` +
+        'ON CONFLICT (id) DO UPDATE SET judul=excluded.judul, ringkasan=excluded.ringkasan, mapel=excluded.mapel, kelas=excluded.kelas, fase=excluded.fase, jenjang=excluded.jenjang, pertemuan=excluded.pertemuan, status=excluded.status, versi=excluded.versi, diperbarui=excluded.diperbarui, mode=excluded.mode, pendekatan=excluded.pendekatan, daerah=excluded.daerah, inti=excluded.inti, varian=excluded.varian, cocok=excluded.cocok',
     )
     for (const v of keluar) {
       const c = catat(v.versi)

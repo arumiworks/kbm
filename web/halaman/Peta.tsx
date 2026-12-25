@@ -13,7 +13,7 @@ import { Pilih } from '../komponen/Pilih.tsx'
 type Baris = { id: string; kode: string; nama: string; jenis: keyof typeof JENIS_MAPEL; kelas: number; jenjang: Jenjang[]; dikurasi: boolean; jumlah: number }
 type Isian = Baris & { terisi: number; terbit: number }
 type Butir = Capaian['capaian'][number]
-type Rinci = Baris & { jamResmi: number | null; naskah: string[]; capaian: Butir[]; topik: (Topik & { modul: { id: string; judul: string; status: Status }[] })[] }
+type Rinci = Baris & { jamResmi: number | null; naskah: string[]; capaian: Butir[]; topik: (Topik & { modul: { id: string; judul: string; status: Status; varian: string | null }[] })[] }
 
 const PILIHAN = Object.fromEntries(Object.entries(JENJANG).map(([k, nama]) => [k, { nama }])) as Record<Jenjang, { nama: string }>
 
@@ -112,7 +112,7 @@ export function Peta() {
                   {t.cp && <p className="kecil">CP: {dasar(t)}</p>}
                   {t.catatan && <p><span className="tanda">{JENIS_CATATAN[t.catatan.jenis]}</span> {t.catatan.teks}</p>}
                   <ul>{t.tujuan.map((x) => <li key={x}>{x}</li>)}</ul>
-                  {t.modul.map((m) => <p key={m.id}><Link to={`/modul/${m.id}`}>{m.judul}</Link> <span className="tanda">{STATUS[m.status]}</span></p>)}
+                  {t.modul.map((m) => <p key={m.id}><Link to={`/modul/${m.id}`}>{m.judul}</Link>{m.varian && `, ${m.varian.toLowerCase()}`} <span className="tanda">{STATUS[m.status]}</span></p>)}
                   {t.modul.length === 0 && <button className="tombol kecil-tombol" onClick={() => salin(t)} aria-label={`Salin perintah untuk agent: ${t.judul}`}>{disalin === t.kode ? 'Perintah disalin' : 'Salin perintah untuk agent'}</button>}
                 </li>
               ))}

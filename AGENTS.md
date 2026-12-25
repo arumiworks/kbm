@@ -9,6 +9,7 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 - **Agent menulis, guru menyetujui.** Jangan mengisi `peninjau` atau mengubah status menjadi `terbit`, kecuali pemilik repositori menyebut nama guru yang sudah memeriksa.
 - **Soal dan kunci jawaban tampil di halaman dan API.** Ini keputusan pemilik repositori. Jangan mengirim paket untuk ujian yang belum berlangsung.
 - **CP dikutip persis dari `isi/capaian/`**, tidak pernah dari ingatan. TP dan ATP boleh disusun sendiri selama CP tercapai.
+- **Inti di `isi/inti/` sama untuk semua pendekatan.** Jangan mengubahnya hanya supaya satu pendekatan cocok.
 - **Peta kurikulum di `isi/peta/`** ditulis oleh `skrip/impor-peta.ts`, jangan disunting dengan tangan.
 - **Klaim tentang cara mengajar yang ampuh harus merujuk `isi/riset/`**, beserta batas buktinya.
 - **Tidak ada data murid** di repositori ini, termasuk di contoh.
@@ -20,6 +21,7 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 | Pekerjaan | Baca |
 |---|---|
 | Membuat modul baru | `.claude/skills/buat-modul/SKILL.md` |
+| Menambah pendekatan lain untuk modul yang ada | `.claude/skills/buat-modul/SKILL.md`, bagian Pendekatan lain |
 | Memperbarui modul yang sudah ada | `.claude/skills/perbarui-modul/SKILL.md` |
 | Mengisi strategi: budaya, STEM, perangkat, IFP, komik, AI | `.claude/skills/konteks-lokal/SKILL.md` |
 | Mencari dan meringkas jurnal | `.claude/skills/riset-jurnal/SKILL.md` |
@@ -37,6 +39,7 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 | Perintah | Gunanya |
 |---|---|
 | `npm run modul:baru` | Membuat kerangka modul |
+| `npm run varian:baru` | Membuat pendekatan baru dengan inti yang sama |
 | `npm run modul:naik` | Membuat versi baru dari versi terakhir |
 | `npm run cek:isi` | Memeriksa semua modul, acuan, dan tugas visual |
 | `npm run pdf -- <id modul> rpm` | Membuat PDF di `.pdf/` untuk dilihat halaman demi halaman |

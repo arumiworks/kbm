@@ -13,6 +13,7 @@ Sumber kebenarannya `skema/modul.ts`. `npm run cek:isi` menyebut setiap bagian y
 | `status` | `draf`, `contoh`, `terbit`, `perlu_ditinjau`, atau `arsip`. Draf tidak pernah tampil di aplikasi |
 | `versiTerbit` | Versi yang dilihat guru |
 | `topik` | Kode topik dari `isi/peta/` yang diajarkan modul ini. Harus sama mata pelajaran dan kelasnya |
+| `inti`, `varian` | Diisi bersama kalau satu bahasan punya beberapa pendekatan. Lihat bagian Inti dan pendekatan |
 | `perubahan` | Catatan setiap versi, yang terbaru di atas. `peninjau` berisi `null` sampai guru memeriksa |
 
 ## versi/<nomor>.json
@@ -33,6 +34,23 @@ Sumber kebenarannya `skema/modul.ts`. `npm run cek:isi` menyebut setiap bagian y
 Tahap langkah: `pembuka`, `memahami`, `mengaplikasi`, `merefleksi`, `penutup`. Tiga yang di tengah wajib ada.
 
 Bagian pilihan di `perencanaan`: `karakteristikMateri`, `lintasDisiplin`, `miskonsepsi`. Di langkah: `prinsip`. Di soal: `level` dan `skor`. Di `evaluasi`: `observasi` dan `ketuntasan`. Contoh yang memakai semuanya: `isi/modul/informatika-d-7-pola-tenun/versi/1.0.0.json`.
+
+## Inti dan pendekatan
+
+Satu bahasan boleh punya beberapa pendekatan. Setiap pendekatan adalah modul dengan riwayat versinya sendiri, dan semuanya merujuk satu inti di `isi/inti/<id>.json`.
+
+| Lapis | Isinya | Siapa yang mengubah |
+|---|---|---|
+| Inti tetap | `capaian`, `kodeCapaian`, `tujuan`, `karakteristikMateri`, `miskonsepsi`, `rubrik` | Diubah di `isi/inti`, lalu semua pendekatannya dibuatkan versi baru |
+| Pendekatan | Strategi, kegiatan, alat, soal, dan LKPD | Penulis modul, lewat versi baru |
+| Ruang guru | Konteks lokal, alat, asesmen awal, kerangka, kegiatan, waktu, tindak lanjut, dan LKPD | Guru, langsung di halaman modul. Daftarnya di `skema/sesuaikan.ts` |
+
+- Yang wajib menurut aturan resmi hanya CP. Bagian inti lain adalah aturan aplikasi ini.
+- `npm run cek:isi` menolak versi terakhir yang intinya berbeda. Versi lama tidak dicocokkan.
+- `varian.nama` harus berbeda di antara pendekatan, dan `varian.cocok` membantu guru memilih.
+- Perubahan guru hanya disimpan di perangkatnya, terikat pada satu versi, dan tidak pernah dikirim ke server.
+
+Buat pendekatan baru dengan `npm run varian:baru -- mat-b-4-bangun-datar luar-kelas "Luar kelas" "Nama penulis"`.
 
 ## Riset
 

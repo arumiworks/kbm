@@ -6,13 +6,13 @@ export type RingkasModul = {
   id: string; judul: string; ringkasan: string; mapel: keyof typeof import('../skema/daftar.ts').MAPEL
   kelas: number; fase: string; jenjang: (keyof typeof import('../skema/daftar.ts').JENJANG)[]
   pertemuan: number; status: Status; versi: string; diperbarui: string
-  mode: keyof typeof import('../skema/daftar.ts').MODE | null; pendekatan: (keyof typeof import('../skema/daftar.ts').PENDEKATAN)[]; daerah: string | null
+  mode: keyof typeof import('../skema/daftar.ts').MODE | null; pendekatan: (keyof typeof import('../skema/daftar.ts').PENDEKATAN)[]; daerah: string | null; inti: string | null; varian: string | null
 }
 export type DaftarModul = { modul: RingkasModul[]; jumlah: number; halaman: number; perHalaman: number }
 export type AcuanRingkas = { id: string; judul: string; tahun: number; digantikanOleh: string | null }
 export type ModulLengkap = RingkasModul & {
   versiTerbaru: string; tanggal: string; catatan: string; penulis: string; peninjau: string | null
-  acuan: AcuanRingkas[]; topik: { kode: string; judul: string; peta: string }[]; isi: IsiModul
+  acuan: AcuanRingkas[]; topik: { kode: string; judul: string; peta: string }[]; pilihan: { id: string; judul: string; nama: string; cocok: string; pertemuan: number; status: Status }[]; isi: IsiModul
 }
 export type Riwayat = { versi: { versi: string; tanggal: string; catatan: string; penulis: string; peninjau: string | null }[] }
 

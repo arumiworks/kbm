@@ -19,6 +19,8 @@ Gambar ada di luar alamat dasar itu: `GET /bahan/<berkas>`. Isinya tidak pernah 
 
 `topik` di jawaban modul memakai kode topik SIGRAK, jadi modul bisa langsung dicocokkan dengan kurikulum di sana.
 
+`pilihan` di jawaban modul mendaftar semua pendekatan dengan `inti` yang sama. Daftarnya kosong kalau modul itu hanya punya satu pendekatan. Perubahan yang dibuat guru di halaman tidak ada di API.
+
 `sidik` adalah SHA-256 dari isi modul beserta kuncinya. Kalau sidiknya sama, isinya tidak berubah.
 
 Kesalahan selalu berbentuk `{ "pesan": "..." }` dengan status 400, 404, atau 500. Kunci jawaban ikut disertakan, jadi aplikasi sekolah harus menyembunyikannya dari layar murid.

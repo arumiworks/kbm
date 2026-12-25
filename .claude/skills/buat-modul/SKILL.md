@@ -24,6 +24,18 @@ RPP, RPM, dan modul ajar berasal dari satu modul yang sama. Jangan membuat berka
 9. **Minta visualnya** dengan skill `minta-visual` kalau ada bagian yang lebih mudah dipahami lewat gambar.
 10. **Ajukan pull request.** Status tetap `draf` sampai guru memeriksanya.
 
+## Pendekatan lain
+
+Pakai kalau bahasannya sudah punya modul, tetapi guru butuh jalan yang berbeda, misalnya permainan, proyek, atau budaya lokal.
+
+1. `npm run varian:baru -- <id modul> <nama-singkat> "<Nama pendekatan>" "<penulis>"` menyalin modul dan menjaga intinya.
+2. Ganti strategi, kegiatan, alat, LKPD, remedial, pengayaan, dan refleksinya. Mengganti nama kegiatan saja tidak cukup untuk menjadi pendekatan baru.
+3. Jangan mengubah capaian, tujuan, konsep pokok, miskonsepsi, atau rubrik. Semuanya ada di `isi/inti/`.
+4. Soal boleh berbeda, tetapi setiap tujuan tetap punya soal dan jumlah skornya sama.
+5. Tulis `varian.cocok` sebagai satu kalimat yang membantu guru memilih.
+
+Contoh: `isi/modul/mat-b-4-bangun-datar`, `-permainan`, dan `-proyek`.
+
 ## Mutu isi
 
 - Mulai dari tujuan, lalu soal, baru kegiatan. Setiap tujuan harus punya soal.

@@ -1,0 +1,528 @@
+{
+  "judul": "Merancang taman sekolah",
+  "ringkasan": "Murid merancang denah taman dari bangun datar, menguji ukurannya, dan memperbaiki rancangan dari masukan teman.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segi banyak); menyusun (komposisi) dan mengurai (dekomposisi) berbagai bangun datar dengan lebih dari satu cara jika memungkinkan.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-04"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid mendeskripsikan ciri segitiga, segiempat, dan segi banyak dari sisi dan sudutnya."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid mengelompokkan bangun datar dan menjelaskan aturan pengelompokannya."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyusun beberapa bangun datar menjadi bentuk baru dengan lebih dari satu cara."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid mengurai suatu bentuk menjadi bangun sederhana dengan lebih dari satu cara."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal segitiga, persegi, persegi panjang, dan lingkaran.",
+      "Murid bisa memakai penggaris dan gunting dengan aman."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan denah ruang kelas. Minta murid menyebut bangun datar yang mereka lihat.",
+      "Minta murid menggambar dua segiempat yang berbeda di kertas berpetak."
+    ],
+    "dimensi": [
+      "kreativitas",
+      "penalaran-kritis",
+      "kolaborasi"
+    ],
+    "praktikPedagogis": "Belajar berbasis proyek. Murid menerima kebutuhan, membuat rancangan, mengujinya, lalu memperbaikinya.",
+    "kemitraan": "Penjaga atau warga sekolah menceritakan kebutuhan taman selama 10 menit. Kalau tidak bisa, murid mewawancarai kelas lain.",
+    "lingkungan": "Halaman sekolah untuk mengamati dan meja kelompok untuk menggambar.",
+    "teknologi": "Tidak wajib. Denah dibuat di kertas berpetak.",
+    "alatBahan": [
+      "Kertas berpetak ukuran besar untuk tiap kelompok",
+      "Kertas warna, gunting berujung tumpul, dan lem",
+      "Penggaris dan pensil",
+      "Tali untuk menandai bentuk di halaman"
+    ],
+    "karakteristikMateri": "Nama bangun ditentukan oleh cirinya, bukan oleh arah atau besarnya. Potongan yang sama bisa menghasilkan bentuk berbeda dengan luas yang tetap.",
+    "lintasDisiplin": "IPAS: kebutuhan tumbuhan dan cahaya. Seni rupa: komposisi warna dan bentuk.",
+    "miskonsepsi": [
+      {
+        "keliru": "Persegi yang diputar berubah menjadi bangun lain.",
+        "luruskan": "Ukur lagi sisi dan sudutnya. Memutar tidak mengubah keduanya. Persegi juga memenuhi ciri belah ketupat."
+      },
+      {
+        "keliru": "Persegi bukan persegi panjang.",
+        "luruskan": "Persegi memenuhi ciri persegi panjang, yaitu keempat sudutnya siku-siku. Persegi mempunyai ciri tambahan: semua sisinya sama panjang."
+      },
+      {
+        "keliru": "Semua segitiga punya alas mendatar.",
+        "luruskan": "Putar segitiga di atas meja. Selama punya tiga sisi lurus yang tertutup, bangun itu tetap segitiga."
+      }
+    ]
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-proyek",
+      "stem"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Kertas berpetak dan potongan kertas memudahkan murid menggeser bagian taman sebelum menempelkannya."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Denah dikerjakan di meja, dan perubahan lebih mudah dicoba dengan potongan kertas."
+    },
+    "riset": [
+      {
+        "id": "pjbl-komposisi-padang-2026",
+        "dipakaiUntuk": "Memilih proyek menyusun dan mengurai di kelas 4. Penelitiannya hanya satu kelas tanpa pembanding, jadi pemahaman tetap diperiksa di setiap pertemuan."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Mengenal lahan dan bentuknya",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mendengar kebutuhan taman dari warga sekolah dan menulis dua hal yang penting bagi pemakainya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid berjalan bersama guru di tempat yang aman, mencari segitiga, segiempat, dan segi banyak, lalu mencatat sisi dan sudutnya. Sudut siku-siku diperiksa dengan pojok kertas.",
+          "dibantu": "Beri tabel dengan contoh satu bangun.",
+          "menantang": "Cari dua benda dengan nama bangun yang sama, tetapi bentuknya berbeda.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok membuat papan ide taman. Setiap bagian diberi nama bangun, cirinya, dan alasan pemakaiannya.",
+          "dibantu": "Pilih dari petak bunga, jalan, dan bangku.",
+          "menantang": "Usulkan bentuk yang jarang dipakai dan jelaskan manfaatnya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa apakah nama bangunnya sesuai ciri, bukan hanya mirip.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Memilih bentuk untuk setiap bagian",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat enam petak bunga berbentuk berbeda dan mencari cara mengelompokkannya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca tabel ciri di materi, lalu mengelompokkan bangun menurut banyak sisi dan sudut siku-siku. Mereka menghubungkan ciri itu dengan kebutuhan, misalnya bentuk yang bisa berjajar tanpa celah.",
+          "dibantu": "Kelompokkan menurut banyak sisi dulu.",
+          "menantang": "Cari dua bangun berbeda yang bisa berjajar tanpa celah.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 1 untuk memilih bentuk jalan, petak bunga, dan tempat duduk. Mereka menyertakan aturan pengelompokan dan alasannya.",
+          "dibantu": "Pilih dari tiga bentuk yang tersedia.",
+          "menantang": "Bandingkan dua pilihan untuk bagian yang sama.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu bentuk yang batal dipakai dan penyebabnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Menyusun denah pertama",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mencoba membuat satu petak bunga persegi dari dua segitiga.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menggunting potongan tangram mengikuti gambar di materi dan menyusun dua bentuk dari potongan yang sama. Gunting dipakai sambil duduk dan diserahkan dengan gagang di depan.",
+          "dibantu": "Pakai dua segitiga kecil.",
+          "menantang": "Buat petak yang sama besar dari potongan yang berbeda.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyusun denah di petak 20 x 14 dengan potongan kertas tanpa lem. Mereka mencoba dua susunan, lalu memilih satu.",
+          "dibantu": "Letakkan jalan lebih dulu.",
+          "menantang": "Buat denah yang punya garis simetri.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan bagian yang berpindah dan bagian yang luasnya tetap.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Menguji dan mengurai rancangan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok lain memberi satu pertanyaan tentang denah: \"Bagaimana orang lewat?\" atau \"Apakah bagian ini bisa dibuat?\"",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid mengurai petak bunga berbentuk segi enam menjadi potongan yang lebih sederhana. Mereka membandingkan caranya dengan gambar di materi.",
+          "dibantu": "Lipat bentuknya sebelum menggambar garis.",
+          "menantang": "Pilih cara dengan jenis potongan paling sedikit.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 2: mengurai dua bagian tamannya, lalu menandai bentuk salah satunya di halaman dengan tali. Tali digulung kembali sesudah dipakai supaya tidak ada yang tersandung.",
+          "dibantu": "Tandai bentuk segitiga atau persegi panjang.",
+          "menantang": "Urai satu bagian dengan dua cara dan bandingkan kemudahannya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis perubahan yang diperlukan setelah pengujian.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Memperbaiki dan memamerkan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa kembali kebutuhan taman dari pertemuan pertama.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid memakai rubrik untuk menandai satu kekuatan dan satu bagian yang harus diperbaiki.",
+          "dibantu": "Periksa satu kriteria pada satu waktu.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok memperbaiki dan menempelkan denahnya, lalu memamerkannya. Setelah itu, setiap murid mengerjakan soal nomor 5 dari denah kelompoknya.",
+          "dibantu": "Beri kalimat pembuka: \"Bagian ini berbentuk ... karena ...\".",
+          "menantang": "Tulis petunjuk supaya orang lain bisa membuat satu bagian taman.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan denah pertama dan terakhir, lalu menulis masukan yang paling berguna.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih satu gagasan yang bisa diusulkan kepada sekolah."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan ciri setiap bangun pada denah, bukan hanya namanya.",
+      "Minta kelompok menunjukkan perubahan dari denah pertama. Kalau belum ada, bahas masukan yang belum dipakai."
+    ],
+    "observasi": [
+      "Memeriksa ciri dengan alat",
+      "Mencoba beberapa susunan sebelum menempel",
+      "Memakai masukan untuk memperbaiki rancangan",
+      "Membagi pekerjaan dengan adil"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Sebuah segiempat mempunyai empat sisi yang sama panjang, tetapi sudutnya tidak siku-siku. Apa namanya? Tulis satu ciri lain.",
+        "kunci": "Belah ketupat. Ciri lainnya antara lain sisi yang berhadapan sejajar atau sudut yang berhadapan sama besar."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Kelompokkan persegi, segitiga, trapesium, segi lima, jajar genjang, dan segi enam menurut banyak sisinya. Bangun mana saja yang punya empat sisi?",
+        "kunci": "Tiga sisi: segitiga. Empat sisi: persegi, trapesium, dan jajar genjang. Lima sisi: segi lima. Enam sisi: segi enam."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Kamu punya dua segitiga siku-siku sama kaki yang sama besar. Gambar dua bentuk berbeda yang bisa disusun dengan menempelkan satu sisi secara penuh.",
+        "kunci": "Dua dari tiga bentuk ini: persegi, segitiga yang lebih besar, atau jajar genjang."
+      },
+      {
+        "tujuan": "T4",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Urai segi enam beraturan dengan dua cara. Tulis bangun yang dihasilkan setiap cara.",
+        "kunci": "Contoh: 2 trapesium; 6 segitiga sama sisi; 3 belah ketupat; atau 1 persegi panjang dan 2 segitiga. Cara lain benar kalau potongannya menutup seluruh bentuk tanpa bertumpuk."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Pilih satu bagian denahmu yang tersusun dari sedikitnya 3 potongan. Tulis nama potongannya. Tunjukkan cara lain untuk mengurai bagian itu, lalu jelaskan cara mana yang lebih mudah dibuat.",
+        "kunci": "Jawaban beragam. Periksa jumlah potongan, nama yang sesuai cirinya, cara kedua yang menutup bentuk yang sama, dan alasan yang masuk akal."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Mendeskripsikan ciri (T1)",
+        "perluBantuan": "Menamai dari kesan bentuk",
+        "cukup": "Menyebut banyak sisi dan sudut dengan benar",
+        "mahir": "Memakai ciri sisi dan sudut untuk membedakan bangun yang mirip"
+      },
+      {
+        "kriteria": "Mengelompokkan (T2)",
+        "perluBantuan": "Aturan berubah di tengah",
+        "cukup": "Memakai satu aturan dengan tetap",
+        "mahir": "Menjelaskan aturan dan bangun yang masuk ke beberapa kelompok"
+      },
+      {
+        "kriteria": "Menyusun (T3)",
+        "perluBantuan": "Membuat satu bentuk dengan bayangan",
+        "cukup": "Membuat dua bentuk tanpa bertumpuk",
+        "mahir": "Membuat beberapa bentuk dan menjelaskan luasnya tetap"
+      },
+      {
+        "kriteria": "Mengurai (T4)",
+        "perluBantuan": "Masih ada bagian yang hilang",
+        "cukup": "Mengurai dengan dua cara",
+        "mahir": "Mengurai dengan dua cara atau lebih dan menamai semua potongan"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 memeriksa bangun nyata dengan pojok kertas dan penggaris.",
+    "remedial": [
+      "Rancang satu petak bunga dengan tiga potongan, lalu sebutkan ciri setiap potongan.",
+      "Urai persegi panjang dengan satu garis dan namai hasilnya."
+    ],
+    "pengayaan": [
+      "Rancang taman yang bisa dilalui kursi roda dan jelaskan bentuk jalannya.",
+      "Buat denah kedua dengan potongan yang sama."
+    ],
+    "refleksiGuru": [
+      "Apakah pembahasan ciri bangun tenggelam oleh pekerjaan menghias?",
+      "Kelompok mana yang rancangannya berubah karena masukan?"
+    ],
+    "refleksiMurid": [
+      "Perubahan apa yang membuat rancanganku lebih baik?",
+      "Bagian mana yang kukerjakan sendiri?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Ciri dan potongan",
+      "jenis": "materi",
+      "isi": "Segitiga punya 3 sisi. Segiempat punya 4 sisi. Bangun tertutup dengan sisi-sisi lurus disebut segi banyak, termasuk segitiga, segiempat, segi lima, dan segi enam.\n\nMemutar bangun tidak mengubah sisi dan sudutnya, jadi namanya tetap.\n\nGambar di bawah menunjukkan tujuh potongan tangram pada kisi 4 x 4. Ada dua segitiga besar, satu segitiga sedang, dua segitiga kecil, satu persegi, dan satu jajar genjang.\n\nKalau satu segitiga kecil dihitung 1 bagian, seluruh persegi memuat 16 bagian: 4 + 4 + 2 + 1 + 1 + 2 + 2.\n\nMenyusun berarti menggabungkan bangun. Mengurai berarti membaginya. Keduanya bisa dilakukan dengan lebih dari satu cara.",
+      "tabel": {
+        "kepala": [
+          "Bangun",
+          "Ciri"
+        ],
+        "baris": [
+          [
+            "Persegi panjang",
+            "4 sudut siku-siku, sisi berhadapan sama panjang dan sejajar"
+          ],
+          [
+            "Persegi",
+            "Ciri persegi panjang, dan 4 sisinya sama panjang"
+          ],
+          [
+            "Belah ketupat",
+            "4 sisi sama panjang, sisi berhadapan sejajar"
+          ],
+          [
+            "Jajar genjang",
+            "Sisi berhadapan sama panjang dan sejajar"
+          ],
+          [
+            "Trapesium",
+            "Punya satu pasang sisi sejajar"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Bentuk yang cocok",
+      "jenis": "lkpd",
+      "isi": "Kerjakan bersama kelompok.\n1. Tulis dua kebutuhan taman yang kalian dengar.\n2. Pilih bentuk untuk jalan, petak bunga, dan tempat duduk. Isi tabelnya.\n3. Kelompokkan ketiga bentuk itu menurut banyak sisi.\n4. Bentuk mana yang semua sudutnya siku-siku?\n5. Pilih satu bagian. Bentuk lain apa yang juga cocok? Jelaskan.",
+      "tabel": {
+        "kepala": [
+          "Bagian taman",
+          "Bentuk",
+          "Ciri",
+          "Alasan"
+        ],
+        "baris": [
+          [
+            "Jalan",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Petak bunga",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Tempat duduk",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Jawaban beragam. Periksa ciri setiap bentuk dengan tabel di materi. Bentuk yang semua sudutnya siku-siku hanya persegi dan persegi panjang. Alasannya harus berhubungan dengan kebutuhan taman, misalnya jalan persegi panjang mudah disambung."
+    },
+    {
+      "judul": "LKPD 2: Uji rancangan",
+      "jenis": "lkpd",
+      "isi": "Pakai denah kelompokmu.\n1. Pilih dua bagian. Gambar garis untuk mengurainya menjadi segitiga atau segiempat.\n2. Tulis nama semua potongannya.\n3. Periksa: apakah potongannya menutup seluruh bagian? Apakah ada yang bertumpuk?\n4. Tandai satu bentuk di halaman dengan tali. Apa yang sulit?\n5. Tulis satu perubahan pada denahmu.",
+      "kunci": "Jawaban beragam. Potongan harus menutup seluruh bagian tanpa bertumpuk, dan namanya sesuai ciri. Perubahan pada nomor 5 harus berasal dari hasil pengujian."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "tangram-tujuh-potong.svg",
+      "untuk": {
+        "bahan": "Materi: Ciri dan potongan"
+      },
+      "alt": "Persegi pada kisi 4 x 4 yang terbagi menjadi dua segitiga besar, satu segitiga sedang, dua segitiga kecil, satu persegi, dan satu jajar genjang.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "urai-segi-enam.svg",
+      "untuk": {
+        "bahan": "Materi: Ciri dan potongan"
+      },
+      "alt": "Empat segi enam beraturan yang sama besar. Masing-masing diurai menjadi 2 trapesium, 6 segitiga sama sisi, 3 belah ketupat, serta 1 persegi panjang dan 2 segitiga.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

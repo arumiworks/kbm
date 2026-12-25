@@ -28,8 +28,8 @@ const Saring = z.object({
   halaman: z.preprocess(kosongJadiHilang, z.coerce.number().int().min(1).max(1000).default(1)),
 })
 
-const KOLOM_MODUL = 'id, judul, ringkasan, mapel, kelas, fase, jenjang, pertemuan, status, versi, diperbarui, mode, pendekatan, daerah'
-type BarisModul = Record<'id' | 'judul' | 'ringkasan' | 'mapel' | 'fase' | 'jenjang' | 'status' | 'versi' | 'diperbarui' | 'pendekatan', string> & { mode: string | null; daerah: string | null; kelas: number; pertemuan: number }
+const KOLOM_MODUL = 'id, judul, ringkasan, mapel, kelas, fase, jenjang, pertemuan, status, versi, diperbarui, mode, pendekatan, daerah, inti, varian'
+type BarisModul = Record<'id' | 'judul' | 'ringkasan' | 'mapel' | 'fase' | 'jenjang' | 'status' | 'versi' | 'diperbarui' | 'pendekatan', string> & { mode: string | null; inti: string | null; varian: string | null; daerah: string | null; kelas: number; pertemuan: number }
 const rapikan = (m: BarisModul) => ({ ...m, jenjang: JSON.parse(m.jenjang) as string[], pendekatan: JSON.parse(m.pendekatan) as string[] })
 
 const v1 = new Hono<Ikatan>()
@@ -74,15 +74,16 @@ v1.get('/modul', async (c) => {
 const ambil = async (db: D1Database, id: string, versi?: string) => {
   const m = await db.prepare(`SELECT ${KOLOM_MODUL} FROM modul WHERE id = ?`).bind(id).first<BarisModul>()
   if (!m) throw new HTTPException(404, { message: 'Modul ini tidak ada.' })
-  const [v, a, t] = await db.batch([
+  const [v, a, t, p] = await db.batch([
     db.prepare('SELECT versi, tanggal, catatan, penulis, peninjau, sidik, isi FROM modul_versi WHERE modul_id = ? AND versi = ?').bind(id, versi ?? m.versi),
     db.prepare('SELECT a.id, a.judul, a.jenis, a.tahun, a.digantikan_oleh AS digantikanOleh FROM modul_acuan ma JOIN acuan a ON a.id = ma.acuan_id WHERE ma.modul_id = ? ORDER BY a.tahun DESC, a.id').bind(id),
     db.prepare('SELECT topik AS kode, judul, peta_id AS peta FROM modul_topik WHERE modul_id = ? ORDER BY topik').bind(id),
+    db.prepare("SELECT id, judul, varian AS nama, cocok, pertemuan, status FROM modul WHERE inti = ? AND status <> 'arsip' ORDER BY varian").bind(m.inti),
   ])
   const baris = v!.results[0] as { isi: string; versi: string } | undefined
   if (!baris) throw new HTTPException(404, { message: `Versi ${versi} tidak ada.` })
   const { isi, ...rincian } = baris
-  return { ...rapikan(m), versiTerbaru: m.versi, ...rincian, acuan: a!.results, topik: t!.results, isi: JSON.parse(isi) as IsiModul }
+  return { ...rapikan(m), versiTerbaru: m.versi, ...rincian, acuan: a!.results, topik: t!.results, pilihan: p!.results, isi: JSON.parse(isi) as IsiModul }
 }
 
 v1.get('/modul/:id', async (c) => c.json(await ambil(c.env.DB, c.req.param('id'))))

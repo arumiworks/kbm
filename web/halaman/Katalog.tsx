@@ -67,7 +67,7 @@ export function Katalog() {
                       <h2>{m.judul}. <span className="dua">{m.ringkasan}</span></h2>
                       <TandaModul jenjang={m.jenjang} status={m.status} />
                     </div>
-                    <p className="kecil angka">{MAPEL[m.mapel]}, kelas {m.kelas}<br />Versi {m.versi}{m.daerah && <><br />{m.daerah}</>}</p>
+                    <p className="kecil angka">{MAPEL[m.mapel]}, kelas {m.kelas}<br />Versi {m.versi}{m.varian && <><br />{m.varian}</>}{m.daerah && <><br />{m.daerah}</>}</p>
                   </Link>
                 </li>
               ))}

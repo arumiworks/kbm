@@ -5,6 +5,11 @@
   "topik": [
     "SIGRAK-SD-2026-R1-MTK-K4-05"
   ],
+  "inti": "mat-b-4-bangun-datar",
+  "varian": {
+    "nama": "Budaya lokal",
+    "cocok": "Cocok kalau ada kain, anyaman, atau ukiran di sekitarmu yang bisa diamati murid."
+  },
   "perubahan": [
     {
       "versi": "1.0.0",

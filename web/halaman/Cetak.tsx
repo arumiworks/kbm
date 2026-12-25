@@ -7,6 +7,8 @@ import type { ModulLengkap } from '../data.ts'
 import { Keadaan, Memuat } from '../komponen/Dasar.tsx'
 import { Pilih } from '../komponen/Pilih.tsx'
 import { buatPdf, siapkanGambar } from '../pdf/buat.ts'
+import { jumlahBerlaku, terapkan } from '../../skema/sesuaikan.ts'
+import { useUbahan } from '../ubahan.ts'
 import { susunPdf } from '../pdf/dokumen.ts'
 import type { Identitas } from '../pdf/dokumen.ts'
 
@@ -30,12 +32,19 @@ const bacaSimpanan = (): Identitas => {
   }
 }
 
+const SUMBER = { milikku: { nama: 'Perubahanku' }, asli: { nama: 'Asli' } } as const
+
 export function Cetak() {
   const { id = '', versi = '', format = '' } = useParams()
   const pindah = useNavigate()
-  const { data: m, galat, lama, cobaLagi } = useApi<ModulLengkap>(`/modul/${encodeURIComponent(id)}/versi/${encodeURIComponent(versi)}`)
+  const { data: asli, galat, lama, cobaLagi } = useApi<ModulLengkap>(`/modul/${encodeURIComponent(id)}/versi/${encodeURIComponent(versi)}`)
   const [kertas, setKertas] = useState<KodeKertas>('a4')
   const [identitas, setIdentitas] = useState(bacaSimpanan)
+  const { ubahan } = useUbahan(id, asli?.versi)
+  const [sumber, setSumber] = useState<keyof typeof SUMBER>('milikku')
+  const berubah = asli ? jumlahBerlaku(asli.isi, ubahan) : 0
+  const disesuaikan = berubah > 0 && sumber === 'milikku'
+  const m = useMemo(() => asli && { ...asli, disesuaikan, isi: disesuaikan ? terapkan(asli.isi, ubahan) : asli.isi }, [asli, disesuaikan, ubahan])
   const kode = format as KodeFormat
   const f = Object.hasOwn(FORMAT, format) ? FORMAT[kode] : undefined
 
@@ -63,6 +72,7 @@ export function Cetak() {
       <div className="pilihan">
         <Pilih judul="Format" nama="format" nilai={kode} isi={FORMAT} ubah={(k) => pindah(`/modul/${id}/versi/${versi}/cetak/${k}`, { replace: true })} />
         <Pilih judul="Kertas" nama="kertas" nilai={kertas} isi={KERTAS} ubah={setKertas} />
+        {berubah > 0 && <Pilih judul="Isi" nama="isi" nilai={sumber} isi={SUMBER} ubah={setSumber} />}
       </div>
       <details>
         <summary>Isi identitas sekolah dan guru</summary>
@@ -90,7 +100,7 @@ export function Cetak() {
 }
 
 /** Menyusun ulang PDF setiap pilihan atau identitas berubah, setelah berhenti mengetik. */
-function usePdf(m: ModulLengkap | undefined, kode: KodeFormat | undefined, identitas: Identitas, kertas: KodeKertas) {
+function usePdf(m: (ModulLengkap & { disesuaikan: boolean }) | undefined, kode: KodeFormat | undefined, identitas: Identitas, kertas: KodeKertas) {
   const [hasil, setHasil] = useState<{ alamat?: string; gagal?: boolean; menyusun: boolean }>({ menyusun: true })
   const [ulang, setUlang] = useState(0)
   const gambar = useMemo(() => (m ? siapkanGambar(m.isi) : undefined), [m, ulang])

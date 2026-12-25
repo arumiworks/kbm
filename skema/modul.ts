@@ -143,6 +143,24 @@ export const SkemaIsi = z
   })
 export type IsiModul = z.infer<typeof SkemaIsi>
 
+/**
+ * Inti tetap yang sama di semua pendekatan satu bahasan: isi/inti/<id>.json.
+ * Yang wajib menurut aturan hanya CP. Bagian lain dijaga aplikasi supaya semua pendekatan menuju hasil yang sama.
+ */
+export const SkemaInti = z.strictObject({
+  id: z.string().regex(/^[a-z]+-[a-d]-[1-9]-[a-z0-9]+(-[a-z0-9]+)*$/),
+  judul: teks,
+  capaian: teks,
+  kodeCapaian: z.array(z.string()).min(1),
+  tujuan: SkemaIsi.shape.perencanaan.shape.tujuan,
+  karakteristikMateri: teks,
+  miskonsepsi: z.array(z.strictObject({ keliru: teks, luruskan: teks })).min(1),
+  rubrik: SkemaIsi.shape.evaluasi.shape.rubrik,
+})
+export type Inti = z.infer<typeof SkemaInti>
+export const BAGIAN_INTI = { capaian: 'capaian', kodeCapaian: 'kode CP', tujuan: 'tujuan', karakteristikMateri: 'konsep pokok', miskonsepsi: 'miskonsepsi', rubrik: 'rubrik' } as const
+export const intiDari = ({ perencanaan: p, evaluasi: e }: IsiModul) => ({ capaian: p.capaian, kodeCapaian: p.kodeCapaian, tujuan: p.tujuan, karakteristikMateri: p.karakteristikMateri, miskonsepsi: p.miskonsepsi, rubrik: e.rubrik })
+
 /** Keterangan modul: isi/modul/<id>/modul.json */
 export const SkemaMeta = z
   .strictObject({
@@ -151,6 +169,9 @@ export const SkemaMeta = z
     versiTerbit: z.string().regex(POLA_VERSI),
     /** Kode topik di isi/peta yang diajarkan modul ini. */
     topik: z.array(z.string()).default([]),
+    /** Id di isi/inti. Modul dengan inti yang sama adalah pilihan pendekatan untuk bahasan yang sama. */
+    inti: z.string().optional(),
+    varian: z.strictObject({ nama: z.string().trim().min(3).max(40), cocok: teks }).optional(),
     perubahan: z.array(z.strictObject({
       versi: z.string().regex(POLA_VERSI),
       tanggal,
@@ -160,6 +181,7 @@ export const SkemaMeta = z
     })).min(1),
   })
   .superRefine((m, ctx) => {
+    if (!m.inti !== !m.varian) ctx.addIssue({ code: 'custom', path: ['varian'], message: 'inti dan varian harus diisi bersama' })
     const kini = m.perubahan.find((p) => p.versi === m.versiTerbit)
     if (!kini) ctx.addIssue({ code: 'custom', path: ['versiTerbit'], message: 'Versi ini belum punya catatan di perubahan' })
     if (m.status === 'terbit' && kini && !kini.peninjau)

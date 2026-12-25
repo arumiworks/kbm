@@ -6,7 +6,7 @@ import type { IsiModul } from '../../skema/modul.ts'
 import { barisStrategi, gambarUntuk, namaBahan } from '../../skema/susun.ts'
 
 export type Identitas = Partial<Record<'sekolah' | 'tahun' | 'semester' | 'guru' | 'nipGuru' | 'kepala' | 'nipKepala' | 'tempat', string>>
-export type BahanPdf = { id: string; versi: string; status: string; isi: IsiModul; acuan: { judul: string }[] }
+export type BahanPdf = { id: string; versi: string; status: string; isi: IsiModul; acuan: { judul: string }[]; /** Memuat perubahan guru. */ disesuaikan?: boolean }
 /** Gambar yang sudah diubah menjadi data URL PNG atau JPEG, menurut nama berkasnya. */
 export type GambarPdf = Record<string, string>
 
@@ -157,7 +157,7 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
   const pengesah = (atas: string, peran: string, nama?: string, nip?: string): Content => ({ stack: [
     atas || ' ', peran, { text: nama || '.'.repeat(36), font: nama ? 'GeistTebal' : 'Geist', margin: [0, 52, 0, 0] }, ...(nip ? [`NIP ${nip}`] : []),
   ] })
-  const peringatan = m.status === 'terbit' ? undefined : m.status === 'contoh' ? 'Contoh. Belum ditinjau guru.' : m.status === 'arsip' ? 'Arsip. Modul ini tidak dipakai lagi.' : 'Perlu ditinjau ulang karena acuannya berubah.'
+  const peringatan = m.status === 'terbit' ? (m.disesuaikan ? 'Sebagian isinya disesuaikan guru.' : undefined) : m.status === 'contoh' ? 'Contoh. Belum ditinjau guru.' : m.status === 'arsip' ? 'Arsip. Modul ini tidak dipakai lagi.' : 'Perlu ditinjau ulang karena acuannya berubah.'
   // Tanda tangan dibawa bersama bagian terakhir, supaya tidak sendirian di halaman baru.
   const mulai = [2, 3].map((n) => badan.findLastIndex((x) => typeof x === 'object' && 'headlineLevel' in x && x.headlineLevel! <= n))
     .find((i) => i > 0 && badan.slice(i).every((x) => typeof x === 'object' && !('table' in x)))
@@ -166,7 +166,7 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
   const adaLampiran = lampiran.length + lepas.length + kunci.length > 0
   const sumber: Content = { unbreakable: true, margin: [0, 18, 0, 0], style: 'kecil', stack: [
     { canvas: [{ type: 'line', x1: 0, y1: 0, x2: ruang, y2: 0, lineWidth: 0.5, lineColor: GARIS }], margin: [0, 0, 0, 5] },
-    `Acuan: ${m.acuan.map((a) => a.judul).join('; ')}.`, `Sumber: ${isi.sumber.map((x) => x.replace(/\.+$/, '')).join('; ')}.`, `Pusat Modul, ${m.id}, versi ${m.versi}. Lisensi ${isi.lisensi}.`,
+    `Acuan: ${m.acuan.map((a) => a.judul).join('; ')}.`, `Sumber: ${isi.sumber.map((x) => x.replace(/\.+$/, '')).join('; ')}.`, `Pusat Modul, ${m.id}, versi ${m.versi}${m.disesuaikan ? ', disesuaikan oleh guru' : ''}. Lisensi ${isi.lisensi}.`,
   ] }
   const ttd: Content = { unbreakable: true, stack: [...ekor.map((x) => ({ ...(x as object), headlineLevel: undefined }) as Content), { margin: [0, 24, 0, 0], columns: [pengesah('Mengetahui,', kepala, d.kepala, d.nipKepala), pengesah(d.tempat ?? '', 'Guru mata pelajaran', d.guru, d.nipGuru)], columnGap: 24 }, ...(adaLampiran ? [] : [sumber])] }
   const titik = '.'.repeat(24)
