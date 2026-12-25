@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { z } from 'zod'
-import { SkemaAcuan, SkemaIsi, SkemaMeta, urutVersi } from '../skema/modul.ts'
+import { BAGIAN_INTI, SkemaAcuan, SkemaInti, SkemaIsi, SkemaMeta, intiDari, urutVersi } from '../skema/modul.ts'
 import { SkemaRiset } from '../skema/riset.ts'
 import type { Riset } from '../skema/riset.ts'
 import { SkemaCapaian, SkemaStruktur, ratakan } from '../skema/capaian.ts'
@@ -16,7 +16,7 @@ import { SkemaUjian } from '../skema/ujian.ts'
 import type { Ujian } from '../skema/ujian.ts'
 import { kataTerpakai } from '../skema/ucapan.ts'
 import { svgTidakAman } from './visual.ts'
-import type { Acuan, IsiModul, MetaModul } from '../skema/modul.ts'
+import type { Acuan, Inti, IsiModul, MetaModul } from '../skema/modul.ts'
 
 export type Versi = { versi: string; isi: IsiModul; sidik: string }
 export type Modul = { meta: MetaModul; versi: Versi[] }
@@ -125,6 +125,16 @@ export function bacaIsi(akar: string): Isi {
     peta.push(p)
   }
 
+  const inti = new Map<string, Inti>()
+  const folderInti = join(akar, 'inti')
+  for (const nama of existsSync(folderInti) ? readdirSync(folderInti).sort() : []) {
+    if (nama.startsWith('.')) continue
+    const x = baca(join(folderInti, nama), SkemaInti)
+    if (!x) continue
+    if (nama !== `${x.id}.json`) salah.push(`${join(folderInti, nama)}: nama berkas berbeda dari id ${x.id}`)
+    inti.set(x.id, x)
+  }
+
   const modul: Modul[] = []
   const akarModul = join(akar, 'modul')
   for (const id of existsSync(akarModul) ? readdirSync(akarModul).sort() : []) {
@@ -176,6 +186,19 @@ export function bacaIsi(akar: string): Isi {
       if (inti(kini) !== inti(lama) && kini.versi.split('.')[0] === lama.versi.split('.')[0])
         salah.push(`${folder}: capaian, tujuan, atau acuan berubah di ${kini.versi}, jadi angka pertama harus naik`)
     })
+
+    const x = meta.inti ? inti.get(meta.inti) : undefined
+    if (meta.inti && !x) salah.push(`${folder}: inti ${meta.inti} tidak ada di isi/inti`)
+    // Versi lama boleh memakai inti lama. Yang dicocokkan hanya versi terakhir.
+    const akhir = versi.at(-1)
+    if (x && akhir)
+      for (const [k, sebutan] of Object.entries(BAGIAN_INTI) as [keyof typeof BAGIAN_INTI, string][])
+        if (JSON.stringify(intiDari(akhir.isi)[k]) !== JSON.stringify(x[k])) salah.push(`${folder}: ${sebutan} di versi ${akhir.versi} berbeda dari isi/inti/${x.id}.json`)
+    if (x) for (const lain of modul) {
+      if (lain.meta.inti !== x.id) continue
+      if (lain.meta.varian!.nama === meta.varian!.nama) salah.push(`${folder}: nama pendekatan "${meta.varian!.nama}" sudah dipakai ${lain.meta.id}`)
+      if ([...lain.meta.topik].sort().join() !== [...meta.topik].sort().join()) salah.push(`${folder}: topiknya berbeda dari ${lain.meta.id}, padahal intinya sama`)
+    }
 
     const terbit = versi.find((v) => v.versi === meta.versiTerbit)
     if (terbit && meta.status === 'terbit' && !terbit.isi.perencanaan.kodeCapaian && meta.topik.some((k) => topik.get(k)?.cp.length)) salah.push(`${folder}: modul terbit harus mengutip CP resmi dan mengisi kodeCapaian`)

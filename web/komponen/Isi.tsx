@@ -1,12 +1,13 @@
+import type { ReactNode } from 'react'
 import { LEVEL } from '../../skema/daftar.ts'
 import type { IsiModul } from '../../skema/modul.ts'
 import { gambarUntuk } from '../../skema/susun.ts'
 import { Gambar } from './Gambar.tsx'
 
-export function IsiBahan({ b, isi }: { b: IsiModul['bahanAjar'][number]; isi: IsiModul }) {
+export function IsiBahan({ b, isi, teks }: { b: IsiModul['bahanAjar'][number]; isi: IsiModul; teks: ReactNode }) {
   return (
     <>
-      <p className="bebas">{b.isi}</p>
+      {teks}
       {b.panel && (
         <ol className="komik">
           {b.panel.map((p, i) => (

@@ -84,6 +84,14 @@ it('memberi peta kurikulum beserta modul di setiap topik', async () => {
   expect((await ambil('/peta/tidak-ada')).r.status).toBe(404)
 })
 
+it('memberi pilihan pendekatan untuk inti yang sama', async () => {
+  const { isi } = await ambil('/modul/mat-b-4-bangun-datar-proyek')
+  expect(isi).toMatchObject({ inti: 'mat-b-4-bangun-datar', varian: 'Proyek' })
+  expect(isi.pilihan.map((p: any) => p.nama)).toEqual(['Budaya lokal', 'Permainan', 'Proyek'])
+  expect(isi.pilihan[0]).toMatchObject({ id: 'mat-b-4-bangun-datar', cocok: expect.any(String) })
+  expect((await ambil('/modul/ipa-d-7-suhu')).isi.pilihan).toEqual([])
+})
+
 it('memberi riset menurut tema beserta modul pemakainya', async () => {
   const { isi } = await ambil('/riset?tema=etnomatematika')
   expect(isi.riset.map((r: any) => r.id)).toEqual(['etnomatematika-tenun-troso-2026'])

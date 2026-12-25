@@ -6,6 +6,8 @@ import { DatabaseSync } from 'node:sqlite'
 import sharp from 'sharp'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { cariRiset, tulisCalon } from '../skrip/cari-riset.ts'
+import { intiDari } from '../skema/modul.ts'
+import { catat, terapkan } from '../skema/sesuaikan.ts'
 import { bacaIsi } from '../skrip/isi.ts'
 import { kirimBahan } from '../skrip/kirim-bahan.ts'
 import { buatSql } from '../skrip/sql.ts'
@@ -86,6 +88,42 @@ describe('pemeriksaan isi', () => {
     ubah(`${MAT}/versi/1.0.0.json`, ganti, `${MAT}/versi/1.1.0.json`)
     tambahVersi('1.1.0')
     expect(baca).toThrow(/angka pertama harus naik/)
+  })
+})
+
+describe('inti tetap dan ruang guru', () => {
+  const ID = 'mat-b-4-bangun-datar', PROYEK = `isi/modul/${ID}-proyek`
+  it('menolak pendekatan yang mengubah inti', () => {
+    ubah(`${PROYEK}/versi/1.0.0.json`, (m) => (m.perencanaan.tujuan[0].teks = 'Murid menghias taman.'))
+    ubah(`${PROYEK}/modul.json`, (m) => (m.varian.nama = 'Permainan'))
+    expect(baca).toThrow(/tujuan di versi 1\.0\.0 berbeda dari isi\/inti[\s\S]*nama pendekatan "Permainan" sudah dipakai/)
+  })
+  it('hanya mencocokkan versi terakhir, supaya versi lama tetap utuh saat inti diperbarui', () => {
+    for (const s of ['', '-permainan', '-proyek']) {
+      const f = `isi/modul/${ID}${s}`
+      ubah(`${f}/versi/1.0.0.json`, (m) => (m.evaluasi.rubrik[0].cukup = 'Cukup versi baru'), `${f}/versi/1.1.0.json`)
+      ubah(`${f}/modul.json`, (m) => m.perubahan.unshift({ versi: '1.1.0', tanggal: '2026-12-26', catatan: 'Uji coba.', penulis: 'Uji', peninjau: null }))
+    }
+    expect(baca).toThrow(/rubrik di versi 1\.1\.0/)
+    ubah(`isi/inti/${ID}.json`, (m) => (m.rubrik[0].cukup = 'Cukup versi baru'))
+    expect(baca).not.toThrow()
+  })
+  it('hanya menerapkan bagian yang terbuka', () => {
+    const asli = baca().modul.find((m) => m.meta.id === ID)!.versi[0]!.isi
+    const hasil = terapkan(asli, {
+      'perencanaan.alatBahan': ' Tali \n\nTali\nKardus ', 'pelaksanaan.0.langkah.0.menit': '12', 'pelaksanaan.0.langkah.1.menit': 'lama', 'pelaksanaan.0.langkah.1.dibantu': '',
+      'pelaksanaan.0.langkah.0.kegiatan': '  ', 'bahanAjar.0.isi': 'Materi diganti', 'bahanAjar.1.isi': 'LKPD baru', 'evaluasi.soal': 'x', 'perencanaan.tujuan': 'x', '__proto__.x': 'x', 'pelaksanaan.99.judul': 'x',
+    })
+    expect(hasil.perencanaan.alatBahan).toEqual(['Tali', 'Kardus'])
+    expect(hasil.pelaksanaan[0]!.langkah.map((l) => l.menit)).toEqual([12, ...asli.pelaksanaan[0]!.langkah.slice(1).map((l) => l.menit)])
+    expect(hasil.pelaksanaan[0]!.langkah[1]!.dibantu).toBeUndefined()
+    expect(hasil.pelaksanaan[0]!.langkah[0]!.kegiatan).toBe(asli.pelaksanaan[0]!.langkah[0]!.kegiatan)
+    expect(hasil.bahanAjar[0]).toEqual(asli.bahanAjar[0])
+    expect(hasil.bahanAjar[1]!.isi).toBe('LKPD baru')
+    expect(intiDari(hasil)).toEqual(intiDari(asli))
+    expect(hasil.evaluasi.soal).toEqual(asli.evaluasi.soal)
+    expect(asli.perencanaan.alatBahan).not.toContain('Tali')
+    expect(catat(asli, { 'perencanaan.kemitraan': 'x' }, 'perencanaan.kemitraan', asli.perencanaan.kemitraan)).toEqual({})
   })
 })
 

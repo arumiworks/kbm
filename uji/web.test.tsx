@@ -18,7 +18,7 @@ vi.mock('../web/pdf/buat.ts', () => ({ buatPdf: vi.fn(), siapkanGambar: async ()
 const { modul, riset, ujian, speaking, peta, capaian } = bacaIsi('isi')
 const ringkas = (m: (typeof modul)[number]) => {
   const { isi, versi } = m.versi[0]!
-  return { ...isi, id: m.meta.id, status: m.meta.status, versi, pertemuan: isi.alokasi.pertemuan, diperbarui: '2026-12-25', mode: isi.strategi?.mode.pilihan ?? null, pendekatan: isi.strategi?.pendekatan ?? [], daerah: isi.strategi?.konteksLokal?.kabupaten ?? null }
+  return { ...isi, id: m.meta.id, status: m.meta.status, versi, pertemuan: isi.alokasi.pertemuan, diperbarui: '2026-12-25', mode: isi.strategi?.mode.pilihan ?? null, pendekatan: isi.strategi?.pendekatan ?? [], daerah: isi.strategi?.konteksLokal?.kabupaten ?? null, inti: m.meta.inti ?? null, varian: m.meta.varian?.nama ?? null }
 }
 const mtk = peta.find((p) => p.kode === 'MTK' && p.jenjang.includes('sd'))!
 const mat4 = { ...mtk, id: 'mtk-4', kelas: 4, topik: mtk.topik.filter((t) => t.kelas === 4) }
@@ -38,9 +38,10 @@ beforeEach(() => {
     if (!m) return Response.json({ modul: modul.map(ringkas), jumlah: modul.length, halaman: 1, perHalaman: 24 })
     const catatan = m.meta.perubahan[0]!
     if (url.endsWith('/versi')) return Response.json({ versi: m.meta.perubahan })
-    return Response.json({ ...ringkas(m), ...catatan, versiTerbaru: '1.0.0', acuan: [], topik: [], isi: m.versi[0]!.isi })
+    return Response.json({ ...ringkas(m), ...catatan, versiTerbaru: '1.0.0', acuan: [], topik: [], pilihan: m.meta.inti ? modul.filter((x) => x.meta.inti === m.meta.inti).map((x) => ({ id: x.meta.id, judul: x.versi[0]!.isi.judul, ...x.meta.varian!, pertemuan: 5, status: x.meta.status })) : [], isi: m.versi[0]!.isi })
   }
   vi.stubGlobal('fetch', async (url: string) => balas(url))
+  localStorage.clear()
 })
 afterEach(() => (cleanup(), vi.unstubAllGlobals()))
 
@@ -72,6 +73,59 @@ it.each(modul.map((m) => m.meta.id))('membuka semua tab %s dengan papan ketik', 
   pindah(); screen.getByText(/Pertemuan 1/)
   pindah(); screen.getByText('Rubrik')
   pindah(); expect(screen.getByRole('tab', { selected: true }).textContent).toBe('Bahan ajar')
+})
+
+describe('pilihan pendekatan dan ruang guru', () => {
+  const ID = 'mat-b-4-bangun-datar'
+  it('menawarkan pendekatan lain dengan inti yang sama', async () => {
+    buka(`/modul/${ID}`)
+    const kini = await screen.findByRole('link', { name: /^Budaya lokal/ })
+    expect(kini.getAttribute('aria-current')).toBe('page')
+    expect(screen.getByRole('link', { name: /^Permainan/ }).getAttribute('href')).toBe(`/modul/${ID}-permainan`)
+    cleanup()
+    buka('/modul/ipa-d-7-suhu')
+    await screen.findByText('Tujuan pembelajaran')
+    expect(screen.queryByText('Pilih pendekatan')).toBeNull()
+  })
+  it('menyimpan perubahan guru di perangkat, memakainya lagi, dan menghapusnya setelah ditanya', async () => {
+    buka(`/modul/${ID}`)
+    fireEvent.click(await screen.findByRole('button', { name: 'Sesuaikan untuk kelasku' }))
+    expect(screen.queryByRole('textbox', { name: 'Tujuan pembelajaran' })).toBeNull()
+    fireEvent.change(screen.getByRole('textbox', { name: 'Kabupaten atau kota' }), { target: { value: 'Kabupaten Sumba Timur' } })
+    fireEvent.change(screen.getByRole('textbox', { name: 'Alat dan bahan' }), { target: { value: 'Kardus bekas\n\nTali' } })
+    screen.getByText(/^2 bagian kamu ubah/)
+    fireEvent.click(screen.getByRole('button', { name: 'Selesai mengubah' }))
+    cleanup()
+    buka(`/modul/${ID}`)
+    await screen.findByText(/Kabupaten Sumba Timur/)
+    screen.getByText('Kardus bekas')
+    fireEvent.click(screen.getByRole('button', { name: 'Hapus semua perubahanku' }))
+    screen.getByText('Kardus bekas')
+    fireEvent.click(screen.getByRole('button', { name: 'Ya, hapus 2 perubahan' }))
+    expect(screen.queryByText('Kardus bekas')).toBeNull()
+    expect(localStorage.length).toBe(0)
+  })
+  it('mengingatkan kalau jumlah menit berubah dan perubahan ada di versi lain', async () => {
+    localStorage.setItem(`sesuaikan:${ID}@0.9.0`, '{"perencanaan.kemitraan":"Lama"}')
+    buka(`/modul/${ID}`)
+    expect((await screen.findByRole('link', { name: 'Buka perubahanmu' })).getAttribute('href')).toBe(`/modul/${ID}/versi/0.9.0`)
+    fireEvent.click(screen.getByRole('button', { name: 'Sesuaikan untuk kelasku' }))
+    fireEvent.click(screen.getByRole('tab', { name: 'Pelaksanaan' }))
+    fireEvent.change(screen.getAllByRole('textbox', { name: 'Menit' })[0]!, { target: { value: '15' } })
+    screen.getByText('Jumlahnya 75 menit, sedangkan satu pertemuan 70 menit.')
+  })
+  it('mencetak perubahan guru, dan bisa kembali ke aslinya', async () => {
+    vi.mocked(buatPdf).mockResolvedValue(new Blob())
+    vi.stubGlobal('URL', Object.assign(URL, { createObjectURL: () => 'blob:uji', revokeObjectURL: () => undefined }))
+    localStorage.setItem(`sesuaikan:${ID}@1.0.0`, JSON.stringify({ 'perencanaan.kemitraan': 'Undang penenun Sumba.', 'perencanaan.tujuan': 'Diganti' }))
+    buka(`/modul/${ID}/versi/1.0.0/cetak/rpm`)
+    const terakhir = () => JSON.stringify(vi.mocked(buatPdf).mock.lastCall?.[0] ?? null)
+    await waitFor(() => expect(terakhir()).toContain('Undang penenun Sumba.'), { timeout: 2000 })
+    expect(terakhir()).toContain('disesuaikan oleh guru')
+    expect(terakhir()).not.toContain('Diganti')
+    fireEvent.click(screen.getByRole('radio', { name: 'Asli' }))
+    await waitFor(() => expect(terakhir()).not.toContain('Undang penenun Sumba.'), { timeout: 2000 })
+  })
 })
 
 it('menampilkan kunci, strategi, dan komik di modul lengkap', async () => {

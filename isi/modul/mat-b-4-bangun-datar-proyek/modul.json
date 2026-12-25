@@ -1,0 +1,22 @@
+{
+  "id": "mat-b-4-bangun-datar-proyek",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-MTK-K4-05"
+  ],
+  "inti": "mat-b-4-bangun-datar",
+  "varian": {
+    "nama": "Proyek",
+    "cocok": "Cocok kalau kamu ingin satu hasil karya yang dikerjakan dan diperbaiki selama lima pertemuan."
+  },
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}

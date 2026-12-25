@@ -1,0 +1,67 @@
+{
+  "id": "mat-b-4-bangun-datar",
+  "judul": "Bangun datar kelas 4",
+  "capaian": "Mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segi banyak); menyusun (komposisi) dan mengurai (dekomposisi) berbagai bangun datar dengan lebih dari satu cara jika memungkinkan.",
+  "kodeCapaian": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-04"
+  ],
+  "tujuan": [
+    {
+      "id": "T1",
+      "teks": "Murid mendeskripsikan ciri segitiga, segiempat, dan segi banyak dari sisi dan sudutnya."
+    },
+    {
+      "id": "T2",
+      "teks": "Murid mengelompokkan bangun datar dan menjelaskan aturan pengelompokannya."
+    },
+    {
+      "id": "T3",
+      "teks": "Murid menyusun beberapa bangun datar menjadi bentuk baru dengan lebih dari satu cara."
+    },
+    {
+      "id": "T4",
+      "teks": "Murid mengurai suatu bentuk menjadi bangun sederhana dengan lebih dari satu cara."
+    }
+  ],
+  "karakteristikMateri": "Nama bangun ditentukan oleh cirinya, bukan oleh arah atau besarnya. Potongan yang sama bisa menghasilkan bentuk berbeda dengan luas yang tetap.",
+  "miskonsepsi": [
+    {
+      "keliru": "Persegi yang diputar berubah menjadi bangun lain.",
+      "luruskan": "Ukur lagi sisi dan sudutnya. Memutar tidak mengubah keduanya. Persegi juga memenuhi ciri belah ketupat."
+    },
+    {
+      "keliru": "Persegi bukan persegi panjang.",
+      "luruskan": "Persegi memenuhi ciri persegi panjang, yaitu keempat sudutnya siku-siku. Persegi mempunyai ciri tambahan: semua sisinya sama panjang."
+    },
+    {
+      "keliru": "Semua segitiga punya alas mendatar.",
+      "luruskan": "Putar segitiga di atas meja. Selama punya tiga sisi lurus yang tertutup, bangun itu tetap segitiga."
+    }
+  ],
+  "rubrik": [
+    {
+      "kriteria": "Mendeskripsikan ciri (T1)",
+      "perluBantuan": "Menamai dari kesan bentuk",
+      "cukup": "Menyebut banyak sisi dan sudut dengan benar",
+      "mahir": "Memakai ciri sisi dan sudut untuk membedakan bangun yang mirip"
+    },
+    {
+      "kriteria": "Mengelompokkan (T2)",
+      "perluBantuan": "Aturan berubah di tengah",
+      "cukup": "Memakai satu aturan dengan tetap",
+      "mahir": "Menjelaskan aturan dan bangun yang masuk ke beberapa kelompok"
+    },
+    {
+      "kriteria": "Menyusun (T3)",
+      "perluBantuan": "Membuat satu bentuk dengan bayangan",
+      "cukup": "Membuat dua bentuk tanpa bertumpuk",
+      "mahir": "Membuat beberapa bentuk dan menjelaskan luasnya tetap"
+    },
+    {
+      "kriteria": "Mengurai (T4)",
+      "perluBantuan": "Masih ada bagian yang hilang",
+      "cukup": "Mengurai dengan dua cara",
+      "mahir": "Mengurai dengan dua cara atau lebih dan menamai semua potongan"
+    }
+  ]
+}

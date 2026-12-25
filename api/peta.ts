@@ -23,11 +23,11 @@ export async function satuPeta(c: C) {
   const id = c.req.param('id')
   const [p, m] = await c.env.DB.batch([
     c.env.DB.prepare(`SELECT ${KOLOM}, p.isi, p.capaian, p.jam_resmi AS jamResmi, p.naskah FROM peta p WHERE p.id = ?`).bind(id),
-    c.env.DB.prepare("SELECT t.topik, m.id, m.judul, m.status FROM modul_topik t JOIN modul m ON m.id = t.modul_id WHERE t.peta_id = ? AND m.status <> 'arsip' ORDER BY m.judul").bind(id),
+    c.env.DB.prepare("SELECT t.topik, m.id, m.judul, m.status, m.varian FROM modul_topik t JOIN modul m ON m.id = t.modul_id WHERE t.peta_id = ? AND m.status <> 'arsip' ORDER BY coalesce(m.inti, m.id), m.varian, m.judul").bind(id),
   ])
   const b = p!.results[0] as (Baris & { isi: string; capaian: string; jamResmi: number | null; naskah: string }) | undefined
   if (!b) throw new HTTPException(404, { message: 'Peta ini tidak ada.' })
   const { isi, capaian, naskah, jamResmi, ...rincian } = b
-  const modul = m!.results as { topik: string; id: string; judul: string; status: string }[]
+  const modul = m!.results as { topik: string; id: string; judul: string; status: string; varian: string | null }[]
   return c.json({ ...rapikan(rincian), jamResmi, naskah: JSON.parse(naskah) as string[], capaian: JSON.parse(capaian) as Capaian['capaian'], topik: (JSON.parse(isi) as Topik[]).map((t) => ({ ...t, modul: modul.filter((x) => x.topik === t.kode).map(({ topik: _, ...x }) => x) })) })
 }
