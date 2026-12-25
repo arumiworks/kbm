@@ -2,12 +2,14 @@
 import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { AwsClient } from 'aws4fetch'
+import { alamatB2 } from '../skema/b2.ts'
 
 type Konfig = { endpoint: string; bucket: string; keyId: string; appKey: string }
 
 export async function kirimBahan(folder: string, k: Konfig, kirim: typeof fetch = fetch) {
-  const aws = new AwsClient({ accessKeyId: k.keyId, secretAccessKey: k.appKey, service: 's3', region: k.endpoint.split('.')[1] })
-  const alamat = `https://${k.endpoint}/${k.bucket}`
+  const { host, wilayah } = alamatB2(k.endpoint)
+  const aws = new AwsClient({ accessKeyId: k.keyId.trim(), secretAccessKey: k.appKey.trim(), service: 's3', region: wilayah })
+  const alamat = `https://${host}/${k.bucket.trim()}`
   const minta = async (url: string, opsi?: RequestInit) => {
     const r = await kirim(await aws.sign(url, opsi))
     if (!r.ok) throw new Error(`B2 menjawab ${r.status} untuk ${opsi?.method ?? 'GET'} ${new URL(url).pathname}: ${(await r.text()).slice(0, 300)}`)
@@ -33,8 +35,8 @@ export async function kirimBahan(folder: string, k: Konfig, kirim: typeof fetch 
 }
 
 if (import.meta.main) {
-  const { B2_ENDPOINT, B2_BUCKET, B2_KEY_ID, B2_APP_KEY } = process.env
-  if (!B2_ENDPOINT || !B2_BUCKET || !B2_KEY_ID || !B2_APP_KEY) throw new Error('Isi B2_ENDPOINT, B2_BUCKET, B2_KEY_ID, dan B2_APP_KEY dulu')
-  const baru = await kirimBahan('isi/bahan', { endpoint: B2_ENDPOINT, bucket: B2_BUCKET, keyId: B2_KEY_ID, appKey: B2_APP_KEY })
+  const { BACKBLAZE_ENDPOINT, BACKBLAZE_BUCKETNAME, BACKBLAZE_KEYID, BACKBLAZE_APPLICATIONKEY } = process.env
+  if (!BACKBLAZE_ENDPOINT || !BACKBLAZE_BUCKETNAME || !BACKBLAZE_KEYID || !BACKBLAZE_APPLICATIONKEY) throw new Error('Isi BACKBLAZE_ENDPOINT, BACKBLAZE_BUCKETNAME, BACKBLAZE_KEYID, dan BACKBLAZE_APPLICATIONKEY dulu')
+  const baru = await kirimBahan('isi/bahan', { endpoint: BACKBLAZE_ENDPOINT, bucket: BACKBLAZE_BUCKETNAME, keyId: BACKBLAZE_KEYID, appKey: BACKBLAZE_APPLICATIONKEY })
   console.log(baru.length ? `Terkirim: ${baru.join(', ')}` : 'Tidak ada gambar baru.')
 }

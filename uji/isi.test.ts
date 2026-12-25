@@ -65,7 +65,7 @@ describe('gambar', () => {
       if (r.method === 'PUT') return new Response()
       return new Response(r.url.includes('continuation') ? '<Key>pecahan-setengah.svg</Key>' : '<Key>lain.svg</Key><NextContinuationToken>a=</NextContinuationToken>')
     }) as typeof fetch
-    const k = { endpoint: 's3.us-west-004.backblazeb2.com', bucket: 'uji', keyId: 'a', appKey: 'b' }
+    const k = { endpoint: 'https://s3.us-west-004.backblazeb2.com/', bucket: 'uji', keyId: 'a', appKey: 'b' }
     expect(await kirimBahan(join(akar, 'isi/bahan'), k, palsu)).toEqual(['baru.svg'])
     expect(minta).toEqual(['GET /uji?list-type=2', 'GET /uji?list-type=2&continuation-token=a%3D', 'PUT /uji/baru.svg'])
     await expect(kirimBahan(join(akar, 'isi/bahan'), k, (async () => new Response('AccessDenied', { status: 403 })) as typeof fetch)).rejects.toThrow(/403/)
