@@ -11,6 +11,8 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 - **Klaim tentang cara mengajar yang ampuh harus merujuk `isi/riset/`**, beserta batas buktinya.
 - **Tidak ada data murid** di repositori ini, termasuk di contoh.
 
+**Kalau tugasmu membuat gambar atau animasi, baca `visual/AGENTS.md` saja.** If your job is to make pictures or animations, read only `visual/AGENTS.md`.
+
 ## Pilih skill sesuai pekerjaan
 
 | Pekerjaan | Baca |
@@ -19,6 +21,8 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 | Memperbarui modul yang sudah ada | `.claude/skills/perbarui-modul/SKILL.md` |
 | Mengisi strategi: budaya, STEM, perangkat, IFP, komik, AI | `.claude/skills/konteks-lokal/SKILL.md` |
 | Mencari dan meringkas jurnal | `.claude/skills/riset-jurnal/SKILL.md` |
+| Meminta gambar atau animasi | `.claude/skills/minta-visual/SKILL.md` |
+| Memasang hasil agent visual | `.claude/skills/pasang-visual/SKILL.md` |
 | Membuat soal ujian | `.claude/skills/buat-ujian/SKILL.md` |
 | Memeriksa modul sebelum diajukan | `.claude/skills/tinjau-modul/SKILL.md` |
 | Peraturan atau capaian berubah | `.claude/skills/perbarui-acuan/SKILL.md` |
@@ -31,7 +35,10 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 |---|---|
 | `npm run modul:baru` | Membuat kerangka modul |
 | `npm run modul:naik` | Membuat versi baru dari versi terakhir |
-| `npm run cek:isi` | Memeriksa semua modul dan acuan |
+| `npm run cek:isi` | Memeriksa semua modul, acuan, dan tugas visual |
+| `npm run visual:status` | Keadaan setiap tugas visual |
+| `npm run visual:daftar` | Menulis ulang daftar prompt |
+| `npm run visual:pasang` | Memasang satu hasil visual ke modul |
 | `npm run uji:semua` | Semua pemeriksaan yang juga dijalankan GitHub |
 
 Hasil tampilan dilihat di alamat pratinjau pull request, jadi aplikasinya tidak perlu dijalankan di komputer sendiri.

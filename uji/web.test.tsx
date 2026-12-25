@@ -68,6 +68,12 @@ it('menampilkan kunci, strategi, dan komik di modul lengkap', async () => {
   screen.getByText(/200 kotak hitam/)
   fireEvent.click(screen.getByRole('tab', { name: 'Bahan ajar' }))
   screen.getByText(/ketupatnya jatuh/)
+  const gambar = screen.getByRole('img', { name: /Tujuh kode baris/ })
+  expect(gambar.getAttribute('src')).toBe('/bahan/gerak-kode-baris.svg')
+  fireEvent.click(screen.getByRole('button', { name: 'Putar animasi' }))
+  expect(gambar.getAttribute('src')).toBe('/bahan/gerak-kode-baris-gerak.svg')
+  fireEvent.click(screen.getByRole('button', { name: 'Hentikan animasi' }))
+  expect(gambar.getAttribute('src')).toBe('/bahan/gerak-kode-baris.svg')
 })
 
 it('menampilkan artikel riset beserta batasnya', async () => {
@@ -118,6 +124,12 @@ describe('cetak', () => {
     buka(alamat('ipa-d-7-suhu', 'rpm'))
     expect(await kertas('RPM')).toContain('SMP Uji Coba')
     localStorage.clear()
+  })
+  it('mencetak gambar diam tanpa tombol animasi', async () => {
+    buka(alamat('informatika-d-7-pola-tenun', 'rpm'))
+    await kertas('RPM')
+    expect(screen.getByRole('img', { name: /Tujuh kode baris/ }).getAttribute('src')).toBe('/bahan/gerak-kode-baris.svg')
+    expect(screen.queryByRole('button', { name: /animasi/ })).toBeNull()
   })
   it('menolak format yang tidak dikenal', async () => {
     buka(alamat('ipa-d-7-suhu', 'constructor'))

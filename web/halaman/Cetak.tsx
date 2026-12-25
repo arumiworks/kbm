@@ -8,6 +8,7 @@ import type { IsiModul } from '../../skema/modul.ts'
 import { useApi } from '../data.ts'
 import type { ModulLengkap } from '../data.ts'
 import { DaftarSoal, IsiBahan, Kunci, barisStrategi, namaBahan } from '../komponen/Isi.tsx'
+import { Gambar, gambarUntuk } from '../komponen/Gambar.tsx'
 import { Butir, Keadaan, Memuat } from '../komponen/Dasar.tsx'
 
 const IDENTITAS = {
@@ -187,8 +188,8 @@ function Seksi({ bagian, isi }: { bagian: Bagian; isi: IsiModul }) {
     )
     case 'bahan': return (
       <>
-        {isi.bahanAjar.map((b) => <section className="lembar" key={b.judul}><h3>Lampiran: {namaBahan(b)}</h3><IsiBahan b={b} /></section>)}
-        {isi.gambar.map((g) => <figure key={g.berkas}><img src={`/bahan/${g.berkas}`} alt={g.alt} /><figcaption>{g.sumber}, {g.lisensi}</figcaption></figure>)}
+        {isi.bahanAjar.map((b) => <section className="lembar" key={b.judul}><h3>Lampiran: {namaBahan(b)}</h3><IsiBahan b={b} isi={isi} cetak /></section>)}
+        {gambarUntuk(isi).map((g) => <Gambar key={g.berkas} g={g} cetak />)}
       </>
     )
   }

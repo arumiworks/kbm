@@ -91,7 +91,12 @@ export const SkemaIsi = z
     })).min(1),
     gambar: z.array(z.strictObject({
       berkas: z.string().regex(/^[a-z0-9-]+\.(webp|svg)$/, 'Pakai .webp atau .svg dengan nama huruf kecil'),
+      /** Versi bergerak dari gambar yang sama. `berkas` tetap gambar diamnya. */
+      gerak: z.string().regex(/^[a-z0-9-]+-gerak\.(webp|svg)$/, 'Nama animasi berakhir -gerak.webp atau -gerak.svg').optional(),
       alt: teks, sumber: teks, lisensi: teks,
+      untuk: z.strictObject({ bahan: teks, panel: z.number().int().min(1).optional() }).optional(),
+      /** Id tugas di visual/tugas yang menghasilkannya. */
+      tugas: z.string().optional(),
     })).default([]),
     sumber: daftar,
     lisensi: z.enum(['CC BY 4.0', 'CC BY-SA 4.0', 'CC BY-NC-SA 4.0']),
@@ -115,6 +120,10 @@ export const SkemaIsi = z
     m.bahanAjar.forEach((b, i) => {
       if ((b.jenis === 'komik') !== !!b.panel) salah(['bahanAjar', i, 'panel'], 'Panel wajib untuk komik, dan hanya untuk komik')
       if (b.tabel?.baris.some((r) => r.length !== b.tabel!.kepala.length)) salah(['bahanAjar', i, 'tabel'], 'Jumlah kolom tidak sama dengan kepala tabel')
+    })
+    m.gambar.forEach((g, i) => {
+      const b = m.bahanAjar.find((x) => x.judul === g.untuk?.bahan)
+      if (g.untuk && (!b || (g.untuk.panel && !b.panel?.[g.untuk.panel - 1]))) salah(['gambar', i, 'untuk'], 'Bahan atau panel ini tidak ada')
     })
     const s = m.strategi
     if (s && s.ifp.pilihan !== 'tidak-perlu' && !s.ifp.cadangan) salah(['strategi', 'ifp', 'cadangan'], 'Tulis cadangan kalau papan interaktif dipakai')

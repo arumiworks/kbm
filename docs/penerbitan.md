@@ -21,7 +21,7 @@ Disarankan: di **Settings**, **Rules**, lindungi `main` supaya hanya menerima pu
 
 ## Pratinjau pull request
 
-Setiap pull request dari repositori ini mendapat alamat pratinjau di bagian **Checks**, langkah **Pratinjau**. Pratinjau memakai kode dan isi dari pull request, dengan database terpisah bernama `pusat-modul-pratinjau`. Database itu dipakai bersama, jadi isinya mengikuti pull request yang terakhir diperbarui. Gambar baru belum terlihat sampai pull request digabungkan.
+Setiap pull request dari repositori ini mendapat alamat pratinjau di bagian **Checks**, langkah **Pratinjau**. Pratinjau memakai kode dan isi dari pull request, dengan database terpisah bernama `pusat-modul-pratinjau`. Database itu dipakai bersama, jadi isinya mengikuti pull request yang terakhir diperbarui. Gambar baru ikut terlihat, tetapi baru dikirim ke B2 setelah pull request digabungkan.
 
 ## Membatalkan penerbitan
 

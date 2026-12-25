@@ -1,0 +1,31 @@
+{
+  "id": "gerak-tangan-tiga-wadah",
+  "judul": "Tangan di tiga wadah air",
+  "prioritas": 2,
+  "bentuk": "animasi-frame",
+  "cocokUntuk": "Image model such as Nano Banana",
+  "letak": {
+    "modul": "ipa-d-7-suhu",
+    "bahan": "LKPD 1: Rasa dan angka"
+  },
+  "lebar": 1200,
+  "tinggi": 800,
+  "frame": 4,
+  "gerak": "Frame 1: both hands are held above the table in front of the bowls, palms down, not touching water. Frame 2: the left hand is in the cold bowl and the right hand is in the warm bowl, both up to the wrist. Frame 3: both hands are lifted just above their bowls, dripping a few drops, moving towards the middle. Frame 4: both hands are side by side in the middle bowl, up to the wrist. Generate frame 1 first, then edit that same image for frames 2 to 4 so nothing else changes.",
+  "prompt": "A clear step-by-step view of the classic three-bowl experiment for grade 7 science. Straight-on view from slightly above onto a plain school table. Three identical transparent bowls half filled with water stand in a row: left bowl cold (three ice cubes, a faint indigo tint), middle bowl room temperature (clear), right bowl comfortably warm (a very faint terracotta tint, two thin gentle steam curls, clearly not boiling). A pupil's two bare forearms with white rolled-up school sleeves enter from the bottom edge. No face is visible.",
+  "hindari": [
+    "Any readable or fake text, letters, numbers, captions, speech bubbles, logos or watermarks",
+    "Photorealism, 3D render look, glossy gradients, neon colours",
+    "Extra fingers, extra limbs, duplicated objects",
+    "Real brands, real people, copyrighted characters",
+    "Boiling water, bubbles, thick steam, flames or anything that looks dangerous",
+    "Gloves, jewellery or a watch"
+  ],
+  "syarat": [
+    "The three bowls, table and camera are identical in all four frames",
+    "Left hand and right hand are never swapped",
+    "The warm water looks safe to touch",
+    "Hands are anatomically correct"
+  ],
+  "alt": "Tangan kiri di air dingin dan tangan kanan di air hangat, lalu keduanya dipindah ke wadah tengah berisi air biasa."
+}

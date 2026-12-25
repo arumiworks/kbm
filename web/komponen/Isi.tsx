@@ -1,5 +1,6 @@
 import { BAHAN, IFP, LEVEL, MODE, PENDEKATAN } from '../../skema/daftar.ts'
 import type { IsiModul } from '../../skema/modul.ts'
+import { Gambar, gambarUntuk } from './Gambar.tsx'
 
 export type Strategi = NonNullable<IsiModul['strategi']>
 
@@ -17,7 +18,7 @@ export function barisStrategi(s: Strategi): [string, string][] {
 
 export const namaBahan = (b: IsiModul['bahanAjar'][number]) => (b.judul.toLowerCase().startsWith(BAHAN[b.jenis].toLowerCase()) ? b.judul : `${BAHAN[b.jenis]}: ${b.judul}`)
 
-export function IsiBahan({ b }: { b: IsiModul['bahanAjar'][number] }) {
+export function IsiBahan({ b, isi, cetak }: { b: IsiModul['bahanAjar'][number]; isi: IsiModul; cetak?: boolean }) {
   return (
     <>
       <p className="bebas">{b.isi}</p>
@@ -25,6 +26,7 @@ export function IsiBahan({ b }: { b: IsiModul['bahanAjar'][number] }) {
         <ol className="komik">
           {b.panel.map((p, i) => (
             <li key={i}>
+              {gambarUntuk(isi, b.judul, i + 1).map((g) => <Gambar key={g.berkas} g={g} cetak={cetak} />)}
               <p className="adegan">{p.adegan}</p>
               {p.dialog.map((d, n) => <p className="kata" key={n}><b>{d.siapa}</b> {d.kata}</p>)}
             </li>
@@ -39,6 +41,7 @@ export function IsiBahan({ b }: { b: IsiModul['bahanAjar'][number] }) {
           </table>
         </div>
       )}
+      {gambarUntuk(isi, b.judul).map((g) => <Gambar key={g.berkas} g={g} cetak={cetak} />)}
     </>
   )
 }
