@@ -23,12 +23,19 @@ Sumber kebenarannya `skema/modul.ts`. `npm run cek:isi` menyebut setiap bagian y
 | `alokasi` | Jumlah pertemuan dan menit per pertemuan |
 | `acuan` | Id dari `isi/acuan/acuan.json` |
 | `perencanaan` | Capaian, tujuan, prasyarat, asesmen awal, dimensi, kerangka pembelajaran, dan alat |
+| `strategi` | Pendekatan, perangkat murid, IFP beserta cadangannya, konteks lokal, bantuan AI, dan riset yang dipakai. Wajib untuk modul baru |
 | `pelaksanaan` | Satu butir per pertemuan. Jumlah menit langkahnya harus sama dengan alokasi |
 | `evaluasi` | Asesmen formatif, soal dan kunci, rubrik, remedial, pengayaan, dan refleksi |
-| `bahanAjar` | Bacaan, LKPD, dan media sebagai teks. `\n` untuk baris baru |
+| `bahanAjar` | `jenis`: `materi`, `bacaan`, `lkpd`, `lkpd-digital`, `komik`, atau `media`. `\n` untuk baris baru. Boleh punya `tabel` dan `kunci`. Komik wajib punya `panel` |
 | `gambar` | Nama berkas di `isi/bahan/`, teks pengganti, sumber, dan lisensi |
 
 Tahap langkah: `pembuka`, `memahami`, `mengaplikasi`, `merefleksi`, `penutup`. Tiga yang di tengah wajib ada.
+
+Bagian pilihan di `perencanaan`: `karakteristikMateri`, `lintasDisiplin`, `miskonsepsi`. Di langkah: `prinsip`. Di soal: `level` dan `skor`. Di `evaluasi`: `observasi` dan `ketuntasan`. Contoh yang memakai semuanya: `isi/modul/informatika-d-7-pola-tenun/versi/1.0.0.json`.
+
+## Riset
+
+Satu artikel satu berkas: `isi/riset/artikel/<id>.json`. Sumber kebenarannya `skema/riset.ts`. Topik pencarian mingguan ada di `isi/riset/topik.json`.
 
 ## Soal ujian
 
@@ -37,6 +44,6 @@ Satu paket satu berkas: `isi/ujian/<id>.json`. Sumber kebenarannya `skema/ujian.
 | Bagian | Isinya |
 |---|---|
 | `jenis` | `harian`, `tengah-semester`, `akhir-semester`, atau `akhir-jenjang` |
-| `status` | `draf` atau `siap`. Status `siap` butuh nama `peninjau` |
+| `status` | `draf`, `contoh`, atau `siap`. Draf tidak tampil di aplikasi. Status `siap` butuh nama `peninjau` |
 | `modul` | Id modul yang diujikan |
 | `soal` | `bentuk` berisi `pilihan-ganda`, `isian`, atau `uraian`. Uraian wajib punya `pedomanSkor` |

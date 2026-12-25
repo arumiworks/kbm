@@ -4,8 +4,8 @@ import { urutVersi } from '../skema/modul.ts'
 const q = (v: string | number | null | undefined) => (v == null ? 'NULL' : typeof v === 'number' ? String(v) : `'${v.replaceAll("'", "''")}'`)
 const nilai = (...v: Parameters<typeof q>[0][]) => `(${v.map(q).join(', ')})`
 
-/** Perintah SQL yang membuat D1 sama persis dengan folder isi. Draf dan soal ujian tidak ikut. */
-export function buatSql({ acuan, modul }: Isi): string[] {
+/** Perintah SQL yang membuat D1 sama persis dengan folder isi. Draf tidak ikut. */
+export function buatSql({ acuan, modul, ujian, riset }: Isi): string[] {
   const tampil = modul.filter((m) => m.meta.status !== 'draf')
   const sql: string[] = []
   for (const a of acuan)
@@ -13,14 +13,26 @@ export function buatSql({ acuan, modul }: Isi): string[] {
       `INSERT INTO acuan (id, judul, jenis, mapel, tahun, digantikan_oleh, catatan) VALUES ${nilai(a.id, a.judul, a.jenis, JSON.stringify(a.mapel), a.tahun, a.digantikanOleh, a.catatan)} ` +
         'ON CONFLICT (id) DO UPDATE SET judul=excluded.judul, jenis=excluded.jenis, mapel=excluded.mapel, tahun=excluded.tahun, digantikan_oleh=excluded.digantikan_oleh, catatan=excluded.catatan',
     )
+  for (const r of riset)
+    sql.push(
+      `INSERT INTO riset (id, terbit, tema, isi) VALUES ${nilai(r.id, r.terbit, JSON.stringify(r.tema), JSON.stringify(r))} ` +
+        'ON CONFLICT (id) DO UPDATE SET terbit=excluded.terbit, tema=excluded.tema, isi=excluded.isi',
+    )
+  const paket = ujian.filter((u) => u.status !== 'draf')
+  for (const u of paket)
+    sql.push(
+      `INSERT INTO ujian (id, mapel, kelas, isi) VALUES ${nilai(u.id, u.mapel, u.kelas, JSON.stringify(u))} ` +
+        'ON CONFLICT (id) DO UPDATE SET mapel=excluded.mapel, kelas=excluded.kelas, isi=excluded.isi',
+    )
   for (const { meta, versi } of tampil) {
     const keluar = versi.filter((v) => urutVersi(v.versi, meta.versiTerbit) <= 0)
     const kini = keluar.find((v) => v.versi === meta.versiTerbit)!
     const catat = (v: string) => meta.perubahan.find((p) => p.versi === v)!
     const { isi } = kini
+    const s = isi.strategi
     sql.push(
-      `INSERT INTO modul (id, judul, ringkasan, mapel, kelas, fase, jenjang, pertemuan, status, versi, diperbarui) VALUES ${nilai(meta.id, isi.judul, isi.ringkasan, isi.mapel, isi.kelas, isi.fase, JSON.stringify(isi.jenjang), isi.alokasi.pertemuan, meta.status, kini.versi, catat(kini.versi).tanggal)} ` +
-        'ON CONFLICT (id) DO UPDATE SET judul=excluded.judul, ringkasan=excluded.ringkasan, mapel=excluded.mapel, kelas=excluded.kelas, fase=excluded.fase, jenjang=excluded.jenjang, pertemuan=excluded.pertemuan, status=excluded.status, versi=excluded.versi, diperbarui=excluded.diperbarui',
+      `INSERT INTO modul (id, judul, ringkasan, mapel, kelas, fase, jenjang, pertemuan, status, versi, diperbarui, mode, pendekatan, daerah) VALUES ${nilai(meta.id, isi.judul, isi.ringkasan, isi.mapel, isi.kelas, isi.fase, JSON.stringify(isi.jenjang), isi.alokasi.pertemuan, meta.status, kini.versi, catat(kini.versi).tanggal, s?.mode.pilihan, JSON.stringify(s?.pendekatan ?? []), s?.konteksLokal && (s.konteksLokal.kabupaten ?? s.konteksLokal.provinsi))} ` +
+        'ON CONFLICT (id) DO UPDATE SET judul=excluded.judul, ringkasan=excluded.ringkasan, mapel=excluded.mapel, kelas=excluded.kelas, fase=excluded.fase, jenjang=excluded.jenjang, pertemuan=excluded.pertemuan, status=excluded.status, versi=excluded.versi, diperbarui=excluded.diperbarui, mode=excluded.mode, pendekatan=excluded.pendekatan, daerah=excluded.daerah',
     )
     for (const v of keluar) {
       const c = catat(v.versi)
@@ -33,8 +45,12 @@ export function buatSql({ acuan, modul }: Isi): string[] {
     sql.push(`DELETE FROM modul_versi WHERE modul_id=${q(meta.id)} AND versi NOT IN ${nilai(...keluar.map((v) => v.versi))}`)
     sql.push(`DELETE FROM modul_acuan WHERE modul_id=${q(meta.id)}`)
     for (const a of new Set(isi.acuan)) sql.push(`INSERT INTO modul_acuan (modul_id, acuan_id) VALUES ${nilai(meta.id, a)}`)
+    sql.push(`DELETE FROM modul_riset WHERE modul_id=${q(meta.id)}`)
+    for (const r of new Set(s?.riset.map((r) => r.id))) sql.push(`INSERT INTO modul_riset (modul_id, riset_id) VALUES ${nilai(meta.id, r)}`)
   }
   sql.push(tampil.length ? `DELETE FROM modul WHERE id NOT IN ${nilai(...tampil.map((m) => m.meta.id))}` : 'DELETE FROM modul')
   sql.push(acuan.length ? `DELETE FROM acuan WHERE id NOT IN ${nilai(...acuan.map((a) => a.id))}` : 'DELETE FROM acuan')
+  sql.push(riset.length ? `DELETE FROM riset WHERE id NOT IN ${nilai(...riset.map((r) => r.id))}` : 'DELETE FROM riset')
+  sql.push(paket.length ? `DELETE FROM ujian WHERE id NOT IN ${nilai(...paket.map((u) => u.id))}` : 'DELETE FROM ujian')
   return sql
 }

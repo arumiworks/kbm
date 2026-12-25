@@ -19,4 +19,4 @@ description: Membuat atau memperbaiki paket soal ujian, ulangan harian, sumatif 
 - Soal uraian punya pedoman skor per langkah, bukan hanya jawaban akhir.
 - Bacaan dan konteks mudah dipahami murid dari daerah mana pun.
 
-Repositori ini bisa dibaca publik. Kalau paketnya untuk ujian yang belum berlangsung, sebutkan hal itu satu kali di pull request supaya guru bisa memutuskan kapan menggabungkannya.
+Soal dan kunci tampil di aplikasi, dan repositorinya publik. Kalau paketnya untuk ujian yang belum berlangsung, jangan kirim ke GitHub dulu. Katakan hal itu kepada pemintanya.

@@ -4,9 +4,10 @@ import { Link, useNavigate, useParams } from 'react-router'
 import { DIMENSI, JENJANG, MAPEL, TAHAP } from '../../skema/daftar.ts'
 import { FORMAT, KERTAS } from '../../skema/format.ts'
 import type { Bagian, KodeFormat, KodeKertas } from '../../skema/format.ts'
-import type { IsiUmum } from '../../skema/modul.ts'
+import type { IsiModul } from '../../skema/modul.ts'
 import { useApi } from '../data.ts'
 import type { ModulLengkap } from '../data.ts'
+import { DaftarSoal, IsiBahan, Kunci, barisStrategi, namaBahan } from '../komponen/Isi.tsx'
 import { Butir, Keadaan, Memuat } from '../komponen/Dasar.tsx'
 
 const IDENTITAS = {
@@ -20,6 +21,8 @@ const IDENTITAS = {
   tempat: ['Tempat dan tanggal', 'Contoh: Demak, 4 Januari 2027'],
 } as const
 type Identitas = Partial<Record<keyof typeof IDENTITAS, string>>
+/** Dicetak setelah tanda tangan. */
+const LAMPIRAN: readonly Bagian[] = ['bahan', 'kunci']
 const SIMPANAN = 'cetak-identitas'
 
 const bacaSimpanan = (): Identitas => {
@@ -113,12 +116,12 @@ function Dokumen({ m, kode, identitas: d, lebar }: { m: ModulLengkap; kode: Kode
         {m.status !== 'terbit' && <p className="peringatan">{m.status === 'contoh' ? 'Contoh. Belum ditinjau guru.' : m.status === 'arsip' ? 'Arsip. Modul ini tidak dipakai lagi.' : 'Perlu ditinjau ulang karena acuannya berubah.'}</p>}
       </header>
       <table className="jati-diri"><tbody>{baris.map(([a, b]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>
-      {f.bagian.map((b) => b !== 'bahan' && <Seksi key={b} bagian={b} isi={isi} />)}
+      {f.bagian.map((b) => !LAMPIRAN.includes(b) && <Seksi key={b} bagian={b} isi={isi} />)}
       <div className="tanda-tangan">
         <Pengesah peran="Mengetahui, kepala sekolah" nama={d.kepala} nip={d.nipKepala} />
         <Pengesah tempat={d.tempat} peran="Guru" nama={d.guru} nip={d.nipGuru} />
       </div>
-      {f.bagian.some((b) => b === 'bahan') && <Seksi bagian="bahan" isi={isi} />}
+      {f.bagian.map((b) => LAMPIRAN.includes(b) && <Seksi key={b} bagian={b} isi={isi} />)}
       <footer>
         Pusat Modul, {m.id}, versi {m.versi}. {isi.lisensi}. Acuan: {m.acuan.map((a) => a.judul).join('; ')}.
       </footer>
@@ -130,8 +133,8 @@ function Pengesah({ tempat, peran, nama, nip }: { tempat?: string; peran: string
   return <div><p>{tempat || '\u00a0'}</p><p>{peran}</p><p className="nama">{nama || '................................'}</p>{nip && <p>NIP {nip}</p>}</div>
 }
 
-function Seksi({ bagian, isi }: { bagian: Bagian; isi: IsiUmum }) {
-  const { perencanaan: p, evaluasi: e } = isi
+function Seksi({ bagian, isi }: { bagian: Bagian; isi: IsiModul }) {
+  const { perencanaan: p, evaluasi: e, strategi: s } = isi
   const S = (judul: string, anak: ReactNode) => <section><h3>{judul}</h3>{anak}</section>
   switch (bagian) {
     case 'capaian': return S('Capaian pembelajaran', <p>{p.capaian}</p>)
@@ -139,6 +142,12 @@ function Seksi({ bagian, isi }: { bagian: Bagian; isi: IsiUmum }) {
     case 'kesiapan': return S('Kesiapan murid', <><h4>Yang sudah dikuasai</h4><Butir isi={p.prasyarat} /><h4>Asesmen awal</h4><Butir isi={p.asesmenAwal} /></>)
     case 'dimensi': return S('Dimensi profil lulusan', <p>{p.dimensi.map((d) => DIMENSI[d]).join(', ')}</p>)
     case 'kbc': return p.topikKbc ? S('Topik Kurikulum Berbasis Cinta', <p>{p.topikKbc}</p>) : null
+    case 'strategi': return s ? S('Strategi dan konteks', <table><tbody>{barisStrategi(s).map(([a, b]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>) : null
+    case 'materi': return p.karakteristikMateri || p.lintasDisiplin || p.miskonsepsi ? S('Materi', <>
+      {p.karakteristikMateri && <p>{p.karakteristikMateri}</p>}
+      {p.lintasDisiplin && <><h4>Lintas disiplin</h4><p>{p.lintasDisiplin}</p></>}
+      {p.miskonsepsi && <><h4>Kekeliruan yang sering muncul</h4><ul>{p.miskonsepsi.map((m) => <li key={m.keliru}>{m.keliru} {m.luruskan}</li>)}</ul></>}
+    </>) : null
     case 'alat': return S('Alat dan bahan', <Butir isi={p.alatBahan} />)
     case 'kerangka': return S('Kerangka pembelajaran', (
       <table><tbody>
@@ -160,7 +169,7 @@ function Seksi({ bagian, isi }: { bagian: Bagian; isi: IsiUmum }) {
         </tbody></table>
       </div>
     )))
-    case 'penilaian': return S('Penilaian', <><h4>Selama pembelajaran</h4><Butir isi={e.formatif} /><h4>Soal</h4><ol>{e.soal.map((s) => <li key={s.pertanyaan}>{s.pertanyaan}</li>)}</ol></>)
+    case 'penilaian': return S('Penilaian', <><h4>Selama pembelajaran</h4><Butir isi={e.formatif} /><h4>Soal</h4><DaftarSoal soal={e.soal} kunci={false} />{e.ketuntasan && <><h4>Mengolah nilai</h4><p>{e.ketuntasan}</p></>}</>)
     case 'rubrik': return S('Rubrik', (
       <table>
         <thead><tr><th scope="col">Kriteria</th><th scope="col">Perlu bantuan</th><th scope="col">Cukup</th><th scope="col">Mahir</th></tr></thead>
@@ -169,9 +178,16 @@ function Seksi({ bagian, isi }: { bagian: Bagian; isi: IsiUmum }) {
     ))
     case 'tindak-lanjut': return S('Tindak lanjut', <><h4>Remedial</h4><Butir isi={e.remedial} /><h4>Pengayaan</h4><Butir isi={e.pengayaan} /></>)
     case 'refleksi': return S('Refleksi', <><h4>Untuk guru</h4><Butir isi={e.refleksiGuru} /><h4>Untuk murid</h4><Butir isi={e.refleksiMurid} /></>)
+    case 'kunci': return (
+      <section className="lembar">
+        <h3>Kunci jawaban, untuk guru</h3>
+        <ol>{e.soal.map((x) => <li key={x.pertanyaan}>{x.kunci}</li>)}</ol>
+        {isi.bahanAjar.map((b) => b.kunci && <div key={b.judul}><h4>{namaBahan(b)}</h4><Kunci>{b.kunci}</Kunci></div>)}
+      </section>
+    )
     case 'bahan': return (
       <>
-        {isi.bahanAjar.map((b) => <section className="lembar" key={b.judul}><h3>Lampiran: {b.judul}</h3><p className="bebas">{b.isi}</p></section>)}
+        {isi.bahanAjar.map((b) => <section className="lembar" key={b.judul}><h3>Lampiran: {namaBahan(b)}</h3><IsiBahan b={b} /></section>)}
         {isi.gambar.map((g) => <figure key={g.berkas}><img src={`/bahan/${g.berkas}`} alt={g.alt} /><figcaption>{g.sumber}, {g.lisensi}</figcaption></figure>)}
       </>
     )

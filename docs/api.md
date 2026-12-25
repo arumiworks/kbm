@@ -4,14 +4,17 @@ Alamat dasar: `/api/v1`. Semua jawaban berbentuk JSON dan boleh disimpan 5 menit
 
 | Alamat | Hasil |
 |---|---|
-| `GET /modul` | Katalog. Saringan: `jenjang`, `kelas`, `mapel`, `cari`, `halaman` |
+| `GET /modul` | Katalog. Saringan: `jenjang`, `kelas`, `mapel`, `pendekatan`, `mode`, `cari`, `halaman` |
 | `GET /modul/:id` | Modul lengkap pada versi terbaru |
 | `GET /modul/:id/versi` | Riwayat versi |
 | `GET /modul/:id/versi/:versi` | Modul lengkap pada versi tertentu |
+| `GET /riset` | Artikel riset beserta modul yang memakainya. Saringan: `tema` |
+| `GET /ujian` | Daftar paket ujian |
+| `GET /ujian/:id` | Paket ujian lengkap dengan kunci |
 | `GET /acuan` | Capaian dan peraturan |
 
 Gambar ada di luar alamat dasar itu: `GET /bahan/<berkas>`. Isinya tidak pernah berubah, jadi boleh disimpan selamanya.
 
 `sidik` adalah SHA-256 dari isi modul beserta kuncinya. Kalau sidiknya sama, isinya tidak berubah.
 
-Kesalahan selalu berbentuk `{ "pesan": "..." }` dengan status 400, 404, atau 500. Kunci jawaban tidak disertakan.
+Kesalahan selalu berbentuk `{ "pesan": "..." }` dengan status 400, 404, atau 500. Kunci jawaban ikut disertakan, jadi aplikasi sekolah harus menyembunyikannya dari layar murid.

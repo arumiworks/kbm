@@ -1,10 +1,11 @@
-import { useEffect, useRef, useState } from 'react'
+import { Fragment, useEffect, useRef, useState } from 'react'
 import type { KeyboardEvent } from 'react'
 import { Link, useParams } from 'react-router'
-import { DIMENSI, MAPEL, TAHAP } from '../../skema/daftar.ts'
-import type { IsiUmum } from '../../skema/modul.ts'
+import { DIMENSI, MAPEL, PRINSIP, TAHAP } from '../../skema/daftar.ts'
+import type { IsiModul } from '../../skema/modul.ts'
 import { tanggalIndonesia, useApi } from '../data.ts'
 import type { ModulLengkap, Riwayat } from '../data.ts'
+import { DaftarSoal, IsiBahan, Kunci, barisStrategi, namaBahan } from '../komponen/Isi.tsx'
 import { Butir, Keadaan, Memuat, TandaModul } from '../komponen/Dasar.tsx'
 
 const TAB = { perencanaan: 'Perencanaan', pelaksanaan: 'Pelaksanaan', evaluasi: 'Evaluasi', bahan: 'Bahan ajar' } as const
@@ -87,10 +88,12 @@ export function Modul() {
   )
 }
 
-function Perencanaan({ isi: { perencanaan: p } }: { isi: IsiUmum }) {
+function Perencanaan({ isi: { perencanaan: p, strategi: s } }: { isi: IsiModul }) {
   return (
     <>
-      <section><h2>Tujuan pembelajaran</h2><ol>{p.tujuan.map((t) => <li key={t.id}>{t.teks}</li>)}</ol><h3>Capaian</h3><p>{p.capaian}</p></section>
+      <section><h2>Tujuan pembelajaran</h2><ol>{p.tujuan.map((t) => <li key={t.id}>{t.teks}</li>)}</ol><h3>Capaian</h3><p>{p.capaian}</p>{p.karakteristikMateri && <><h3>Karakteristik materi</h3><p>{p.karakteristikMateri}</p></>}{p.lintasDisiplin && <><h3>Lintas disiplin</h3><p>{p.lintasDisiplin}</p></>}</section>
+      {s && <section><h2>Strategi dan konteks</h2>{barisStrategi(s).map(([a, b]) => <Fragment key={a}><h3>{a}</h3><p>{b}</p></Fragment>)}{s.riset.length > 0 && <><h3>Riset yang dipakai</h3><ul>{s.riset.map((r) => <li key={r.id}>{r.dipakaiUntuk}</li>)}</ul><p><Link to="/riset">Buka artikelnya di halaman Riset</Link></p></>}</section>}
+      {p.miskonsepsi && <section><h2>Kekeliruan yang sering muncul</h2>{p.miskonsepsi.map((m) => <Fragment key={m.keliru}><h3>{m.keliru}</h3><p>{m.luruskan}</p></Fragment>)}</section>}
       <section><h2>Sebelum mulai</h2><h3>Yang sudah dikuasai murid</h3><Butir isi={p.prasyarat} /><h3>Asesmen awal</h3><Butir isi={p.asesmenAwal} /><h3>Alat dan bahan</h3><Butir isi={p.alatBahan} /></section>
       <section>
         <h2>Kerangka pembelajaran</h2>
@@ -105,10 +108,10 @@ function Perencanaan({ isi: { perencanaan: p } }: { isi: IsiUmum }) {
   )
 }
 
-function Bahan({ isi }: { isi: IsiUmum }) {
+function Bahan({ isi }: { isi: IsiModul }) {
   return (
     <>
-      {isi.bahanAjar.map((b) => <section key={b.judul}><h2>{b.judul}</h2><p className="bebas">{b.isi}</p></section>)}
+      {isi.bahanAjar.map((b) => <section key={b.judul}><h2>{namaBahan(b)}</h2><IsiBahan b={b} />{b.kunci && <Kunci>{b.kunci}</Kunci>}</section>)}
       {isi.gambar.length > 0 && (
         <section>
           <h2>Gambar</h2>
@@ -121,7 +124,7 @@ function Bahan({ isi }: { isi: IsiUmum }) {
   )
 }
 
-function Pelaksanaan({ isi }: { isi: IsiUmum }) {
+function Pelaksanaan({ isi }: { isi: IsiModul }) {
   return isi.pelaksanaan.map((p, i) => (
     <section key={p.judul}>
       <h2>Pertemuan {i + 1}. <span className="dua">{p.judul}</span></h2>
@@ -131,6 +134,7 @@ function Pelaksanaan({ isi }: { isi: IsiUmum }) {
             <span className="kecil angka">{l.menit} menit</span>
             <div>
               <h3 style={{ margin: 0 }}>{TAHAP[l.tahap]}</h3>
+              {l.prinsip && <p className="kecil">{l.prinsip.map((x) => PRINSIP[x]).join(', ')}</p>}
               <p>{l.kegiatan}</p>
               {l.dibantu && <p className="dua">Untuk murid yang perlu bantuan: {l.dibantu}</p>}
               {l.menantang && <p className="dua">Untuk murid yang siap lebih: {l.menantang}</p>}
@@ -142,11 +146,11 @@ function Pelaksanaan({ isi }: { isi: IsiUmum }) {
   ))
 }
 
-function Evaluasi({ isi: { evaluasi: e } }: { isi: IsiUmum }) {
+function Evaluasi({ isi: { evaluasi: e } }: { isi: IsiModul }) {
   return (
     <>
-      <section><h2>Selama pembelajaran</h2><Butir isi={e.formatif} /></section>
-      <section><h2>Soal</h2><ol>{e.soal.map((s) => <li key={s.pertanyaan}>{s.pertanyaan}</li>)}</ol><p className="kecil">Kunci jawaban tidak ditampilkan di halaman umum.</p></section>
+      <section><h2>Selama pembelajaran</h2><Butir isi={e.formatif} />{e.observasi && <><h3>Yang diamati</h3><Butir isi={e.observasi} /></>}</section>
+      <section><h2>Soal</h2><DaftarSoal soal={e.soal} kunci />{e.ketuntasan && <><h3>Mengolah nilai</h3><p>{e.ketuntasan}</p></>}</section>
       <section>
         <h2>Rubrik</h2>
         <div className="gulir" tabIndex={0} role="region" aria-label="Rubrik">

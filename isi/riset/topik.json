@@ -1,0 +1,77 @@
+[
+  {
+    "tema": "etnomatematika",
+    "kueri": "etnomatematika",
+    "wajib": [
+      "etnomatematika",
+      "ethnomathematics"
+    ]
+  },
+  {
+    "tema": "etnosains",
+    "kueri": "etnosains",
+    "wajib": [
+      "etnosains",
+      "ethnoscience"
+    ]
+  },
+  {
+    "tema": "budaya-lokal",
+    "kueri": "kearifan lokal pembelajaran sekolah",
+    "wajib": [
+      "kearifan lokal",
+      "budaya lokal",
+      "local wisdom"
+    ]
+  },
+  {
+    "tema": "stem",
+    "kueri": "STEM pembelajaran sekolah dasar SMP",
+    "wajib": [
+      "stem",
+      "steam"
+    ]
+  },
+  {
+    "tema": "unplugged",
+    "kueri": "unplugged computational thinking siswa",
+    "wajib": [
+      "unplugged",
+      "berpikir komputasional",
+      "computational thinking"
+    ]
+  },
+  {
+    "tema": "ifp",
+    "kueri": "interactive flat panel pembelajaran",
+    "wajib": [
+      "interactive flat panel",
+      "ifp",
+      "papan interaktif",
+      "smartboard"
+    ]
+  },
+  {
+    "tema": "lkpd",
+    "kueri": "E-LKPD pembelajaran",
+    "wajib": [
+      "lkpd",
+      "worksheet"
+    ]
+  },
+  {
+    "tema": "komik",
+    "kueri": "komik digital pembelajaran",
+    "wajib": [
+      "komik",
+      "comic"
+    ]
+  },
+  {
+    "tema": "speaking",
+    "kueri": "AI speaking skills EFL Indonesia",
+    "wajib": [
+      "speaking"
+    ]
+  }
+]

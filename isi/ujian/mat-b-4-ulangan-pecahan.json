@@ -1,0 +1,72 @@
+{
+  "id": "mat-b-4-ulangan-pecahan",
+  "judul": "Ulangan pecahan senilai",
+  "jenis": "harian",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "menit": 40,
+  "status": "contoh",
+  "penulis": "Agent",
+  "peninjau": null,
+  "modul": [
+    "mat-b-4-pecahan-senilai"
+  ],
+  "soal": [
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengenali pecahan senilai",
+      "pertanyaan": "Pecahan yang senilai dengan 1/2 adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "2/3",
+        "B": "3/6",
+        "C": "1/4",
+        "D": "3/5"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengenali pecahan senilai",
+      "pertanyaan": "Ibu memotong bolu menjadi 8 bagian sama besar. Adik makan 2 bagian. Pecahan yang senilai dengan bagian adik adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "1/2",
+        "B": "2/6",
+        "C": "1/4",
+        "D": "1/8"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menentukan pecahan senilai",
+      "pertanyaan": "Lengkapi: 3/4 = .../12",
+      "skor": 2,
+      "kunci": "9"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menentukan pecahan senilai",
+      "pertanyaan": "Lengkapi: 2/7 = 6/...",
+      "skor": 2,
+      "kunci": "21"
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menjelaskan aturan pecahan senilai",
+      "pertanyaan": "Raka berkata 2/3 senilai dengan 4/5 karena pembilang dan penyebutnya sama-sama ditambah 2. Apakah Raka benar? Jelaskan dan tulis satu pecahan yang senilai dengan 2/3.",
+      "skor": 4,
+      "kunci": "Raka keliru. Pembilang dan penyebut harus dikali atau dibagi bilangan yang sama. Contohnya 2/3 = 4/6.",
+      "pedomanSkor": [
+        "1: menyatakan Raka keliru",
+        "2: menjelaskan harus dikali atau dibagi bilangan yang sama",
+        "1: menulis pecahan yang benar-benar senilai dengan 2/3"
+      ]
+    }
+  ]
+}

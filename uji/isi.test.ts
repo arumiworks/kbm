@@ -1,9 +1,10 @@
 import { execFileSync } from 'node:child_process'
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
+import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { cariRiset, tulisCalon } from '../skrip/cari-riset.ts'
 import { bacaIsi } from '../skrip/isi.ts'
 import { kirimBahan } from '../skrip/kirim-bahan.ts'
 import { buatSql } from '../skrip/sql.ts'
@@ -63,7 +64,7 @@ describe('gambar', () => {
     const palsu = (async (r: Request) => {
       minta.push(`${r.method} ${new URL(r.url).pathname}${new URL(r.url).search}`)
       if (r.method === 'PUT') return new Response()
-      return new Response(r.url.includes('continuation') ? '<Key>pecahan-setengah.svg</Key>' : '<Key>lain.svg</Key><NextContinuationToken>a=</NextContinuationToken>')
+      return new Response(r.url.includes('continuation') ? '<Key>pecahan-setengah.svg</Key><Key>motif-belah-ketupat.svg</Key>' : '<Key>lain.svg</Key><NextContinuationToken>a=</NextContinuationToken>')
     }) as typeof fetch
     const k = { endpoint: 'https://s3.us-west-004.backblazeb2.com/', bucket: 'uji', keyId: 'a', appKey: 'b' }
     expect(await kirimBahan(join(akar, 'isi/bahan'), k, palsu)).toEqual(['baru.svg'])
@@ -80,10 +81,11 @@ describe('soal ujian', () => {
   }
   const tulis = (u: object) => writeFileSync(join(akar, 'isi/ujian/mat-b-4-pecahan.json'), JSON.stringify(u))
 
-  it('diperiksa, tetapi tidak pernah dikirim ke D1', () => {
+  it('menahan draf, dan mengirim yang sudah bukan draf', () => {
     tulis(paket)
-    expect(baca().ujian).toHaveLength(1)
     expect(buatSql(baca()).join()).not.toContain('RAHASIA-UJIAN')
+    tulis({ ...paket, status: 'contoh' })
+    expect(buatSql(baca()).join()).toContain('RAHASIA-UJIAN')
   })
   it('menolak kunci di luar pilihan dan paket siap tanpa peninjau', () => {
     tulis({ ...paket, status: 'siap', soal: [{ ...paket.soal[0], kunci: 'E' }] })
@@ -92,10 +94,56 @@ describe('soal ujian', () => {
   })
 })
 
+describe('riset dan strategi', () => {
+  const ARTIKEL = 'isi/riset/artikel/etnomatematika-tenun-troso-2026.json'
+  const TENUN = 'isi/modul/informatika-d-7-pola-tenun/versi/1.0.0.json'
+  it('menolak artikel lama, DOI ganda, dan bukti kuat dari abstrak', () => {
+    ubah(ARTIKEL, (r) => (r.terbit = '2024-12-24'))
+    ubah('isi/riset/artikel/komik-digital-purworejo-2026.json', (r) => ((r.kekuatan = 'kuat'), (r.doi = '10.24114/JT.v14i1.68206')))
+    expect(baca).toThrow(/dua tahun/)
+    expect(baca).toThrow(/naskah lengkap/)
+    ubah('isi/riset/artikel/komik-digital-purworejo-2026.json', (r) => (r.kekuatan = 'awal'))
+    expect(baca).toThrow(/DOI ini sudah dicatat/)
+  })
+  it('meminta cadangan papan, konteks lokal, panel komik, dan riset yang ada', () => {
+    ubah(TENUN, (m) => {
+      delete m.strategi.ifp.cadangan
+      delete m.strategi.konteksLokal
+      delete m.bahanAjar[0].panel
+      m.strategi.riset[0].id = 'tidak-ada'
+    })
+    expect(baca).toThrow(/cadangan[\s\S]*konteks lokal|konteks lokal[\s\S]*cadangan/)
+    expect(baca).toThrow(/Panel wajib/)
+  })
+})
+
+describe('pencarian riset', () => {
+  it('menyaring tahun, kata wajib, dan DOI yang sudah ada, lalu menjinakkan judul', async () => {
+    const jawab = (async (u: string) => {
+      const doaj = String(u).includes('doaj.org')
+      return Response.json(doaj ? { results: [] } : { message: { items: [
+        { DOI: '10.1/BARU', title: ['Etnomatematika @orang [klik](x) #1'], 'container-title': ['Jurnal A'], published: { 'date-parts': [[2026, 3, 2]] } },
+        { DOI: '10.1/ada', title: ['Etnomatematika lama'], 'container-title': ['Jurnal A'], published: { 'date-parts': [[2026]] } },
+        { DOI: '10.1/tua', title: ['Etnomatematika tua'], 'container-title': ['Jurnal A'], published: { 'date-parts': [[2023]] } },
+        { DOI: '10.1/lain', title: ['Tidak berkaitan'], 'container-title': ['Jurnal A'], published: { 'date-parts': [[2026]] } },
+      ] } })
+    }) as typeof fetch
+    const hasil = await cariRiset([{ tema: 'etnomatematika', kueri: 'x', wajib: ['etnomatematika'] }], new Set(['10.1/ada']), '2026-12-25', jawab, 0)
+    expect(hasil.calon.map((c) => c.doi)).toEqual(['10.1/baru'])
+    const teks = tulisCalon(hasil, '2026-12-25')
+    expect(teks).not.toMatch(/@orang|\[klik\]|#1/)
+    expect(teks).toContain('https://doi.org/10.1/baru')
+  })
+  it('melaporkan sumber yang gagal dan berhenti kalau semuanya gagal', async () => {
+    const mati = (async () => new Response('', { status: 500 })) as typeof fetch
+    await expect(cariRiset([{ tema: 'stem', kueri: 'x', wajib: ['stem'] }], new Set(), '2026-12-25', mati, 0)).rejects.toThrow(/Semua sumber gagal/)
+  })
+})
+
 describe('sinkronisasi ke D1', () => {
   const siapkan = () => {
     const db = new DatabaseSync(':memory:')
-    db.exec('PRAGMA foreign_keys = ON;' + readFileSync('migrasi/0001_awal.sql', 'utf8'))
+    db.exec('PRAGMA foreign_keys = ON;' + readdirSync('migrasi').sort().map((m) => readFileSync(`migrasi/${m}`, 'utf8')).join(''))
     return db
   }
   const kirim = (db: DatabaseSync) => buatSql(baca()).forEach((s) => db.exec(s))
@@ -110,6 +158,8 @@ describe('sinkronisasi ke D1', () => {
     expect(versi()).toEqual(['1.0.0'])
     ubah(`${MAT}/modul.json`, (m) => (m.versiTerbit = '1.1.0'))
     rmSync(join(akar, 'isi/modul/ipa-d-7-suhu'), { recursive: true })
+    rmSync(join(akar, 'isi/modul/informatika-d-7-pola-tenun'), { recursive: true })
+    rmSync(join(akar, 'isi/riset/artikel/etnomatematika-tenun-troso-2026.json'))
     ubah('isi/modul/fikih-d-7-wudu/modul.json', (m) => (m.status = 'draf'))
     kirim(db)
     expect(versi()).toEqual(['1.0.0', '1.1.0'])

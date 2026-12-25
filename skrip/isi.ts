@@ -3,13 +3,15 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { z } from 'zod'
 import { SkemaAcuan, SkemaIsi, SkemaMeta, urutVersi } from '../skema/modul.ts'
+import { SkemaRiset } from '../skema/riset.ts'
+import type { Riset } from '../skema/riset.ts'
 import { SkemaUjian } from '../skema/ujian.ts'
 import type { Ujian } from '../skema/ujian.ts'
 import type { Acuan, IsiModul, MetaModul } from '../skema/modul.ts'
 
 export type Versi = { versi: string; isi: IsiModul; sidik: string }
 export type Modul = { meta: MetaModul; versi: Versi[] }
-export type Isi = { acuan: Acuan[]; modul: Modul[]; ujian: Ujian[] }
+export type Isi = { acuan: Acuan[]; modul: Modul[]; ujian: Ujian[]; riset: Riset[] }
 
 export class IsiSalah extends Error {
   readonly daftar: string[]
@@ -44,6 +46,17 @@ export function bacaIsi(akar: string): Isi {
   for (const a of acuan)
     if (a.digantikanOleh && !petaAcuan.has(a.digantikanOleh)) salah.push(`acuan ${a.id}: pengganti ${a.digantikanOleh} tidak ada`)
 
+  const riset: Riset[] = []
+  const folderRiset = join(akar, 'riset/artikel')
+  for (const nama of existsSync(folderRiset) ? readdirSync(folderRiset).sort() : []) {
+    if (nama.startsWith('.')) continue
+    const r = baca(join(folderRiset, nama), SkemaRiset)
+    if (!r) continue
+    if (nama !== `${r.id}.json`) salah.push(`${join(folderRiset, nama)}: nama berkas berbeda dari id ${r.id}`)
+    if (r.doi && riset.some((x) => x.doi?.toLowerCase() === r.doi!.toLowerCase())) salah.push(`${join(folderRiset, nama)}: DOI ini sudah dicatat`)
+    riset.push(r)
+  }
+
   for (const nama of existsSync(folderBahan) ? readdirSync(folderBahan) : []) {
     if (nama.startsWith('.')) continue
     const berkas = join(folderBahan, nama)
@@ -75,6 +88,7 @@ export function bacaIsi(akar: string): Isi {
       if (!id.startsWith(`${isi.mapel}-${isi.fase.toLowerCase()}-${isi.kelas}-`)) salah.push(`${berkas}: mapel, fase, atau kelas tidak cocok dengan id ${id}`)
       if (!meta.perubahan.some((p) => p.versi === nomor)) salah.push(`${berkas}: versi ${nomor} belum punya catatan di modul.json`)
       for (const a of isi.acuan) if (!petaAcuan.has(a)) salah.push(`${berkas}: acuan ${a} tidak ada di acuan.json`)
+      for (const r of isi.strategi?.riset ?? []) if (!riset.some((x) => x.id === r.id)) salah.push(`${berkas}: riset ${r.id} tidak ada di ${folderRiset}`)
       for (const g of isi.gambar) {
         const gambar = join(folderBahan, g.berkas)
         if (!existsSync(gambar)) salah.push(`${berkas}: gambar ${g.berkas} tidak ada di ${folderBahan}`)
@@ -110,5 +124,5 @@ export function bacaIsi(akar: string): Isi {
     ujian.push(u)
   }
   if (salah.length) throw new IsiSalah(salah)
-  return { acuan, modul, ujian }
+  return { acuan, modul, ujian, riset }
 }

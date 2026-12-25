@@ -15,6 +15,7 @@ Jalankan `npm run cek:isi` dulu. Pemeriksaan otomatis sudah menjaga jumlah menit
 4. **Keamanan.** Panas, listrik, bahan kimia, air, alergi makanan, dan kegiatan di luar kelas.
 5. **Keadilan.** Tidak menganggap semua murid punya ponsel, uang, orang tua lengkap, atau kemampuan fisik yang sama.
 6. **Acuan.** Apakah teks capaian cocok dengan naskah resmi? Kalau tidak bisa dibuka, katakan.
-7. **Hak cipta.** Curigai kalimat yang terasa disalin.
+7. **Strategi.** Apakah budayanya benar dan dihormati, bukan tempelan? Apakah riset yang dirujuk memang mendukung kalimatnya? Apakah kegiatan tetap jalan tanpa IFP, internet, atau AI?
+8. **Hak cipta.** Curigai kalimat yang terasa disalin.
 
 Laporkan dengan urutan: yang salah, yang membahayakan, lalu yang bisa lebih baik. Sebut bagian dan usulan kalimat penggantinya. Kalau tidak ada masalah, katakan bagian apa yang sudah kamu periksa.

@@ -7,7 +7,8 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 - **Folder `isi/` adalah sumbernya.** D1 hanya salinan yang ditulis ulang setiap penerbitan. Jangan mengubah data langsung di D1.
 - **Versi yang sudah terbit tidak boleh diubah.** Buat versi baru dengan `npm run modul:naik`.
 - **Agent menulis, guru menyetujui.** Jangan mengisi `peninjau` atau mengubah status menjadi `terbit`, kecuali pemilik repositori menyebut nama guru yang sudah memeriksa.
-- **Kunci jawaban tidak pernah keluar lewat API umum.** Uji otomatis menjaganya. Jangan melemahkan uji itu. Soal ujian disimpan di `isi/ujian/` dan tidak pernah tampil di API atau halaman.
+- **Soal dan kunci jawaban tampil di halaman dan API.** Ini keputusan pemilik repositori. Jangan mengirim paket untuk ujian yang belum berlangsung.
+- **Klaim tentang cara mengajar yang ampuh harus merujuk `isi/riset/`**, beserta batas buktinya.
 - **Tidak ada data murid** di repositori ini, termasuk di contoh.
 
 ## Pilih skill sesuai pekerjaan
@@ -16,6 +17,8 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 |---|---|
 | Membuat modul baru | `.claude/skills/buat-modul/SKILL.md` |
 | Memperbarui modul yang sudah ada | `.claude/skills/perbarui-modul/SKILL.md` |
+| Mengisi strategi: budaya, STEM, perangkat, IFP, komik, AI | `.claude/skills/konteks-lokal/SKILL.md` |
+| Mencari dan meringkas jurnal | `.claude/skills/riset-jurnal/SKILL.md` |
 | Membuat soal ujian | `.claude/skills/buat-ujian/SKILL.md` |
 | Memeriksa modul sebelum diajukan | `.claude/skills/tinjau-modul/SKILL.md` |
 | Peraturan atau capaian berubah | `.claude/skills/perbarui-acuan/SKILL.md` |
@@ -26,11 +29,12 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 
 | Perintah | Gunanya |
 |---|---|
-| `npm run dev` | Menjalankan aplikasi di komputer sendiri |
 | `npm run modul:baru` | Membuat kerangka modul |
 | `npm run modul:naik` | Membuat versi baru dari versi terakhir |
 | `npm run cek:isi` | Memeriksa semua modul dan acuan |
 | `npm run uji:semua` | Semua pemeriksaan yang juga dijalankan GitHub |
+
+Hasil tampilan dilihat di alamat pratinjau pull request, jadi aplikasinya tidak perlu dijalankan di komputer sendiri.
 
 ## Cara bekerja
 

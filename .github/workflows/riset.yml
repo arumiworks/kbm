@@ -1,0 +1,57 @@
+name: Riset
+on:
+  schedule:
+    - cron: '0 22 * * 0' # Senin pukul 05.00 WIB
+  workflow_dispatch:
+  pull_request:
+    paths: ['skrip/cari-riset.ts', 'isi/riset/topik.json', '.github/workflows/riset.yml']
+permissions:
+  contents: read
+concurrency:
+  group: riset-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  cari:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Cari artikel dua tahun terakhir
+        run: node skrip/cari-riset.ts && cat calon-riset.md && cat calon-riset.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v6
+        if: github.event_name != 'pull_request'
+        with:
+          name: calon-riset
+          path: calon-riset.md
+          retention-days: 7
+  catat:
+    # Dipisah supaya izin menulis issue tidak ada di langkah yang memasang paket.
+    needs: cari
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          name: calon-riset
+      - name: Perbarui satu issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh label create riset --description "Calon artikel dari pencarian mingguan" 2>/dev/null || true
+          NOMOR=$(gh issue list --label riset --state open --author "app/github-actions" --limit 1 --json number --jq '.[0].number // empty')
+          if [ -n "$NOMOR" ]; then
+            gh issue edit "$NOMOR" --body-file calon-riset.md
+          else
+            gh issue create --title "Calon artikel riset" --label riset --body-file calon-riset.md
+          fi

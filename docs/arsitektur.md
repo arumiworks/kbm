@@ -11,6 +11,7 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 | `isi/modul/<id>/` | `modul.json` berisi status dan catatan perubahan. `versi/<nomor>.json` berisi modulnya |
 | `isi/acuan/` | Capaian dan peraturan |
 | `isi/ujian/` | Paket soal ujian dan kuncinya |
+| `isi/riset/` | Ringkasan artikel, topik pencarian, dan DOI yang ditolak |
 | `isi/bahan/` | Gambar modul |
 | `skema/` | Bentuk data, dipakai semua bagian |
 | `api/` | API Hono |
@@ -25,7 +26,9 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 - **D1 untuk pencarian dan API.** Setiap penerbitan menyamakan D1 dengan `isi/`. Draf tidak ikut dikirim.
 - **B2, bukan R2.** R2 harus diaktifkan lewat checkout. Bucket B2 dibuat **privat**, karena bucket publik meminta riwayat pembayaran. Worker menandatangani permintaan ke B2, jadi kuncinya tidak pernah sampai ke browser. Gambar disimpan browser selama setahun, dan juga oleh Cloudflare kalau aplikasinya memakai domain sendiri. Batas gratis B2 10 GB.
 - **Gambar tidak pernah diganti.** Versi lama modul masih memakainya, jadi perbaikan selalu memakai nama baru.
-- **Kunci jawaban** disimpan di berkas modul dan dibuang oleh API. Soal ujian di `isi/ujian/` tidak dikirim ke D1 sama sekali. Selama repositori ini publik, keduanya tetap bisa dibaca di GitHub.
+- **Kunci jawaban dan paket ujian tampil** di halaman dan API atas keputusan pemilik repositori. Paket berstatus `draf` tidak dikirim ke D1.
+- **Riset dua tahap.** `skrip/cari-riset.ts` mencari judul di DOAJ dan Crossref setiap Senin tanpa AI dan tanpa kunci. Agent membaca, menilai, dan meringkasnya. Mesin pencari tidak pernah menambah artikel ke aplikasi sendiri.
+- **Strategi di modul bersifat pilihan** di skema supaya versi lama tetap sah. Modul baru wajib mengisinya.
 
 - **Satu isi, tiga format cetak.** RPP, RPM, dan modul ajar disusun dari modul yang sama oleh `skema/format.ts`. PDF dibuat browser lewat jendela cetak. Identitas sekolah dan guru hanya disimpan di perangkat pengguna.
 
@@ -35,4 +38,6 @@ Dicek 25 Desember 2026: 100.000 permintaan API dan 5 juta baris D1 dibaca per ha
 
 ## Belum dibuat
 
-API perubahan untuk ekosistem sekolah beserta kunci aksesnya, masuk dengan Google, bantuan kecil Gemini, dan mode mengajar.
+API perubahan untuk ekosistem sekolah beserta kunci aksesnya, masuk dengan Google, bantuan kecil Gemini, mode mengajar, dan latihan speaking.
+
+Calon untuk speaking: Whisper di Workers AI. Dicek 25 Desember 2026, paket gratisnya 10.000 neuron per hari dan `whisper-large-v3-turbo` memakai 46,63 neuron per menit audio, jadi sekitar 214 menit per hari untuk seluruh pengguna. Kalau habis, permintaan gagal tanpa tagihan. Rekaman suara murid butuh izin orang tua dan tidak boleh disimpan.

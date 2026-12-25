@@ -2,32 +2,36 @@
 import { cleanup, fireEvent, render, screen } from '@testing-library/react'
 import { MemoryRouter, Route, Routes } from 'react-router'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { tanpaKunci } from '../skema/modul.ts'
 import { bacaIsi } from '../skrip/isi.ts'
 import { Cetak } from '../web/halaman/Cetak.tsx'
 import { Katalog } from '../web/halaman/Katalog.tsx'
 import { Modul } from '../web/halaman/Modul.tsx'
+import { Riset } from '../web/halaman/Riset.tsx'
+import { DaftarUjian, Ujian } from '../web/halaman/Ujian.tsx'
 
-const { modul } = bacaIsi('isi')
+const { modul, riset, ujian } = bacaIsi('isi')
 const ringkas = (m: (typeof modul)[number]) => {
   const { isi, versi } = m.versi[0]!
-  return { ...isi, id: m.meta.id, status: m.meta.status, versi, pertemuan: isi.alokasi.pertemuan, diperbarui: '2026-12-25' }
+  return { ...isi, id: m.meta.id, status: m.meta.status, versi, pertemuan: isi.alokasi.pertemuan, diperbarui: '2026-12-25', mode: isi.strategi?.mode.pilihan ?? null, pendekatan: isi.strategi?.pendekatan ?? [], daerah: isi.strategi?.konteksLokal?.kabupaten ?? null }
 }
 let balas: (url: string) => Response
 beforeEach(() => {
   balas = (url) => {
+    if (url.includes('/riset')) return Response.json({ riset: riset.map((r) => ({ ...r, modul: [] })) })
+    if (url.endsWith('/ujian')) return Response.json({ ujian: ujian.map(({ soal, ...u }) => ({ ...u, jumlahSoal: soal.length })) })
+    if (url.includes('/ujian/')) return Response.json(ujian[0])
     const m = modul.find((x) => url.includes(x.meta.id))
-    if (!m) return Response.json({ modul: modul.map(ringkas), jumlah: 3, halaman: 1, perHalaman: 24 })
+    if (!m) return Response.json({ modul: modul.map(ringkas), jumlah: modul.length, halaman: 1, perHalaman: 24 })
     const catatan = m.meta.perubahan[0]!
     if (url.endsWith('/versi')) return Response.json({ versi: m.meta.perubahan })
-    return Response.json({ ...ringkas(m), ...catatan, versiTerbaru: '1.0.0', acuan: [], isi: tanpaKunci(m.versi[0]!.isi) })
+    return Response.json({ ...ringkas(m), ...catatan, versiTerbaru: '1.0.0', acuan: [], isi: m.versi[0]!.isi })
   }
   vi.stubGlobal('fetch', async (url: string) => balas(url))
 })
 afterEach(() => (cleanup(), vi.unstubAllGlobals()))
 
 const buka = (alamat: string) =>
-  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
+  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/riset" element={<Riset />} /><Route path="/ujian" element={<DaftarUjian />} /><Route path="/ujian/:id" element={<Ujian />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
 
 it('menampilkan katalog dengan tautan ke modul', async () => {
   buka('/')
@@ -56,6 +60,32 @@ it.each(modul.map((m) => m.meta.id))('membuka semua tab %s dengan papan ketik', 
   pindah(); expect(screen.getByRole('tab', { selected: true }).textContent).toBe('Bahan ajar')
 })
 
+it('menampilkan kunci, strategi, dan komik di modul lengkap', async () => {
+  buka('/modul/informatika-d-7-pola-tenun')
+  await screen.findByText(/Tenun ikat Troso/)
+  screen.getByText('Papan interaktif (IFP)')
+  fireEvent.click(screen.getByRole('tab', { name: 'Evaluasi' }))
+  screen.getByText(/200 kotak hitam/)
+  fireEvent.click(screen.getByRole('tab', { name: 'Bahan ajar' }))
+  screen.getByText(/ketupatnya jatuh/)
+})
+
+it('menampilkan artikel riset beserta batasnya', async () => {
+  buka('/riset')
+  const judul = await screen.findByRole('link', { name: /Etnomatematika pada Kain Tenun Troso/ })
+  expect(judul.getAttribute('href')).toBe('https://doi.org/10.24114/jfi.v7i1.71990')
+  expect(screen.getAllByText('Batasnya')).toHaveLength(riset.length)
+})
+
+it('menampilkan paket ujian beserta kunci dan pedoman skor', async () => {
+  buka('/ujian')
+  expect((await screen.findByRole('link', { name: /Ulangan pecahan senilai/ })).getAttribute('href')).toBe('/ujian/mat-b-4-ulangan-pecahan')
+  cleanup()
+  buka('/ujian/mat-b-4-ulangan-pecahan')
+  await screen.findByText(/B\. 3\/6/, { selector: '.kunci' })
+  screen.getByText(/menyatakan Raka keliru/)
+})
+
 describe('cetak', () => {
   const alamat = (id: string, format: string) => `/modul/${id}/versi/1.0.0/cetak/${format}`
   const kertas = async (format: string) => (await screen.findByRole('article', { name: `Pratinjau ${format}` })).textContent!
@@ -71,6 +101,8 @@ describe('cetak', () => {
     expect(rpm).toContain('Kerangka pembelajaran')
     expect(rpm.indexOf('Mengetahui')).toBeLessThan(rpm.indexOf('Lampiran: LKPD 1: Kertas lipat'))
     expect(rpm).not.toContain('Untuk guru')
+    expect(rpm.indexOf('Kunci jawaban, untuk guru')).toBeGreaterThan(rpm.indexOf('Lampiran:'))
+    expect(rpp).not.toContain('Kunci jawaban')
     fireEvent.click(screen.getByRole('radio', { name: 'Modul ajar' }))
     expect(await kertas('Modul ajar')).toContain('Untuk guru')
   })

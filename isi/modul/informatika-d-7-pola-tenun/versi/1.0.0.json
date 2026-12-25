@@ -1,0 +1,460 @@
+{
+  "judul": "Kode di balik tenun Troso",
+  "ringkasan": "Murid membaca motif tenun sebagai data, lalu menulis langkah untuk mengulangnya.",
+  "mapel": "informatika",
+  "jenjang": [
+    "smp",
+    "mts"
+  ],
+  "kelas": 7,
+  "fase": "D",
+  "alokasi": {
+    "pertemuan": 2,
+    "menitPerPertemuan": 80
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Elemen Berpikir Komputasional: murid menerapkan berpikir komputasional pada masalah sehari-hari dan menuliskan langkah penyelesaiannya secara terstruktur. Kalimat ini diringkas, jadi cocokkan dengan naskah capaian.",
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid mengubah motif pada kisi kotak menjadi kode baris, dan sebaliknya."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menulis dan memperbaiki langkah berulang untuk membuat kain bermotif."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid merancang motif sederhana dari budaya daerahnya dan menjelaskan bagian yang disederhanakan."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa menghitung baris dan kolom pada tabel.",
+      "Murid bisa mengalikan bilangan sampai 100."
+    ],
+    "asesmenAwal": [
+      "Tulis 1, 3, 5, 7. Minta murid menebak dua bilangan berikutnya dan aturannya.",
+      "Minta murid menulis tiga langkah melipat baju, lalu temannya mengikuti langkah itu persis seperti tertulis."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kreativitas",
+      "kolaborasi"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah tanpa komputer. Murid menjadi perancang motif dan penenun yang hanya boleh mengikuti kode.",
+    "kemitraan": "Ajak perajin, orang tua, atau guru seni bercerita 10 menit tentang motif setempat. Kalau tidak bisa hadir, murid membawa satu foto atau kain dari rumah.",
+    "lingkungan": "Meja untuk empat murid. Kain atau foto motif dipajang di satu sisi kelas.",
+    "teknologi": "Tidak wajib. Papan interaktif atau lembar kerja angka hanya untuk perluasan.",
+    "alatBahan": [
+      "Kertas berpetak, 3 lembar untuk tiap murid",
+      "Pensil dan satu pensil warna",
+      "Kertas besar untuk tiap kelompok",
+      "Kain bermotif atau fotonya"
+    ],
+    "karakteristikMateri": "Materinya berpindah dari benda nyata ke gambar kotak, lalu ke kode. Kode baris memakai P untuk kotak putih dan H untuk kotak hitam, didahului jumlahnya.",
+    "lintasDisiplin": "Matematika: simetri lipat, pergeseran, dan perkalian. Seni: komposisi motif. IPS: kerajinan sebagai mata pencaharian.",
+    "miskonsepsi": [
+      {
+        "keliru": "Kode yang lebih panjang berarti motifnya lebih indah.",
+        "luruskan": "Panjang kode menunjukkan seberapa berulang motifnya, bukan keindahannya."
+      },
+      {
+        "keliru": "Mengulang motif berarti menulis ulang semua baris.",
+        "luruskan": "Cukup tulis satu motif, lalu perintah mengulang dan jumlahnya."
+      }
+    ]
+  },
+  "strategi": {
+    "pendekatan": [
+      "etnomatematika",
+      "stem",
+      "berbasis-masalah"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Tujuannya membaca pola dan menulis langkah. Kertas berpetak sudah cukup, dan semua murid bisa ikut tanpa menunggu komputer."
+    },
+    "ifp": {
+      "pilihan": "pendukung",
+      "alasan": "Berguna saat beberapa murid menggeser kotak motif di depan kelas. Jangan memakainya hanya untuk menampilkan salindia.",
+      "cadangan": "Tempel kisi besar dari kertas, lalu pakai potongan kertas berwarna."
+    },
+    "konteksLokal": {
+      "provinsi": "Jawa Tengah",
+      "kabupaten": "Kabupaten Jepara",
+      "budaya": "Tenun ikat Troso dari Desa Troso, Kecamatan Pecangaan",
+      "kaitan": "Penelitian tahun 2026 mencatat bentuk belah ketupat, segitiga, dan pengulangan pada motifnya. Gambar di modul ini disederhanakan dan bukan salinan motif milik perajin.",
+      "padanan": "Ganti dengan kain, anyaman, atau ukiran dari kabupatenmu, misalnya ulos, tapis, songket, atau anyaman bambu. Pilih motif yang boleh dipakai umum dan tanyakan maknanya kepada perajin."
+    },
+    "riset": [
+      {
+        "id": "etnomatematika-tenun-troso-2026",
+        "dipakaiUntuk": "Memilih bentuk belah ketupat dan segitiga serta ceritanya."
+      },
+      {
+        "id": "algoritma-kartu-robot-lombok-2026",
+        "dipakaiUntuk": "Urutan dari kertas, tulisan langkah, lalu komputer sebagai perluasan."
+      },
+      {
+        "id": "gender-berpikir-komputasional-2025",
+        "dipakaiUntuk": "Memilih kegiatan inti tanpa perangkat."
+      },
+      {
+        "id": "ifp-kompetensi-guru-sd-2026",
+        "dipakaiUntuk": "Membatasi pemakaian papan interaktif dan menyiapkan cadangan."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Dari motif menjadi kode",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid membaca komik \"Benang yang tertukar\", lalu menebak mengapa hasil tenunnya salah. Murid menjawab asesmen awal.",
+          "prinsip": [
+            "berkesadaran",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 25,
+          "kegiatan": "Murid mengamati kain atau fotonya, menandai bagian yang berulang, lalu membaca materi kode baris. Mereka menulis kode tujuh baris motif belah ketupat dan mencari baris yang sama.",
+          "dibantu": "Mulai dari motif 3 x 3 dengan hitam 1, 3, 1.",
+          "menantang": "Cari cara menyimpan motif hanya dengan empat baris.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid mengerjakan LKPD 1. Satu murid membacakan kode, pasangannya menggambar tanpa melihat motif asli. Mereka membandingkan hasil dan memperbaiki kodenya.",
+          "dibantu": "Beri kisi yang nomor barisnya sudah tertulis.",
+          "menantang": "Buat kode untuk motif yang tidak simetris.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu kode yang membingungkan temannya dan cara memperbaikinya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1. Guru meminta murid mencari satu motif dari rumah atau sekitar sekolah."
+        }
+      ]
+    },
+    {
+      "judul": "Mengulang, memperbaiki, dan merancang",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Beberapa murid memperlihatkan motif yang ditemukan dan menceritakan asalnya. Yang tidak membawa boleh memilih dari pajangan kelas.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid membaca contoh langkah berulang di materi, lalu menjalankannya baris demi baris. Mereka menghitung kotak hitam pada kain 35 kolom x 21 baris.",
+          "dibantu": "Pakai kain 14 kolom x 7 baris, jadi hanya ada dua motif.",
+          "menantang": "Jelaskan apa yang terjadi kalau lebar kain 36 kolom.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 40,
+          "kegiatan": "Kelompok mengerjakan LKPD 2: merancang motif 7 x 7 dari budaya setempat, menulis kode dan langkah berulangnya, lalu bertukar dengan kelompok lain untuk diuji.",
+          "dibantu": "Beri kalimat pembuka: ULANGI ... KALI, lalu GAMBAR ....",
+          "menantang": "Tulis langkah yang memakai JIKA untuk baris ganjil dan genap.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis bagian motif yang mereka sederhanakan, alasannya, dan makna yang harus tetap diceritakan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelompok memberi satu penghargaan dan satu saran untuk rancangan kelompok lain."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Dengarkan apakah murid menyebut jumlah dan warna dengan urutan yang tetap.",
+      "Lihat apakah gambar pasangan sama dengan motif asli. Kalau berbeda, minta mereka mencari baris yang salah."
+    ],
+    "observasi": [
+      "Memeriksa jumlah kotak setiap baris sebelum lanjut",
+      "Menemukan bagian yang berulang tanpa diberi tahu",
+      "Memperbaiki langkah setelah hasilnya tidak cocok",
+      "Mendengarkan masukan teman"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "unistruktural",
+        "skor": 2,
+        "pertanyaan": "Kode satu baris adalah 2P 3H 2P. Berapa kotak pada baris itu, dan berapa yang hitam?",
+        "kunci": "Ada 2 + 3 + 2 = 7 kotak. Yang hitam 3."
+      },
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Motif tujuh baris punya kotak hitam 1, 3, 5, 7, 5, 3, 1. Berapa jumlah kotak hitamnya, dan berapa baris berbeda yang perlu disimpan?",
+        "kunci": "Jumlahnya 1 + 3 + 5 + 7 + 5 + 3 + 1 = 25. Cukup simpan 4 baris, yaitu 1, 3, 5, 7, karena sisanya cermin."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Motif 7 x 7 pada nomor 2 memenuhi kain 28 kolom x 14 baris. Berapa motif yang muat, dan berapa kotak hitam seluruhnya?",
+        "kunci": "Ke samping 28 : 7 = 4 motif, ke bawah 14 : 7 = 2 motif. Jadi 8 motif dan 8 x 25 = 200 kotak hitam."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Langkah ini seharusnya membuat segitiga selebar 7 kotak: UNTUK baris = 1 SAMPAI 4, GAMBAR (4 - baris) putih, (2 x baris) hitam, (4 - baris) putih. Temukan kesalahannya dan perbaiki.",
+        "kunci": "Pada baris 1 hasilnya 3 + 2 + 3 = 8 kotak, bukan 7. Jumlah hitam seharusnya 2 x baris - 1, sehingga menjadi 1, 3, 5, 7 dan setiap baris tepat 7 kotak."
+      },
+      {
+        "tujuan": "T3",
+        "level": "abstrak-diperluas",
+        "skor": 6,
+        "pertanyaan": "Rancang motif 5 x 5 yang terinspirasi budaya daerahmu. Tulis kode setiap baris, satu perintah pengulangan, dan satu bagian asli yang kamu sederhanakan beserta alasannya.",
+        "kunci": "Jawaban beragam. Setiap baris harus berjumlah 5 kotak, kodenya cocok dengan gambar, perintah ulangnya punya jumlah yang jelas, dan bagian yang disederhanakan disebut bersama alasannya. Contoh baris: 2P 1H 2P."
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 dan 2 mengulang T1 dulu.",
+    "rubrik": [
+      {
+        "kriteria": "Membaca dan menulis kode motif (T1)",
+        "perluBantuan": "Jumlah kotak sering tidak cocok",
+        "cukup": "Kode benar, tetapi pola cermin belum dipakai",
+        "mahir": "Kode benar dan diringkas dengan pola cermin"
+      },
+      {
+        "kriteria": "Menulis langkah berulang (T2)",
+        "perluBantuan": "Semua baris ditulis satu per satu",
+        "cukup": "Memakai pengulangan, tetapi jumlahnya sempat keliru",
+        "mahir": "Pengulangan tepat dan bisa menemukan kesalahan"
+      },
+      {
+        "kriteria": "Merancang dari budaya daerah (T3)",
+        "perluBantuan": "Motif belum dikaitkan dengan asalnya",
+        "cukup": "Asalnya disebut, alasan penyederhanaan belum jelas",
+        "mahir": "Asal, makna, dan penyederhanaannya dijelaskan"
+      }
+    ],
+    "remedial": [
+      "Pakai manik atau kancing dua warna untuk menyusun baris 3 dan 5 kotak, lalu tulis kodenya."
+    ],
+    "pengayaan": [
+      "Pindahkan motif ke lembar kerja angka: isi 1 untuk hitam dan 0 untuk putih, lalu atur warna otomatis.",
+      "Hitung berapa huruf yang dihemat kalau motif disimpan sebagai kode."
+    ],
+    "refleksiGuru": [
+      "Apakah murid membahas budayanya, atau hanya menghitung kotaknya?",
+      "Kelompok mana yang lancar tanpa papan interaktif?"
+    ],
+    "refleksiMurid": [
+      "Kapan kodeku membingungkan orang lain?",
+      "Apa yang baru kuketahui tentang motif di daerahku?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Benang yang tertukar",
+      "jenis": "komik",
+      "isi": "Komik pembuka untuk dibaca bersama. Dua murid bisa memerankan tokohnya.",
+      "panel": [
+        {
+          "adegan": "Ning duduk di samping Bu Sri, penenun di Troso. Di depan mereka ada kain setengah jadi.",
+          "dialog": [
+            {
+              "siapa": "Ning",
+              "kata": "Bu, boleh aku bacakan pola untuk baris berikutnya?"
+            },
+            {
+              "siapa": "Bu Sri",
+              "kata": "Boleh. Bacakan pelan-pelan, ya."
+            }
+          ]
+        },
+        {
+          "adegan": "Ning memegang kertas berpetak dan menunjuk satu baris.",
+          "dialog": [
+            {
+              "siapa": "Ning",
+              "kata": "Hitam tiga, putih, putih lagi ...."
+            },
+            {
+              "siapa": "Bu Sri",
+              "kata": "Putihnya berapa? Di kiri atau di kanan?"
+            }
+          ]
+        },
+        {
+          "adegan": "Bentuk belah ketupat di kain tampak miring. Keduanya tertawa.",
+          "dialog": [
+            {
+              "siapa": "Ning",
+              "kata": "Aduh, ketupatnya jatuh!"
+            },
+            {
+              "siapa": "Bu Sri",
+              "kata": "Tanganku hanya mengikuti kata-katamu."
+            }
+          ]
+        },
+        {
+          "adegan": "Ning menulis di kertas: 2P 3H 2P.",
+          "dialog": [
+            {
+              "siapa": "Ning",
+              "kata": "Dua putih, tiga hitam, dua putih. Jumlahnya tujuh."
+            },
+            {
+              "siapa": "Bu Sri",
+              "kata": "Nah, itu baru jelas. Sekarang, apa baris setelahnya?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "judul": "Materi: Membaca motif sebagai kode",
+      "jenis": "materi",
+      "isi": "Setiap baris motif ditulis dari kiri ke kanan. P berarti putih, H berarti hitam. Angka di depannya adalah jumlah kotak.\n\nJumlah semua angka harus sama dengan lebar motif. Untuk motif di bawah, lebarnya 7.\n\nBaris 5, 6, dan 7 adalah cermin dari baris 3, 2, dan 1. Menyimpan bagian penting dan memakai ulang sisanya disebut mengenali pola.\n\nMengulang satu motif ke seluruh kain ditulis seperti ini:\n\nULANGI 3 KALI ke bawah:\n  UNTUK setiap baris motif:\n    ULANGI 5 KALI ke samping:\n      GAMBAR kode baris itu\n\nHasilnya kain 35 kolom x 21 baris. Ada 5 x 3 = 15 motif, jadi kotak hitamnya 15 x 25 = 375.",
+      "tabel": {
+        "kepala": [
+          "Baris",
+          "Kode",
+          "Jumlah hitam"
+        ],
+        "baris": [
+          [
+            "1",
+            "3P 1H 3P",
+            "1"
+          ],
+          [
+            "2",
+            "2P 3H 2P",
+            "3"
+          ],
+          [
+            "3",
+            "1P 5H 1P",
+            "5"
+          ],
+          [
+            "4",
+            "7H",
+            "7"
+          ],
+          [
+            "5",
+            "1P 5H 1P",
+            "5"
+          ],
+          [
+            "6",
+            "2P 3H 2P",
+            "3"
+          ],
+          [
+            "7",
+            "3P 1H 3P",
+            "1"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Penenun dan pembaca kode",
+      "jenis": "lkpd",
+      "isi": "Kerjakan berpasangan.\n1. Pembaca kode membacakan empat baris di bawah. Penenun menggambar di kisi 7 x 4 tanpa melihat kertas ini.\n2. Bentuk apa yang muncul?\n3. Hitung kotak hitamnya.\n4. Tambahkan baris supaya bentuknya menjadi belah ketupat. Tulis kodenya.\n5. Bertukar peran. Pembaca membuat motif sendiri selebar 7 kotak.",
+      "tabel": {
+        "kepala": [
+          "Baris",
+          "Kode"
+        ],
+        "baris": [
+          [
+            "1",
+            "3P 1H 3P"
+          ],
+          [
+            "2",
+            "2P 3H 2P"
+          ],
+          [
+            "3",
+            "1P 5H 1P"
+          ],
+          [
+            "4",
+            "7H"
+          ]
+        ]
+      },
+      "kunci": "Bentuknya segitiga dengan 1 + 3 + 5 + 7 = 16 kotak hitam. Baris tambahannya 1P 5H 1P, 2P 3H 2P, dan 3P 1H 3P."
+    },
+    {
+      "judul": "LKPD 2: Motif dari daerahku",
+      "jenis": "lkpd",
+      "isi": "Kerjakan berempat.\n1. Pilih satu kain, anyaman, atau ukiran dari daerahmu. Tulis asal dan maknanya.\n2. Sederhanakan menjadi motif 7 x 7 kotak.\n3. Tulis kode setiap baris. Pastikan jumlahnya 7.\n4. Tulis langkah untuk mengulangnya 4 kali ke samping dan 2 kali ke bawah.\n5. Berikan kode ke kelompok lain. Minta mereka menggambar tanpa bertanya.\n6. Kalau hasilnya berbeda, cari baris atau langkah yang salah, lalu perbaiki.\n7. Bagian mana dari motif asli yang hilang? Apakah maknanya masih terjaga?",
+      "kunci": "Kain akhirnya 28 kolom x 14 baris. Terima semua motif yang jumlah tiap barisnya 7 dan langkahnya bisa diikuti kelompok lain."
+    },
+    {
+      "judul": "LKPD digital: Motif di lembar kerja angka",
+      "jenis": "lkpd-digital",
+      "isi": "Pilihan untuk sekolah yang punya komputer. Bukan pengganti LKPD 2.\n1. Buat kisi 28 x 14 di aplikasi lembar kerja.\n2. Isi motif 7 x 7 dengan 1 untuk hitam dan 0 untuk putih.\n3. Atur pemformatan bersyarat: sel berisi 1 menjadi hitam.\n4. Salin motifnya sampai kisi penuh.\n5. Jumlahkan semua sel. Bandingkan dengan hitunganmu.",
+      "kunci": "Untuk motif belah ketupat, jumlahnya 8 x 25 = 200."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "motif-belah-ketupat.svg",
+      "alt": "Kiri: segitiga dari kotak hitam 1, 3, 5, 7. Tengah: belah ketupat 7 x 7 dari kotak hitam 1, 3, 5, 7, 5, 3, 1. Kanan: belah ketupat yang sama diulang tiga kali ke samping dan dua kali ke bawah.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru.",
+    "Bentuk dan cerita motif Troso dari artikel riset yang tercantum.",
+    "Letak Desa Troso dari Good News From Indonesia, 22 November 2022."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "koding-unplugged-makassar-2026",
+  "judul": "Pengenalan Koding Unplugged Kepada Siswa Untuk Meningkatkan Kecerdasan Artifisial (KKA) di SMP Negeri 32 Makassar",
+  "penulis": [
+    "Erwan",
+    "Wahyuddin Rauf",
+    "Afif Zuhdy Idham",
+    "Nurhidayatullah D"
+  ],
+  "jurnal": "Journal Lepa-Lepa Open, 6(4), 539-545",
+  "jenis": "jurnal",
+  "terbit": "2026-08-29",
+  "doi": null,
+  "alamat": "https://ojs.unm.ac.id/JLLO/article/view/88536",
+  "tema": [
+    "unplugged"
+  ],
+  "mapel": [
+    "kka",
+    "informatika"
+  ],
+  "daerah": "Kota Makassar, Sulawesi Selatan",
+  "metode": "Laporan pengabdian: pengamatan, pelatihan, peragaan, dan refleksi",
+  "subjek": "Murid SMP Negeri 32 Makassar",
+  "temuan": "Murid mengenal algoritma lewat gerak, permainan, dan alat sederhana, lalu mulai merancang kegiatan serupa.",
+  "batasan": "Laporan pengabdian, bukan uji dengan kelas pembanding.",
+  "pemakaian": "Cocok sebagai pembuka materi koding di sekolah yang perangkatnya terbatas.",
+  "kekuatan": "awal",
+  "dicek": {
+    "tanggal": "2026-12-25",
+    "lewat": "abstrak"
+  }
+}

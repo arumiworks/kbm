@@ -1,0 +1,32 @@
+{
+  "id": "gender-berpikir-komputasional-2025",
+  "judul": "Gender Disparity in Computational Thinking Pedagogy and Assessment: A Three-Level Meta-Analysis",
+  "penulis": [
+    "S. Liu",
+    "Y. Dai",
+    "O. L. Ng",
+    "dan penulis lain"
+  ],
+  "jurnal": "Educational Psychology Review, 37, artikel 114",
+  "jenis": "jurnal",
+  "terbit": "2025",
+  "doi": "10.1007/s10648-025-10095-3",
+  "alamat": "https://link.springer.com/10.1007/s10648-025-10095-3",
+  "tema": [
+    "unplugged"
+  ],
+  "mapel": [
+    "informatika",
+    "kka"
+  ],
+  "metode": "Meta-analisis tiga tingkat",
+  "subjek": "53 penelitian dengan 15.454 peserta",
+  "temuan": "Kegiatan dengan perangkat sedikit lebih menguntungkan murid laki-laki (g = 0,123). Pada kegiatan tanpa perangkat, selisihnya tidak bermakna.",
+  "batasan": "Membandingkan selisih laki-laki dan perempuan, bukan mana yang lebih baik untuk belajar.",
+  "pemakaian": "Mulai dengan kegiatan tanpa perangkat supaya semua murid berangkat dari titik yang sama.",
+  "kekuatan": "sedang",
+  "dicek": {
+    "tanggal": "2026-12-25",
+    "lewat": "naskah lengkap"
+  }
+}

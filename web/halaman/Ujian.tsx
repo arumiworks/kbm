@@ -1,0 +1,64 @@
+import { useEffect } from 'react'
+import { Link, useParams } from 'react-router'
+import { JENJANG, MAPEL } from '../../skema/daftar.ts'
+import { JENIS_UJIAN, STATUS_UJIAN } from '../../skema/ujian.ts'
+import type { Ujian as Paket } from '../../skema/ujian.ts'
+import { useApi } from '../data.ts'
+import { Keadaan, Memuat } from '../komponen/Dasar.tsx'
+import { Kunci } from '../komponen/Isi.tsx'
+
+type Data = { ujian: (Omit<Paket, 'soal'> & { jumlahSoal: number })[] }
+
+export function DaftarUjian() {
+  const { data, galat, lama, cobaLagi } = useApi<Data>('/ujian')
+  useEffect(() => { document.title = 'Ujian | Pusat Modul' }, [])
+  return (
+    <>
+      <h1>Paket soal ujian. <span className="dua">Lengkap dengan kunci dan pedoman skor.</span></h1>
+      <div className="hasil">
+        {galat ? <Keadaan judul="Paket ujian belum bisa dimuat" tindakan={{ label: 'Coba lagi', jalankan: cobaLagi }}>{galat.pesan}</Keadaan> : !data ? <Memuat tampil={lama} /> : data.ujian.length === 0 ? (
+          <Keadaan judul="Belum ada paket ujian">Minta agent membuat paket dari modul yang sudah ada.</Keadaan>
+        ) : (
+          <ul className="daftar">
+            {data.ujian.map((u) => (
+              <li key={u.id}>
+                <Link className="baris" to={`/ujian/${u.id}`}>
+                  <div><h2>{u.judul}</h2><div className="tanda-baris">{u.jenjang.map((j) => <span className="tanda" key={j}>{JENJANG[j]}</span>)}<span className="tanda">{JENIS_UJIAN[u.jenis]}</span><span className="tanda">{STATUS_UJIAN[u.status]}</span></div></div>
+                  <p className="kecil angka">{MAPEL[u.mapel]}, kelas {u.kelas}<br />{u.jumlahSoal} soal, {u.menit} menit</p>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </>
+  )
+}
+
+export function Ujian() {
+  const { id = '' } = useParams()
+  const { data: u, galat, lama, cobaLagi } = useApi<Paket>(`/ujian/${encodeURIComponent(id)}`)
+  useEffect(() => { document.title = u ? `${u.judul} | Pusat Modul` : 'Ujian | Pusat Modul' }, [u])
+  if (galat?.status === 404) return <><h1>Paket ujian tidak ditemukan. <span className="dua">Alamatnya mungkin salah.</span></h1><p style={{ marginTop: 24 }}><Link to="/ujian">Buka daftar ujian</Link></p></>
+  if (galat) return <Keadaan judul="Paket ujian belum bisa dimuat" tindakan={{ label: 'Coba lagi', jalankan: cobaLagi }}>{galat.pesan}</Keadaan>
+  if (!u) return <Memuat tampil={lama} />
+  const skor = u.soal.reduce((n, s) => n + s.skor, 0)
+  return (
+    <>
+      <p className="kecil" style={{ marginBottom: 16 }}><Link to="/ujian">Ujian</Link>, {MAPEL[u.mapel]}, kelas {u.kelas}</p>
+      <h1>{u.judul}. <span className="dua">{u.soal.length} soal, {u.menit} menit, skor {skor}.</span></h1>
+      <div className="tanda-baris"><span className="tanda">{JENIS_UJIAN[u.jenis]}</span><span className="tanda">{STATUS_UJIAN[u.status]}</span></div>
+      {u.modul.length > 0 && <p style={{ marginTop: 24 }}>Diambil dari {u.modul.map((m, i) => <span key={m}>{i > 0 && ', '}<Link to={`/modul/${m}`}>modul {m}</Link></span>)}.</p>}
+      <ol className="soal ujian">
+        {u.soal.map((s) => (
+          <li key={s.pertanyaan}>
+            <p>{s.pertanyaan} <span className="kecil">(skor {s.skor})</span></p>
+            {s.bentuk === 'pilihan-ganda' && <ul className="opsi">{Object.entries(s.pilihan).map(([k, v]) => <li key={k}>{k}. {v}</li>)}</ul>}
+            <Kunci>{s.bentuk === 'pilihan-ganda' ? `${s.kunci}. ${s.pilihan[s.kunci]}` : s.kunci}</Kunci>
+            {s.bentuk === 'uraian' && <ul className="kecil">{s.pedomanSkor.map((p) => <li key={p}>{p}</li>)}</ul>}
+          </li>
+        ))}
+      </ol>
+    </>
+  )
+}

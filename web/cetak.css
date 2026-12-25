@@ -44,6 +44,15 @@
 .tanda-tangan { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 28pt; break-inside: avoid; }
 .tanda-tangan .nama { margin-top: 44pt; font-weight: 500; }
 
+.kertas :is(.kunci, .kata) { background: none; }
+.kertas .kunci { margin-top: 3pt; padding: 0; border: 0; }
+.kertas .soal > li + li { margin-top: 5pt; }
+.kertas .gulir { overflow: visible; margin-top: 0; }
+.kertas .komik { padding: 0; }
+.kertas .komik > li { padding: 8pt; break-inside: avoid; }
+.kertas .komik .adegan { font-size: 9pt; }
+.kertas .komik .kata { margin-top: 5pt; padding: 0; }
+
 @media print {
   .kepala, .kaki, .alat-cetak { display: none !important; }
   html, body { background: #ffffff; }

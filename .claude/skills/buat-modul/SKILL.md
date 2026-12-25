@@ -16,10 +16,11 @@ RPP, RPM, dan modul ajar berasal dari satu modul yang sama. Jangan membuat berka
    ```bash
    npm run modul:baru -- mat 4 pecahan-senilai "Nama penulis"
    ```
-5. **Isi berkas versinya.** Bentuknya dijelaskan di `docs/format-modul.md`. Contoh lengkap: `isi/modul/mat-b-4-pecahan-senilai/versi/1.0.0.json`.
-6. **Jalankan `npm run cek:isi`** sampai lolos.
-7. **Periksa sendiri** dengan skill `tinjau-modul`.
-8. **Ajukan pull request.** Status tetap `draf` sampai guru memeriksanya.
+5. **Pilih strateginya** dengan skill `konteks-lokal`, dan cari dukungannya di `isi/riset/`. Kalau belum ada, pakai skill `riset-jurnal`. Bagian `strategi` wajib untuk modul baru.
+6. **Isi berkas versinya.** Bentuknya dijelaskan di `docs/format-modul.md`. Contoh lengkap: `isi/modul/informatika-d-7-pola-tenun/versi/1.0.0.json`.
+7. **Jalankan `npm run cek:isi`** sampai lolos.
+8. **Periksa sendiri** dengan skill `tinjau-modul`.
+9. **Ajukan pull request.** Status tetap `draf` sampai guru memeriksanya.
 
 ## Mutu isi
 

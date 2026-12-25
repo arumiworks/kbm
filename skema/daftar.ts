@@ -46,6 +46,57 @@ export const TAHAP = {
   penutup: 'Penutup',
 } as const
 
+export const PENDEKATAN = {
+  stem: 'STEM',
+  etnomatematika: 'Etnomatematika',
+  etnosains: 'Etnosains',
+  'budaya-lokal': 'Budaya lokal',
+  'berbasis-masalah': 'Berbasis masalah',
+  'berbasis-proyek': 'Berbasis proyek',
+  permainan: 'Permainan',
+} as const
+
+/** Pemakaian perangkat digital oleh murid. */
+export const MODE = {
+  unplugged: 'Tanpa perangkat',
+  plugged: 'Dengan perangkat',
+  campuran: 'Campuran',
+} as const
+
+/** Papan interaktif digital, sering disebut IFP. */
+export const IFP = {
+  'tidak-perlu': 'Tidak perlu',
+  pendukung: 'Boleh, sebagai pendukung',
+  utama: 'Dipakai di kegiatan inti',
+} as const
+
+export const PRINSIP = { berkesadaran: 'Berkesadaran', bermakna: 'Bermakna', menggembirakan: 'Menggembirakan' } as const
+
+export const LEVEL = {
+  unistruktural: 'Unistruktural',
+  multistruktural: 'Multistruktural',
+  relasional: 'Relasional',
+  'abstrak-diperluas': 'Abstrak diperluas',
+} as const
+
+export const BAHAN = {
+  materi: 'Materi', bacaan: 'Bacaan', lkpd: 'LKPD', 'lkpd-digital': 'LKPD digital', komik: 'Komik', media: 'Media',
+} as const
+
+export const TEMA = {
+  etnomatematika: 'Etnomatematika',
+  etnosains: 'Etnosains',
+  'budaya-lokal': 'Budaya lokal',
+  stem: 'STEM',
+  unplugged: 'Tanpa perangkat',
+  ifp: 'Papan interaktif (IFP)',
+  lkpd: 'LKPD',
+  komik: 'Komik',
+  ai: 'Kecerdasan artifisial',
+  speaking: 'Speaking Bahasa Inggris',
+} as const
+export type KodeTema = keyof typeof TEMA
+
 /** draf hanya ada di repositori. Status lain ikut diterbitkan. */
 export const STATUS = {
   draf: 'Draf',
