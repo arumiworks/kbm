@@ -19,6 +19,10 @@ Database D1 dibuat otomatis pada penerbitan pertama. Selama rahasia Cloudflare b
 
 Disarankan: di **Settings**, **Rules**, lindungi `main` supaya hanya menerima pull request yang lolos **Uji**.
 
+## Pratinjau pull request
+
+Setiap pull request dari repositori ini mendapat alamat pratinjau di bagian **Checks**, langkah **Pratinjau**. Pratinjau memakai kode dari pull request, tetapi isi modulnya tetap dari database yang sudah terbit. Jadi modul baru belum terlihat di sana.
+
 ## Membatalkan penerbitan
 
 Batalkan commit-nya dengan `git revert` lewat pull request. Modul yang sudah terbit tidak bisa dihapus, jadi ubah statusnya menjadi `arsip` atau buat versi perbaikan.

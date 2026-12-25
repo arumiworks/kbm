@@ -1,0 +1,60 @@
+.tombol.utama { background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+.tombol.utama:hover { background: var(--primary-hover); }
+
+.alat-cetak { display: grid; gap: 24px; justify-items: start; }
+.pilihan { display: flex; flex-wrap: wrap; gap: 16px 32px; }
+.sakelar { border: 0; margin: 0; padding: 0; }
+.sakelar legend { padding: 0; margin-bottom: 6px; font-size: 14px; font-weight: 500; }
+.sakelar > div { display: flex; padding: 3px; border: 1px solid var(--line-strong); border-radius: 4px; }
+.sakelar label { position: relative; }
+.sakelar input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.sakelar span { display: grid; place-items: center; min-height: 40px; padding-inline: 16px; border-radius: 4px; font-weight: 500; white-space: nowrap; }
+.sakelar input:checked + span { background: var(--primary); color: var(--on-primary); }
+.sakelar input:focus-visible + span { outline: 2px solid var(--primary); outline-offset: 3px; }
+.alat-cetak details { width: 100%; border-block: 1px solid var(--line); }
+.alat-cetak summary { min-height: 56px; padding-block: 16px; font-weight: 500; cursor: pointer; }
+.identitas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+.identitas label { display: grid; gap: 6px; font-size: 14px; font-weight: 500; }
+.identitas input { width: 100%; height: 48px; padding-inline: 14px; border: 1px solid var(--line-strong); border-radius: 4px; background: var(--surface); color: var(--primary); font: 400 16px var(--huruf); }
+.alat-cetak details > p { margin-block: 16px; }
+
+/* Kertas selalu putih, juga di mode gelap. */
+.kertas {
+  --primary: #0a0a0a; --secondary: #525252; --line: #bdbdbd; --surface: #ffffff;
+  margin: 48px auto 0; padding: clamp(20px, 5vw, 18mm); border: 1px solid var(--line); background: var(--surface); color: var(--primary);
+  font-size: 10.5pt; line-height: 1.45; box-shadow: 0 24px 48px -16px rgb(0 0 0 / 0.22), 0 2px 6px rgb(0 0 0 / 0.06);
+}
+.kertas p, .kertas li { max-width: none; }
+.kertas > header { text-align: center; }
+.kertas h2 { margin-top: 2pt; font-size: 18pt; }
+.kertas h3 { margin: 16pt 0 4pt; font-size: 12pt; }
+.kertas h4 { margin: 8pt 0 3pt; font-size: 10.5pt; font-weight: 500; }
+.kertas .peringatan { margin-top: 6pt; font-weight: 500; }
+.kertas :is(ul, ol) { padding-left: 16pt; }
+.kertas table { min-width: 0; margin-top: 4pt; table-layout: fixed; }
+.kertas :is(th, td) { padding: 4pt 6pt; border: 1px solid var(--line); overflow-wrap: anywhere; }
+.kertas tbody th { width: 27%; }
+.kertas td p { margin-top: 3pt; }
+.kertas small { font-weight: 400; }
+.kertas .jati-diri { margin-top: 14pt; }
+.kertas .jati-diri :is(th, td) { border: 0; padding: 1.5pt 6pt 1.5pt 0; }
+.kertas figure img { max-height: 90mm; border-radius: 0; }
+.kertas figcaption, .kertas > footer { font-size: 8.5pt; color: var(--secondary); }
+.kertas > footer { margin-top: 20pt; padding-top: 6pt; border-top: 1px solid var(--line); }
+.tanda-tangan { display: grid; grid-template-columns: 1fr 1fr; gap: 24pt; margin-top: 28pt; break-inside: avoid; }
+.tanda-tangan .nama { margin-top: 44pt; font-weight: 500; }
+
+@media print {
+  .kepala, .kaki, .alat-cetak { display: none !important; }
+  html, body { background: #ffffff; }
+  main.wadah { max-width: none; padding: 0; }
+  .kertas { max-width: none !important; margin: 0; padding: 0; border: 0; box-shadow: none; }
+  .kertas :is(h3, h4) { break-after: avoid; }
+  .kertas :is(tr, figure, li) { break-inside: avoid; }
+  .kertas .lembar { break-before: page; }
+}
+
+@media screen and (max-width: 600px) {
+  .kertas { font-size: 9.5pt; }
+  .kertas :is(th, td) { padding-inline: 3pt; }
+}

@@ -45,6 +45,8 @@ export function Modul() {
       <TandaModul jenjang={isi.jenjang} status={m.status} />
       {m.versi !== m.versiTerbaru && <p style={{ marginTop: 24 }}>Kamu membuka versi lama, {m.versi}. <Link to={`/modul/${id}`}>Buka versi {m.versiTerbaru}</Link></p>}
 
+      <p style={{ marginTop: 32 }}><Link className="tombol utama" to={`/modul/${id}/versi/${m.versi}/cetak/rpm`}>Cetak dokumen</Link></p>
+
       <div className="tab" role="tablist" aria-label="Bagian modul" onKeyDown={tekan}>
         {urutan.map((t) => (
           <button key={t} ref={(el) => { tombol.current[t] = el }} role="tab" id={`tab-${t}`} aria-selected={t === tab} aria-controls="panel" tabIndex={t === tab ? 0 : -1} onClick={() => pilih(t)}>{TAB[t]}</button>

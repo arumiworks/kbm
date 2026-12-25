@@ -2,7 +2,9 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Link, NavLink, Route, Routes, useParams } from 'react-router'
 import './gaya.css'
+import './cetak.css'
 import { Acuan } from './halaman/Acuan.tsx'
+import { Cetak } from './halaman/Cetak.tsx'
 import { Katalog } from './halaman/Katalog.tsx'
 import { Modul } from './halaman/Modul.tsx'
 
@@ -27,6 +29,7 @@ createRoot(document.getElementById('akar')!).render(
           <Route path="/acuan" element={<Acuan />} />
           <Route path="/modul/:id" element={<ModulBaru />} />
           <Route path="/modul/:id/versi/:versi" element={<ModulBaru />} />
+          <Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} />
           <Route path="*" element={<><h1>Halaman tidak ditemukan. <span className="dua">Alamatnya mungkin salah.</span></h1><p style={{ marginTop: 24 }}><Link to="/">Buka katalog modul</Link></p></>} />
         </Routes>
       </main>

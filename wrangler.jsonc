@@ -3,6 +3,9 @@
   "name": "pusat-modul",
   "main": "api/index.ts",
   "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  // Dipakai pratinjau di pull request.
+  "preview_urls": true,
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application",
