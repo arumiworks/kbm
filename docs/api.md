@@ -9,7 +9,7 @@ Alamat dasar: `/api/v1`. Semua jawaban berbentuk JSON dan boleh disimpan 5 menit
 | `GET /modul/:id/versi` | Riwayat versi |
 | `GET /modul/:id/versi/:versi` | Modul lengkap pada versi tertentu |
 | `GET /peta` | Jumlah topik dan yang sudah punya modul, per mata pelajaran dan kelas |
-| `GET /peta/:id` | Topik, tujuan, jam pelajaran, dan modulnya. Contoh id: `mtk-4` |
+| `GET /peta/:id` | Teks CP resmi, jam menurut struktur kurikulum, topik, tujuan, dan modulnya. Contoh id: `mtk-4` |
 | `GET /riset` | Artikel riset beserta modul yang memakainya. Saringan: `tema` |
 | `GET /ujian` | Daftar paket ujian |
 | `GET /ujian/:id` | Paket ujian lengkap dengan kunci |

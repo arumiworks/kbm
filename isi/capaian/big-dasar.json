@@ -1,0 +1,43 @@
+{
+ "kode": "BIG",
+ "nama": "Bahasa Inggris",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+   "fase": "B",
+   "elemen": "Menyimak - Berbicara",
+   "teks": "Memahami dan merespon teks lisan atau teks multimodal sederhana tentang kehidupan sehari-hari baik secara verbal atau non-verbal sesuai konteks."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+   "fase": "B",
+   "elemen": "Membaca - Memirsa",
+   "teks": "Memahami teks tulis pendek sederhana atau teks multimodal tentang kehidupan sehari-hari dan meresponsnya secara verbal atau non-verbal sesuai konteks."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03",
+   "fase": "B",
+   "elemen": "Menulis - Mempresentasikan",
+   "teks": "Mengomunikasikan gagasan tentang topik sehari-hari dalam teks tulis pendek atau teks multimodal sesuai konteks."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+   "fase": "C",
+   "elemen": "Menyimak - Berbicara",
+   "teks": "Memahami alur informasi teks secara keseluruhan dan merespon teks lisan atau teks multimodal sederhana tentang topik sehari-hari secara lisan dengan kalimat pendek dan sederhana sesuai konteks."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+   "fase": "C",
+   "elemen": "Membaca - Memirsa",
+   "teks": "Memahami alur informasi secara keseluruhan, gagasan utama dan informasi rinci dari beragam teks pendek atau teks multimodal tentang topik sehari-hari dan meresponnya sesuai konteks."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03",
+   "fase": "C",
+   "elemen": "Menulis - Mempresentasikan",
+   "teks": "Mengomunikasikan ide dan pengalamannya melalui berbagai jenis teks tulis sederhana atau teks multimodal tentang topik sehari-hari sesuai konteks."
+  }
+ ]
+}

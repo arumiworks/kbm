@@ -1,0 +1,103 @@
+{
+ "kode": "IPAS",
+ "nama": "Ilmu Pengetahuan Alam dan Sosial",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+   "fase": "B",
+   "elemen": "Pemahaman IPAS",
+   "teks": "Menjelaskan bentuk dan fungsi pancaindra; menganalisis siklus hidup makhluk hidup dan upaya pelestariannya; menghasilkan solusi untuk masalah yang berkaitan dengan pelestarian sumber daya alam sebagai upaya mitigasi perubahan iklim; menyimpulkan proses perubahan wujud zat; menjelaskan sumber dan bentuk energi, serta proses perubahan bentuk energi dalam kehidupan sehari-hari; membedakan jenis gaya dan pengaruhnya terhadap arah, gerak, dan bentuk benda; menjelaskan peran, tugas, dan tanggung jawab serta interaksi sosial yang terjadi di sekitar tempat tinggal dan sekolah; mengenali letak kabupaten/kota dan provinsi tempat tinggalnya dengan menggunakan peta konvensional/digital; mengklasifikasikan ragam bentang alam dan keterkaitannya dengan profesi masyarakat, ragam budaya serta upaya untuk melestarikannya; menganalisis sejarah masyarakat di lingkungan tempat tinggal; menjelaskan nilai mata uang dan fungsinya, serta cara mengelola keuangan secara bijak."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Murid mengamati fenomena dan peristiwa secara sederhana dan dapat mencatat hasil pengamatannya."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mempertanyakan dan Memprediksi",
+   "teks": "Secara mandiri, murid mengajukan pertanyaan tentang hal-hal yang ingin diketahui saat melakukan pengamatan dan membuat prediksi berdasarkan pengetahuan yang dimiliki sebelumnya."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Merencanakan dan Melakukan Penyelidikan",
+   "teks": "Dengan panduan pendidik, murid membuat rencana dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan. Murid melakukan observasi menggunakan alat bantu pengukuran sederhana."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Memproses, Menganalisis Data dan Informasi",
+   "teks": "Dengan panduan pendidik, murid mengorganisasikan data dalam bentuk turus dan diagram gambar untuk menyajikan dan mengidentifikasi pola. Murid membandingkan antara hasil pengamatan dengan prediksi dan memberikan penjelasan."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengevaluasi dan Refleksi",
+   "teks": "Murid melakukan refleksi terhadap penyelidikan yang sudah dilakukan."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan Hasil",
+   "teks": "Murid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-01",
+   "fase": "C",
+   "elemen": "Pemahaman IPAS",
+   "teks": "Merefleksikan sistem organ tubuh manusia yang dikaitkan dengan cara menjaga kesehatan tubuhnya; menganalisis hubungan antar komponen biotik dan abiotik, serta pengaruhnya terhadap ekosistem; menjelaskan fenomena gelombang bunyi dan cahaya dalam kehidupan sehari-hari; menghasilkan upaya penghematan energi, serta pemanfaatan sumber energi alternatif dari sumber daya yang ada di sekitarnya sebagai upaya mitigasi perubahan iklim; menjelaskan sistem tata surya, serta kaitannya dengan rotasi dan revolusi bumi; menjelaskan letak dan kondisi geografis negara Indonesia dengan menggunakan peta konvensional/digital; meninjau sejarah perjuangan para pahlawan di lingkungan sekitar tempat tinggalnya; menemukan keragaman budaya nasional dalam konteks kebhinekaan berdasarkan pemahaman terhadap nilai-nilai kearifan lokal yang berlaku di wilayah tempat tinggal; serta menerapkan kegiatan ekonomi masyarakat di lingkungan sekitar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-02",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Murid mengamati fenomena dan peristiwa secara sederhana, mencatat hasil pengamatannya, serta mencari persamaan dan perbedaannya."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-03",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mempertanyakan dan Memprediksi",
+   "teks": "Dengan panduan pendidik, murid mengidentifikasi pertanyaan yang dapat diselidiki secara ilmiah dan membuat prediksinya."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-04",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Merencanakan dan Melakukan Penyelidikan",
+   "teks": "Secara mandiri, murid merencanakan dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan. Murid melakukan observasi menggunakan alat bantu pengukuran sederhana."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-05",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Memproses serta Menganalisis Data dan Informasi",
+   "teks": "Murid mengolah data dalam bentuk tabel dan grafik, serta menjelaskan hasil pengamatan dan pola atau hubungan pada data. Murid membandingkan data dengan prediksi dan memberikan alasan berdasarkan bukti."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-06",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengevaluasi dan Refleksi",
+   "teks": "Melakukan refleksi dan memberikan saran perbaikan terhadap penyelidikan yang sudah dilakukan."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-IPAS-C-07",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan Hasil",
+   "teks": "Murid mengomunikasikan hasil penyelidikan secara utuh yang ditunjang dengan argumen dalam berbagai media."
+  }
+ ]
+}

@@ -6,27 +6,51 @@
     "mapel": [],
     "tahun": 2026,
     "digantikanOleh": null,
-    "dicek": { "tanggal": "2026-12-25", "lewat": "naskah resmi" },
-    "catatan": "Dokumen perencanaan paling sedikit memuat tujuan, langkah, dan penilaian. Pengalaman belajar: memahami, mengaplikasi, merefleksi."
+    "dicek": {
+      "tanggal": "2026-12-25",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib. Dokumen perencanaan paling sedikit memuat tujuan, langkah, dan penilaian. Pengalaman belajar: memahami, mengaplikasi, merefleksi."
   },
   {
     "id": "cp-046-2025",
     "judul": "Keputusan BSKAP 046/H/KR/2025 tentang Capaian Pembelajaran",
     "jenis": "capaian",
-    "mapel": ["pancasila", "bindo", "mat", "ipas", "ipa", "ips", "bing", "pjok", "seni", "informatika", "kka"],
+    "mapel": [
+      "pancasila",
+      "bindo",
+      "mat",
+      "ipas",
+      "ipa",
+      "ips",
+      "bing",
+      "pjok",
+      "seni",
+      "informatika",
+      "kka"
+    ],
     "tahun": 2025,
     "digantikanOleh": null,
-    "dicek": { "tanggal": "2026-12-25", "lewat": "laman resmi" },
-    "catatan": "Yang dibaca adalah siaran pers tentang perubahannya, belum lampiran capaian per mata pelajaran."
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib. CP mata pelajaran umum untuk setiap fase. Teks CP SD dan SMP disalin ke isi/capaian."
   },
   {
     "id": "cp-agama-020-2026",
     "judul": "Keputusan BKPDM 020/2026 tentang perubahan Capaian Pembelajaran Agama dan Budi Pekerti",
     "jenis": "capaian",
-    "mapel": ["agama"],
+    "mapel": [
+      "agama"
+    ],
     "tahun": 2026,
     "digantikanOleh": null,
-    "dicek": { "tanggal": "2026-12-25", "lewat": "laman resmi" }
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib. Mengganti CP Pendidikan Agama dan Budi Pekerti saja."
   },
   {
     "id": "kurikulum-madrasah-1503-2025",
@@ -35,17 +59,135 @@
     "mapel": [],
     "tahun": 2025,
     "digantikanOleh": null,
-    "dicek": { "tanggal": "2026-12-25", "lewat": "ulasan pihak lain" },
-    "catatan": "Cocokkan dengan naskah resmi sebelum modul madrasah berstatus terbit."
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib untuk madrasah. Mengatur struktur kurikulum dan jam pelajaran MI dan MTs."
   },
   {
     "id": "cp-madrasah-9941-2025",
     "judul": "Keputusan Dirjen Pendis 9941/2025 tentang Capaian Pembelajaran PAI dan Bahasa Arab madrasah",
     "jenis": "capaian",
-    "mapel": ["quran", "akidah", "fikih", "ski", "arab"],
+    "mapel": [
+      "quran",
+      "akidah",
+      "fikih",
+      "ski",
+      "arab"
+    ],
     "tahun": 2025,
     "digantikanOleh": null,
-    "dicek": { "tanggal": "2026-12-25", "lewat": "ulasan pihak lain" },
-    "catatan": "Ulasannya menulis dua nomor berbeda, 9941 dan 9441. Pastikan nomor dan isinya di naskah resmi."
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib untuk madrasah. Teks CP MI dan MTs disalin ke isi/capaian."
+  },
+  {
+    "id": "kurikulum-13-2025",
+    "judul": "Permendikdasmen 13/2025 tentang perubahan Permendikbudristek 12/2024 tentang Kurikulum",
+    "jenis": "kurikulum",
+    "mapel": [],
+    "tahun": 2025,
+    "digantikanOleh": null,
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib. Mengatur struktur kurikulum dan jam pelajaran setahun."
+  },
+  {
+    "id": "kurikulum-12-2024",
+    "judul": "Permendikbudristek 12/2024 tentang Kurikulum",
+    "jenis": "kurikulum",
+    "mapel": [],
+    "tahun": 2024,
+    "digantikanOleh": null,
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib, dibaca bersama perubahannya di Permendikdasmen 13/2025. Menetapkan CP sebagai kompetensi yang harus dicapai di akhir setiap fase."
+  },
+  {
+    "id": "skl-10-2025",
+    "judul": "Permendikdasmen 10/2025 tentang Standar Kompetensi Lulusan",
+    "jenis": "standar",
+    "mapel": [],
+    "tahun": 2025,
+    "digantikanOleh": null,
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib. Memuat delapan dimensi profil lulusan yang dipakai di setiap modul."
+  },
+  {
+    "id": "isi-12-2025",
+    "judul": "Permendikdasmen 12/2025 tentang Standar Isi",
+    "jenis": "standar",
+    "mapel": [],
+    "tahun": 2025,
+    "digantikanOleh": null,
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib. Mengatur ruang lingkup materi."
+  },
+  {
+    "id": "penilaian-21-2022",
+    "judul": "Permendikbudristek 21/2022 tentang Standar Penilaian Pendidikan",
+    "jenis": "standar",
+    "mapel": [],
+    "tahun": 2022,
+    "digantikanOleh": null,
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib. Penilaian formatif dan sumatif mengikuti tujuan pembelajaran. Belum ditemukan peraturan yang menggantinya."
+  },
+  {
+    "id": "muatan-lokal-22-2026",
+    "judul": "Permendikdasmen 22/2026 tentang Pedoman Penetapan Muatan Lokal",
+    "jenis": "kurikulum",
+    "mapel": [
+      "mulok"
+    ],
+    "tahun": 2026,
+    "digantikanOleh": null,
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Wajib. Muatan lokal disusun dan ditetapkan pemerintah daerah."
+  },
+  {
+    "id": "asesmen-panduan-2025",
+    "judul": "Panduan Pembelajaran dan Asesmen, edisi revisi 2025",
+    "jenis": "panduan",
+    "mapel": [],
+    "tahun": 2025,
+    "digantikanOleh": null,
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Panduan, bukan kewajiban. Guru menyusun tujuan dan alur tujuan pembelajaran dari CP, atau memakai contoh yang tersedia. Alur setiap guru boleh berbeda."
+  },
+  {
+    "id": "kbc-512-2026",
+    "judul": "KMA 512/2026 tentang Pedoman Kurikulum Berbasis Cinta",
+    "jenis": "kurikulum",
+    "mapel": [],
+    "tahun": 2026,
+    "digantikanOleh": null,
+    "dicek": {
+      "tanggal": "2026-12-26",
+      "lewat": "naskah resmi"
+    },
+    "catatan": "Untuk madrasah. Naskahnya hasil pindai dan baru sebagian yang dibaca, jadi cocokkan lagi sebelum modul madrasah berstatus terbit."
   }
 ]

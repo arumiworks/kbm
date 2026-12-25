@@ -1,0 +1,25 @@
+{
+ "kode": "PAB",
+ "nama": "Pendidikan Agama Buddha dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAB-D-01",
+   "fase": "D",
+   "elemen": "Sejarah",
+   "teks": "Merefleksikan sifat-sifat Buddha Sakyamuni, para penyokong Buddha, murid-murid utama, tokoh Buddhis inspiratif, peristiwa monumental setelah Buddha Sakyamuni Parinibbana, untuk diteladan dan dilestarikan dalam kehidupan sehari-hari dengan bijaksana dalam berperilaku terhadap diri sendiri, sesama manusia, masyarakat, dan lingkungan sekitar."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAB-D-02",
+   "fase": "D",
+   "elemen": "Ritual",
+   "teks": "Merefleksikan meditasi hidup berkesadaran, budaya menghormat (pūja), hari raya agama Buddha, tempat-tempat ziarah Agama Buddha, melakukan ziarah ke tempat suci agama Buddha, kunjungan ke tempat ibadah agama dan kepercayaan lain, menghargai tradisi agama Buddha di Indonesia, dan melakukan dialog kerukunan umat beragama."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAB-D-03",
+   "fase": "D",
+   "elemen": "Etika",
+   "teks": "Merefleksikan nilai-nilai ajaran moralitas, jalan Bodhisattva yaitu Paññadika Bodhisattva, Saddhadika Bodhisattva, Viriyadika Bodhisattva; hukum karma dan kelahiran kembali, hak dan kewajiban moral terhadap sesama dan lingkungan, untuk mewujudkan kehidupan yang harmonis sebagai warga negara dalam menentukan sikap terhadap kesetaraan gender, pergaulan dan permasalahan remaja di lingkungan sekitar melalui pembelajaran ramah anak serta mencerminkan kehidupan yang moderat."
+  }
+ ]
+}

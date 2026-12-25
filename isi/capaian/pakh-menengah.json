@@ -1,0 +1,37 @@
+{
+ "kode": "PAKH",
+ "nama": "Pendidikan Agama Khonghucu dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKH-D-01",
+   "fase": "D",
+   "elemen": "Sejarah Suci",
+   "teks": "Menginterpretasikan rangkaian wahyu dalam agama Khonghucu dari nabi purba, raja suci sampai dengan Nabi Kǒngzǐ (孔子), keteladanan murid-murid Nabi Kǒngzǐ (孔子) dan orang-orang besar, serta perkembangan kehidupan beragama dan bernegara di Indonesia."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKH-D-02",
+   "fase": "D",
+   "elemen": "Kitab Suci",
+   "teks": "Menginterpretasikan teks kitab Sìshū (四书) dan Wǔjīng (五经) serta Xiàojīng (孝经) sebagai sumber pengetahuan yang melandasi sejarah suci, keimanan, tata ibadah dan keteladanan perilaku Jūnzǐ (君子)."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKH-D-03",
+   "fase": "D",
+   "elemen": "Keimanan",
+   "teks": "Menganalisis siifat-sifat kebajikan Tiān (天), kenabian Nabi Kǒngzǐ (孔子), dan watak sejati (xìng 性)."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKH-D-04",
+   "fase": "D",
+   "elemen": "Tata Ibadah",
+   "teks": "Menerapkan ritual keagamaan kepada Tiān (天), dì (地) dan rén (人)."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKH-D-05",
+   "fase": "D",
+   "elemen": "Perilaku Jūnzǐ (君子)",
+   "teks": "Menerapkan perilaku sesuai dengan predikat yang diembannya baik sebagai diri pribadi, bagian dari keluarga, masyarakat, bangsa, negara dan dunia dengan berpedoman pada Dìziguī (弟子规), wǔcháng 五常 dan delapan kebajikan (bādé 八德)."
+  }
+ ]
+}

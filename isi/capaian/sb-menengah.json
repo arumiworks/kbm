@@ -1,0 +1,147 @@
+{
+ "kode": "SB",
+ "nama": "Seni dan Budaya",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-MUS-D-01",
+   "fase": "D",
+   "cabang": "Seni Musik",
+   "elemen": "Mengalami",
+   "teks": "Mengenali dan menerapkan unsur-unsur musik berupa nada, irama, dan melodi, dengan alat musik berbasis teknologi yang sesuai dengan kondisi setempat serta mengidentifikasi karakteristik musik dari berbagai genre dan era."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-MUS-D-02",
+   "fase": "D",
+   "cabang": "Seni Musik",
+   "elemen": "Merefleksikan",
+   "teks": "Melakukan umpan balik kemampuan bermain musik, karya musik diri sendiri atau orang lain sesuai dengan genre menggunakan istilah musik yang tepat."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-MUS-D-03",
+   "fase": "D",
+   "cabang": "Seni Musik",
+   "elemen": "Berpikir dan Bekerja Artistik",
+   "teks": "Menerapkan seluruh proses berpraktik musik untuk perbaikan dan perkembangan keterampilan bermusik; menyajikan musik sederhana dari daerah setempat dan Nusantara; dan menyajikan karya-karya musik modern Indonesia dengan interpretasi dan ekspresi yang tepat, baik secara individu maupun berkelompok."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-MUS-D-04",
+   "fase": "D",
+   "cabang": "Seni Musik",
+   "elemen": "Menciptakan",
+   "teks": "Mengenali dan menghasilkan lagu sederhana dengan mengembangkan irama dan melodi menggunakan berbagai alat musik."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-MUS-D-05",
+   "fase": "D",
+   "cabang": "Seni Musik",
+   "elemen": "Berdampak",
+   "teks": "Menunjukkan minat, empati, dan kepedulian terhadap isu-isu di lingkungan sekitar melalui kegiatan bermusik."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-RUPA-D-01",
+   "fase": "D",
+   "cabang": "Seni Rupa",
+   "elemen": "Mengalami",
+   "teks": "Menganalisis unsur rupa dan prinsip desain dalam benda-benda di sekitar/karya seni rupa."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-RUPA-D-02",
+   "fase": "D",
+   "cabang": "Seni Rupa",
+   "elemen": "Merefleksikan",
+   "teks": "Merefleksikan dan mengapresiasi karya diri sendiri dan teman sekelas; membandingkan unsur rupa, prinsip desain, dan fungsi karya seni rupa menggunakan kosa kata seni rupa yang sesuai."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-RUPA-D-03",
+   "fase": "D",
+   "cabang": "Seni Rupa",
+   "elemen": "Berpikir dan Bekerja Artistik",
+   "teks": "Mengaplikasikan variasi teknik penggunaan alat dan bahan yang dimiliki untuk berkarya; mengeksplorasi alternatif/potensi alat dan bahan yang ada di lingkungan sekitar."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-RUPA-D-04",
+   "fase": "D",
+   "cabang": "Seni Rupa",
+   "elemen": "Menciptakan",
+   "teks": "Membuat karya seni rupa berdasarkan pengalaman dan/atau hasil pengamatan terhadap lingkungan sekitar, dengan mempertimbangkan fungsi, menggunakan gaya atau teknik yang telah dipelajari."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-RUPA-D-05",
+   "fase": "D",
+   "cabang": "Seni Rupa",
+   "elemen": "Berdampak",
+   "teks": "Menghasilkan karya seni rupa untuk merespon pengalaman sehari-hari dan mengekspresikan perasaan atau minat."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TARI-D-01",
+   "fase": "D",
+   "cabang": "Seni Tari",
+   "elemen": "Mengalami",
+   "teks": "Mengamati latar belakang, jenis, fungsi, dan nilai tari dalam konteks budaya."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TARI-D-02",
+   "fase": "D",
+   "cabang": "Seni Tari",
+   "elemen": "Merefleksikan",
+   "teks": "Mengelompokkan jenis, fungsi, dan nilai tari berdasarkan latar belakang budaya serta mengukur hasil pencapaian karya tari."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TARI-D-03",
+   "fase": "D",
+   "cabang": "Seni Tari",
+   "elemen": "Berpikir dan Bekerja Artistik",
+   "teks": "Merancang konsep tari kreasi yang merefleksikan jenis, fungsi, dan nilai dari tari tradisi dengan mempertimbangkan unsur utama dan pendukung tari."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TARI-D-04",
+   "fase": "D",
+   "cabang": "Seni Tari",
+   "elemen": "Menciptakan",
+   "teks": "Membuat gerak tari kreasi berdasarkan jenis dan fungsi dari tari tradisi dengan menerapkan desain lantai dan level."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TARI-D-05",
+   "fase": "D",
+   "cabang": "Seni Tari",
+   "elemen": "Berdampak",
+   "teks": "Menghargai dan mengajak orang lain untuk mencintai dan bangga terhadap tari tradisi melalui proses kreatif yang dilakukan."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TEATER-D-01",
+   "fase": "D",
+   "cabang": "Seni Teater",
+   "elemen": "Mengalami",
+   "teks": "Mengeksplorasi olah tubuh, mimik wajah, dan vokal sebagai dasar keaktoran murid; mengidentifikasi karakter melalui analisis karakteristik, dan sosiologis; membuat dan memainkan beragam karakter dengan imajinasi dan kreativitasnya dan mengenal bentuk-bentuk teater."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TEATER-D-02",
+   "fase": "D",
+   "cabang": "Seni Teater",
+   "elemen": "Merefleksikan",
+   "teks": "Menjelaskan pengalaman bermain peran dan dampaknya terhadap diri sendiri serta memberikan apresiasi dan umpan balik sesuai dengan pengalaman pribadi."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TEATER-D-03",
+   "fase": "D",
+   "cabang": "Seni Teater",
+   "elemen": "Berpikir dan Bekerja Artistik",
+   "teks": "Mengeksplorasi dan merancang tata artistik panggung dengan mempertimbangkan elemen-elemen rupa yang sederhana dari bahan yang ada di lingkungan sekitar serta memanfaatkan teknologi digital."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TEATER-D-04",
+   "fase": "D",
+   "cabang": "Seni Teater",
+   "elemen": "Menciptakan",
+   "teks": "Mengidentifikasi karakter dalam sebuah cerita dan menyusun alur cerita sederhana yang jelas dan mudah dipahami; memainkan lakon dengan satu gaya yang sederhana dan mudah dipelajari dan memainkan peran dalam sebuah pertunjukan sederhana di kelas atau satuan pendidikan."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-SB-TEATER-D-05",
+   "fase": "D",
+   "cabang": "Seni Teater",
+   "elemen": "Berdampak",
+   "teks": "Membuat pertunjukan teater yang relevan dengan kehidupan murid."
+  }
+ ]
+}

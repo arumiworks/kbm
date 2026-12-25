@@ -19,7 +19,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu menggunakan salam, ungkapan perpisahan, serta respons terhadap instruksi kelas sangat sederhana."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K1-02",
@@ -30,7 +34,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu menyebutkan nama, usia, dan perasaan menggunakan pola kalimat sangat sederhana."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K1-03",
@@ -41,7 +49,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu mengenali huruf alfabet dan menghubungkannya dengan bunyi awal kata familiar."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K1-04",
@@ -52,7 +64,11 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu membaca kata warna dan bilangan sederhana dengan bantuan gambar."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K1-05",
@@ -63,7 +79,11 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu menyalin nama serta label benda kelas dengan bentuk huruf yang terbaca."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K1-06",
@@ -74,7 +94,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu menyebutkan anggota keluarga menggunakan kosakata sederhana."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K1-07",
@@ -85,7 +109,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu mencocokkan kata dengan gambar benda yang ada di kelas."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K1-08",
@@ -96,7 +124,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu menyatakan kesukaan atau ketidaksukaan menggunakan ungkapan sangat sederhana."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K1-09",
@@ -107,7 +139,11 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu membuat kartu bergambar dengan satu atau dua kata tentang benda kesukaan."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K1-10",
@@ -118,7 +154,11 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu menunjukkan gambar atau benda dan menyampaikan satu sampai dua kalimat sederhana."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-01",
@@ -129,7 +169,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu menggunakan salam, menanyakan kabar, dan menyampaikan perasaan dalam dialog pendek."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-02",
@@ -140,7 +184,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu memahami dan melaksanakan rangkaian instruksi kelas satu sampai dua langkah."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-03",
@@ -151,7 +199,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu membaca kata serta kalimat sangat pendek yang didukung gambar."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-04",
@@ -162,7 +214,11 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu menulis nama, usia, kelas, dan kesukaan menggunakan pola yang dicontohkan."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-05",
@@ -173,7 +229,11 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu memperkenalkan keluarga atau teman menggunakan frasa sederhana."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-06",
@@ -184,7 +244,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu memahami kosakata hewan dan kalimat sederhana tentang kemampuan."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-07",
@@ -195,7 +259,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu menulis frasa atau kalimat sangat sederhana tentang warna, ukuran, dan jumlah."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-08",
@@ -206,7 +274,11 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu menyatakan pilihan makanan dan minuman dengan santun."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-09",
@@ -217,7 +289,11 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu mengurutkan dua sampai empat kejadian dalam cerita bergambar."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K2-10",
@@ -228,7 +304,11 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu membuat buku mini berisi gambar, label, dan kalimat sangat sederhana."
-   ]
+   ],
+   "catatan": {
+    "jenis": "tanpa-cp",
+    "teks": "Bahasa Inggris belum punya CP Fase A dan tidak ada di struktur kurikulum kelas 1 dan 2. Topik ini hanya pilihan sekolah."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-BIG-K3-01",
@@ -241,6 +321,11 @@
     "Mengidentifikasi kosakata untuk memperkenalkan diri dengan dukungan gambar.",
     "Menggunakan ungkapan untuk menyebutkan nama, umur, dan kegiatan kesukaan sepulang sekolah secara interaktif.",
     "Menuliskan kosakata sederhana tentang diri dan mengomunikasikannya melalui gambar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -254,6 +339,11 @@
     "Mengidentifikasi kosakata tentang anggota keluarga dan asal daerah dengan dukungan gambar.",
     "Mendeskripsikan anggota keluarga dan asal daerah secara lisan menggunakan pola kalimat sederhana.",
     "Menuliskan kosakata sederhana tentang anggota keluarga dan asal daerah serta menyajikannya melalui gambar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -267,6 +357,11 @@
     "Mengidentifikasi kosakata tentang kegiatan dan ruangan di rumah dengan dukungan gambar.",
     "Mendeskripsikan kegiatan serta tempat berlangsungnya kegiatan di rumah secara lisan.",
     "Menuliskan kosakata sederhana tentang kegiatan dan ruangan di rumah serta menyajikannya melalui gambar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -280,6 +375,11 @@
     "Menggunakan kosakata dan ungkapan tentang ruangan serta tempat di sekolah.",
     "Mendeskripsikan letak dan keadaan fasilitas sekolah secara lisan menggunakan preposisi dan kata sifat sederhana.",
     "Menuliskan kosakata serta kalimat sederhana tentang tempat favorit di sekolah dan menyajikannya melalui gambar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -293,6 +393,11 @@
     "Mengidentifikasi kosakata tentang benda di kelas, jumlah, letak, warna, dan kepemilikan.",
     "Menggunakan ungkapan bertanya dan merespons tentang benda kelas serta alat tulis secara interaktif.",
     "Menuliskan kosakata sederhana tentang benda di kelas dan mengomunikasikannya melalui gambar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -306,6 +411,11 @@
     "Mengidentifikasi kosakata tentang profesi warga sekolah dan kata sifat kepribadian.",
     "Menggunakan ungkapan bertanya serta merespons tentang profesi dan kepribadian warga sekolah.",
     "Menuliskan kosakata sederhana tentang warga sekolah dan kepribadiannya serta menyajikannya melalui gambar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -320,6 +430,11 @@
     "Mengamati dan memahami teks komik pendek tentang rutinitas pagi.",
     "Menanyakan dan menyebutkan waktu serta kegiatan pagi.",
     "Mengomunikasikan rutinitas pagi dalam bentuk lisan dan tulisan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -334,6 +449,11 @@
     "Membaca dan memirsa teks deskripsi pendek tentang makanan, rasa, dan tekstur.",
     "Menyatakan kesukaan serta alasan memilih makanan.",
     "Mengomunikasikan pengalaman tentang makanan secara lisan dan tulisan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -348,6 +468,11 @@
     "Membaca dan memirsa komik pendek tentang berbagi serta meminjam mainan.",
     "Mendeskripsikan mainan berdasarkan bentuk, warna, dan cirinya.",
     "Mengomunikasikan pengalaman tentang mainan secara lisan dan tulisan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -362,6 +487,11 @@
     "Merespons teks pendek multimodal tentang kegiatan di sekolah.",
     "Menyebutkan kegiatan dan tempat di sekolah dengan kalimat sederhana.",
     "Menulis dan mempresentasikan kosakata atau kalimat sederhana tentang sekolah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -376,6 +506,11 @@
     "Merespons teks pendek multimodal tentang gerakan dan perasaan.",
     "Menyatakan kemampuan melakukan gerak serta perasaan setelah beraktivitas.",
     "Menulis dan mempresentasikan kosakata sederhana tentang olahraga dan perasaan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -390,6 +525,11 @@
     "Merespons teks pendek multimodal tentang jadwal, tanggal, dan ulang tahun.",
     "Menanyakan dan menyampaikan jadwal pelajaran serta tanggal.",
     "Menulis dan mempresentasikan dialog sederhana tentang jadwal atau ulang tahun."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-B-03"
    ]
   },
   {
@@ -404,6 +544,11 @@
     "Mengidentifikasi teks pendek tentang buah, sayur, dan bahan makanan.",
     "Membaca atau memirsa informasi sederhana tentang bahan belanjaan.",
     "Mengomunikasikan pengalaman membeli bahan makanan melalui gambar dan kalimat sederhana."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -418,6 +563,11 @@
     "Mengidentifikasi teks pendek terkait permintaan dan langkah memasak.",
     "Membaca atau memirsa teks prosedur resep sederhana.",
     "Menulis dan mempresentasikan urutan langkah memasak."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -432,6 +582,11 @@
     "Mengubah unsur kalimat untuk mendeskripsikan lingkungan rumah.",
     "Menemukan informasi arah dan tempat dari teks yang dibaca atau dilihat.",
     "Membuat dan mempresentasikan peta lingkungan sederhana."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -446,6 +601,11 @@
     "Mengidentifikasi teks pendek tentang nilai uang.",
     "Membaca atau memirsa teks sederhana terkait harga barang.",
     "Menulis dan mempresentasikan dialog jual beli serta deskripsi harga barang."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -460,6 +620,11 @@
     "Mengidentifikasi teks pendek terkait kegiatan dan aturan perpustakaan.",
     "Membaca atau memirsa teks sederhana tentang buku.",
     "Membuat dan mempresentasikan ulasan buku sederhana."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -474,6 +639,11 @@
     "Melengkapi unsur kalimat dalam cerita imajinatif.",
     "Menemukan informasi dasar dalam cerita.",
     "Menulis dan menceritakan kembali cerita imajinatif dengan bantuan gambar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -487,6 +657,11 @@
     "Mengidentifikasi kosakata nama sayuran dengan bantuan visual atau konteks.",
     "Berinteraksi untuk mendeskripsikan beragam sayuran.",
     "Menyusun teks sederhana menggunakan kata atau frasa tentang sayuran serta kesukaan dan ketidaksukaan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -501,6 +676,11 @@
     "Mengikuti serangkaian instruksi sederhana terkait prosedur kebersihan.",
     "Menjelaskan topik kebersihan dari teks yang dibaca atau dilihat.",
     "Menulis kosakata dan tips sederhana tentang kebiasaan menjaga kebersihan diri."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -514,6 +694,11 @@
     "Mengidentifikasi informasi penting dari teks lisan mengenai pengalaman masa lalu.",
     "Menjelaskan pengalaman masa lalu dalam teks yang dibaca atau dilihat.",
     "Menulis teks sederhana mengenai pengalaman masa lalu di lingkungan kelas dan rumah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -528,6 +713,11 @@
     "Merespons teks cetak atau digital tentang aktivitas fisik.",
     "Berinteraksi mengenai permainan menggunakan pola kalimat tertentu.",
     "Menghasilkan teks prosedur sederhana mengenai aktivitas fisik."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -542,6 +732,11 @@
     "Mengidentifikasi kosakata kegiatan ekstrakurikuler dengan bantuan visual atau konteks.",
     "Merespons teks cetak atau digital mengenai pengalaman ekstrakurikuler.",
     "Menghasilkan teks sederhana tentang pengalaman ekstrakurikuler masa lalu."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   },
   {
@@ -556,6 +751,11 @@
     "Mengidentifikasi informasi penting dari teks lisan mengenai proses menanam.",
     "Mengikuti serangkaian instruksi sederhana mengenai proses menanam.",
     "Menulis kosakata dan teks sederhana mengenai proses menanam sayuran."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-BIG-C-03"
    ]
   }
  ]

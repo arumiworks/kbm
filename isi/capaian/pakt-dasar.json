@@ -1,0 +1,79 @@
+{
+ "kode": "PAKT",
+ "nama": "Pendidikan Agama Katolik dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-A-01",
+   "fase": "A",
+   "elemen": "Pribadi murid",
+   "teks": "Murid memahami dirinya sebagai pribadi yang dicintai Tuhan, memiliki anggota tubuh yang berguna, memahami cara merawat tubuhnya; memahami teman-teman, lingkungan rumah dan sekolah sebagai tempat mengembangkan potensi diri."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-A-02",
+   "fase": "A",
+   "elemen": "Yesus Kristus",
+   "teks": "Murid memahami bahwa Tuhan menciptakan langit, bumi, dan seluruh isinya; memahami tokoh-tokoh iman di dalam Perjanjian Lama (Nuh, Abraham, Ishak dan Yakub); memahami kisah kelahiran Tuhan Yesus, kisah tiga orang Majus, masa kanak-kanak Yesus di Nazaret, Yesus dipersembahkan di Bait Allah, dan berada di Bait Allah pada umur 12 tahun."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-A-03",
+   "fase": "A",
+   "elemen": "Gereja",
+   "teks": "Murid memahami imannya dengan cara membuat tanda salib, berdoa Bapa Kami, Salam Maria, dan Kemuliaan; memahami iman dengan melaksanakan perintah Allah, dan membiasakan diri dengan berdoa pujian, syukur dan permohonan."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-A-04",
+   "fase": "A",
+   "elemen": "Masyarakat",
+   "teks": "Murid memahami lingkungan keluarga, dan teman-teman, memiliki kebiasaan bekerja sama dengan anggota keluarga dan teman-teman; memahami iman di tengah masyarakat melalui kebiasaan hidup rukun dengan tetangga dan bergotong royong merawat lingkungan."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-B-01",
+   "fase": "B",
+   "elemen": "Pribadi murid",
+   "teks": "Murid memahami dirinya sebagai pribadi yang tumbuh dan berkembang, mewujudkan iman dengan cara melakukan perbuatan baik; memahami diri sebagai pribadi yang unik, bersyukur dan bersedia mengembangkan keunikan diri bersama orang lain dan lingkungan sekitar."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-B-02",
+   "fase": "B",
+   "elemen": "Yesus Kristus",
+   "teks": "Murid memahami karya keselamatan Allah melalui tokoh-tokoh Yusuf, Musa, dan Yosua; memahami Sepuluh Perintah Allah sebagai pedoman hidup; memahami bangsa Israel memasuki tanah terjanji, Allah memberkati pemimpin Israel (Samuel, Saul, dan Daud); memahami Yesus sebagai pemenuhan janji Allah yang mewartakan Kerajaan Allah melalui perkataan, perbuatan, dan mukjizat."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-B-03",
+   "fase": "B",
+   "elemen": "Gereja",
+   "teks": "Murid memahami Sakramen Baptis, Sakramen Ekaristi, dan Sakramen Tobat; mengungkapkan rasa syukur dalam doa pribadi dan doa bersama, mewujudkan makna doa melalui sikap dan tindakan dalam kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-B-04",
+   "fase": "B",
+   "elemen": "Masyarakat",
+   "teks": "Murid mewujudkan imannya di tengah masyarakat melalui kebiasaan menghormati pemimpin masyarakat, menghargai tradisi masyarakat, melestarikan lingkungan alam; mewujudkan rasa hormat terhadap orang tua, menghormati hidup pribadi, menghormati milik orang lain."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-C-01",
+   "fase": "C",
+   "elemen": "Pribadi murid",
+   "teks": "Murid memahami diri sebagai perempuan atau laki-laki sebagai citra Allah yang sederajat dan saling melengkapi; memahami hak dan kewajiban dirinya sebagai warga negara dan bangga sebagai bangsa Indonesia; memahami diri sebagai warga dunia."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-C-02",
+   "fase": "C",
+   "elemen": "Yesus Kristus",
+   "teks": "Murid memahami perjuangan tokoh-tokoh Kitab Suci: Daud sebagai pemimpin yang tangguh; Salomo yang bijaksana, dan Ester perempuan pemberani, serta tokoh Maria dan Elisabet yang setia dan berserah kepada Allah; meneladani Yesus yang taat kepada Allah; mengajarkan pengampunan, memanggil orang berdosa; menderita, wafat, dan bangkit; mengutus Roh Kudus untuk menguatkan para rasul, dan orang yang beriman kepada-Nya; memahami perjuangan Nabi Elia yang menobatkan bangsa Israel; Nabi Amos sebagai pejuang keadilan; dan Nabi Yesaya yang me-nubuat-kan kedatangan Juru Selamat; memahami Yesus yang mewartakan kerajaan Allah dengan perkataan dan perbuatan."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-C-03",
+   "fase": "C",
+   "elemen": "Gereja",
+   "teks": "Murid mewujudkan iman dalam kehidupan sehari-hari, melibatkan diri dalam kehidupan menggereja, sebagai wujud kehidupan bersama yang dijiwai oleh Roh Kudus; memahami gereja yang satu, kudus, katolik, dan apostolik; persekutuan para kudus; pengampunan dosa, kebangkitan badan dan kehidupan kekal."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKT-C-04",
+   "fase": "C",
+   "elemen": "Masyarakat",
+   "teks": "Murid memahami pentingnya terlibat aktif dalam pelestarian lingkungan, bersikap jujur, bertindak menurut hati nurani, menegakkan keadilan dalam hidup sehari-hari sebagai orang beriman Kristiani, melakukan dialog antarumat beragama."
+  }
+ ]
+}

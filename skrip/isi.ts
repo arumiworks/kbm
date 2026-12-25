@@ -1,3 +1,4 @@
+import { faseDariKelas } from '../skema/daftar.ts'
 import { createHash } from 'node:crypto'
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { join } from 'node:path'
@@ -5,6 +6,8 @@ import type { z } from 'zod'
 import { SkemaAcuan, SkemaIsi, SkemaMeta, urutVersi } from '../skema/modul.ts'
 import { SkemaRiset } from '../skema/riset.ts'
 import type { Riset } from '../skema/riset.ts'
+import { SkemaCapaian, SkemaStruktur, ratakan } from '../skema/capaian.ts'
+import type { Capaian, Struktur } from '../skema/capaian.ts'
 import { SkemaPeta } from '../skema/peta.ts'
 import type { Peta } from '../skema/peta.ts'
 import { SkemaSpeaking } from '../skema/speaking.ts'
@@ -17,7 +20,7 @@ import type { Acuan, IsiModul, MetaModul } from '../skema/modul.ts'
 
 export type Versi = { versi: string; isi: IsiModul; sidik: string }
 export type Modul = { meta: MetaModul; versi: Versi[] }
-export type Isi = { acuan: Acuan[]; modul: Modul[]; ujian: Ujian[]; riset: Riset[]; speaking: Speaking[]; peta: Peta[] }
+export type Isi = { acuan: Acuan[]; modul: Modul[]; ujian: Ujian[]; riset: Riset[]; speaking: Speaking[]; peta: Peta[]; capaian: Capaian[]; struktur: Struktur }
 
 export class IsiSalah extends Error {
   readonly daftar: string[]
@@ -79,8 +82,25 @@ export function bacaIsi(akar: string): Isi {
     if (data.length > (gerak ? BATAS_GERAK : BATAS_GAMBAR)) salah.push(`${berkas}: lebih dari ${gerak ? '1,5 MB' : '200 KB'}, kecilkan dulu`)
   }
 
+  const capaian: Capaian[] = []
+  const teksCp = new Map<string, { fase: string; teks: string }>()
+  const folderCp = join(akar, 'capaian')
+  for (const nama of existsSync(folderCp) ? readdirSync(folderCp).sort() : []) {
+    if (nama.startsWith('.')) continue
+    const c = baca(join(folderCp, nama), SkemaCapaian)
+    if (!c) continue
+    if (!petaAcuan.has(c.acuan)) salah.push(`${join(folderCp, nama)}: acuan ${c.acuan} tidak ada di acuan.json`)
+    for (const b of c.capaian) {
+      if (teksCp.has(b.kode)) salah.push(`${join(folderCp, nama)}: kode ${b.kode} dipakai dua kali`)
+      teksCp.set(b.kode, b)
+    }
+    capaian.push(c)
+  }
+  const struktur = baca(join(akar, 'acuan/struktur.json'), SkemaStruktur) ?? []
+  for (const s of struktur) if (!petaAcuan.has(s.acuan)) salah.push(`struktur.json: acuan ${s.acuan} tidak ada di acuan.json`)
+
   const peta: Peta[] = []
-  const topik = new Map<string, { mapel: string; kelas: number }>()
+  const topik = new Map<string, { mapel: string; kelas: number; cp: string[] }>()
   const folderPeta = join(akar, 'peta')
   for (const nama of existsSync(folderPeta) ? readdirSync(folderPeta).sort() : []) {
     if (nama.startsWith('.')) continue
@@ -89,8 +109,19 @@ export function bacaIsi(akar: string): Isi {
     if (nama !== `${p.kode.toLowerCase()}-${p.topik[0]!.kelas <= 6 ? 'dasar' : 'menengah'}.json`) salah.push(`${join(folderPeta, nama)}: nama berkas tidak cocok dengan kode dan kelasnya`)
     for (const t of p.topik) {
       if (topik.has(t.kode)) salah.push(`${join(folderPeta, nama)}: kode ${t.kode} dipakai dua kali`)
-      topik.set(t.kode, { mapel: p.mapel, kelas: t.kelas })
+      topik.set(t.kode, { mapel: p.mapel, kelas: t.kelas, cp: t.cp ?? [] })
+      for (const k of t.cp ?? []) if (teksCp.get(k)?.fase !== faseDariKelas(t.kelas)) salah.push(`${join(folderPeta, nama)}: ${t.kode} merujuk CP ${k} yang tidak ada di fasenya`)
+      if (!t.cp && !t.catatan && p.jenis !== 'mulok') salah.push(`${join(folderPeta, nama)}: ${t.kode} belum tertaut ke CP`)
     }
+    for (const kelas of new Set(p.topik.map((t) => t.kelas)))
+      for (const s of struktur.filter((s) => s.jenjang.some((j) => p.jenjang.includes(j)))) {
+        const [jam, batas] = [s.jam[p.kode]?.[kelas], s.paling[p.kode]?.[kelas]]
+        const isiKelas = p.topik.filter((t) => t.kelas === kelas)
+        const jumlah = (l: typeof isiKelas) => l.reduce((n, t) => n + (t.jp ?? 0), 0)
+        const cocok = jumlah(isiKelas) === jam || [...new Set(isiKelas.map((t) => t.cabang))].every((c) => jumlah(isiKelas.filter((t) => t.cabang === c)) === jam)
+        if (jam && !cocok) salah.push(`${join(folderPeta, nama)}: jam kelas ${kelas} berjumlah ${jumlah(isiKelas)}, padahal struktur kurikulum menulis ${jam}`)
+        if (batas && jumlah(isiKelas) > batas) salah.push(`${join(folderPeta, nama)}: jam kelas ${kelas} melebihi batas ${batas}`)
+      }
     peta.push(p)
   }
 
@@ -120,6 +151,14 @@ export function bacaIsi(akar: string): Isi {
       if (Buffer.byteLength(json) > BATAS_ISI) salah.push(`${berkas}: isi lebih dari 90 KB, pecah menjadi dua modul`)
       if (!id.startsWith(`${isi.mapel}-${isi.fase.toLowerCase()}-${isi.kelas}-`)) salah.push(`${berkas}: mapel, fase, atau kelas tidak cocok dengan id ${id}`)
       if (!meta.perubahan.some((p) => p.versi === nomor)) salah.push(`${berkas}: versi ${nomor} belum punya catatan di modul.json`)
+      const kodeCp = isi.perencanaan.kodeCapaian
+      if (kodeCp) {
+        const boleh = new Set(meta.topik.flatMap((k) => topik.get(k)?.cp ?? []))
+        const fase = [...teksCp].filter(([k]) => kodeCp.includes(k)).map(([, c]) => ratakan(c.teks))
+        for (const k of kodeCp) if (!teksCp.has(k) || (boleh.size > 0 && !boleh.has(k) && !k.startsWith([...boleh][0]!.replace(/\d{2}$/, '')))) salah.push(`${berkas}: CP ${k} bukan milik topik modul ini`)
+        for (const bagian of isi.perencanaan.capaian.split(/[;\n]/).map((x) => ratakan(x).replace(/\.$/, '')).filter(Boolean))
+          if (!fase.some((x) => x.includes(bagian))) salah.push(`${berkas}: capaian "${bagian.slice(0, 60)}" bukan kutipan dari naskah CP`)
+      }
       for (const a of isi.acuan) if (!petaAcuan.has(a)) salah.push(`${berkas}: acuan ${a} tidak ada di acuan.json`)
       for (const r of isi.strategi?.riset ?? []) if (!riset.some((x) => x.id === r.id)) salah.push(`${berkas}: riset ${r.id} tidak ada di ${folderRiset}`)
       for (const g of isi.gambar) {
@@ -139,6 +178,7 @@ export function bacaIsi(akar: string): Isi {
     })
 
     const terbit = versi.find((v) => v.versi === meta.versiTerbit)
+    if (terbit && meta.status === 'terbit' && !terbit.isi.perencanaan.kodeCapaian && meta.topik.some((k) => topik.get(k)?.cp.length)) salah.push(`${folder}: modul terbit harus mengutip CP resmi dan mengisi kodeCapaian`)
     if (terbit && meta.status === 'terbit')
       for (const a of terbit.isi.acuan)
         if (petaAcuan.get(a)?.digantikanOleh) salah.push(`${folder}: acuan ${a} sudah diganti, ubah status menjadi perlu_ditinjau`)
@@ -171,5 +211,5 @@ export function bacaIsi(akar: string): Isi {
     speaking.push(s)
   }
   if (salah.length) throw new IsiSalah(salah)
-  return { acuan, modul, ujian, riset, speaking, peta }
+  return { acuan, modul, ujian, riset, speaking, peta, capaian, struktur }
 }

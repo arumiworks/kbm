@@ -1,0 +1,31 @@
+{
+ "kode": "KKA",
+ "nama": "Koding dan Kecerdasan Artifisial",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01",
+   "fase": "C",
+   "elemen": "Berpikir Komputasional",
+   "teks": "Memahami permasalahan sederhana dalam kehidupan sehari-hari, menerapkan pemecahan masalah secara sistematis, serta menuliskan instruksi logis dan terstruktur menggunakan sekumpulan kosakata atau simbol."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02",
+   "fase": "C",
+   "elemen": "Literasi Digital",
+   "teks": "Memahami konsep dasar, manfaat, dan dampak teknologi digital, memahami sistem komputer tingkat pradasar, menerapkan pengamanan informasi pribadi dalam komunikasi daring, memanfaatkan internet, dan memproduksi serta mendiseminasi konten digital dalam bentuk teks dan gambar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03",
+   "fase": "C",
+   "elemen": "Literasi dan Etika Kecerdasan Artifisial",
+   "teks": "Memahami konsep KA sederhana, manfaat dan dampak KA pada kehidupan sehari-hari, prinsip bahwa KA dikembangkan untuk meningkatkan kesejahteraan manusia dan tidak boleh merugikan manusia, mengetahui perbedaan manusia dan komputer dalam melakukan penginderaan, dan mengetahui perbedaan antara mesin cerdas dan mesin non-cerdas. Memahami etika dasar penggunaan KA seperti empati dan tidak menyakiti orang lain."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04",
+   "fase": "C",
+   "elemen": "Pemanfaatan dan Pengembangan Kecerdasan Artifisial",
+   "teks": "Menyimulasikan secara sederhana kerja KA saat mengenali pola, mengklasifikasi benda konkret berdasarkan sifatnya, dan mengetahui bagaimana prediksi sistem KA dipengaruhi input benda konkret."
+  }
+ ]
+}

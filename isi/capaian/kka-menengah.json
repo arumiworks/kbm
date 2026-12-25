@@ -1,0 +1,31 @@
+{
+ "kode": "KKA",
+ "nama": "Koding dan Kecerdasan Artifisial",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-01",
+   "fase": "D",
+   "elemen": "Berpikir Komputasional",
+   "teks": "Menerapkan pengelolaan data, pemecahan masalah sederhana dalam kehidupan masyarakat secara sistematis, dan menuliskan instruksi."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-02",
+   "fase": "D",
+   "elemen": "Literasi Digital",
+   "teks": "Memproduksi dan mendiseminasi konten digital berupa audio, video, slide, dan infografis."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-03",
+   "fase": "D",
+   "elemen": "Literasi dan Etika Kecerdasan Artifisial",
+   "teks": "Memahami perbedaan cara manusia dan KA menggabungkan informasi dari beberapa perangkat penginderaan atau sensor, memahami bagaimana komputer memaknai informasi dari perangkat penginderaan atau sensor, memahami kualitas data, serta manfaat dan dampak KA pada kehidupan masyarakat. Memahami etika penggunaan KA dalam kehidupan sehari-hari seperti menjaga data pribadi dalam menggunakan KA, KA adalah sebagai alat bantu sehingga manusia tidak boleh tergantung dan percaya sepenuhnya pada KA karena KA masih sangat mungkin menghasilkan output yang salah, bias, atau melakukan halusinasi, serta menganalisis konten deep fake dalam bentuk gambar, audio, atau video."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-KKA-D-04",
+   "fase": "D",
+   "elemen": "Pemanfaatan dan Pengembangan Kecerdasan Artifisial",
+   "teks": "Menggunakan perangkat KA sederhana dengan kritis dan mampu menuliskan input bermakna ke dalam sistem KA."
+  }
+ ]
+}

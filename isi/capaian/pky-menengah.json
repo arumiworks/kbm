@@ -1,0 +1,119 @@
+{
+ "kode": "PKY",
+ "nama": "Prakarya",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-01",
+   "fase": "D",
+   "cabang": "Prakarya Budi Daya",
+   "elemen": "Observasi dan Eksplorasi",
+   "teks": "Menjelaskan aspek- aspek penting budi daya berdasarkan hasil observasi; menjelaskan produk budi daya serta modifikasi bahan, alat, dan teknik bila diperlukan sesuai potensi lingkungan/kearifan lokal berdasarkan hasil eksplorasi."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-02",
+   "fase": "D",
+   "cabang": "Prakarya Budi Daya",
+   "elemen": "Desain/Perencanaan",
+   "teks": "Menyusun rencana kegiatan budi daya serta modifikasi bahan, alat, dan teknik bila diperlukan, sesuai potensi lingkungan/kearifan lokal."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-03",
+   "fase": "D",
+   "cabang": "Prakarya Budi Daya",
+   "elemen": "Produksi",
+   "teks": "Menghasilkan produk budi daya yang aman berdasarkan potensi lingkungan/kearifan lokal dengan modifikasi bahan, alat, dan teknik bila diperlukan, serta ditampilkan dalam kemasan sederhana."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-BUDIDAYA-D-04",
+   "fase": "D",
+   "cabang": "Prakarya Budi Daya",
+   "elemen": "Refleksi dan Evaluasi",
+   "teks": "Mengevaluasi dan merefleksikan proses serta produk budi daya yang dihasilkan."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-01",
+   "fase": "D",
+   "cabang": "Prakarya Kerajinan",
+   "elemen": "Observasi dan Eksplorasi",
+   "teks": "Memahami proses observasi dan eksplorasi produk kerajinan berdasarkan karakteristik bentuk, bahan, alat, teknik, prosedur pembuatan sesuai potensi lingkungan/kearifan lokal"
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-02",
+   "fase": "D",
+   "cabang": "Prakarya Kerajinan",
+   "elemen": "Desain/Perencanaan",
+   "teks": "Merancang desain produk kerajinan menggunakan bahan, alat, teknik, dan prosedur pembuatan, dengan mempertimbangkan potensi lingkungan/kearifan lokal."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-03",
+   "fase": "D",
+   "cabang": "Prakarya Kerajinan",
+   "elemen": "Produksi",
+   "teks": "Membuat produk kerajinan sesuai dengan rancangan serta menampilkan melalui displai produk yang sesuai."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-KERAJINAN-D-04",
+   "fase": "D",
+   "cabang": "Prakarya Kerajinan",
+   "elemen": "Refleksi dan Evaluasi",
+   "teks": "Pada akhir fase D, murid mampu merefleksikan proses observasi, eksplorasi, desain, dan mengevaluasi produk kerajinan."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-01",
+   "fase": "D",
+   "cabang": "Prakarya Pengolahan",
+   "elemen": "Observasi dan Eksplorasi",
+   "teks": "Mengidentifikasi dan mengomunikasikan karakteristik bahan, alat, teknik pengolahan, pengemasan, dan penyajian produk olahan pangan dan atau nonpangan sesuai potensi lingkungan."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-02",
+   "fase": "D",
+   "cabang": "Prakarya Pengolahan",
+   "elemen": "Perencanaan",
+   "teks": "Merancang modifikasi bahan, alat, atau teknik pengolahan, pengemasan atau penyajian produk olahan pangan dan atau nonpangan."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-03",
+   "fase": "D",
+   "cabang": "Prakarya Pengolahan",
+   "elemen": "Produksi",
+   "teks": "Membuat, mengemas, dan menyajikan produk olahan pangan dan atau nonpangan hasil rancangan modifikasi dengan menerapkan K3 (kesehatan dan keselamatan kerja)."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-PENGOLAHAN-D-04",
+   "fase": "D",
+   "cabang": "Prakarya Pengolahan",
+   "elemen": "Refleksi dan Evaluasi",
+   "teks": "Mengevaluasi dan merefleksi setiap tahapan produksi olahan pangan dan atau nonpangan hasil modifikasi."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-01",
+   "fase": "D",
+   "cabang": "Prakarya Rekayasa",
+   "elemen": "Observasi dan Eksplorasi",
+   "teks": "Menganalisis aspek-aspek yang penting diobservasi dalam pengembangan produk rekayasa dan mengeksplorasi produk rekayasa teknologi tepat guna yang kreatif, inovatif, dan bernilai ergonomis berdasarkan karakteristik bahan, alat, teknik, atau prosedur pembuatan."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-02",
+   "fase": "D",
+   "cabang": "Prakarya Rekayasa",
+   "elemen": "Desain/Perencanaan",
+   "teks": "Merancang desain produk rekayasa teknologi tepat guna yang bernilai ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan dengan memperhatikan potensi dan dampak lingkungan yang siap dikembangkan menjadi model."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-03",
+   "fase": "D",
+   "cabang": "Prakarya Rekayasa",
+   "elemen": "Produksi",
+   "teks": "Membuat model/prototipe produk rekayasa teknologi tepat guna yang bernilai ergonomis sesuai dengan kebutuhan lingkungan dan/atau kearifan lokal melalui modifikasi bentuk, alat, teknik, atau prosedur pembuatan serta berdampak pada lingkungan maupun kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PKY-REKAYASA-D-04",
+   "fase": "D",
+   "cabang": "Prakarya Rekayasa",
+   "elemen": "Refleksi dan Evaluasi",
+   "teks": "Merefleksikan proses dan hasil observasi, eksplorasi, desain, dan evaluasi produk berdasarkan fungsi dan nilai guna."
+  }
+ ]
+}

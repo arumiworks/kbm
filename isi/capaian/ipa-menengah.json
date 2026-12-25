@@ -1,0 +1,55 @@
+{
+ "kode": "IPA",
+ "nama": "Ilmu Pengetahuan Alam",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-01",
+   "fase": "D",
+   "elemen": "Pemahaman IPA",
+   "teks": "Menelaah hasil identifikasi makhluk hidup sesuai dengan karakteristiknya; menganalisis klasifikasi, sifat, dan perubahan materi; menganalisis sistem organisasi kehidupan, fungsi, serta kelainan atau gangguan yang muncul pada sistem organ; menganalisis interaksi antar makhluk hidup dan lingkungannya dalam merancang upaya-upaya untuk mencegah dan mengatasi perubahan iklim; menganalisis pewarisan sifat; membuat bioteknologi konvensional di lingkungan sekitarnya; menerapkan pengukuran terhadap aspek fisis dalam kehidupan sehari-hari; menganalisis ragam gerak, gaya, dan tekanan; menganalisis hubungan usaha dan energi; menganalisis pengaruh kalor dan perpindahannya terhadap perubahan suhu; menganalisis gelombang dan pemanfaatannya dalam kehidupan sehari-hari; menganalisis gejala kemagnetan dan kelistrikan untuk menyelesaikan tantangan yang dihadapi dalam kehidupan sehari-hari termasuk pemanfaatan sumber energi listrik ramah lingkungan; menganalisis posisi relatif bumi-bulan-matahari dalam sistem tata surya untuk menjelaskan fenomena alam dan perubahan iklim; serta mengevaluasi keputusan yang tepat untuk menghindari zat aditif dan adiktif yang membahayakan dirinya dan lingkungan."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-02",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Melakukan pengamatan terhadap fenomena dan peristiwa di sekitarnya dan mencatat hasil pengamatannya dengan memperhatikan karakteristik objek yang diamati."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-03",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mempertanyakan dan Memprediksi",
+   "teks": "Mengidentifikasi pertanyaan yang dapat diselidiki secara ilmiah dan membuat prediksinya."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-04",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Merencanakan dan Melakukan Penyelidikan",
+   "teks": "Merencanakan dan melakukan langkah-langkah operasional untuk menjawab pertanyaan; murid menggunakan alat bantu pengukuran untuk mendapatkan data yang akurat dan memahami adanya potensi kekeliruan dalam penyelidikan."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-05",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Memproses, Menganalisis Data dan Informasi",
+   "teks": "Mengolah data dalam bentuk tabel, grafik, dan model serta menjelaskan hasil pengamatan dan pola atau hubungan pada data; murid mengumpulkan data dari penyelidikan yang dilakukannya, serta menggunakan pemahaman sains untuk mengidentifikasi hubungan dan menarik kesimpulan berdasarkan bukti."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-06",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengevaluasi dan Refleksi",
+   "teks": "Mengidentifikasi sumber ketidakpastian dan kemungkinan penjelasan alternatif dalam rangka mengevaluasi kesimpulan, serta menjelaskan cara spesifik untuk meningkatkan kualitas data."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-IPA-D-07",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan Hasil",
+   "teks": "Mengomunikasikan hasil penyelidikan secara sistematis dan utuh yang ditunjang dengan argumen dan bahasa yang sesuai konteks penyelidikan."
+  }
+ ]
+}

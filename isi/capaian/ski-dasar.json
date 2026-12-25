@@ -1,0 +1,103 @@
+{
+ "kode": "SKI",
+ "nama": "Sejarah Kebudayaan Islam",
+ "acuan": "cp-madrasah-9941-2025",
+ "capaian": [
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-01",
+   "fase": "B",
+   "elemen": "Pemahaman Konsep",
+   "teks": "Mengidentifikasi kehidupan masyarakat Arab sebelum Islam; menggambarkan kehidupan dan kepribadian Rasulullah saw.; mendeskripsikan peristiwa kerasulan Rasulullah saw.; menceritakan ketabahan Rasulullah saw. dan para sahabat dalam berdakwah; memahami kronologi hijrah Rasulullah saw.; menceritakan dan merefleksikan peristiwa Isra Mikraj Rasulullah saw. dalam kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-02",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Mengidentifikasi sejarah perkembangan Islam yang relevan hingga saat ini."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-03",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mempertanyakan dan memprediksi",
+   "teks": "Merumuskan pertanyaan kritis yang dapat diteliti secara ilmiah dan membuat hipotesis sederhana dari pertanyaan tersebut."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-04",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Merencanakan dan melakukan penyelidikan",
+   "teks": "Menyusun rencana peyelidikan, seperti studi literatur atau wawancara untuk mengumpulkan data guna menjawab pertanyaan yang telah dirumuskan; mengumpulkan data dari sumber primer/sekunder (Al-Qur’an, Hadis, buku sejarah)."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-05",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Memproses, menganalisis data dan informasi",
+   "teks": "Mengolah data dalam bentuk peta konsep sejarah perkembangan Islam."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-06",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengevaluasi dan Refleksi",
+   "teks": "Mengidentifikasi kemungkinan penjelasan alternatif dalam rangka mengevaluasi kesimpulan; merefleksikan ibrah atau pembelajaran yang diperoleh dari peristiwa yang diteliti, dihubungkan dengan konteks kehidupan kontemporer."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-B-07",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan hasil",
+   "teks": "Mengomunikasikan hasil penelitian secara sistematis dan utuh dalam bentuk laporan tertulis, presentasi, poster, infografik, ataupun sejenisnya."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-01",
+   "fase": "C",
+   "elemen": "Pemahaman Konsep",
+   "teks": "Merefleksikan dakwah Rasulullah saw. kepada kelompok nonmuslim di Madinah; menceritakan dan merefleksikan peristiwa menjelang akhir hayat Rasulullah saw. dalam kehidupan sehari-hari; merefleksikan kisah keteladanan Abu Bakar Ash-Shiddiq, Umar bin Khattab, Usman bin Affan, dan Ali bin Abi Thalib dalam kehidupan sehari-hari; menganalisis biografi Wali Sanga dalam mengembangkan Islam di Indonesia."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-02",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Mengidentifikasi sejarah perkembangan Islam yang relevan hingga saat ini."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-03",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mempertanyakan dan memprediksi",
+   "teks": "Merumuskan pertanyaan kritis yang dapat diteliti secara ilmiah dan membuat hipotesis sederhana dari pertanyaan tersebut."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-04",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Merencanakan dan melakukan penyelidikan",
+   "teks": "Menyusun rencana peyelidikan seperti studi literatur atau wawancara untuk mengumpulkan data guna menjawab pertanyaan yang telah dirumuskan; mengumpulkan data dari sumber primer/sekunder (Al-Qur’an, Hadis, buku sejarah)."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-05",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Memproses, menganalisis data dan informasi",
+   "teks": "Mengolah data dalam bentuk peta konsep sejarah perkembangan Islam."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-06",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengevaluasi dan Refleksi",
+   "teks": "Mengidentifikasi kemungkinan penjelasan alternatif dalam rangka mengevaluasi kesimpulan; merefleksikan ibrah atau pembelajaran yang diperoleh dari peristiwa yang diteliti, dihubungkan dengan konteks kehidupan kontemporer."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-SKI-C-07",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan hasil",
+   "teks": "Mengomunikasikan hasil penelitian secara sistematis dan utuh dalam bentuk laporan tertulis, presentasi, poster, infografik, ataupun sejenisnya."
+  }
+ ]
+}

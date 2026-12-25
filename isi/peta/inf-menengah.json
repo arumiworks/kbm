@@ -21,6 +21,9 @@
     "Murid mampu menjelaskan empat fondasi berpikir komputasional: dekomposisi, pengenalan pola, abstraksi, dan algoritma.",
     "Murid mampu memecah masalah sehari-hari menjadi bagian-bagian yang lebih kecil.",
     "Murid mampu menyusun langkah penyelesaian masalah secara runtut."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
    ]
   },
   {
@@ -34,6 +37,9 @@
     "Murid mampu menyebutkan komponen perangkat keras komputer beserta fungsinya.",
     "Murid mampu menjelaskan peran perangkat lunak dan sistem operasi.",
     "Murid mampu mendeskripsikan alur kerja komputer dari masukan, pemrosesan, penyimpanan, sampai keluaran."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -47,6 +53,9 @@
     "Murid mampu menjelaskan cara kerja mesin pencari di internet.",
     "Murid mampu menggunakan kata kunci yang tepat untuk menemukan informasi.",
     "Murid mampu menilai kualitas informasi dan kredibilitas sumber informasi digital."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -60,6 +69,9 @@
     "Murid mampu membuat dokumen dengan aplikasi pengolah dokumen.",
     "Murid mampu memformat teks, paragraf, dan halaman dokumen.",
     "Murid mampu menyisipkan tabel dan gambar ke dalam dokumen."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -73,6 +85,9 @@
     "Murid mampu mengenali himpunan data terstruktur dalam kehidupan sehari-hari.",
     "Murid mampu membedakan data terstruktur dan data tidak terstruktur.",
     "Murid mampu menyajikan data sederhana dalam bentuk tabel."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
    ]
   },
   {
@@ -86,6 +101,10 @@
     "Murid mampu menjelaskan konsep lembar kerja: sel, baris, kolom, dan rentang.",
     "Murid mampu memasukkan dan memformat data pada lembar kerja.",
     "Murid mampu menggunakan rumus aritmetika sederhana pada lembar kerja."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01",
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -99,6 +118,9 @@
     "Murid mampu membuat kata sandi yang aman.",
     "Murid mampu menjelaskan pentingnya menjaga rekam jejak digital.",
     "Murid mampu memilah informasi yang bersifat privat dan publik."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -112,6 +134,9 @@
     "Murid mampu menuliskan instruksi dengan kosakata terbatas atau simbol.",
     "Murid mampu menuliskan algoritma sederhana dalam format pseudocode.",
     "Murid mampu menguji urutan instruksi dan memperbaikinya."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
    ]
   },
   {
@@ -125,6 +150,9 @@
     "Murid mampu menjelaskan konsep jaringan lokal dan internet.",
     "Murid mampu membedakan konektivitas kabel dan nirkabel.",
     "Murid mampu menjelaskan penerapan jaringan dalam kehidupan sehari-hari."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -138,6 +166,9 @@
     "Murid mampu mengenal ekosistem media pers digital.",
     "Murid mampu membedakan fakta, opini, dan hoaks.",
     "Murid mampu memeriksa kebenaran informasi sebelum membagikannya."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -151,6 +182,9 @@
     "Murid mampu menerapkan berpikir komputasional pada persoalan dengan himpunan data berstruktur sederhana.",
     "Murid mampu menjelaskan cara mencari data pada himpunan data bervolume kecil.",
     "Murid mampu mengurutkan data dengan langkah yang runtut."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
    ]
   },
   {
@@ -164,6 +198,10 @@
     "Murid mampu menggunakan fungsi statistik dasar pada lembar kerja.",
     "Murid mampu menggunakan referensi sel relatif dan absolut.",
     "Murid mampu menggunakan fungsi logika sederhana untuk mengolah data."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01",
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -177,6 +215,9 @@
     "Murid mampu membuat salindia dengan aplikasi presentasi.",
     "Murid mampu menata teks, gambar, dan grafik agar salindia mudah dipahami.",
     "Murid mampu menyampaikan presentasi dengan runtut."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -190,6 +231,9 @@
     "Murid mampu menuliskan percabangan dalam pseudocode.",
     "Murid mampu menuliskan perulangan dalam pseudocode.",
     "Murid mampu menelusuri jalannya pseudocode untuk memeriksa hasilnya."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
    ]
   },
   {
@@ -203,6 +247,9 @@
     "Murid mampu mengenali jenis ruang publik virtual.",
     "Murid mampu menerapkan toleransi dan empati saat berinteraksi di dunia digital.",
     "Murid mampu menjelaskan dampak perundungan digital dan cara menghadapinya."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -216,6 +263,9 @@
     "Murid mampu memilih jenis grafik yang sesuai dengan data.",
     "Murid mampu membuat grafik dari data pada lembar kerja.",
     "Murid mampu menarik kesimpulan sederhana dari data yang disajikan."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
    ]
   },
   {
@@ -229,6 +279,9 @@
     "Murid mampu menerapkan berpikir komputasional pada masalah komputasi.",
     "Murid mampu memodelkan hubungan antarobjek dengan graf sederhana.",
     "Murid mampu membandingkan beberapa cara penyelesaian dan memilih yang paling efisien."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
    ]
   },
   {
@@ -242,6 +295,9 @@
     "Murid mampu merencanakan konten digital sesuai tujuan dan sasaran.",
     "Murid mampu memanfaatkan perangkat teknologi digital untuk memproduksi konten.",
     "Murid mampu menilai dan memperbaiki konten yang dibuat."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -255,6 +311,9 @@
     "Murid mampu memilih saluran yang tepat untuk menyebarkan konten digital.",
     "Murid mampu menghargai hak cipta saat menyebarkan konten.",
     "Murid mampu menyebarkan konten dengan memperhatikan etika dan keamanan."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -268,6 +327,9 @@
     "Murid mampu menuliskan pseudocode untuk mengolah himpunan data sederhana.",
     "Murid mampu menggabungkan urutan, percabangan, dan perulangan dalam satu solusi.",
     "Murid mampu menguji pseudocode dengan beberapa contoh data."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01"
    ]
   },
   {
@@ -281,6 +343,9 @@
     "Murid mampu menyebutkan jenis malware dan cara penyebarannya.",
     "Murid mampu menerapkan langkah pengamanan perangkat dari malware.",
     "Murid mampu mengenali tanda perangkat yang terkena malware."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -294,6 +359,9 @@
     "Murid mampu melindungi data pribadi dan identitas digital.",
     "Murid mampu mengatur privasi akun dan aplikasi.",
     "Murid mampu menggunakan teknologi digital dengan kesadaran penuh (mindfulness)."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   },
   {
@@ -307,6 +375,10 @@
     "Murid mampu merumuskan masalah sehari-hari yang dapat diselesaikan dengan data.",
     "Murid mampu mengolah data dengan lembar kerja untuk menyelesaikan masalah.",
     "Murid mampu menyajikan hasil pengolahan data dengan aplikasi presentasi."
+   ],
+   "cp": [
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-01",
+    "CP-UMUM-SMP-BSKAP-046-2025-INF-D-02"
    ]
   }
  ]

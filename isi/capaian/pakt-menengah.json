@@ -1,0 +1,31 @@
+{
+ "kode": "PAKT",
+ "nama": "Pendidikan Agama Katolik dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-01",
+   "fase": "D",
+   "elemen": "Pribadi murid",
+   "teks": "Murid memahami manusia sebagai citra Allah yang unik, sebagai laki-laki dan perempuan; memahami kemampuan dan keterbatasan; memahami diri yang tumbuh dan berkembang karena peran keluarga, teman, sekolah dan gereja."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-02",
+   "fase": "D",
+   "elemen": "Yesus Kristus",
+   "teks": "Murid memahami pribadi Yesus yang berbelas kasih, pengampun, dan pendoa; memahami pribadi dan karya Yesus sebagai pemenuhan janji Allah, yang mewartakan kerajaan Allah melalui sabda, perbuatan, dan mukjizat-Nya; memahami Yesus yang memanggil dan mengutus para murid-Nya; memahami sengsara, wafat, dan kebangkitan Yesus, peristiwa Yesus naik ke surga; memahami Yesus yang mengutus Roh Kudus, Roh Kudus memberi kekuatan bagi para murid dan umat manusia."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-03",
+   "fase": "D",
+   "elemen": "Gereja",
+   "teks": "Murid memahami gereja sebagai komunitas, karya pelayanan (Kerygma, Liturgia, Martyria, Koinonia, dan Diakonia), gereja sebagai sakramen; memahami sakramen-sakramen inisiasi yaitu aptis, ekaristi, dan krisma; memahami sakramen tobat dan sakramen pengurapan orang sakit; memahami makna sakramen perkawinan, sakramen imamat dalam membangun masa depan."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKT-D-04",
+   "fase": "D",
+   "elemen": "Masyarakat",
+   "teks": "Murid memahami kebebasan sebagai anak-anak Allah dan sabda bahagia dalam upaya membangun kehidupan bersama; memahami Allah sebagai sumber keselamatan sejati dan menanggapinya dengan beriman, hidup dalam kebersamaan dengan jemaat serta mengikuti teladan Bunda Maria; memahami hak dan kewajiban anggota gereja dan masyarakat; memahami pentingnya menghargai keluhuran martabat manusia dengan mengembangkan budaya kehidupan, keadilan dan kejujuran; memahami alam sebagai rumah kita bersama (Ensiklik Laudato Si); memahami sikap gereja Katolik terhadap agama dan kepercayaan lain (Nostra Aetate), membangun kebersamaan dengan semua orang."
+  }
+ ]
+}

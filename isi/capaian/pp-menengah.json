@@ -1,0 +1,31 @@
+{
+ "kode": "PP",
+ "nama": "Pendidikan Pancasila",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-01",
+   "fase": "D",
+   "elemen": "Pancasila",
+   "teks": "Memahami sejarah kelahiran Pancasila; memahami kedudukan Pancasila sebagai dasar negara, pandangan hidup bangsa, dan ideologi negara serta penerapannya dalam kehidupan sehari-hari; memahami makna keterkaitan Pancasila dengan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945, Bhinneka Tunggal Ika, dan Negara Kesatuan Republik Indonesia."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-02",
+   "fase": "D",
+   "elemen": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+   "teks": "Menerapkan norma dan aturan; memahami tata urutan peraturan perundang-undangan yang berlaku di Indonesia; menggunakan hak dan menerapkan kewajiban sebagai warga negara; memahami sejarah, fungsi, dan kedudukan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945; mempraktikkan kemerdekaan berpendapat sebagai warga negara dalam era keterbukaan informasi."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-03",
+   "fase": "D",
+   "elemen": "Bhinneka Tunggal Ika",
+   "teks": "Mengidentifikasi keberagaman suku bangsa, agama dan kepercayaan, ras, dan antargolongan dalam bingkai Bhinneka Tunggal Ika dan menerima keberagaman dalam kehidupan bermasyarakat; memahami pentingnya pelestarian tradisi, kearifan lokal, dan budaya daerah sebagai identitas nasional; menumbuhkan sikap tanggung jawab dan berperan aktif melestarikan praktik tradisi, kearifan lokal, dan budaya daerah dalam masyarakat global."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PP-D-04",
+   "fase": "D",
+   "elemen": "Negara Kesatuan Republik Indonesia",
+   "teks": "Memahami Proklamasi Kemerdekaan Republik Indonesia; memahami wilayah Negara Kesatuan Republik Indonesia dalam konteks wawasan nusantara; berpartisipasi aktif untuk menjaga keutuhan wilayah Negara Kesatuan Republik Indonesia."
+  }
+ ]
+}

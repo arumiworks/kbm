@@ -1,0 +1,79 @@
+{
+ "kode": "PJOK",
+ "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-01",
+   "fase": "A",
+   "elemen": "Terampil Bergerak",
+   "teks": "Mempraktikkan keterampilan gerak fundamental dan menerapkannya dalam berbagai situasi gerak yang berbeda; mengeksplorasi berbagai strategi gerak; dan mengeksplorasi berbagai konsep gerak serta menyimpulkan efektivitasnya."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-02",
+   "fase": "A",
+   "elemen": "Belajar Melalui Gerak",
+   "teks": "Menaati peraturan untuk menumbuhkan fair play di dalam berbagai aktivitas jasmani; menerapkan strategi kolaborasi ketika berpartisipasi dalam aktivitas jasmani."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-03",
+   "fase": "A",
+   "elemen": "Bergaya Hidup Aktif",
+   "teks": "Berpartisipasi di dalam berbagai aktivitas jasmani dan mengidentifikasi manfaatnya."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-A-04",
+   "fase": "A",
+   "elemen": "Memilih Hidup yang Menyehatkan",
+   "teks": "Mengenali gaya hidup aktif dan sehat; mengenali manfaat komponen makanan bergizi seimbang; serta mengenali situasi dan potensi yang berisiko terhadap kesehatan dan keselamatan serta strategi mencari bantuan kepada orang dewasa terpercaya."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-01",
+   "fase": "B",
+   "elemen": "Terampil Bergerak",
+   "teks": "Menghaluskan keterampilan gerak fundamental dan menerapkannya dalam situasi gerak yang baru; menyesuaikan strategi gerak untuk mendapatkan capaian keterampilan gerak; dan memperagakan berbagai konsep gerak yang dapat diterapkan dalam rangkaian gerak."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-02",
+   "fase": "B",
+   "elemen": "Belajar Melalui Gerak",
+   "teks": "Menerapkan strategi gerak sederhana dan memecahkan masalah gerak; menerapkan peraturan untuk menumbuhkan fair play di dalam berbagai aktivitas jasmani; dan berpartisipasi secara positif dalam kelompok atau tim di dalam berbagai aktivitas jasmani."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-03",
+   "fase": "B",
+   "elemen": "Bergaya Hidup Aktif",
+   "teks": "Berpartisipasi dalam berbagai aktivitas jasmani dan mengenali faktor-faktor yang menyebabkan aktivitas jasmani menyenangkan."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-B-04",
+   "fase": "B",
+   "elemen": "Memilih Hidup yang Menyehatkan",
+   "teks": "Mengenali risiko kesehatan akibat gaya hidup dan berbagai aktivitas jasmani untuk pencegahannya; mengidentifikasi pola makan sehat dan bergizi seimbang sesuai rekomendasi kesehatan untuk menunjang aktivitas sehari-hari; dan mempraktikkan penanganan cedera ringan sesuai pemahaman tentang prinsip pertolongan pertama."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-01",
+   "fase": "C",
+   "elemen": "Terampil Bergerak",
+   "teks": "Menyesuaikan keterampilan gerak melintasi berbagai situasi gerak; mentransfer strategi gerak yang sudah dikuasai ke dalam berbagai situasi gerak yang berbeda; dan menginvestigasi berbagai konsep gerak yang dapat diterapkan untuk meningkatkan capaian keterampilan gerak"
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-02",
+   "fase": "C",
+   "elemen": "Belajar Melalui Gerak",
+   "teks": "Menguji efektivitas penerapan strategi gerak dalam berbagai situasi gerak; merancang peraturan alternatif dan modifikasi permainan untuk mendukung fair play dan partisipasi inklusif; dan menjalankan berbagai peran untuk mencapai keberhasilan kelompok atau tim di dalam berbagai aktivitas jasmani."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-03",
+   "fase": "C",
+   "elemen": "Bergaya Hidup Aktif",
+   "teks": "Berpartisipasi dalam aktivitas jasmani dan menjelaskan pengaruh aktivitas jasmani yang teratur terhadap kesehatan; mengidentifikasi rekomendasi aktivitas jasmani serta pencegahan perilaku sedenter."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PJOK-C-04",
+   "fase": "C",
+   "elemen": "Memilih Hidup yang Menyehatkan",
+   "teks": "Mengidentifikasi dan menghubungkan antara gaya hidup, risiko kesehatan, dan aktivitas pencegahannya sesuai rekomendasi otoritas kesehatan; menjelaskan pola makan sehat untuk menunjang aktivitas jasmani berdasarkan informasi kandungan gizi pada makanan; dan mempraktikkan penanganan cedera sedang sesuai pemahaman tentang prinsip pertolongan pertama."
+  }
+ ]
+}

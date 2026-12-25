@@ -1,0 +1,97 @@
+{
+ "kode": "MTK",
+ "nama": "Matematika",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01",
+   "fase": "A",
+   "elemen": "Bilangan",
+   "teks": "Menunjukkan pemahaman dan memiliki intuisi bilangan (number sense) pada bilangan cacah sampai 100; membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, serta melakukan komposisi (menyusun) dan dekomposisi (mengurai) bilangan; melakukan operasi penjumlahan dan pengurangan menggunakan benda-benda konkret yang banyaknya sampai 20; dan menunjukkan pemahaman pecahan sebagai bagian dari keseluruhan melalui konteks membagi sebuah benda atau kumpulan benda sama banyak (pecahan yang diperkenalkan adalah setengah dan seperempat)."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-A-02",
+   "fase": "A",
+   "elemen": "Aljabar",
+   "teks": "Menunjukan pemahaman makna simbol matematika \"=\" dalam suatu kalimat matematika yang terkait dengan penjumlahan dan pengurangan bilangan cacah sampai 20 menggunakan gambar. Contoh:\nMurid dapat mengenali, meniru, dan melanjutkan pola bukan bilangan (misalnya, gambar, warna, bunyi/suara)."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-A-03",
+   "fase": "A",
+   "elemen": "Pengukuran",
+   "teks": "Membandingkan panjang dan berat benda secara langsung, dan membandingkan durasi waktu; mengukur dan mengestimasi panjang dan berat benda menggunakan satuan tidak baku."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-A-04",
+   "fase": "A",
+   "elemen": "Geometri",
+   "teks": "Mengenal berbagai bangun datar (segitiga, segiempat, segi banyak, lingkaran) dan bangun ruang (balok, kubus, kerucut, dan bola); melakukan komposisi (penyusunan) dan dekomposisi (penguraian) suatu bangun datar (segitiga, segiempat, dan segi banyak); dan menentukan posisi benda terhadap benda lain (kanan, kiri, depan belakang, bawah, atas)."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-A-05",
+   "fase": "A",
+   "elemen": "Analisis Data dan Peluang",
+   "teks": "Mengurutkan, menyortir, mengelompokkan, membandingkan, dan menyajikan data dari banyak benda dengan menggunakan turus dan piktogram paling banyak 4 kategori."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01",
+   "fase": "B",
+   "elemen": "Bilangan",
+   "teks": "Memiliki pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000; membaca, menulis, membandingkan, dan mengurutkan bilangan; menentukan dan menggunakan nilai tempat; melakukan komposisi dan dekomposisi bilangan cacah sampai 10.000.\nMurid dapat melakukan dan menyelesaikan masalah operasi bilangan penjumlahan dan pengurangan bilangan cacah sampai 1.000; melakukan dan menyelesaikan masalah operasi perkalian dan pembagian bilangan cacah sampai 100 dengan bantuan benda konkret, gambar dan simbol; mengenal kelipatan dan faktor.\nMurid dapat melakukan perbandingan dan pengurutan pecahan dengan pembilang satu dan antar pecahan dengan penyebut yang sama; mengenal dan dapat menerapkan pecahan senilai, memiliki intuisi pecahan dan desimal, serta dapat menentukan pecahan sebagai desimal dan persen."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-B-02",
+   "fase": "B",
+   "elemen": "Aljabar",
+   "teks": "Menemukan nilai yang tidak diketahui dalam kalimat matematika yang melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100, dengan menggunakan sifat-sifat bilangan dan operasinya.\nMurid dapat mengidentifikasi, meniru, dan mengembangkan pola gambar atau objek sederhana dan pola bilangan membesar dan mengecil yang dapat melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-B-03",
+   "fase": "B",
+   "elemen": "Pengukuran",
+   "teks": "Mengukur panjang dan berat benda menggunakan satuan baku; menentukan hubungan antar-satuan baku panjang (cm, m) dan antar-satuan berat (g, kg); serta mengukur dan mengestimasi luas dan volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-B-04",
+   "fase": "B",
+   "elemen": "Geometri",
+   "teks": "Mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segi banyak); menyusun (komposisi) dan mengurai (dekomposisi) berbagai bangun datar dengan lebih dari satu cara jika memungkinkan."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-B-05",
+   "fase": "B",
+   "elemen": "Analisis Data dan Peluang",
+   "teks": "Mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan)."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-C-01",
+   "fase": "C",
+   "elemen": "Bilangan",
+   "teks": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 1.000.000; membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, melakukan komposisi dan dekomposisi bilangan; menyelesaikan masalah yang berkaitan dengan uang; melakukan operasi penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah sampai 100.000; serta menyelesaikan masalah yang berkaitan dengan KPK dan FPB.\nMurid dapat membandingkan dan mengurutkan berbagai pecahan termasuk pecahan campuran, melakukan operasi penjumlahan dan pengurangan pecahan, serta melakukan operasi perkalian dan pembagian pecahan dengan bilangan asli; mengubah pecahan menjadi berbagai bentuk pecahan lain, serta membandingkan dan mengurutkan bilangan desimal (satu angka di belakang koma)."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-C-02",
+   "fase": "C",
+   "elemen": "Aljabar",
+   "teks": "Menemukan nilai yang belum diketahui dalam kalimat matematika yang melibatkan penjumlahan, pengurangan, perkalian, dan pembagian pada bilangan cacah sampai 1000 dengan menggunakan sifat-sifat bilangan dan operasinya.\nMurid dapat mengidentifikasi, meniru, dan mengembangkan pola bilangan membesar dan mengecil yang melibatkan perkalian dan pembagian; bernalar secara proporsional untuk menyelesaikan masalah sehari-hari dengan rasio satuan; menggunakan operasi perkalian dan pembagian dalam menyelesaikan masalah sehari- hari yang terkait dengan proporsi."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-C-03",
+   "fase": "C",
+   "elemen": "Pengukuran",
+   "teks": "Menentukan keliling dan luas berbagai bentuk bangun datar (segitiga, segiempat, dan segi banyak) serta gabungannya; menghitung durasi waktu dan mengukur besar sudut pada bangun datar atau yang dibentuk dari dua garis berpotongan."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-C-04",
+   "fase": "C",
+   "elemen": "Geometri",
+   "teks": "Mengkonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya) dan mengenali visualisasi spasial (bagian depan, atas, dan samping); membandingkan karakteristik antar bangun datar dan antar bangun ruang; serta menentukan lokasi pada peta yang menggunakan sistem berpetak."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-MTK-C-05",
+   "fase": "C",
+   "elemen": "Analisis Data dan Peluang",
+   "teks": "Mengurutkan, membandingkan, menyajikan, dan menganalisis data banyak benda dan data hasil pengukuran dalam bentuk gambar, piktogram, diagram batang, dan tabel frekuensi untuk mendapatkan informasi; menentukan kejadian dengan kemungkinan yang lebih besar atau lebih kecil dalam suatu percobaan acak."
+  }
+ ]
+}

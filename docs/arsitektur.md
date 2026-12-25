@@ -10,7 +10,8 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 |---|---|
 | `isi/modul/<id>/` | `modul.json` berisi status dan catatan perubahan. `versi/<nomor>.json` berisi modulnya |
 | `isi/peta/` | Daftar topik per mata pelajaran, untuk melihat yang belum punya modul |
-| `isi/acuan/` | Capaian dan peraturan |
+| `isi/capaian/` | Teks CP resmi, disalin apa adanya |
+| `isi/acuan/` | Daftar peraturan, dan `struktur.json` berisi jam pelajaran resmi |
 | `isi/ujian/` | Paket soal ujian dan kuncinya |
 | `isi/riset/` | Ringkasan artikel, topik pencarian, dan DOI yang ditolak |
 | `isi/bahan/` | Gambar dan animasi yang dipakai modul |
@@ -34,7 +35,9 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 - **Strategi di modul bersifat pilihan** di skema supaya versi lama tetap sah. Modul baru wajib mengisinya.
 
 - **Satu isi, tiga format cetak.** RPP, RPM, dan modul ajar disusun dari modul yang sama. Urutan bagiannya di `skema/format.ts`, tata letaknya di `web/pdf/dokumen.ts`. Berkas PDF dibuat di browser dengan pdfmake, jadi hasilnya sama di semua perangkat dan server tidak terbebani. `npm run pdf -- <id modul>` membuat berkas yang sama untuk diperiksa agent. Hurufnya hanya memuat aksara Latin, jadi modul beraksara Arab atau Jawa butuh huruf tambahan. Identitas sekolah dan guru hanya disimpan di perangkat pengguna.
-- **Topik peta kurikulum disalin dari SIGRAK** dengan izin pemiliknya: hanya topik, tujuan, dan jam. `node skrip/impor-peta.ts <folder>` menulis ulang semuanya, jadi jangan menyunting `isi/peta/` dengan tangan. Daftar SMP dan MTs masih ditinjau di sana, dan halamannya menyebutkan itu. Topik ditautkan di `modul.json`, bukan di berkas versi, supaya versi yang sudah terbit tidak berubah.
+- **Topik peta kurikulum disalin dari SIGRAK** dengan izin pemiliknya: hanya topik, tujuan, jam, teks CP, dan kecocokannya. `node skrip/impor-peta.ts <folder>` menulis ulang semuanya, jadi jangan menyunting `isi/peta/` dengan tangan. Daftar SMP dan MTs masih ditinjau di sana, dan halamannya menyebutkan itu. Topik ditautkan di `modul.json`, bukan di berkas versi, supaya versi yang sudah terbit tidak berubah.
+- **Yang wajib dan yang boleh disusun dipisahkan.** CP dan jumlah jam setahun berasal dari peraturan. Tujuan pembelajaran (TP) dan alurnya (ATP) disusun guru dari CP, dan susunan SIGRAK hanya salah satu contohnya. Halaman peta menyebutkan keduanya. `npm run cek:isi` menolak topik tanpa CP, jam yang berbeda dari struktur kurikulum, dan modul terbit yang tidak mengutip CP.
+- **Topik yang tidak cocok dengan CP ditandai**, tidak dihapus. Daftarnya di `skrip/catatan-cp.ts`. Kecocokan isi baru diperiksa untuk mata pelajaran umum SD dan PAI SD. Untuk yang lain, topiknya sudah tertaut ke CP tetapi tujuannya belum dibandingkan satu per satu.
 - **Sinkronisasi satu arah tanpa kunci.** Aplikasi sekolah mengambil sendiri isi yang berubah. Aturannya di [sinkronisasi.md](sinkronisasi.md).
 - **Speaking memakai Whisper di Workers AI.** Rekaman diubah menjadi teks, lalu halaman membandingkannya dengan kalimat latihan. Rekaman dan teksnya tidak disimpan. AI tidak memberi nilai, karena penelitian di `isi/riset` mencatat umpan balik pengucapannya lemah. Izin orang tua diurus tiap guru di luar aplikasi.
 - **Jatah AI dipakai bersama.** API hanya menerima rekaman dari halaman sendiri, paling lama satu menit, dan dibatasi 60 rekaman per menit untuk satu alamat internet di satu lokasi Cloudflare.

@@ -14,7 +14,7 @@ import { buatPdf } from '../web/pdf/buat.ts'
 
 vi.mock('../web/pdf/buat.ts', () => ({ buatPdf: vi.fn(), siapkanGambar: async () => ({}) }))
 
-const { modul, riset, ujian, speaking, peta } = bacaIsi('isi')
+const { modul, riset, ujian, speaking, peta, capaian } = bacaIsi('isi')
 const ringkas = (m: (typeof modul)[number]) => {
   const { isi, versi } = m.versi[0]!
   return { ...isi, id: m.meta.id, status: m.meta.status, versi, pertemuan: isi.alokasi.pertemuan, diperbarui: '2026-12-25', mode: isi.strategi?.mode.pilihan ?? null, pendekatan: isi.strategi?.pendekatan ?? [], daerah: isi.strategi?.konteksLokal?.kabupaten ?? null }
@@ -26,7 +26,7 @@ let balas: (url: string) => Response
 beforeEach(() => {
   balas = (url) => {
     if (url.endsWith('/peta')) return Response.json({ peta: [{ ...mat4, jumlah: 6, terisi: 1, terbit: 0 }] })
-    if (url.includes('/peta/')) return Response.json({ ...mat4, jumlah: 6, topik: mat4.topik.map((t, i) => ({ ...t, modul: i === 1 ? [{ id: 'mat-b-4-pecahan-senilai', judul: 'Pecahan senilai', status: 'contoh' }] : [] })) })
+    if (url.includes('/peta/')) return Response.json({ ...mat4, jumlah: 6, jamResmi: 180, naskah: ['Naskah uji'], capaian: capaian.find((c) => c.kode === 'MTK')!.capaian.filter((c) => c.fase === 'B'), topik: mat4.topik.map((t, i) => ({ ...t, modul: i === 1 ? [{ id: 'mat-b-4-pecahan-senilai', judul: 'Pecahan senilai', status: 'contoh' }] : [] })) })
     if (url.includes('/riset')) return Response.json({ riset: riset.map((r) => ({ ...r, modul: [] })) })
     if (url.endsWith('/ujian')) return Response.json({ ujian: ujian.map(({ soal, ...u }) => ({ ...u, jumlahSoal: soal.length })) })
     if (url.endsWith('/speaking')) return Response.json({ speaking: speaking.map((x) => ({ ...x, jumlahBaca: x.baca.length, jumlahJawab: x.jawab.length })) })
@@ -97,6 +97,9 @@ it('menampilkan peta kurikulum dan menyalin perintah untuk topik kosong', async 
   cleanup()
   buka('/peta/mtk-4')
   expect((await screen.findByRole('link', { name: 'Pecahan senilai' })).getAttribute('href')).toBe('/modul/mat-b-4-pecahan-senilai')
+  screen.getByText(/180 jam pelajaran setahun, sama dengan struktur kurikulum resmi/)
+  screen.getByText('Baca teks CP Fase B')
+  expect(screen.getAllByText('CP: Bilangan').length).toBeGreaterThan(0)
   const tombol = screen.getAllByRole('button', { name: /Salin perintah/ })
   expect(tombol).toHaveLength(5)
   fireEvent.click(tombol[0]!)

@@ -1,0 +1,97 @@
+{
+ "kode": "PAI",
+ "nama": "Pendidikan Agama Islam dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-A-01",
+   "fase": "A",
+   "elemen": "Al-Qur'an Hadis",
+   "teks": "Membaca dan membedakan huruf hijaiah berharakat, huruf hijaiah bersambung; menghafal Surah al-Fātiḥah, beberapa surah pendek Al-Qur'an, dan hadis tentang kebersihan."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-A-02",
+   "fase": "A",
+   "elemen": "Akidah",
+   "teks": "Menjelaskan dan meyakini rukun iman, iman kepada Allah Swt., beberapa asmaulhusna, dan iman kepada malaikat."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-A-03",
+   "fase": "A",
+   "elemen": "Akhlak",
+   "teks": "Menerapkan akhlak terhadap Allah Swt. dengan menyucikan dan memuji-Nya, dan akhlak terhadap diri sendiri."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-A-04",
+   "fase": "A",
+   "elemen": "Fikih",
+   "teks": "Menerapkan rukun Islam, syahadatain, tata cara bersuci, salat fardu, zikir dan berdoa setelah salat."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-A-05",
+   "fase": "A",
+   "elemen": "Sejarah Peradaban Islam",
+   "teks": "Menceritakan kisah keteladanan beberapa nabi dan rasul."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-B-01",
+   "fase": "B",
+   "elemen": "Al-Qur'an Hadis",
+   "teks": "Membaca, menulis, dan membedakan huruf hijaiah bersambung; menghafal dan menjelaskan beberapa surah pendek, hadis tentang kewajiban salat dan menjaga hubungan baik dengan sesama."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-B-02",
+   "fase": "B",
+   "elemen": "Akidah",
+   "teks": "Menjelaskan dan meyakini sifat-sifat Allah Swt., iman kepada kitab-kitab Allah Swt., beberapa asmaulhusna, dan iman kepada rasul-rasul Allah Swt."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-B-03",
+   "fase": "B",
+   "elemen": "Akhlak",
+   "teks": "Menerapkan akhlak terhadap Allah Swt. dengan berbaik sangka kepada-Nya, akhlak terhadap orang tua, keluarga, dan guru."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-B-04",
+   "fase": "B",
+   "elemen": "Fikih",
+   "teks": "Menerapkan azan dan ikamah, salat jumat dan salat sunah; menjelaskan balig dan tanggung jawab yang menyertainya (taklīf)."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-B-05",
+   "fase": "B",
+   "elemen": "Sejarah Peradaban Islam",
+   "teks": "Menceritakan dan menjelaskan kisah Nabi Muhammad saw. sebelum dan sesudah menjadi rasul periode Makkah."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-C-01",
+   "fase": "C",
+   "elemen": "Al-Qur'an Hadis",
+   "teks": "Membaca, menulis, dan membedakan huruf hijaiah bersambung; menjelaskan beberapa surah pendek dan hadis tentang berbuat baik kepada orang tua, guru, dan teman."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-C-02",
+   "fase": "C",
+   "elemen": "Akidah",
+   "teks": "Menjelaskan dan meyakini beberapa asmaulhusna, iman kepada hari akhir, iman kepada qadā' dan qadar."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-C-03",
+   "fase": "C",
+   "elemen": "Akhlak",
+   "teks": "Menerapkan akhlak terhadap Allah Swt. dengan berdoa dan bertawakal kepada-Nya, akhlak terhadap teman, tetangga, non-muslim, hewan, dan tumbuhan."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-C-04",
+   "fase": "C",
+   "elemen": "Fikih",
+   "teks": "Menerapkan puasa wajib dan sunah, makanan minuman yang halal dan haram, zakat, infak, sedekah, dan wakaf."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAI-C-05",
+   "fase": "C",
+   "elemen": "Sejarah Peradaban Islam",
+   "teks": "Menceritakan dan menjelaskan kisah Nabi Muhammad saw. periode Madinah dan khulafaurasyidin."
+  }
+ ]
+}

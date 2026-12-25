@@ -60,6 +60,23 @@ describe('pemeriksaan isi', () => {
     ubah(`${MAT}/modul.json`, (m) => (m.topik = ['SIGRAK-SD-2026-R1-MTK-K5-01']))
     expect(baca).toThrow(/untuk mat kelas 5/)
   })
+  it('menolak capaian yang bukan kutipan naskah resmi', () => {
+    const cp = 'CP-UMUM-SD-BSKAP-046-2025-MTK-B-01'
+    ubah(`${MAT}/versi/1.0.0.json`, (m) => ((m.perencanaan.kodeCapaian = [cp]), (m.perencanaan.capaian = 'Mengenal pecahan senilai lewat gambar')))
+    expect(baca).toThrow(/bukan kutipan/)
+    ubah(`${MAT}/versi/1.0.0.json`, (m) => (m.perencanaan.capaian = 'Mengenal dan dapat menerapkan pecahan senilai, memiliki intuisi pecahan dan desimal, serta dapat menentukan pecahan sebagai desimal dan persen.'))
+    expect(baca).not.toThrow()
+    ubah(`${MAT}/versi/1.0.0.json`, (m) => (m.perencanaan.kodeCapaian = [cp.replace('-B-', '-C-')]))
+    expect(baca).toThrow(/bukan milik topik/)
+  })
+  it('menolak modul terbit yang belum mengutip CP', () => {
+    ubah(`${MAT}/modul.json`, (m) => ((m.status = 'terbit'), (m.perubahan[0].peninjau = 'Guru Uji')))
+    expect(baca).toThrow(/harus mengutip CP resmi/)
+  })
+  it('menolak jam peta yang berbeda dari struktur kurikulum dan topik tanpa CP', () => {
+    ubah('isi/peta/mtk-dasar.json', (p) => ((p.topik[0].jp += 1), delete p.topik[1].cp))
+    expect(baca).toThrow(/berjumlah 145, padahal struktur kurikulum menulis 144[\s\S]*belum tertaut ke CP|belum tertaut ke CP[\s\S]*berjumlah 145/)
+  })
   it('meminta angka pertama naik saat tujuan berubah', () => {
     const ganti = (m: any) => (m.perencanaan.tujuan[0].teks = 'Tujuan yang baru sama sekali.')
     ubah(`${MAT}/versi/1.0.0.json`, ganti, `${MAT}/versi/1.1.0.json`)
@@ -193,7 +210,7 @@ describe('agent visual', () => {
     await kirim('wudu-hemat-air', 'gambar.png', 800, 800)
     await expect(pasangVisual(akar, 'wudu-hemat-air')).rejects.toThrow(/berbanding/)
     await kirim('wudu-hemat-air', 'gambar.png')
-    ubah('isi/modul/fikih-d-7-wudu/modul.json', (m) => ((m.status = 'terbit'), (m.perubahan[0].peninjau = 'Guru Uji')))
+    ubah('isi/modul/fikih-d-7-wudu/modul.json', (m) => ((m.status = 'terbit'), (m.topik = []), (m.perubahan[0].peninjau = 'Guru Uji')))
     await expect(pasangVisual(akar, 'wudu-hemat-air')).rejects.toThrow(/modul:naik/)
     await kirim(TIGA, 'frame-01.png')
     await kirim('tugas-hantu', 'gambar.png')

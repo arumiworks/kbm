@@ -1,0 +1,63 @@
+{
+ "kode": "QH",
+ "nama": "Al-Qur'an Hadis",
+ "acuan": "cp-madrasah-9941-2025",
+ "capaian": [
+  {
+   "kode": "CP-PAI-BA-MTS-9941-2025-QH-D-01",
+   "fase": "D",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Tajwid",
+   "teks": "Menerapkan hukum bacaan mad tabi’i, mad far’i, dan bacaan garib agar dapat membaca Al-Qur’an secara baik dan benar."
+  },
+  {
+   "kode": "CP-PAI-BA-MTS-9941-2025-QH-D-02",
+   "fase": "D",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Al-Qur'an",
+   "teks": "Merefleksi isi kandungan ayat-ayat Al-Qur’an secara tekstual dan kontekstual tentang kekuasaan dan rahmat Allah Swt., sifat pemurah, optimis dan sabar, infak di jalan Allah Swt., kehidupan dunia yang sementara dan akhirat yang kekal, sikap peduli terhadap masyarakat dan lingkungannya, bersikap jujur dalam bemuamalah, semangat menuntut ilmu."
+  },
+  {
+   "kode": "CP-PAI-BA-MTS-9941-2025-QH-D-03",
+   "fase": "D",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Hadis",
+   "teks": "Merefleksi isi kandungan hadis secara tekstual dan kontekstual tentang kekuasaan dan rahmat Allah Swt., sifat pemurah, optimis dan sabar, infak di jalan Allah Swt., kehidupan dunia yang sementara dan akhirat yang kekal, sikap peduli terhadap masyarakat dan lingkungannya, bersikap jujur dalam bemuamalah, semangat menuntut ilmu."
+  },
+  {
+   "kode": "CP-PAI-BA-MTS-9941-2025-QH-D-04",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Melakukan pengamatan terhadap perilaku masyarakat tentang tema-tema terkait dan mencatat hasil pengamatan."
+  },
+  {
+   "kode": "CP-PAI-BA-MTS-9941-2025-QH-D-05",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Merencanakan dan melakukan penyelidikan",
+   "teks": "Merencanakan dan membuat tahapan, langkah-langkah operasional untuk menjawab pertanyaan."
+  },
+  {
+   "kode": "CP-PAI-BA-MTS-9941-2025-QH-D-06",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Memproses, menganalisis data dan informasi",
+   "teks": "Mengolah data dalam bentuk tabel atau diagram serta menjelaskan hasil pengamatan; menganalisis permasalahan dan informasi."
+  },
+  {
+   "kode": "CP-PAI-BA-MTS-9941-2025-QH-D-07",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengevaluasi dan refleksi",
+   "teks": "Mengidentifikasi kemungkinan penjelasan alternatif dalam rangka memberi ide atau solusi dari permasalahan; mengevaluasi kesimpulan, serta menjelaskan cara spesifik untuk meningkatkan kualitas data."
+  },
+  {
+   "kode": "CP-PAI-BA-MTS-9941-2025-QH-D-08",
+   "fase": "D",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan hasil",
+   "teks": "Mengomunikasikan hasil analisis secara sistematis dan utuh yang ditunjang dengan argumen dan bahasa yang sesuai."
+  }
+ ]
+}

@@ -11,6 +11,7 @@ description: Mencatat Capaian Pembelajaran, standar, atau pedoman kurikulum yang
 4. Isi `digantikanOleh` pada acuan lama **hanya kalau seluruhnya diganti**. Kalau hanya sebagian, keluarkan mata pelajaran itu dari daftar `mapel` acuan lama.
 5. Cari modul yang memakainya: `grep -rl '"id-acuan-lama"' isi/modul`.
 6. Untuk modul yang terpengaruh, ubah `status` di `modul.json` menjadi `perlu_ditinjau`. Jangan mengubah isi versinya.
-7. Jalankan `npm run cek:isi` dan ajukan pull request yang memuat daftar modul terpengaruh.
+7. Kalau CP berubah, perbarui teksnya di `isi/capaian/` dari naskah resmi. Kalau jam berubah, perbarui `isi/acuan/struktur.json`.
+8. Jalankan `npm run cek:isi` dan ajukan pull request yang memuat daftar modul terpengaruh.
 
 Pembaruan isi modulnya dikerjakan terpisah dengan skill `perbarui-modul`, jenis `besar`.

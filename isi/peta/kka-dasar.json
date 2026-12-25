@@ -22,6 +22,9 @@
     "Memahami konsep dekomposisi, pola, abstraksi, dan algoritma.",
     "Menuliskan urutan instruksi secara logis.",
     "Menguji dan memperbaiki instruksi yang dibuat."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01"
    ]
   },
   {
@@ -36,6 +39,9 @@
     "Mengidentifikasi perangkat keras dan perangkat lunak beserta fungsinya.",
     "Menjelaskan hubungan masukan, proses, dan luaran secara sederhana.",
     "Memahami risiko dan langkah perlindungan informasi pribadi."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02"
    ]
   },
   {
@@ -50,6 +56,9 @@
     "Membandingkan penginderaan manusia dan komputer.",
     "Membedakan mesin cerdas dan mesin non-cerdas.",
     "Menganalisis manfaat dan tantangan kecerdasan artifisial dalam kehidupan sehari-hari."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03"
    ]
   },
   {
@@ -64,6 +73,9 @@
     "Memahami cara KA melakukan klasifikasi berdasarkan ciri dan pola.",
     "Membandingkan klasifikasi manual dan klasifikasi oleh KA.",
     "Menjelaskan pengaruh kualitas dan keragaman data input terhadap hasil klasifikasi."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04"
    ]
   },
   {
@@ -75,6 +87,9 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu memilih strategi pemecahan masalah berdasarkan pola."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01"
    ]
   },
   {
@@ -86,6 +101,9 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu menulis langkah terurut, menemukan kesalahan, dan memperbaikinya."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01"
    ]
   },
   {
@@ -97,6 +115,9 @@
    "jp": 8,
    "tujuan": [
     "Peserta didik mampu membuat alur keputusan dan pengulangan sederhana."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01"
    ]
   },
   {
@@ -108,6 +129,9 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu mengolah data sederhana serta memilih visualisasi yang tepat."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02"
    ]
   },
   {
@@ -119,6 +143,9 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu menilai risiko privasi, izin, dan jejak digital."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02"
    ]
   },
   {
@@ -130,6 +157,9 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu menjelaskan secara sederhana hubungan data, pola, dan hasil AI."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03"
    ]
   },
   {
@@ -141,6 +171,9 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu menilai penggunaan AI berdasarkan keadilan, atribusi, dan dampak."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03"
    ]
   },
   {
@@ -152,7 +185,14 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu memperbaiki instruksi berdasarkan evaluasi hasil."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04"
+   ],
+   "catatan": {
+    "jenis": "fase-lain",
+    "teks": "Memakai perangkat AI ada di CP Fase D. CP Fase C hanya meminta menyimulasikan cara kerjanya dengan benda konkret."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-KKA-K6-09",
@@ -163,6 +203,9 @@
    "jp": 6,
    "tujuan": [
     "Peserta didik mampu membandingkan peran manusia dan AI dalam menyelesaikan tugas."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04"
    ]
   },
   {
@@ -174,6 +217,12 @@
    "jp": 4,
    "tujuan": [
     "Peserta didik mampu mengembangkan solusi, mendokumentasikan proses, dan mempresentasikan evaluasi."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-KKA-C-04"
    ]
   }
  ]

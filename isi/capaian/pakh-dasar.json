@@ -1,0 +1,97 @@
+{
+ "kode": "PAKH",
+ "nama": "Pendidikan Agama Khonghucu dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-A-01",
+   "fase": "A",
+   "elemen": "Sejarah Suci",
+   "teks": "Menjelaskan riwayat dan keluarga Nabi Kǒngzǐ (孔子); menginterpretasikan Kisah Keteladanan Anak Berbakti."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-A-02",
+   "fase": "A",
+   "elemen": "Kitab Suci",
+   "teks": "Menjelaskan ayat-ayat suci yang terdapat dalam kitab Bakti (Xiàojīng 孝经), Sìshū (四书) dan Wǔjīng (五经) yang berkaitan dengan kisah anak berbakti dan keteladanan Nabi Kǒngzǐ (孔)."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-A-03",
+   "fase": "A",
+   "elemen": "Keimanan",
+   "teks": "Menjelaskan konsep Tiān (天) dalam agama Khonghucu bahwa manusia diciptakan Tiān (天) melalui kedua orang tua; menginterpretasikan peran keberadaan leluhur dalam kehidupan manusia serta Nabi Kǒngzǐ (孔子) sebagai genta rohani Tiān (天), Tiān Zhī Mùduó (天之木铎)."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-A-04",
+   "fase": "A",
+   "elemen": "Tata Ibadah",
+   "teks": "Menerapkan sikap dalam berdoa dan menghormat, sembahyang kepada Tiān (天), Nabi Kǒngzǐ (孔子), dan leluhur serta perlengkapan sembahyang di altar."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-A-05",
+   "fase": "A",
+   "elemen": "Perilaku Jūnzǐ (君子)",
+   "teks": "Menerapkan sikap bakti dan hormat kepada orang tua sebagai wujud hormat kepada Tiān (天), pembiasaan berdoa sebelum maupun sesudah beraktivitas, dan sikap toleransi dengan teman, serta sikap tanggung jawab terhadap kebutuhan diri sendiri."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-B-01",
+   "fase": "B",
+   "elemen": "Sejarah Suci",
+   "teks": "Menjelaskan tentang watak sejati (xìng 性) menurut pendapat Mèngzǐ (孟子), Zhū Xī (朱熹) sebagai tokoh pembaharuan agama Khonghucu (Rújiào 儒教), keteladanan ibunda Nabi Kǒngzǐ (孔子), ibunda Mèngzǐ (孟子), ibunda Ōuyáng Xiū (欧阳修), dan ibunda Yuè Fēi (岳飛); menginterpretasikan sikap teladan dari murid-murid Nabi Kǒngzǐ (孔子), riwayat Nabi Kǒngzǐ (孔子) sebagai Genta Rohani Tiān (天) (Tiān Zhī Mùduó 天之木铎),"
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-B-02",
+   "fase": "B",
+   "elemen": "Kitab Suci",
+   "teks": "Menjelaskan bagian-bagian kitab suci yang pokok (Sìshū 四书) dan yang mendasari (Wǔjīng 五经), ayat dalam kitab Sìshū (四书) yang berkaitan dengan delapan kebajikan (bādé 八德); menginterpretasikan tiga kesukaan yang membawa faedah dan tiga kesukaan yang membawa celaka."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-B-03",
+   "fase": "B",
+   "elemen": "Keimanan",
+   "teks": "Menjelaskan makna persembahyangan kepada Tiān (天), Nabi Kǒngzǐ (孔子), para suci (shénmíng 神明) dan leluhur, tanda-tanda khusus menjelang wafat Nabi Kǒngzǐ (孔子); menginterpretasikan cita-cita mulia dan semangat belajar Nabi Kǒngzǐ (孔子); menerapkan nilai-nilai delapan keimanan (bāchéngzhēnguī 八诚箴规)."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-B-04",
+   "fase": "B",
+   "elemen": "Tata Ibadah",
+   "teks": "Menjelaskan peralatan dan perlengkapan sembahyang, penataan altar leluhur; menerapkan sikap berdoa (bào xīn bādé 抱心八德), tata cara pelaksanaan ibadah kepada Tiān (天), Nabi Kǒngzǐ (孔子), para suci (shénmíng 神明) dan leluhur di kelenteng/klenteng/bio/miào (庙) dan lǐtáng (礼堂)."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-B-05",
+   "fase": "B",
+   "elemen": "Perilaku Jūnzǐ (君子)",
+   "teks": "Menerapkan sikap dan perilaku luhur Nabi Kǒngzǐ (孔子), teladan murid-murid Nabi Kǒngzǐ (孔子), menghargai waktu, berhati-hati, saling mengasihi sesama manusia, perilaku sesuai dengan delapan kebajikan (bādé 八德), mudah bergaul tanpa membeda-bedakan, berani mengakui kesalahan dan memperbaiki diri."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-C-01",
+   "fase": "C",
+   "elemen": "Sejarah Suci",
+   "teks": "Menjelaskan wahyu Tiān (天) yang diterima oleh para nabi dan raja suci, tokoh-tokoh Rújiào (儒教) serta sumbangsih pemikirannya, sejarah perkembangan agama Khonghucu di Indonesia."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-C-02",
+   "fase": "C",
+   "elemen": "Kitab Suci",
+   "teks": "Menginterpretasikan ayat-ayat dalam kitab Sìshū (四书) dan Wǔjīng (五经) tentang Nabi Kǒngzǐ (孔子) sebagai Tiān Zhī Mùduó (天之木铎), persaudaraan dalam pergaulan, rasa cinta tanah air, empat pantangan sìwù (四勿), dan yang berhubungan dengan konsep sāncái (三才)."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-C-03",
+   "fase": "C",
+   "elemen": "Keimanan",
+   "teks": "Menginterpretasikan bahwa sembahyang adalah pokok dari agama, definisi iman, hukum yīnyáng (阴阳) sebagai dasar hukum alam semesta, konsep Tiga Dasar Kenyataan (sāncái 三才)."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-C-04",
+   "fase": "C",
+   "elemen": "Tata Ibadah",
+   "teks": "Menginterpretasikan hari raya/sembahyang kepada Tiān (天), Nabi Kǒngzǐ (孔子), shénmíng (神明), dan leluhur sebagai wujud kesusilaan (lǐ 礼); menjelaskan perlengkapan dan peralatan sembahyang sehingga menumbuhkan keimanan dan kepribadian luhur."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKH-C-05",
+   "fase": "C",
+   "elemen": "Perilaku Jūnzǐ (君子)",
+   "teks": "Menerapkan sikap cinta kasih kepada seluruh makhluk ciptaan Tiān (天), cinta tanah air, hidup tepasalira dan harmonis kepada sesama, bakti kepada Tiāndìrén (天地人), prinsip empat pantangan (sìwù 四勿) dan lima hubungan kemasyarakatan (wǔlún 五伦) dalam keseharian."
+  }
+ ]
+}
