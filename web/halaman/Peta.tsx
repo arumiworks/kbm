@@ -82,7 +82,7 @@ export function Peta() {
       {!p.dikurasi && <p style={{ marginTop: 24 }}>Daftar topik ini masih ditinjau, jadi urutan dan jamnya bisa berubah.</p>}
       <section className="bagian">
         <h2>Dasar resminya</h2>
-        <div className="bacaan">
+        <div className="dasar">
           {p.capaian.length > 0
             ? <p>Wajib dicapai: Capaian Pembelajaran (CP) Fase {fase}, yang tercapai di akhir kelas {{ A: 2, B: 4, C: 6, D: 9 }[fase]}. Tujuan dan urutan topik di bawah adalah susunan SIGRAK. Guru boleh mengubahnya selama CP tercapai.</p>
             : p.jenis === 'mulok'

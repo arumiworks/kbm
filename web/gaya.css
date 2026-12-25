@@ -84,6 +84,8 @@ main { padding-block: 64px 80px; }
 .peta :is(th, td):not(:first-child) { width: 104px; }
 .peta td a { display: block; min-height: 44px; margin-block: -10px; padding-block: 10px; font-variant-numeric: tabular-nums; }
 .peta .ada { font-weight: 600; }
+.dasar { max-width: 760px; }
+.dasar p { margin-top: 12px; }
 .cp { max-width: 760px; margin-top: 16px; }
 .cp summary { min-height: 44px; align-content: center; cursor: pointer; font-weight: 500; }
 .cp dt { margin-top: 16px; font-weight: 600; }
