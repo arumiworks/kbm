@@ -53,3 +53,8 @@
   .kertas :is(tr, figure, li) { break-inside: avoid; }
   .kertas .lembar { break-before: page; }
 }
+
+@media screen and (max-width: 600px) {
+  .kertas { font-size: 9.5pt; }
+  .kertas :is(th, td) { padding-inline: 3pt; }
+}
