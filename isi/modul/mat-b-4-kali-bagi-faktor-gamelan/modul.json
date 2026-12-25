@@ -1,0 +1,22 @@
+{
+  "id": "mat-b-4-kali-bagi-faktor-gamelan",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-MTK-K4-01"
+  ],
+  "inti": "mat-b-4-kali-bagi-faktor",
+  "varian": {
+    "nama": "Irama gamelan",
+    "cocok": "Cocok kalau muridmu suka musik atau ada gamelan, rebana, atau alat pukul lain di sekitarmu."
+  },
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}

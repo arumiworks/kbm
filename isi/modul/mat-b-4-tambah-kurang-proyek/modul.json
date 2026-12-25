@@ -1,0 +1,22 @@
+{
+  "id": "mat-b-4-tambah-kurang-proyek",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-MTK-K4-01"
+  ],
+  "inti": "mat-b-4-tambah-kurang",
+  "varian": {
+    "nama": "Proyek membaca",
+    "cocok": "Cocok untuk guru kelas yang ingin menyambungkan berhitung dengan kebiasaan membaca setiap hari."
+  },
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}

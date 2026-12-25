@@ -12,16 +12,16 @@
   },
   "perubahan": [
     {
-      "versi": "1.0.0",
-      "tanggal": "2026-12-25",
-      "catatan": "Versi pertama, dibuat sebagai contoh format.",
+      "versi": "2.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Capaian dikutip dari naskah resmi. Miskonsepsi, strategi, skor, dan LKPD takaran ditambahkan.",
       "penulis": "Agent",
       "peninjau": null
     },
     {
-      "versi": "2.0.0",
-      "tanggal": "2026-12-26",
-      "catatan": "Capaian dikutip dari naskah resmi. Miskonsepsi, strategi, skor, dan LKPD takaran ditambahkan.",
+      "versi": "1.0.0",
+      "tanggal": "2026-12-25",
+      "catatan": "Versi pertama, dibuat sebagai contoh format.",
       "penulis": "Agent",
       "peninjau": null
     }

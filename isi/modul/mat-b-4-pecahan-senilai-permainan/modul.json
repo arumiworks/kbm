@@ -1,0 +1,22 @@
+{
+  "id": "mat-b-4-pecahan-senilai-permainan",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-MTK-K4-02"
+  ],
+  "inti": "mat-b-4-pecahan-senilai",
+  "varian": {
+    "nama": "Permainan domino",
+    "cocok": "Cocok kalau muridmu sudah mengenal pecahan dan butuh banyak latihan tanpa mengerjakan soal yang berulang."
+  },
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}

@@ -1,0 +1,488 @@
+{
+  "judul": "Menata kursi pertunjukan",
+  "ringkasan": "Murid merancang tempat duduk untuk pertunjukan kelas dengan perkalian, pembagian, faktor, dan kelipatan.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "melakukan dan menyelesaikan masalah operasi perkalian dan pembagian bilangan cacah sampai 100 dengan bantuan benda konkret, gambar dan simbol; mengenal kelipatan dan faktor.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menghitung perkalian yang hasilnya sampai 100 dengan susunan baris dan memecah bilangan."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menyelesaikan pembagian sampai 100 dan menafsirkan sisanya sesuai cerita."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menemukan semua faktor suatu bilangan dengan menyusun persegi panjang."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menentukan kelipatan dan memakainya untuk menyelesaikan masalah."
+      }
+    ],
+    "prasyarat": [
+      "Murid tahu perkalian sebagai penjumlahan berulang.",
+      "Murid mengenal perkalian dasar 2, 3, 5, dan 10."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan gambar 5 baris berisi 6 kursi. Minta murid menghitungnya tanpa menunjuk satu per satu.",
+      "Tanyakan berapa meja yang dibutuhkan untuk 14 orang kalau satu meja untuk 4 orang."
+    ],
+    "dimensi": [
+      "kolaborasi",
+      "kreativitas",
+      "penalaran-kritis"
+    ],
+    "praktikPedagogis": "Belajar berbasis proyek. Setiap pertemuan menambah satu bagian pada denah, dan denahnya diperbaiki setelah diuji.",
+    "kemitraan": "Panitia acara atau penjaga sekolah menceritakan hal yang harus diperhatikan saat menata kursi, misalnya lorong dan pintu keluar.",
+    "lingkungan": "Ruang kelas atau halaman yang bisa dipakai untuk mencoba beberapa baris kursi.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Kertas berpetak untuk denah",
+      "Potongan kertas kecil sebagai kursi, 60 buah untuk tiap kelompok",
+      "Kursi kelas untuk percobaan",
+      "Pita atau kapur untuk menandai lorong"
+    ],
+    "karakteristikMateri": "Satu susunan baris memuat perkalian, pembagian, dan faktor sekaligus. Persegi panjang 4 baris berisi 6 menunjukkan 4 x 6 = 24, 24 : 4 = 6, serta faktor 4 dan 6.",
+    "miskonsepsi": [
+      {
+        "keliru": "Kelipatan 6 adalah 1, 2, 3, dan 6.",
+        "luruskan": "Itu faktor 6. Kelipatan 6 didapat dari mengalikan 6, yaitu 6, 12, 18, dan seterusnya."
+      },
+      {
+        "keliru": "Sisa pembagian selalu dibuang.",
+        "luruskan": "Kembali ke ceritanya. Kalau 75 bibit harus masuk kotak isi 8, sisa 3 bibit tetap membutuhkan satu kotak lagi."
+      },
+      {
+        "keliru": "Bilangan yang lebih besar pasti punya faktor lebih banyak.",
+        "luruskan": "Bandingkan 12 yang punya enam faktor dan 13 yang hanya punya dua faktor."
+      }
+    ],
+    "lintasDisiplin": "Seni dan Pendidikan Pancasila: menyiapkan pertunjukan dan membagi tugas dengan adil."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-proyek",
+      "berbasis-masalah"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Potongan kertas bisa dipindah dengan cepat saat mencoba susunan kursi."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Denah dikerjakan di meja dan dicoba dengan kursi sungguhan, jadi papan interaktif tidak diperlukan."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Baris dan isi",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat 24 potongan kertas berserakan, lalu mengusulkan susunan yang mudah dihitung penonton.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok menyusun 24 kursi menjadi 4 baris berisi 6, menggambarnya di kertas berpetak, dan menulis 4 x 6 = 24. Mereka memutar denah menjadi 6 baris berisi 4.",
+          "dibantu": "Hitung satu baris, lalu tambahkan baris demi baris.",
+          "menantang": "Bandingkan pandangan penonton pada kedua susunan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok membuat tiga denah dengan banyak kursi berbeda. Kelompok lain menulis perkaliannya dan memeriksa apakah setiap baris isinya sama.",
+          "dibantu": "Pakai 12 sampai 20 kursi.",
+          "menantang": "Buat denah dengan satu lorong di tengah dan tulis dua perkalian.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis arti setiap bilangan pada satu denah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menunjukkan gambar untuk 5 x 7."
+        }
+      ]
+    },
+    {
+      "judul": "Menghitung kursi yang banyak",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Denah contoh punya 7 baris berisi 13 kursi. Murid menebak apakah 80 kursi sekolah cukup.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membelah denah menjadi bagian yang mudah: 7 x 10 dan 7 x 3. Mereka membandingkannya dengan cara membelah 7 x 8 di materi.",
+          "dibantu": "Lipat denah di garis belahnya.",
+          "menantang": "Belah denah yang sama dengan dua cara lain.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1 dan menentukan susunan yang cukup untuk kursi sekolah. Mereka menghitung kursi pada rancangan kelompoknya.",
+          "dibantu": "Pakai kertas berpetak dan warnai kedua bagiannya.",
+          "menantang": "Cari susunan yang memakai 80 kursi tepat.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih cara memecah yang paling hemat langkah dan menjelaskannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Tamu yang belum mendapat tempat",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Ada 14 tamu dan bangku panjang untuk 4 orang. Murid memperagakan dan menentukan banyak bangku.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membedakan membagi rata dan mengelompokkan. Mereka menghubungkan 24 : 4 dengan 4 x 6, lalu mencoba pembagian yang bersisa.",
+          "dibantu": "Pakai potongan kertas sebagai tamu.",
+          "menantang": "Buat dua cerita untuk 24 : 4.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyelesaikan LKPD 2 bagian A, lalu menghitung kebutuhan bangku, kue, dan brosur untuk rancangannya.",
+          "dibantu": "Peragakan satu cerita sebelum menghitung.",
+          "menantang": "Tentukan banyak tamu supaya semua bangku terisi penuh.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis mengapa jawaban 58 : 4 dan 58 : 6 harus dibaca bersama ceritanya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Semua susunan yang mungkin",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Setiap kelompok mendapat 12 potongan kertas dan mencari semua susunan baris yang sama panjang.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid mencatat banyak baris dan isi setiap susunan, lalu menamai bilangan itu faktor. Mereka memeriksa berurutan dari 1.",
+          "dibantu": "Isi tabel yang bilangan 1, 2, dan 3-nya sudah ada.",
+          "menantang": "Jelaskan mengapa 5 bukan faktor 12.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 2 bagian B, lalu memilih susunan untuk pertunjukan. Mereka mencoba tiga baris dengan kursi sungguhan dan memastikan lorongnya tidak terhalang.",
+          "dibantu": "Kerjakan 30 bersama guru.",
+          "menantang": "Usulkan banyak kursi yang punya paling banyak pilihan susunan antara 30 dan 40.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis alasan 37 kursi sulit ditata.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Jadwal yang bertemu",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Penjaga pintu berganti setiap 15 menit dan air minum diisi setiap 10 menit. Murid menebak kapan keduanya terjadi bersamaan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menulis kelipatan 10 dan 15 sampai 60, lalu melingkari bilangan yang sama. Mereka memeriksa dugaannya.",
+          "dibantu": "Tandai kelipatan pada garis waktu.",
+          "menantang": "Ganti 10 menit menjadi 12 menit dan cari pertemuannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyelesaikan denah dan jadwal acaranya. Setelah itu, murid mengerjakan soal nomor 4 dan 5 secara mandiri.",
+          "dibantu": "Pakai garis waktu yang sudah ada tandanya.",
+          "menantang": "Buat jadwal tiga tugas yang bertemu tepat pada akhir acara.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu perubahan pada denahnya dan sebabnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih satu denah yang akan dipakai atau dicoba."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid menunjukkan baris dan isi pada denahnya sebelum menulis perkalian.",
+      "Saat ada sisa, tanyakan apa yang terjadi pada tamu atau barangnya."
+    ],
+    "observasi": [
+      "Menulis perkalian yang sesuai dengan denah",
+      "Mencari faktor secara berurutan",
+      "Memutuskan arti sisa dari cerita",
+      "Memindahkan kursi dengan aman dan bergantian"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Hitung 6 x 14 dengan memecah 14. Tunjukkan langkahnya.",
+        "kunci": "6 x 10 = 60 dan 6 x 4 = 24. Jumlahnya 84. Cara memecah lain benar kalau hasilnya 84."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Ada 75 bibit. Setiap kotak memuat 8 bibit. Berapa kotak yang penuh, dan berapa kotak yang dibutuhkan supaya semua bibit terbawa?",
+        "kunci": "75 : 8 = 9 sisa 3. Ada 9 kotak penuh. Yang dibutuhkan 10 kotak."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis semua faktor 36. Berapa persegi panjang berbeda yang bisa dibuat dari 36 petak? Bentuk yang hanya diputar dihitung sama.",
+        "kunci": "Faktornya 1, 2, 3, 4, 6, 9, 12, 18, dan 36. Ada 5 persegi panjang: 1 x 36, 2 x 18, 3 x 12, 4 x 9, dan 6 x 6. Persegi 6 x 6 ikut dihitung."
+      },
+      {
+        "tujuan": "T4",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Lampu merah berkedip setiap 6 detik dan lampu biru setiap 8 detik. Keduanya baru saja berkedip bersama. Pada detik ke berapa saja mereka berkedip bersama lagi sebelum detik ke-60?",
+        "kunci": "Kelipatan 6: 6, 12, 18, 24, 30, 36, 42, 48, 54. Kelipatan 8: 8, 16, 24, 32, 40, 48, 56. Mereka bertemu pada detik ke-24 dan ke-48."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Ada 60 kursi. Isi setiap baris harus sama, lebih dari 5 kursi dan kurang dari 16 kursi. Tulis semua susunan yang mungkin dan pilih satu dengan alasanmu.",
+        "kunci": "Setiap baris bisa berisi 6, 10, 12, atau 15 kursi. Banyak barisnya 10, 6, 5, atau 4. Pilihan bebas asalkan alasannya sesuai, misalnya lebar ruangan atau pandangan penonton."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Mengalikan (T1)",
+        "perluBantuan": "Masih menghitung satu per satu",
+        "cukup": "Hasil benar dengan susunan baris",
+        "mahir": "Memilih cara memecah yang tepat dan menjelaskannya"
+      },
+      {
+        "kriteria": "Membagi dan membaca sisa (T2)",
+        "perluBantuan": "Sisa belum ditemukan atau diabaikan",
+        "cukup": "Sisa benar, artinya kadang keliru",
+        "mahir": "Sisa benar dan keputusannya sesuai cerita"
+      },
+      {
+        "kriteria": "Menemukan faktor (T3)",
+        "perluBantuan": "Menemukan sebagian faktor secara acak",
+        "cukup": "Semua faktor ditemukan dengan bantuan tabel",
+        "mahir": "Semua faktor ditemukan berurutan dan dipakai dalam masalah"
+      },
+      {
+        "kriteria": "Memakai kelipatan (T4)",
+        "perluBantuan": "Faktor dan kelipatan masih tertukar",
+        "cukup": "Daftar kelipatannya benar",
+        "mahir": "Menemukan pertemuan kelipatan dan menjelaskan artinya"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 kembali menyusun potongan kertas sebelum mencari faktor.",
+    "remedial": [
+      "Susun 12, 15, dan 20 potongan kertas menjadi baris yang sama panjang, lalu tulis perkaliannya.",
+      "Pakai perkalian 5 dan 10 untuk menurunkan perkalian 6 dan 9."
+    ],
+    "pengayaan": [
+      "Rancang tempat duduk untuk 72 orang dengan dua lorong.",
+      "Cari bilangan antara 30 dan 50 yang hanya punya satu susunan persegi panjang."
+    ],
+    "refleksiGuru": [
+      "Apakah murid memakai perkalian untuk merancang, atau baru menulisnya sesudah selesai?",
+      "Siapa yang masih mengabaikan sisa pembagian?"
+    ],
+    "refleksiMurid": [
+      "Bagian denah mana yang paling banyak kuubah?",
+      "Bagaimana faktor membantuku memilih susunan?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Satu susunan, banyak cerita",
+      "jenis": "materi",
+      "isi": "Untuk menghitung 7 x 8, belah susunannya menjadi 5 baris dan 2 baris.\n\n7 x 8 = 5 x 8 + 2 x 8 = 40 + 16 = 56\n\nSusunan yang sama menunjukkan 56 : 7 = 8 dan 56 : 8 = 7.\n\nFaktor adalah bilangan yang membagi habis bilangan lain. Karena 7 x 8 = 56, maka 7 dan 8 adalah faktor 56.\n\nKelipatan didapat dengan mengalikan. Kelipatan 8 adalah 8, 16, 24, 32, dan seterusnya. Kelipatan tidak ada habisnya, sedangkan faktor ada habisnya.\n\nKalau 75 dibagi 8, ada 9 kelompok dan sisa 3. Artinya tergantung cerita: berapa kotak penuh, berapa kotak yang dibutuhkan, atau berapa yang tersisa."
+    },
+    {
+      "judul": "LKPD 1: Cukupkah kursinya?",
+      "jenis": "lkpd",
+      "isi": "Sekolah punya 80 kursi. Hitung kursi pada setiap denah dengan membelahnya menjadi dua bagian.\n1. 6 baris berisi 12 kursi\n2. 4 baris berisi 18 kursi\n3. 7 baris berisi 13 kursi\n4. Denah mana yang bisa dibuat dengan kursi sekolah?\n5. Pilih satu denah. Belah dengan cara lain. Apakah hasilnya sama?",
+      "kunci": "1. 6 x 10 + 6 x 2 = 72.\n2. 4 x 10 + 4 x 8 = 72.\n3. 7 x 10 + 7 x 3 = 91.\n4. Denah nomor 1 dan 2. Denah nomor 3 kurang 11 kursi.\n5. Hasilnya tetap sama."
+    },
+    {
+      "judul": "LKPD 2: Tamu dan susunan",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Ada 58 tamu. Tulis pembagiannya, lalu putuskan arti sisanya.\n1. Satu bangku untuk 4 orang. Berapa bangku yang dibutuhkan?\n2. Ada 58 kue. Setiap piring berisi 6 kue. Berapa piring yang penuh?\n3. Ada 58 brosur untuk 8 petugas, dibagi sama banyak. Berapa brosur yang tersisa?\n\nBagian B. Cari semua susunan dengan baris yang sama panjang. Bentuk yang hanya diputar ditulis sekali.\n4. Banyak kursi mana yang paling sulit ditata? Mengapa?\n5. Ada 40 kursi. Setiap baris harus berisi 5 sampai 10 kursi. Tulis semua susunannya.",
+      "tabel": {
+        "kepala": [
+          "Banyak kursi",
+          "Susunan",
+          "Semua faktor"
+        ],
+        "baris": [
+          [
+            "18",
+            "1 x 18, 2 x 9, 3 x 6",
+            "1, 2, 3, 6, 9, 18"
+          ],
+          [
+            "30",
+            "",
+            ""
+          ],
+          [
+            "37",
+            "",
+            ""
+          ],
+          [
+            "40",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. 58 : 4 = 14 sisa 2, jadi 15 bangku.\n2. 58 : 6 = 9 sisa 4, jadi 9 piring penuh.\n3. 58 : 8 = 7 sisa 2, jadi tersisa 2 brosur.\n4. 37, karena hanya punya satu susunan, yaitu 1 x 37. Susunan 30: 1 x 30, 2 x 15, 3 x 10, 5 x 6. Susunan 40: 1 x 40, 2 x 20, 4 x 10, 5 x 8. Faktornya adalah semua bilangan pada susunan itu.\n5. 8 baris berisi 5, 5 baris berisi 8, dan 4 baris berisi 10."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "susunan-7-kali-8.svg",
+      "untuk": {
+        "bahan": "Materi: Satu susunan, banyak cerita"
+      },
+      "alt": "Susunan 7 baris berisi 8 petak. Lima baris pertama berjumlah 40 dan dua baris terakhir berjumlah 16, jadi semuanya 56.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

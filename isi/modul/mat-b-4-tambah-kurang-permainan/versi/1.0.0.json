@@ -1,0 +1,441 @@
+{
+  "judul": "Menuju seribu",
+  "ringkasan": "Murid menaksir, menjumlahkan, dan mengurangkan sampai 1.000 lewat empat permainan kartu yang selalu diperiksa lawan main.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 4,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Murid dapat melakukan dan menyelesaikan masalah operasi bilangan penjumlahan dan pengurangan bilangan cacah sampai 1.000",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menaksir dan menghitung penjumlahan sampai 1.000 dengan sedikitnya dua cara."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menghitung pengurangan sampai 1.000 dan memeriksanya dengan penjumlahan."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyelesaikan masalah penjumlahan dan pengurangan serta menjelaskan pilihan operasinya."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa menentukan nilai tempat bilangan sampai 1.000.",
+      "Murid bisa menjumlahkan dan mengurangkan bilangan dua angka."
+    ],
+    "asesmenAwal": [
+      "Tulis 298 + 304. Beri waktu lima detik, lalu minta murid mengangkat jari untuk ratusan terdekat.",
+      "Minta murid menghitung 62 - 35 dan bercerita caranya kepada teman."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kemandirian",
+      "komunikasi"
+    ],
+    "praktikPedagogis": "Belajar melalui permainan. Lawan main menjadi pemeriksa, dan strategi dibahas setelah setiap permainan.",
+    "kemitraan": "Murid mengajarkan permainan Menara Seribu di rumah dengan kartu angka buatan sendiri.",
+    "lingkungan": "Meja untuk berpasangan. Tulis aturan permainan besar-besar di papan.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Kartu angka 1 sampai 9, dua set untuk tiap pasangan",
+      "Kertas untuk mencatat jumlah",
+      "Kartu nilai 100, 10, dan 1 untuk yang membutuhkan",
+      "Kartu soal dari kertas bekas"
+    ],
+    "karakteristikMateri": "Cara bersusun mengumpulkan nilai yang setempat. Garis bilangan memperlihatkan lompatan. Keduanya harus memberi hasil yang sama.",
+    "miskonsepsi": [
+      {
+        "keliru": "356 + 278 = 524 karena setiap kolom dijumlahkan dan simpanannya diabaikan.",
+        "luruskan": "14 satuan adalah 1 puluhan dan 4 satuan. Puluhan itu ikut dihitung, sehingga hasilnya 634."
+      },
+      {
+        "keliru": "502 - 186 dihitung dengan mengurangkan angka kecil dari angka besar di setiap kolom.",
+        "luruskan": "Yang dikurangi tetap 502. Tukar satu ratusan menjadi puluhan, lalu satu puluhan menjadi satuan."
+      },
+      {
+        "keliru": "Kata \"lebih\" selalu berarti dijumlahkan.",
+        "luruskan": "Gambar dulu keadaannya. \"Ani punya 20 lebih banyak daripada Budi\" bisa meminta pengurangan kalau yang dicari milik Budi."
+      }
+    ],
+    "lintasDisiplin": "Bahasa Indonesia: menyusun cerita pendek dari sebuah hitungan."
+  },
+  "strategi": {
+    "pendekatan": [
+      "permainan"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Kartu membuat setiap murid mengambil keputusan dan menghitung pada setiap giliran."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Permainan berpasangan memberi giliran lebih banyak daripada satu permainan bersama di papan."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Tebak yang terdekat",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat 190 + 310 selama tiga detik dan menebak jumlahnya. Mereka membandingkan cara menebak.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membulatkan ke ratusan terdekat, lalu menghitung 368 + 247 dengan lompatan seperti di materi. Mereka membandingkan taksiran dengan hasilnya.",
+          "dibantu": "Mulai dengan 230 + 140.",
+          "menantang": "Buat taksiran yang lebih dekat dengan membulatkan ke puluhan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Tebak yang Terdekat. Pemain membuka kartu soal, menulis taksiran dalam sepuluh hitungan, lalu semua menghitung hasilnya. Taksiran terdekat mendapat satu poin.",
+          "dibantu": "Beri waktu lebih lama dan garis bilangan kosong.",
+          "menantang": "Tulis taksiran bersama arahnya: lebih kecil atau lebih besar dari hasil.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kapan membulatkan ke ratusan membuat taksirannya terlalu jauh.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Menara Seribu",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membuka kartu 4 dan bertanya: \"Kamu mau menjadikannya 4, 40, atau 400?\" Murid memberi alasan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelas memainkan dua giliran pertama bersama. Jumlahnya ditulis dengan cara bersusun, dan setiap simpanan dijelaskan dengan nilai tempatnya.",
+          "dibantu": "Pakai kartu nilai untuk menukar sepuluh satuan.",
+          "menantang": "Tunjukkan dua cara menghitung 559 + 80.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Menara Seribu. Setiap pemain mengambil tujuh kartu, satu kartu setiap giliran. Kartu boleh bernilai satuan, puluhan, atau ratusan, lalu ditambahkan ke jumlahnya. Yang paling dekat dengan 1.000 tanpa melewatinya menang. Lawan memeriksa setiap penjumlahan. Lanjutkan dengan LKPD 1.",
+          "dibantu": "Mainkan berdua sebagai satu tim.",
+          "menantang": "Rencanakan kartu terakhir sebelum mengambilnya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis keputusan yang paling memengaruhi hasil akhirnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Mundur ke Nol",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menghitung 1.000 - 400 dan mencari cara memeriksa jawabannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menghitung 502 - 186 dengan menukar, lalu dengan menghitung maju. Setiap hasil diperiksa dengan penjumlahan.",
+          "dibantu": "Mulai dari 342 - 118 dengan kartu nilai.",
+          "menantang": "Jelaskan mengapa 502 - 186 sama dengan 516 - 200.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Mundur ke Nol. Pemain mulai dari 1.000 dan mengurangkan nilai tujuh kartu, satu per satu. Yang paling dekat dengan 0 tanpa melewatinya menang. Lawan memeriksa dengan penjumlahan. Kesalahan yang ditemukan boleh diperbaiki tanpa hukuman.",
+          "dibantu": "Mulai dari 500 dengan lima kartu.",
+          "menantang": "Tentukan kartu yang kamu harapkan sebelum giliran terakhir.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih cara mengurangkan yang paling dipercaya dan menulis alasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Kartu cerita",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membacakan \"Raka punya 20 kartu lebih banyak daripada Sinta\". Murid menunjukkan dengan gambar siapa yang punya lebih banyak.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid memilah empat kartu cerita: dijumlahkan, dikurangkan, atau dua langkah. Mereka menggambar keadaannya sebelum memilih.",
+          "dibantu": "Beri kalimat \"Mula-mula ..., lalu ..., akhirnya ...\".",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok mengerjakan LKPD 2 sebagai lomba estafet: satu murid menggambar, satu memilih operasi, satu menghitung, dan satu memeriksa. Setelah itu, setiap murid mengerjakan soal nomor 4 dan 5.",
+          "dibantu": "Boleh memakai kartu nilai.",
+          "menantang": "Buat kartu cerita yang kata kuncinya menipu.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memperbaiki satu jawaban dengan bantuan taksiran.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih permainan yang ingin dimainkan lagi."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Dengarkan alasan murid memilih nilai kartu. Alasan itu menunjukkan pemahamannya tentang nilai tempat.",
+      "Perhatikan apakah lawan benar-benar memeriksa, bukan hanya menunggu giliran."
+    ],
+    "observasi": [
+      "Menaksir sebelum mengambil keputusan",
+      "Menulis setiap jumlah dengan rapi",
+      "Memeriksa hitungan lawan",
+      "Menerima kekalahan dan membahas strateginya"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "unistruktural",
+        "skor": 3,
+        "pertanyaan": "Taksir 279 + 415 dengan membulatkan ke ratusan terdekat, lalu hitung hasilnya.",
+        "kunci": "Taksirannya 300 + 400 = 700. Hasilnya 694."
+      },
+      {
+        "tujuan": "T1",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Nisa menulis 356 + 278 = 524. Temukan kesalahannya dan tulis hasil yang benar.",
+        "kunci": "Simpanannya tidak ikut dijumlahkan. 6 + 8 = 14, simpan 1 puluhan. 5 + 7 + 1 = 13 puluhan, simpan 1 ratusan. 3 + 2 + 1 = 6 ratusan. Hasilnya 634."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Hitung 703 - 258. Periksa dengan penjumlahan.",
+        "kunci": "703 - 258 = 445. Pemeriksaannya 445 + 258 = 703."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Perpustakaan punya 640 buku. Hari Senin 175 buku dipinjam, hari Selasa 88 buku kembali. Berapa buku yang ada sekarang?",
+        "kunci": "640 - 175 = 465, lalu 465 + 88 = 553. Ada 553 buku."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Bayu bermain Mundur ke Nol mulai dari 1.000. Ia mengurangkan 400, 70, dan 300. Berapa sisanya? Tunjukkan dengan dua cara. Kartu terakhirnya 5, boleh menjadi 5, 50, atau 500. Pilihan mana yang paling dekat dengan 0 tanpa melewatinya?",
+        "kunci": "Sisanya 230. Cara pertama: 1.000 - 400 = 600, 600 - 70 = 530, 530 - 300 = 230. Cara kedua: 400 + 70 + 300 = 770, lalu 1.000 - 770 = 230. Pilih 50, sehingga sisanya 180. Nilai 500 tidak boleh karena melewati 0."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menaksir dan menjumlahkan (T1)",
+        "perluBantuan": "Simpanan sering tertinggal",
+        "cukup": "Hasil benar dengan satu cara",
+        "mahir": "Hasil benar dengan dua cara dan dibandingkan dengan taksiran"
+      },
+      {
+        "kriteria": "Mengurangkan dan memeriksa (T2)",
+        "perluBantuan": "Masih membalik angka saat harus menukar",
+        "cukup": "Menukar dengan benar, belum selalu memeriksa",
+        "mahir": "Menukar dengan benar dan memeriksa dengan penjumlahan"
+      },
+      {
+        "kriteria": "Menyelesaikan masalah (T3)",
+        "perluBantuan": "Memilih operasi dari satu kata saja",
+        "cukup": "Operasi tepat untuk masalah satu langkah",
+        "mahir": "Operasi tepat untuk dua langkah dan alasannya jelas"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 atau 3 bermain lagi dengan kartu nilai.",
+    "remedial": [
+      "Mainkan Menara Seratus dengan nilai satuan dan puluhan saja.",
+      "Mainkan Mundur ke Nol mulai dari 200 dengan kartu nilai."
+    ],
+    "pengayaan": [
+      "Cari jumlah terbesar yang tidak melewati 1.000 dari kartu 1, 2, 3, 4, 5, 6, dan 7. Setiap kartu dipakai sekali. Salah satu jawabannya tepat 1.000: 700 + 200 + 60 + 30 + 5 + 4 + 1.",
+      "Ubah satu aturan permainan dan jelaskan pengaruhnya."
+    ],
+    "refleksiGuru": [
+      "Apakah semua murid menghitung, atau hanya yang paling cepat?",
+      "Strategi apa yang muncul tanpa diajarkan?"
+    ],
+    "refleksiMurid": [
+      "Keputusan mana yang ingin kuulang?",
+      "Bagaimana rasanya diperiksa lawan main?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Dua cara, satu hasil",
+      "jenis": "materi",
+      "isi": "Kita hitung 368 + 247.\n\nTaksir dulu: 400 + 200 = 600. Hasilnya seharusnya di sekitar 600.\n\nCara melompat:\n368 + 200 = 568\n568 + 40 = 608\n608 + 7 = 615\n\nCara bersusun:\nSatuan: 8 + 7 = 15. Tulis 5, simpan 1 puluhan.\nPuluhan: 6 + 4 + 1 = 11. Tulis 1, simpan 1 ratusan.\nRatusan: 3 + 2 + 1 = 6.\nHasilnya 615.\n\nSekarang 502 - 186. Tukar 502 menjadi 4 ratusan, 9 puluhan, dan 12 satuan. Kurangi 1 ratusan, 8 puluhan, dan 6 satuan. Sisanya 316.\n\nPeriksa: 316 + 186 = 502. Cocok."
+    },
+    {
+      "judul": "LKPD 1: Catatan Menara Seribu",
+      "jenis": "lkpd",
+      "isi": "Ini catatan permainan Sari. Ia sudah memakai lima dari tujuh kartu.\n1. Periksa semua jumlahnya. Apakah benar?\n2. Kartu keenam adalah 6. Berapa jumlahnya kalau kartu itu menjadi satuan, puluhan, atau ratusan?\n3. Sari memilih puluhan. Kartu ketujuh adalah 8. Pilihan apa yang membuatnya paling dekat dengan 1.000?\n4. Hitung 559 + 300 dengan dua cara.\n5. Tulis satu saran untuk pemain baru.",
+      "tabel": {
+        "kepala": [
+          "Giliran",
+          "Kartu",
+          "Dijadikan",
+          "Jumlah"
+        ],
+        "baris": [
+          [
+            "1",
+            "4",
+            "400",
+            "400"
+          ],
+          [
+            "2",
+            "8",
+            "80",
+            "480"
+          ],
+          [
+            "3",
+            "7",
+            "70",
+            "550"
+          ],
+          [
+            "4",
+            "9",
+            "9",
+            "559"
+          ],
+          [
+            "5",
+            "3",
+            "300",
+            "859"
+          ]
+        ]
+      },
+      "kunci": "1. Benar semua.\n2. 865, 919, atau 1.459. Pilihan ratusan melewati 1.000.\n3. Puluhan: 919 + 80 = 999.\n4. 859, misalnya dengan menambah ratusannya atau dengan cara bersusun.\n5. Jawaban beragam."
+    },
+    {
+      "judul": "LKPD 2: Kartu cerita",
+      "jenis": "lkpd",
+      "isi": "Gambar dulu keadaannya, lalu pilih operasi dan hitung.\n1. Kelas punya 325 stiker. Sebanyak 148 stiker dibagikan. Berapa sisanya?\n2. Raka punya 236 kartu. Kartunya 45 lebih banyak daripada kartu Sinta. Berapa kartu Sinta?\n3. Sebuah kapal membawa 118 penumpang pagi, 97 siang, dan 64 sore. Berapa semuanya?\n4. Targetnya 500 botol bekas. Terkumpul 287, lalu 125 lagi. Berapa yang masih kurang?\n5. Cerita mana yang memuat kata \"lebih\", tetapi tidak dijumlahkan? Mengapa?",
+      "kunci": "1. 325 - 148 = 177 stiker.\n2. 236 - 45 = 191 kartu.\n3. 118 + 97 + 64 = 279 penumpang.\n4. 287 + 125 = 412, lalu 500 - 412 = 88 botol.\n5. Nomor 2. Yang dicari milik Sinta, yang kartunya lebih sedikit."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "lompatan-368-247.svg",
+      "untuk": {
+        "bahan": "Materi: Dua cara, satu hasil"
+      },
+      "alt": "Garis bilangan dari 368. Lompatan 200 sampai 568, lompatan 40 sampai 608, dan lompatan 7 sampai 615.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

@@ -1,0 +1,540 @@
+{
+  "judul": "Berhitung dengan irama gamelan",
+  "ringkasan": "Murid memainkan 16 ketukan lancaran dengan tubuh dan benda, lalu memakainya untuk mengalikan, membagi, serta mencari faktor dan kelipatan.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "melakukan dan menyelesaikan masalah operasi perkalian dan pembagian bilangan cacah sampai 100 dengan bantuan benda konkret, gambar dan simbol; mengenal kelipatan dan faktor.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menghitung perkalian yang hasilnya sampai 100 dengan susunan baris dan memecah bilangan."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menyelesaikan pembagian sampai 100 dan menafsirkan sisanya sesuai cerita."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menemukan semua faktor suatu bilangan dengan menyusun persegi panjang."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menentukan kelipatan dan memakainya untuk menyelesaikan masalah."
+      }
+    ],
+    "prasyarat": [
+      "Murid tahu perkalian sebagai penjumlahan berulang.",
+      "Murid mengenal perkalian dasar 2, 3, 5, dan 10."
+    ],
+    "asesmenAwal": [
+      "Minta murid menepuk 12 ketukan dan memberi tepukan keras setiap 3 ketukan. Tanyakan berapa kali tepukan kerasnya.",
+      "Tunjukkan 4 baris berisi 6 titik. Minta murid menulis perkaliannya."
+    ],
+    "dimensi": [
+      "kolaborasi",
+      "penalaran-kritis",
+      "kewargaan"
+    ],
+    "praktikPedagogis": "Belajar dari irama ke gambar, lalu ke lambang. Murid memainkan pola, menandainya di kotak ketukan, lalu menulis kalimat matematikanya.",
+    "kemitraan": "Pemain karawitan, rebana, atau musik daerah setempat diundang memainkan satu pola selama 10 menit. Kalau tidak bisa, warga sekolah yang bermain musik bisa menggantikannya.",
+    "lingkungan": "Murid duduk melingkar per kelompok. Sepakati tanda berhenti supaya kelas tidak terlalu ramai.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Kotak ketukan dari kertas: 4 baris berisi 4",
+      "Pensil, meja, botol berisi biji kering, atau alat musik sebagai pengganti bunyi",
+      "Pensil warna",
+      "Kertas berpetak"
+    ],
+    "karakteristikMateri": "Satu susunan baris memuat perkalian, pembagian, dan faktor sekaligus. Persegi panjang 4 baris berisi 6 menunjukkan 4 x 6 = 24, 24 : 4 = 6, serta faktor 4 dan 6.",
+    "miskonsepsi": [
+      {
+        "keliru": "Kelipatan 6 adalah 1, 2, 3, dan 6.",
+        "luruskan": "Itu faktor 6. Kelipatan 6 didapat dari mengalikan 6, yaitu 6, 12, 18, dan seterusnya."
+      },
+      {
+        "keliru": "Sisa pembagian selalu dibuang.",
+        "luruskan": "Kembali ke ceritanya. Kalau 75 bibit harus masuk kotak isi 8, sisa 3 bibit tetap membutuhkan satu kotak lagi."
+      },
+      {
+        "keliru": "Bilangan yang lebih besar pasti punya faktor lebih banyak.",
+        "luruskan": "Bandingkan 12 yang punya enam faktor dan 13 yang hanya punya dua faktor."
+      }
+    ],
+    "lintasDisiplin": "Seni musik: memainkan pola irama bersama dan menjaga tempo."
+  },
+  "strategi": {
+    "pendekatan": [
+      "etnomatematika",
+      "budaya-lokal"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Irama dimainkan dengan tubuh dan benda di sekitar, lalu digambar di kertas."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Murid perlu mendengar kelompoknya sendiri. Rekaman boleh diputar sebentar tanpa papan interaktif."
+    },
+    "konteksLokal": {
+      "provinsi": "Jawa Tengah",
+      "kabupaten": "Kota Surakarta",
+      "budaya": "Lancaran, salah satu bentuk gending dalam karawitan Jawa gaya Surakarta",
+      "kaitan": "Satu gongan lancaran punya 16 ketukan yang dibagi menjadi 4 gatra. Kenong dipukul pada akhir setiap gatra dan gong pada ketukan ke-16. Susunan itu memuat perkalian, faktor, dan kelipatan.",
+      "padanan": "Pakai pola rebana, kolintang, talempong, gendang beleq, atau tepuk tangan khas daerahmu. Hitung dulu banyak ketukan dalam satu putaran, lalu cari pukulan yang jaraknya sama."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Empat gatra, enam belas ketukan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mendengar satu putaran 16 ketukan. Mereka mengangkat tangan setiap mendengar bunyi kenong.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok mengisi kotak ketukan 4 baris berisi 4. Setiap baris adalah satu gatra. Mereka menandai kenong dan gong, lalu menulis 4 x 4 = 16. Setelah itu, mereka menggambar 4 x 6 dan memutarnya menjadi 6 x 4.",
+          "dibantu": "Beri kotak yang nomor ketukannya sudah tertulis.",
+          "menantang": "Jelaskan mengapa 4 x 6 dan 6 x 4 hasilnya sama, tetapi iramanya berbeda.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Setiap kelompok memainkan satu sampai tiga putaran. Kelompok lain menghitung ketukannya dengan perkalian, bukan satu per satu. Kalau memakai alat musik asli, ikuti aturan perawatnya dan pukul dengan pelan.",
+          "dibantu": "Mainkan satu putaran sambil menunjuk kotak.",
+          "menantang": "Buat irama 3 baris berisi 8 dan minta teman menulis perkaliannya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis arti setiap bilangan pada 4 x 4 = 16 dengan kata gatra dan ketukan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menunjukkan gambar untuk 5 x 7."
+        }
+      ]
+    },
+    {
+      "judul": "Memecah hitungan panjang",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Sebuah lagu terdiri dari 6 putaran berisi 16 ketukan. Murid mengusulkan cara menghitungnya tanpa menulis 16 enam kali.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membelah 16 menjadi 10 dan 6, lalu menghitung 6 x 10 + 6 x 6. Mereka membandingkannya dengan cara membelah 7 x 8 di materi.",
+          "dibantu": "Mulai dari 3 x 16 dengan kotak ketukan.",
+          "menantang": "Hitung 6 x 16 dengan menggandakan 3 x 16.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1. Setiap jawaban dimainkan atau digambar untuk memeriksanya.",
+          "dibantu": "Pakai kertas berpetak untuk membelah susunan.",
+          "menantang": "Cari dua lagu berbeda yang banyak ketukannya sama.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih cara memecah yang paling mudah baginya dan menjelaskannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Lagu yang belum selesai",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok memainkan 20 ketukan lalu berhenti. Murid menentukan berapa putaran utuh yang sudah dimainkan dan berapa ketukan sisanya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menyusun 24 ketukan menjadi 4 kelompok, lalu menghubungkan 24 : 4 = 6 dengan 4 x 6. Mereka mencoba 26 ketukan dan membahas sisanya.",
+          "dibantu": "Pakai biji untuk mewakili ketukan.",
+          "menantang": "Buat cerita yang sisanya harus dibulatkan ke atas.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyelesaikan LKPD 2 bagian A. Untuk setiap cerita, mereka memutuskan arti sisanya.",
+          "dibantu": "Peragakan ceritanya dengan benda.",
+          "menantang": "Ubah satu cerita supaya jawabannya berbeda walaupun pembagiannya sama.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis mengapa sisa pada lagu dan sisa pada pemain bisa berarti berbeda.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Pukulan yang jatuh tepat",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menepuk setiap 3 ketukan sampai ketukan ke-16. Apakah tepukan terakhir jatuh di ketukan ke-16?",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok mencoba jarak 1, 2, 3, dan seterusnya pada 12 ketukan. Jarak yang tepukannya jatuh tepat di ketukan terakhir ditulis sebagai faktor. Mereka juga menggambarnya sebagai persegi panjang.",
+          "dibantu": "Coba jarak 2, 3, 4, dan 5 dulu.",
+          "menantang": "Jelaskan mengapa pencarian bisa berhenti setelah pasangan faktornya berulang.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 2 bagian B dan memainkan satu jarak untuk setiap bilangan. Kelas membandingkan bilangan yang faktornya banyak dan sedikit.",
+          "dibantu": "Bagi pencarian: setiap murid mencoba dua jarak.",
+          "menantang": "Cari bilangan di bawah 30 yang faktornya paling banyak.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis hal yang mengejutkan dari 16 dan 18.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Bunyi yang bertemu",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Separuh kelas menepuk setiap 4 ketukan dan separuh lain setiap 6 ketukan. Mereka mencatat kapan bunyinya bersamaan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menulis kelipatan 4 dan 6, lalu melingkari bilangan yang ada di kedua daftar. Mereka mencocokkannya dengan irama tadi.",
+          "dibantu": "Tandai kelipatan dengan dua warna pada tabel 1 sampai 50.",
+          "menantang": "Perkirakan pertemuan kelipatan 3 dan 5 sebelum memainkannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid menyelesaikan soal nomor 4 dan 5 secara mandiri, lalu menjelaskan salah satu jawabannya kepada pasangan.",
+          "dibantu": "Pakai kotak ketukan untuk menandai kelipatan.",
+          "menantang": "Rancang tiga bunyi yang bertemu pada ketukan ke-24.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membuat tabel kecil: faktor, kelipatan, dan satu contoh masing-masing dari irama.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memainkan satu irama penutup bersama."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid menunjuk baris dan isi pada kotak ketukan saat menyebut perkalian.",
+      "Dengarkan apakah tepukan jatuh pada kelipatan yang benar. Kalau tidak, kembali ke kotak ketukan."
+    ],
+    "observasi": [
+      "Menghubungkan irama dengan gambar dan kalimat",
+      "Mencari faktor secara berurutan",
+      "Memutuskan arti sisa dari cerita",
+      "Mendengarkan kelompok lain dan menghargai alat musik"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Hitung 6 x 14 dengan memecah 14. Tunjukkan langkahnya.",
+        "kunci": "6 x 10 = 60 dan 6 x 4 = 24. Jumlahnya 84. Cara memecah lain benar kalau hasilnya 84."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Ada 75 bibit. Setiap kotak memuat 8 bibit. Berapa kotak yang penuh, dan berapa kotak yang dibutuhkan supaya semua bibit terbawa?",
+        "kunci": "75 : 8 = 9 sisa 3. Ada 9 kotak penuh. Yang dibutuhkan 10 kotak."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis semua faktor 36. Berapa persegi panjang berbeda yang bisa dibuat dari 36 petak? Bentuk yang hanya diputar dihitung sama.",
+        "kunci": "Faktornya 1, 2, 3, 4, 6, 9, 12, 18, dan 36. Ada 5 persegi panjang: 1 x 36, 2 x 18, 3 x 12, 4 x 9, dan 6 x 6. Persegi 6 x 6 ikut dihitung."
+      },
+      {
+        "tujuan": "T4",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Dalam permainan irama kelas, kenong dipukul setiap 4 ketukan dan lonceng setiap 10 ketukan. Pada ketukan ke berapa saja keduanya berbunyi bersama sampai ketukan ke-60?",
+        "kunci": "Kelipatan 4 yang juga kelipatan 10 adalah 20, 40, dan 60. Jadi keduanya bertemu pada ketukan ke-20, ke-40, dan ke-60."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Sebanyak 48 murid akan berbaris. Isi setiap baris harus sama, lebih dari 5 murid dan kurang dari 15 murid. Tulis semua susunan yang mungkin dan pilih satu dengan alasanmu.",
+        "kunci": "Setiap baris bisa berisi 6, 8, atau 12 murid. Banyak barisnya 8, 6, atau 4. Pilihan bebas asalkan alasannya sesuai, misalnya lebar lapangan."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Mengalikan (T1)",
+        "perluBantuan": "Masih menghitung satu per satu",
+        "cukup": "Hasil benar dengan susunan baris",
+        "mahir": "Memilih cara memecah yang tepat dan menjelaskannya"
+      },
+      {
+        "kriteria": "Membagi dan membaca sisa (T2)",
+        "perluBantuan": "Sisa belum ditemukan atau diabaikan",
+        "cukup": "Sisa benar, artinya kadang keliru",
+        "mahir": "Sisa benar dan keputusannya sesuai cerita"
+      },
+      {
+        "kriteria": "Menemukan faktor (T3)",
+        "perluBantuan": "Menemukan sebagian faktor secara acak",
+        "cukup": "Semua faktor ditemukan dengan bantuan tabel",
+        "mahir": "Semua faktor ditemukan berurutan dan dipakai dalam masalah"
+      },
+      {
+        "kriteria": "Memakai kelipatan (T4)",
+        "perluBantuan": "Faktor dan kelipatan masih tertukar",
+        "cukup": "Daftar kelipatannya benar",
+        "mahir": "Menemukan pertemuan kelipatan dan menjelaskan artinya"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 kembali ke kotak ketukan sebelum mencari faktor.",
+    "remedial": [
+      "Mainkan dan gambar perkalian 2, 5, dan 10, lalu turunkan perkalian lainnya.",
+      "Cari faktor 6, 8, dan 10 dengan tepukan."
+    ],
+    "pengayaan": [
+      "Kempul pada lancaran dipukul pada ketukan 6, 10, dan 14. Jelaskan mengapa jaraknya 4, tetapi bilangannya bukan kelipatan 4.",
+      "Cari bilangan sampai 50 yang punya tepat dua faktor dan mainkan salah satunya."
+    ],
+    "refleksiGuru": [
+      "Apakah irama membantu murid memahami faktor, atau hanya membuat kelas ramai?",
+      "Apakah cerita tentang gamelan disampaikan dengan hormat dan benar?"
+    ],
+    "refleksiMurid": [
+      "Irama apa dari daerahku yang bisa kuhitung?",
+      "Apa bedanya faktor dan kelipatan menurut tepukanku?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Satu susunan, banyak cerita",
+      "jenis": "materi",
+      "isi": "Untuk menghitung 7 x 8, belah susunannya menjadi 5 baris dan 2 baris.\n\n7 x 8 = 5 x 8 + 2 x 8 = 40 + 16 = 56\n\nSusunan yang sama menunjukkan 56 : 7 = 8 dan 56 : 8 = 7.\n\nFaktor adalah bilangan yang membagi habis bilangan lain. Karena 7 x 8 = 56, maka 7 dan 8 adalah faktor 56.\n\nKelipatan didapat dengan mengalikan. Kelipatan 8 adalah 8, 16, 24, 32, dan seterusnya. Kelipatan tidak ada habisnya, sedangkan faktor ada habisnya.\n\nKalau 75 dibagi 8, ada 9 kelompok dan sisa 3. Artinya tergantung cerita: berapa kotak penuh, berapa kotak yang dibutuhkan, atau berapa yang tersisa."
+    },
+    {
+      "judul": "LKPD 1: Kotak ketukan",
+      "jenis": "lkpd",
+      "isi": "Satu putaran lancaran punya 16 ketukan. N berarti kenong dan P berarti kempul. Pada ketukan ke-16, gong berbunyi bersama kenong.\n1. Tulis nomor ketukan yang berisi kenong. Kelipatan berapa itu?\n2. Tulis nomor ketukan yang berisi kempul. Apakah semuanya kelipatan 4?\n3. Berapa ketukan dalam 3 putaran?\n4. Hitung 5 x 16 dengan memecah 16. Tunjukkan langkahnya.\n5. Sebuah lagu punya 6 putaran. Berapa ketukannya?",
+      "tabel": {
+        "kepala": [
+          "Gatra",
+          "Ketukan 1",
+          "Ketukan 2",
+          "Ketukan 3",
+          "Ketukan 4"
+        ],
+        "baris": [
+          [
+            "1",
+            "1",
+            "2",
+            "3",
+            "4 (N)"
+          ],
+          [
+            "2",
+            "5",
+            "6 (P)",
+            "7",
+            "8 (N)"
+          ],
+          [
+            "3",
+            "9",
+            "10 (P)",
+            "11",
+            "12 (N)"
+          ],
+          [
+            "4",
+            "13",
+            "14 (P)",
+            "15",
+            "16 (N, gong)"
+          ]
+        ]
+      },
+      "kunci": "1. 4, 8, 12, 16, yaitu kelipatan 4.\n2. 6, 10, 14. Bukan kelipatan 4, walaupun jaraknya selalu 4.\n3. 3 x 16 = 48.\n4. 5 x 10 + 5 x 6 = 50 + 30 = 80.\n5. 6 x 16 = 96."
+    },
+    {
+      "judul": "LKPD 2: Sisa ketukan dan jarak pukulan",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Tulis pembagiannya, lalu putuskan arti sisanya.\n1. Kelompok sudah memainkan 60 ketukan. Satu putaran 16 ketukan. Berapa putaran utuh?\n2. Berapa ketukan lagi supaya putaran terakhirnya selesai?\n3. Ada 50 pemain. Satu kelompok paling banyak 8 orang. Berapa kelompok yang dibutuhkan supaya semua ikut?\n\nBagian B. Cari semua jarak pukulan yang jatuh tepat pada ketukan terakhir. Isi tabelnya.\n4. Bilangan mana yang bisa disusun menjadi persegi?\n5. Apa sebutan untuk semua jarak yang kamu temukan?",
+      "tabel": {
+        "kepala": [
+          "Banyak ketukan",
+          "Jarak yang jatuh tepat"
+        ],
+        "baris": [
+          [
+            "12",
+            "1, 2, 3, 4, 6, 12"
+          ],
+          [
+            "16",
+            ""
+          ],
+          [
+            "18",
+            ""
+          ],
+          [
+            "24",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. 60 : 16 = 3 sisa 12, jadi 3 putaran utuh.\n2. 16 - 12 = 4 ketukan lagi.\n3. 50 : 8 = 6 sisa 2, jadi 7 kelompok.\n4. 16. Isi tabelnya: 16 (1, 2, 4, 8, 16), 18 (1, 2, 3, 6, 9, 18), 24 (1, 2, 3, 4, 6, 8, 12, 24).\n5. Faktor."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "susunan-7-kali-8.svg",
+      "untuk": {
+        "bahan": "Materi: Satu susunan, banyak cerita"
+      },
+      "alt": "Susunan 7 baris berisi 8 petak. Lima baris pertama berjumlah 40 dan dua baris terakhir berjumlah 16, jadi semuanya 56.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "ketukan-lancaran.svg",
+      "untuk": {
+        "bahan": "LKPD 1: Kotak ketukan"
+      },
+      "alt": "Kotak 4 baris berisi 4 ketukan. Kenong berada di ketukan 4, 8, 12, dan 16. Kempul berada di ketukan 6, 10, dan 14. Gong berada di ketukan 16.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru.",
+    "Susunan lancaran: Supardi (2013), Ricikan Struktural Salah Satu Indikator Bentuk Gendhing Jawa Gaya Surakarta, jurnal Institut Seni Indonesia Surakarta. Dicocokkan dengan artikel Colotomy di Wikipedia bahasa Inggris"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

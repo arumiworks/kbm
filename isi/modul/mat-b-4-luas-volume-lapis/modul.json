@@ -1,0 +1,22 @@
+{
+  "id": "mat-b-4-luas-volume-lapis",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-MTK-K4-04"
+  ],
+  "inti": "mat-b-4-luas-volume",
+  "varian": {
+    "nama": "Kue lapis daerah",
+    "cocok": "Cocok kalau muridmu mengenal kue lapis atau jajanan daerah yang dipotong sama besar."
+  },
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}

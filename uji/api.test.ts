@@ -22,8 +22,10 @@ describe('katalog', () => {
     const { r, isi } = await ambil('/modul')
     expect(r.status).toBe(200)
     expect(isi.jumlah).toBe(meta.length)
-    expect(isi.modul.map((m: any) => m.id).sort()).toEqual(meta.map((m) => m.id).sort())
-    expect(isi.modul.map((m: any) => m.kelas)).toEqual(isiModul.map((m) => m.kelas).sort())
+    const semua = [...isi.modul]
+    for (let h = 2; semua.length < isi.jumlah && h < 50; h++) semua.push(...(await ambil(`/modul?halaman=${h}`)).isi.modul)
+    expect(semua.map((m: any) => m.id).sort()).toEqual(meta.map((m) => m.id).sort())
+    expect(semua.map((m: any) => m.kelas)).toEqual(isiModul.map((m) => m.kelas).sort())
   })
   it('menyaring menurut jenjang, kelas, dan kata', async () => {
     expect((await ambil('/modul?jenjang=mts')).isi.jumlah).toBe(isiModul.filter((m) => m.jenjang.includes('mts')).length)

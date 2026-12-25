@@ -1,0 +1,523 @@
+{
+  "judul": "Proyek sepuluh ribu titik",
+  "ringkasan": "Seluruh kelas membuat spanduk berisi 10.000 titik, lalu memakainya untuk membaca, mengurai, dan membandingkan bilangan.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memiliki pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000; membaca, menulis, membandingkan, dan mengurutkan bilangan; menentukan dan menggunakan nilai tempat; melakukan komposisi dan dekomposisi bilangan cacah sampai 10.000.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid membaca dan menulis bilangan cacah sampai 10.000 serta menentukan nilai setiap angkanya."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menyusun dan mengurai bilangan cacah sampai 10.000 dengan lebih dari satu cara."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid membandingkan dan mengurutkan bilangan cacah sampai 10.000, lalu menjelaskan alasannya."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membaca dan menulis bilangan sampai 1.000.",
+      "Murid tahu 10 satuan sama dengan 1 puluhan, dan 10 puluhan sama dengan 1 ratusan."
+    ],
+    "asesmenAwal": [
+      "Tanyakan apakah 10.000 titik muat di satu lembar kertas. Catat dugaan setiap kelompok.",
+      "Minta murid menulis bilangan dua ribu delapan."
+    ],
+    "dimensi": [
+      "kolaborasi",
+      "penalaran-kritis",
+      "kreativitas"
+    ],
+    "praktikPedagogis": "Belajar berbasis proyek. Kelas punya satu hasil bersama, dan setiap pertemuan memakainya untuk satu pertanyaan tentang bilangan.",
+    "kemitraan": "Spanduk dipajang di lorong. Kelas lain diundang menebak banyak titiknya.",
+    "lingkungan": "Lantai atau meja panjang untuk menyambung lembar. Dinding untuk memajang spanduk.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "100 lembar kertas berpetak 10 x 10",
+      "Spidol atau pensil warna",
+      "Selotip dan tali",
+      "Potongan kertas untuk menutup sebagian titik",
+      "Kartu bilangan dan penjepit"
+    ],
+    "karakteristikMateri": "Nilai sebuah angka bergantung pada tempatnya. Setiap pindah satu tempat ke kiri, nilainya menjadi sepuluh kali. Angka 0 menjaga tempat yang kosong.",
+    "miskonsepsi": [
+      {
+        "keliru": "Empat ribu tujuh puluh lima ditulis 400075.",
+        "luruskan": "Letakkan kartu 4.000, 70, dan 5 bertumpuk. Setiap tempat hanya diisi satu angka, jadi bilangannya 4.075."
+      },
+      {
+        "keliru": "987 lebih besar daripada 1.002 karena angka depannya 9.",
+        "luruskan": "Bandingkan nilainya. 1.002 punya satu ribuan, sedangkan 987 belum sampai seribu."
+      },
+      {
+        "keliru": "Angka 0 boleh dibuang karena tidak ada isinya.",
+        "luruskan": "Tanpa 0, 4.075 berubah menjadi 475. Angka 0 menunjukkan tempat ratusan yang kosong."
+      }
+    ],
+    "lintasDisiplin": "Seni rupa: memilih warna supaya setiap 1.000 titik mudah dikenali."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-proyek"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Banyaknya 10.000 terasa saat titiknya dibuat dan disusun dengan tangan."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Spanduk kertas bisa disentuh, ditutup, dan dihitung oleh beberapa kelompok sekaligus."
+    },
+    "riset": [
+      {
+        "id": "papan-nilai-tempat-2026",
+        "dipakaiUntuk": "Pengingat bahwa media saja belum cukup. Setiap kali spanduk dipakai, murid menulis bilangan dan menjelaskan nilainya."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Seratus titik di satu lembar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak berapa lembar yang dibutuhkan untuk 10.000 titik. Dugaan ditulis dan disimpan sampai akhir proyek.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membuat satu titik di setiap petak 10 x 10. Mereka menunjuk 1 titik, 1 baris berisi 10, dan 1 lembar berisi 100, lalu mencari banyak lembar untuk 1.000.",
+          "dibantu": "Hitung baris demi baris: 10, 20, 30.",
+          "menantang": "Hitung banyak lembar untuk 10.000 tanpa membuatnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelas menyusun rencana di LKPD 1: jumlah lembar, pembagian tugas, dan warna untuk setiap seribu. Setiap murid mulai membuat lembarnya. Kalau waktunya kurang, sebagian lembar boleh difotokopi.",
+          "dibantu": "Beri lembar yang sebagian titiknya sudah ada.",
+          "menantang": "Usulkan cara memeriksa lembar teman tanpa menghitung satu per satu.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid melengkapi kalimat: \"Sepuluh ... sama dengan satu ... karena ...\".",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid mencatat banyak lembar yang sudah selesai."
+        }
+      ]
+    },
+    {
+      "judul": "Menyambung menjadi seribu",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat lembar yang terkumpul dan menyebut banyak titiknya, misalnya 37 lembar berarti 3.700 titik.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca materi, menyambung 10 lembar menjadi 1.000 titik, lalu menunjukkan 1.324 pada spanduk: 1 sambungan, 3 lembar, 2 baris, dan 4 titik.",
+          "dibantu": "Tutup bagian yang tidak dipakai dengan kertas.",
+          "menantang": "Tunjukkan 4.075 dan jelaskan bagian yang kosong.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Tunjuk Bilangan. Satu kelompok membacakan bilangan, kelompok lain menunjukkannya pada spanduk, lalu semua menulisnya di papan nilai tempat. Mereka melanjutkan dengan tabel di LKPD 2.",
+          "dibantu": "Pakai bilangan sampai 1.000 dulu.",
+          "menantang": "Pilih bilangan yang ratusan atau puluhannya 0.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu bilangan yang sulit ditunjukkan dan sebabnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Banyak cara menunjuk 2.450",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dua kelompok menunjukkan 2.450 dengan cara berbeda. Kelas memeriksa apakah keduanya benar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Pasangan membuat 2.450 dari sambungan, lembar, dan baris. Mereka menulis tiga penjumlahan yang berbeda, misalnya 24 lembar dan 5 baris.",
+          "dibantu": "Mulai dari 240 dengan lembar dan baris.",
+          "menantang": "Hitung 2.450 hanya dengan baris.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyambung sisa spanduk sambil menulis tanda jumlah di setiap ujung. Setiap tanda harus ditulis dengan dua cara, misalnya 3.000 dan 30 ratusan.",
+          "dibantu": "Tulis tanda untuk satu sambungan.",
+          "menantang": "Tulis tanda di tengah sambungan, misalnya 3.500, dengan tiga cara.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan mengapa jumlah titik tidak berubah saat cara menyebutnya berubah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Jepit di tempatnya",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dua murid memegang 987 dan 1.002. Kelas menunjukkan keduanya pada spanduk dan memilih yang lebih besar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membandingkan bilangan dari tempat paling kiri. Mereka memeriksa keputusannya dengan melihat letak titik pada spanduk.",
+          "dibantu": "Bandingkan bilangan yang ribuannya berbeda.",
+          "menantang": "Jelaskan cara membandingkan tanpa melihat spanduk.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Setiap kelompok mendapat lima kartu bilangan, mengurutkannya, lalu menjepitnya di bagian spanduk yang tepat. Kelompok lain memindahkan kartu yang keliru dan menulis alasannya.",
+          "dibantu": "Pakai kelipatan 500.",
+          "menantang": "Pasang dua bilangan yang selisihnya hanya 1 di ujung dua sambungan.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis tempat angka yang menentukan pada satu pasang bilangan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Spanduk dipamerkan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid membuka dugaan dari pertemuan pertama dan membandingkannya dengan 100 lembar yang dipakai.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid memperkirakan tempat titik ke-5.000 dan ke-7.500, lalu memeriksanya dengan tanda jumlah.",
+          "dibantu": "Cari titik ke-5.000 dulu.",
+          "menantang": "Tentukan titik yang datang sesudah 9.999.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Kelompok menulis tiga pertanyaan untuk pengunjung dan mencobanya dengan kelompok lain. Setelah itu, murid mengerjakan soal nomor 2 dan 5 secara mandiri.",
+          "dibantu": "Pilih pertanyaan dari contoh yang tersedia.",
+          "menantang": "Buat pertanyaan yang punya dua jawaban benar.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa jawabannya dengan rubrik dan menandai satu bagian yang ingin diperbaiki.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memasang spanduk dan daftar pertanyaannya."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid menunjuk titiknya saat menyebut nilai angka.",
+      "Periksa apakah tanda jumlah di setiap ujung spanduk masuk akal sebelum dipajang."
+    ],
+    "observasi": [
+      "Menghitung per sepuluh, seratus, atau seribu",
+      "Menulis 0 untuk bagian yang kosong",
+      "Memeriksa lembar teman dengan sopan",
+      "Mengerjakan bagian yang sudah disepakati"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "unistruktural",
+        "skor": 2,
+        "pertanyaan": "Tulis bilangan \"empat ribu tujuh puluh lima\" dengan angka. Angka berapa yang menempati ratusan?",
+        "kunci": "4.075. Tempat ratusannya berisi angka 0."
+      },
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Pada bilangan 6.363, tulis nilai setiap angka. Berapa kali nilai angka 3 di kiri dibandingkan angka 3 di kanan?",
+        "kunci": "Nilainya 6.000, 300, 60, dan 3. Angka 3 di kiri bernilai 300, yaitu 100 kali 3."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Sebuah poster berisi 3.260 titik. Urai bilangan itu dengan tiga cara. Salah satunya hanya memakai lembar berisi 100 dan baris berisi 10.",
+        "kunci": "Contoh: 3 ribuan + 2 ratusan + 6 puluhan; 2 ribuan + 12 ratusan + 6 puluhan; 32 lembar + 6 baris. Cara lain benar kalau jumlahnya 3.260."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Urutkan dari yang terkecil: 3.809, 3.890, 3.098, 3.980. Jelaskan cara membandingkan 3.809 dan 3.890.",
+        "kunci": "3.098, 3.809, 3.890, 3.980. Ribuan dan ratusan 3.809 dan 3.890 sama, jadi bandingkan puluhannya: 0 puluhan kurang dari 9 puluhan."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 6,
+        "pertanyaan": "Pakai angka 2, 0, 7, dan 5 masing-masing sekali. Buat bilangan empat angka yang terbesar, yang terkecil, dan yang paling dekat dengan 5.000. Jelaskan pilihanmu.",
+        "kunci": "Terbesar 7.520. Terkecil 2.057, karena bilangan empat angka tidak dimulai dengan 0. Paling dekat dengan 5.000 adalah 5.027, selisihnya 27."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Membaca, menulis, dan menentukan nilai angka (T1)",
+        "perluBantuan": "Tempat yang kosong sering hilang atau berlebih",
+        "cukup": "Bilangan benar, nilai angkanya kadang masih disebut sebagai angka saja",
+        "mahir": "Bilangan dan nilai setiap angkanya tepat, termasuk yang memuat 0"
+      },
+      {
+        "kriteria": "Menyusun dan mengurai (T2)",
+        "perluBantuan": "Baru bisa satu cara dengan bantuan kartu",
+        "cukup": "Bisa dua cara dan jumlahnya tetap",
+        "mahir": "Bisa tiga cara atau lebih dan menjelaskan pertukarannya"
+      },
+      {
+        "kriteria": "Membandingkan dan mengurutkan (T3)",
+        "perluBantuan": "Hanya melihat angka depan",
+        "cukup": "Urutannya benar, alasannya belum lengkap",
+        "mahir": "Urutannya benar dan alasannya menyebut tempat yang berbeda"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 kembali menunjukkan bilangan pada spanduk.",
+    "remedial": [
+      "Tunjukkan bilangan sampai 1.000 dengan satu sambungan spanduk, lalu tulis di papan nilai tempat.",
+      "Cocokkan kartu 100, 10, dan 1 dengan lembar, baris, dan titik."
+    ],
+    "pengayaan": [
+      "Hitung panjang spanduk kalau satu lembar panjangnya 20 cm. Seratus lembar yang disambung memanjang menjadi 2.000 cm atau 20 m.",
+      "Rancang spanduk 10.000 titik yang bentuknya berbeda dan jelaskan cara menghitungnya."
+    ],
+    "refleksiGuru": [
+      "Apakah membuat titik menghabiskan waktu yang seharusnya dipakai untuk membahas bilangan?",
+      "Siapa yang masih menghitung titik satu per satu?"
+    ],
+    "refleksiMurid": [
+      "Apakah 10.000 lebih banyak atau lebih sedikit dari bayanganku?",
+      "Apa bagianku dalam proyek ini?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Setiap angka punya tempat",
+      "jenis": "materi",
+      "isi": "Bilangan 1.324 punya empat angka. Tempat setiap angka menentukan nilainya.\n\nBacaannya: seribu tiga ratus dua puluh empat.\n\nCara panjangnya: 1.324 = 1.000 + 300 + 20 + 4.\n\nBilangan yang sama bisa disusun dengan cara lain, misalnya 13 ratusan + 2 puluhan + 4 satuan.\n\nUntuk membandingkan dua bilangan empat angka, mulai dari ribuan. Kalau sama, lihat ratusan, lalu puluhan, lalu satuan. Berhenti di tempat pertama yang berbeda.\n\nSesudah 9.999 ada 10.000, yaitu sepuluh ribuan.",
+      "tabel": {
+        "kepala": [
+          "Tempat",
+          "Angka",
+          "Nilai"
+        ],
+        "baris": [
+          [
+            "Ribuan",
+            "1",
+            "1.000"
+          ],
+          [
+            "Ratusan",
+            "3",
+            "300"
+          ],
+          [
+            "Puluhan",
+            "2",
+            "20"
+          ],
+          [
+            "Satuan",
+            "4",
+            "4"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Rencana spanduk",
+      "jenis": "lkpd",
+      "isi": "Satu lembar berisi 10 baris. Setiap baris berisi 10 titik.\n1. Berapa titik di satu lembar? Berapa lembar untuk 1.000 titik?\n2. Berapa lembar untuk 10.000 titik?\n3. Kelas contoh sudah membuat 37 lembar. Berapa titiknya? Berapa lembar lagi yang dibutuhkan?\n4. Kelas contoh punya 25 murid. Kalau dibagi sama banyak, berapa lembar untuk setiap murid?\n5. Tulis pembagian tugas untuk kelasmu.",
+      "kunci": "1. 100 titik. Untuk 1.000 titik dibutuhkan 10 lembar.\n2. 100 lembar.\n3. 3.700 titik. Kurang 63 lembar.\n4. 100 : 25 = 4 lembar.\n5. Jumlah semua bagian harus 100 lembar."
+    },
+    {
+      "judul": "LKPD 2: Tunjukkan bilangannya",
+      "jenis": "lkpd",
+      "isi": "Tunjukkan setiap bilangan pada spanduk, lalu isi tabelnya.\n1. Isi semua baris.\n2. Bagian mana yang kosong pada 4.075 dan 3.806?\n3. Tulis 2.450 hanya dengan lembar dan baris.\n4. Titik ke-5.000 berada di ujung sambungan ke berapa?\n5. Pilih satu bilangan. Tulis cara lain untuk menunjukkannya.",
+      "tabel": {
+        "kepala": [
+          "Bilangan",
+          "Sambungan (1.000)",
+          "Lembar (100)",
+          "Baris (10)",
+          "Titik"
+        ],
+        "baris": [
+          [
+            "1.324",
+            "1",
+            "3",
+            "2",
+            "4"
+          ],
+          [
+            "4.075",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3.806",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "9.990",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. 4.075: 4, 0, 7, 5. 3.806: 3, 8, 0, 6. 9.990: 9, 9, 9, 0.\n2. Pada 4.075 lembar ratusannya kosong. Pada 3.806 baris puluhannya kosong.\n3. 24 lembar dan 5 baris.\n4. Sambungan ke-5.\n5. Jawaban beragam. Jumlahnya harus tetap."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "nilai-tempat-1324.svg",
+      "untuk": {
+        "bahan": "Materi: Setiap angka punya tempat"
+      },
+      "alt": "Bilangan 1.324 digambar sebagai 1 kotak ribuan, 3 lembar ratusan, 2 batang puluhan, dan 4 kotak satuan.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

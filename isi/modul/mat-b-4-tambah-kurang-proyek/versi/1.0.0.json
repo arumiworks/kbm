@@ -1,0 +1,451 @@
+{
+  "judul": "Seribu halaman bersama",
+  "ringkasan": "Kelas menargetkan membaca 1.000 halaman, mencatat kemajuannya, dan menghitung sisanya sampai target tercapai.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 4,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Murid dapat melakukan dan menyelesaikan masalah operasi bilangan penjumlahan dan pengurangan bilangan cacah sampai 1.000",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menaksir dan menghitung penjumlahan sampai 1.000 dengan sedikitnya dua cara."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menghitung pengurangan sampai 1.000 dan memeriksanya dengan penjumlahan."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyelesaikan masalah penjumlahan dan pengurangan serta menjelaskan pilihan operasinya."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa menentukan nilai tempat bilangan sampai 1.000.",
+      "Murid bisa menjumlahkan dan mengurangkan bilangan dua angka."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan dua buku berisi 48 dan 27 halaman. Minta murid menaksir jumlahnya, lalu menghitung.",
+      "Tanyakan berapa halaman lagi kalau buku 62 halaman sudah dibaca 35 halaman."
+    ],
+    "dimensi": [
+      "kolaborasi",
+      "penalaran-kritis",
+      "kemandirian"
+    ],
+    "praktikPedagogis": "Belajar berbasis proyek. Data berasal dari bacaan kelas sendiri, dan hitungannya dipakai untuk memutuskan langkah berikutnya.",
+    "kemitraan": "Keluarga menemani murid membaca, atau mendengarkan ceritanya. Membaca buku pinjaman sekolah juga dihitung.",
+    "lingkungan": "Sudut baca dan satu papan kemajuan. Catatan dibuat per kelompok, bukan per anak, supaya tidak ada yang malu.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Buku bacaan sesuai kemampuan murid",
+      "Papan kemajuan dari kertas besar",
+      "Garis bilangan kosong",
+      "Kartu nilai 100, 10, dan 1"
+    ],
+    "karakteristikMateri": "Cara bersusun mengumpulkan nilai yang setempat. Garis bilangan memperlihatkan lompatan. Keduanya harus memberi hasil yang sama.",
+    "miskonsepsi": [
+      {
+        "keliru": "356 + 278 = 524 karena setiap kolom dijumlahkan dan simpanannya diabaikan.",
+        "luruskan": "14 satuan adalah 1 puluhan dan 4 satuan. Puluhan itu ikut dihitung, sehingga hasilnya 634."
+      },
+      {
+        "keliru": "502 - 186 dihitung dengan mengurangkan angka kecil dari angka besar di setiap kolom.",
+        "luruskan": "Yang dikurangi tetap 502. Tukar satu ratusan menjadi puluhan, lalu satu puluhan menjadi satuan."
+      },
+      {
+        "keliru": "Kata \"lebih\" selalu berarti dijumlahkan.",
+        "luruskan": "Gambar dulu keadaannya. \"Ani punya 20 lebih banyak daripada Budi\" bisa meminta pengurangan kalau yang dicari milik Budi."
+      }
+    ],
+    "lintasDisiplin": "Bahasa Indonesia: membaca mandiri dan menceritakan kembali isi buku."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-proyek"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Buku cetak dan papan kertas membuat kemajuan terlihat setiap hari oleh seluruh kelas."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Papan kemajuan harus tetap terpasang sepanjang proyek, jadi kertas lebih cocok daripada layar."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Menentukan target",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak banyak halaman yang bisa dibaca kelas dalam satu minggu. Tiga dugaan ditulis di papan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membulatkan banyak halaman beberapa buku ke ratusan terdekat, lalu menghitung 368 + 247 dengan lompatan seperti di materi.",
+          "dibantu": "Pakai dua buku yang halamannya kurang dari 100.",
+          "menantang": "Taksir jumlah tiga buku sekaligus.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok memilih buku, menaksir jumlah halamannya, dan membandingkan taksiran dengan hasil hitung. Kelas menyepakati target 1.000 halaman dan batas waktunya.",
+          "dibantu": "Sediakan buku yang jumlah halamannya bulat.",
+          "menantang": "Susun gabungan buku yang jumlahnya paling dekat dengan 500.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis alasan target itu mungkin tercapai atau terlalu berat.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Menghitung yang sudah dibaca",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Setiap kelompok melaporkan halaman yang sudah dibaca dan satu hal menarik dari bukunya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menjumlahkan catatan dua kelompok dengan kartu nilai, lalu dengan cara bersusun. Mereka menunjukkan nilai setiap simpanan.",
+          "dibantu": "Mulai dari penjumlahan yang sekali menyimpan.",
+          "menantang": "Jumlahkan catatan empat kelompok dengan urutan yang paling mudah.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1 dengan data contoh, lalu menghitung data kelasnya. Dua kelompok menghitung data yang sama dengan cara berbeda dan mencocokkan hasilnya.",
+          "dibantu": "Beri kotak untuk menulis simpanan.",
+          "menantang": "Cari kesalahan pada satu catatan yang sengaja dibuat keliru.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis cara yang membuat mereka yakin jumlahnya benar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Berapa halaman lagi?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Papan menunjukkan 502 halaman. Murid menaksir sisanya sampai 1.000.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menghitung 502 - 186 dengan menukar dan dengan menghitung maju. Mereka memeriksa hasilnya dengan penjumlahan.",
+          "dibantu": "Mulai dari 342 - 118 dengan kartu nilai.",
+          "menantang": "Hitung 1.000 - 502 tanpa menulis cara bersusun.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menghitung sisa target kelas, selisih antarhari, dan rencana baca sampai batas waktu di LKPD 2. Setiap pengurangan diperiksa kelompok lain.",
+          "dibantu": "Kerjakan sisa target dengan garis bilangan.",
+          "menantang": "Buat dua rencana baca berbeda yang jumlahnya sama.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih cara mengurangkan yang paling mudah diperiksa dan menulis alasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Laporan seribu halaman",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelas menghitung jumlah terakhir. Kalau target belum tercapai, murid membahas sebabnya tanpa menyalahkan siapa pun.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid membaca satu masalah dua langkah dan menandai yang diketahui, yang dicari, serta operasinya.",
+          "dibantu": "Beri kalimat \"Mula-mula ..., lalu ..., akhirnya ...\".",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok menulis laporan berisi jumlah, selisih, dan satu usul untuk proyek berikutnya. Setelah itu, setiap murid mengerjakan soal nomor 4 dan 5.",
+          "dibantu": "Pakai kerangka laporan.",
+          "menantang": "Buat soal cerita dua langkah dari data kelas.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa apakah jawabannya masuk akal dengan taksiran, lalu memperbaiki satu jawaban.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih buku untuk bacaan bersama berikutnya."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan taksiran sebelum papan kemajuan diisi. Bandingkan dengan jumlahnya.",
+      "Periksa apakah murid bisa menjelaskan arti hasil pengurangannya dalam proyek."
+    ],
+    "observasi": [
+      "Mencatat data dengan jujur",
+      "Menaksir sebelum menghitung",
+      "Memeriksa dengan operasi kebalikan",
+      "Memakai hasil hitung untuk membuat rencana"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "unistruktural",
+        "skor": 3,
+        "pertanyaan": "Taksir 279 + 415 dengan membulatkan ke ratusan terdekat, lalu hitung hasilnya.",
+        "kunci": "Taksirannya 300 + 400 = 700. Hasilnya 694."
+      },
+      {
+        "tujuan": "T1",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Nisa menulis 356 + 278 = 524. Temukan kesalahannya dan tulis hasil yang benar.",
+        "kunci": "Simpanannya tidak ikut dijumlahkan. 6 + 8 = 14, simpan 1 puluhan. 5 + 7 + 1 = 13 puluhan, simpan 1 ratusan. 3 + 2 + 1 = 6 ratusan. Hasilnya 634."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Hitung 703 - 258. Periksa dengan penjumlahan.",
+        "kunci": "703 - 258 = 445. Pemeriksaannya 445 + 258 = 703."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Target baca sebuah kelas 850 halaman. Minggu pertama terbaca 368 halaman dan minggu kedua 295 halaman. Berapa halaman lagi yang harus dibaca?",
+        "kunci": "368 + 295 = 663, lalu 850 - 663 = 187. Kurang 187 halaman."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Tiga kelompok ingin mengumpulkan 1.000 tutup botol. Kelompok A punya 345 dan kelompok B punya 278. Berapa yang harus dikumpulkan kelompok C? Tunjukkan dua cara.",
+        "kunci": "377 tutup botol. Cara pertama: 345 + 278 = 623, lalu 1.000 - 623 = 377. Cara kedua: 1.000 - 345 = 655, lalu 655 - 278 = 377."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menaksir dan menjumlahkan (T1)",
+        "perluBantuan": "Simpanan sering tertinggal",
+        "cukup": "Hasil benar dengan satu cara",
+        "mahir": "Hasil benar dengan dua cara dan dibandingkan dengan taksiran"
+      },
+      {
+        "kriteria": "Mengurangkan dan memeriksa (T2)",
+        "perluBantuan": "Masih membalik angka saat harus menukar",
+        "cukup": "Menukar dengan benar, belum selalu memeriksa",
+        "mahir": "Menukar dengan benar dan memeriksa dengan penjumlahan"
+      },
+      {
+        "kriteria": "Menyelesaikan masalah (T3)",
+        "perluBantuan": "Memilih operasi dari satu kata saja",
+        "cukup": "Operasi tepat untuk masalah satu langkah",
+        "mahir": "Operasi tepat untuk dua langkah dan alasannya jelas"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 atau 3 mengulang pertukaran dengan kartu nilai.",
+    "remedial": [
+      "Hitung jumlah halaman dua buku tipis dengan kartu nilai.",
+      "Pakai garis bilangan untuk mencari sisa halaman satu buku."
+    ],
+    "pengayaan": [
+      "Susun rencana supaya target tercapai dua hari lebih cepat.",
+      "Bandingkan jumlah halaman minggu ini dan minggu lalu, lalu jelaskan perubahannya."
+    ],
+    "refleksiGuru": [
+      "Apakah murid membaca karena tertarik, atau hanya mengejar jumlah halaman?",
+      "Data mana yang paling banyak memunculkan kesalahan hitung?"
+    ],
+    "refleksiMurid": [
+      "Buku apa yang ingin kuceritakan kepada teman?",
+      "Bagaimana hitunganku membantu kelas?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Dua cara, satu hasil",
+      "jenis": "materi",
+      "isi": "Kita hitung 368 + 247.\n\nTaksir dulu: 400 + 200 = 600. Hasilnya seharusnya di sekitar 600.\n\nCara melompat:\n368 + 200 = 568\n568 + 40 = 608\n608 + 7 = 615\n\nCara bersusun:\nSatuan: 8 + 7 = 15. Tulis 5, simpan 1 puluhan.\nPuluhan: 6 + 4 + 1 = 11. Tulis 1, simpan 1 ratusan.\nRatusan: 3 + 2 + 1 = 6.\nHasilnya 615.\n\nSekarang 502 - 186. Tukar 502 menjadi 4 ratusan, 9 puluhan, dan 12 satuan. Kurangi 1 ratusan, 8 puluhan, dan 6 satuan. Sisanya 316.\n\nPeriksa: 316 + 186 = 502. Cocok."
+    },
+    {
+      "judul": "LKPD 1: Catatan kelompok",
+      "jenis": "lkpd",
+      "isi": "Pakai data contoh, lalu data kelasmu.\n1. Taksir jumlah Mawar dan Melati dengan membulatkan ke ratusan terdekat. Hitung hasilnya.\n2. Hitung jumlah Kenanga dan Anggrek.\n3. Berapa halaman yang dibaca keempat kelompok?\n4. Berapa halaman lagi sampai 1.000?\n5. Isi tabel yang sama dengan data kelasmu dan hitung jumlahnya.",
+      "tabel": {
+        "kepala": [
+          "Kelompok",
+          "Halaman"
+        ],
+        "baris": [
+          [
+            "Mawar",
+            "186"
+          ],
+          [
+            "Melati",
+            "275"
+          ],
+          [
+            "Kenanga",
+            "248"
+          ],
+          [
+            "Anggrek",
+            "197"
+          ]
+        ]
+      },
+      "kunci": "1. Taksiran 200 + 300 = 500. Hasilnya 461.\n2. 248 + 197 = 445.\n3. 461 + 445 = 906.\n4. 1.000 - 906 = 94.\n5. Jawaban mengikuti data kelas."
+    },
+    {
+      "judul": "LKPD 2: Papan kemajuan",
+      "jenis": "lkpd",
+      "isi": "Lengkapi papan kemajuan kelas contoh. Targetnya 1.000 halaman.\n1. Isi jumlah yang kosong.\n2. Berapa halaman lagi sesudah hari Kamis? Periksa dengan penjumlahan.\n3. Berapa selisih halaman hari Kamis dan Rabu?\n4. Dodi menulis jumlah hari Selasa 373. Apa kesalahannya?\n5. Buat rencana dua hari untuk mencapai target.",
+      "tabel": {
+        "kepala": [
+          "Hari",
+          "Bertambah",
+          "Jumlah sejak Senin"
+        ],
+        "baris": [
+          [
+            "Senin",
+            "215",
+            "215"
+          ],
+          [
+            "Selasa",
+            "168",
+            ""
+          ],
+          [
+            "Rabu",
+            "94",
+            ""
+          ],
+          [
+            "Kamis",
+            "236",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. 383, 477, dan 713.\n2. 1.000 - 713 = 287. Periksa: 713 + 287 = 1.000.\n3. 236 - 94 = 142.\n4. 5 + 8 = 13. Simpanan 1 puluhan tidak ikut dijumlahkan.\n5. Jawaban beragam. Jumlah kedua hari sedikitnya 287."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "lompatan-368-247.svg",
+      "untuk": {
+        "bahan": "Materi: Dua cara, satu hasil"
+      },
+      "alt": "Garis bilangan dari 368. Lompatan 200 sampai 568, lompatan 40 sampai 608, dan lompatan 7 sampai 615.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}
