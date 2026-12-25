@@ -1,5 +1,6 @@
 import type { Content, ContentTable, TableCell, TDocumentDefinitions } from 'pdfmake/interfaces'
 import { DIMENSI, JENJANG, LEVEL, MAPEL, PRINSIP, TAHAP } from '../../skema/daftar.ts'
+import type { Jenjang } from '../../skema/daftar.ts'
 import { FORMAT, KERTAS } from '../../skema/format.ts'
 import type { Bagian, KodeFormat, KodeKertas } from '../../skema/format.ts'
 import type { IsiModul } from '../../skema/modul.ts'
@@ -10,16 +11,16 @@ export type BahanPdf = { id: string; versi: string; status: string; isi: IsiModu
 /** Gambar yang sudah diubah menjadi data URL PNG atau JPEG, menurut nama berkasnya. */
 export type GambarPdf = Record<string, string>
 
-const MM = 72 / 25.4
-const HITAM = '#0a0a0a', ABU = '#525252', GARIS = '#bdbdbd', LATAR = '#f5f5f5'
-const PINGGIR = { kiri: 25 * MM, atas: 24 * MM, kanan: 18 * MM, bawah: 20 * MM }
+export const MM = 72 / 25.4
+export const HITAM = '#0a0a0a', ABU = '#525252', GARIS = '#bdbdbd', LATAR = '#f5f5f5'
+export const PINGGIR = { kiri: 25 * MM, atas: 24 * MM, kanan: 18 * MM, bawah: 20 * MM }
 
 const garis = { hLineWidth: () => 0.5, vLineWidth: () => 0, hLineColor: () => GARIS, paddingLeft: (i: number) => (i === 0 ? 0 : 8), paddingRight: () => 8, paddingTop: () => 5, paddingBottom: () => 5 }
 /** Tabel berkepala: kepala diulang di halaman berikutnya dan barisnya tidak terpotong. */
-const kotak = { hLineWidth: () => 0.5, vLineWidth: () => 0.5, hLineColor: () => GARIS, vLineColor: () => GARIS, paddingLeft: () => 6, paddingRight: () => 6, paddingTop: () => 5, paddingBottom: () => 5 }
+export const kotak = { hLineWidth: () => 0.5, vLineWidth: () => 0.5, hLineColor: () => GARIS, vLineColor: () => GARIS, paddingLeft: () => 6, paddingRight: () => 6, paddingTop: () => 5, paddingBottom: () => 5 }
 
-const tebal = (text: string): Content => ({ text, font: 'GeistTebal' })
-const tabel = (kepala: string[], baris: TableCell[][], widths: (string | number)[]): ContentTable => ({
+export const tebal = (text: string): Content => ({ text, font: 'GeistTebal' })
+export const tabel = (kepala: string[], baris: TableCell[][], widths: (string | number)[]): ContentTable => ({
   table: { headerRows: 1, keepWithHeaderRows: 1, dontBreakRows: true, widths, body: [kepala.map((k) => ({ text: k, font: 'GeistTebal', fillColor: LATAR })), ...baris] },
   layout: kotak, margin: [0, 4, 0, 6],
 })
@@ -29,7 +30,7 @@ const pasangan = (baris: [string, string][]): ContentTable => ({
 })
 const butir = (isi: string[]): Content => ({ ul: isi.map((t) => ({ text: t, margin: [0, 0, 0, 2] })), margin: [0, 0, 0, 4] })
 const sub = (text: string): Content => ({ text, style: 'sub', headlineLevel: 3 })
-const alinea = (text: string): Content => ({ text, margin: [0, 0, 0, 4] })
+export const alinea = (text: string): Content => ({ text, margin: [0, 0, 0, 4] })
 
 /** Teks bebas dari modul: baris bernomor menjadi daftar, baris menjorok tetap menjorok. */
 export function teksBebas(teks: string): Content[] {
@@ -55,14 +56,41 @@ export function teksBebas(teks: string): Content[] {
   return hasil
 }
 
+/** Huruf dan gaya yang sama untuk semua dokumen. */
+export const GAYA = {
+  defaultStyle: { font: 'Geist', fontSize: 10, lineHeight: 1.25, color: HITAM },
+  styles: {
+    kelompok: { font: 'GeistTebal', fontSize: 13, margin: [0, 16, 0, 4] },
+    bagian: { font: 'GeistTebal', fontSize: 11, margin: [0, 8, 0, 3] },
+    lampiran: { font: 'GeistTebal', fontSize: 15, lineHeight: 1.15, margin: [0, 2, 0, 8] },
+    sub: { font: 'GeistTebal', margin: [0, 4, 0, 2] },
+    kecil: { fontSize: 8.5, color: ABU },
+  },
+} satisfies Partial<TDocumentDefinitions>
+
+export const TITIK = '.'.repeat(24)
+type Butir = [label: string, isi: string]
+/** Kotak identitas di awal dokumen: beberapa pasang label dan isi di setiap baris. */
+export const tabelIdentitas = (baris: Butir[][], widths: (string | number)[] = [74, '*', 62, 104]): Content => ({
+  table: { widths, body: baris.map((b) => b.flatMap(([label, isi]): TableCell[] => [{ text: label, color: ABU }, { text: isi, font: 'GeistTebal' }])) },
+  layout: { hLineWidth: (i, n) => (i === 0 || i === n.table.body.length ? 1 : 0), vLineWidth: () => 0, hLineColor: () => HITAM, paddingLeft: () => 0, paddingRight: () => 8, paddingTop: (i) => (i === 0 ? 7 : 2), paddingBottom: (i, n) => (i === n.table.body.length - 1 ? 7 : 2) }, margin: [0, 12, 0, 0],
+})
+
+const pengesah = (ruang: number, atas: string, peran: string, nama?: string, nip?: string): Content => ({ stack: [
+  atas || ' ', peran, { text: nama || '.'.repeat(36), font: nama ? 'GeistTebal' : 'Geist', margin: [0, ruang, 0, 0] }, ...(nip ? [`NIP ${nip}`] : []),
+] })
+export function tandaTangan(d: Identitas, jenjang: Jenjang[], ruang = 52): Content {
+  const madrasah = jenjang.some((j) => j === 'mi' || j === 'mts'), sekolah = jenjang.some((j) => j === 'sd' || j === 'smp')
+  const kepala = madrasah && sekolah ? 'Kepala sekolah/madrasah' : madrasah ? 'Kepala madrasah' : 'Kepala sekolah'
+  return { margin: [0, 24, 0, 0], columns: [pengesah(ruang, 'Mengetahui,', kepala, d.kepala, d.nipKepala), pengesah(ruang, d.tempat ?? '', 'Guru mata pelajaran', d.guru, d.nipGuru)], columnGap: 24 }
+}
+
 export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: KodeKertas, gambar: GambarPdf): TDocumentDefinitions {
   const { isi } = m
   const f = FORMAT[kode]
   const { lebar, tinggi } = KERTAS[kertas]
   const ruang = lebar * MM - PINGGIR.kiri - PINGGIR.kanan
   const { perencanaan: p, evaluasi: e, strategi: s } = isi
-  const madrasah = isi.jenjang.some((j) => j === 'mi' || j === 'mts'), sekolah = isi.jenjang.some((j) => j === 'sd' || j === 'smp')
-  const kepala = madrasah && sekolah ? 'Kepala sekolah/madrasah' : madrasah ? 'Kepala madrasah' : 'Kepala sekolah'
 
   const foto = (g: IsiModul['gambar'][number], w: number, h: number): Content[] =>
     gambar[g.berkas] ? [{ unbreakable: true, margin: [0, 6, 0, 6], stack: [{ image: gambar[g.berkas]!, fit: [w, h] }, { text: `${g.sumber}, ${g.lisensi}`, style: 'kecil', margin: [0, 3, 0, 0] }] }] : [{ text: `Gambar: ${g.alt}`, style: 'kecil', margin: [0, 4, 0, 6] }]
@@ -154,9 +182,6 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
     ...isi.bahanAjar.flatMap((b): Content[] => (b.kunci ? [sub(namaBahan(b)), ...teksBebas(b.kunci)] : [])),
   ]
 
-  const pengesah = (atas: string, peran: string, nama?: string, nip?: string): Content => ({ stack: [
-    atas || ' ', peran, { text: nama || '.'.repeat(36), font: nama ? 'GeistTebal' : 'Geist', margin: [0, 52, 0, 0] }, ...(nip ? [`NIP ${nip}`] : []),
-  ] })
   const peringatan = m.status === 'terbit' ? (m.disesuaikan ? 'Sebagian isinya disesuaikan guru.' : undefined) : m.status === 'contoh' ? 'Contoh. Belum ditinjau guru.' : m.status === 'arsip' ? 'Arsip. Modul ini tidak dipakai lagi.' : 'Perlu ditinjau ulang karena acuannya berubah.'
   // Tanda tangan dibawa bersama bagian terakhir, supaya tidak sendirian di halaman baru.
   const mulai = [2, 3].map((n) => badan.findLastIndex((x) => typeof x === 'object' && 'headlineLevel' in x && x.headlineLevel! <= n))
@@ -168,9 +193,7 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
     { canvas: [{ type: 'line', x1: 0, y1: 0, x2: ruang, y2: 0, lineWidth: 0.5, lineColor: GARIS }], margin: [0, 0, 0, 5] },
     `Acuan: ${m.acuan.map((a) => a.judul).join('; ')}.`, `Sumber: ${isi.sumber.map((x) => x.replace(/\.+$/, '')).join('; ')}.`, `Pusat Modul, ${m.id}, versi ${m.versi}${m.disesuaikan ? ', disesuaikan oleh guru' : ''}. Lisensi ${isi.lisensi}.`,
   ] }
-  const ttd: Content = { unbreakable: true, stack: [...ekor.map((x) => ({ ...(x as object), headlineLevel: undefined }) as Content), { margin: [0, 24, 0, 0], columns: [pengesah('Mengetahui,', kepala, d.kepala, d.nipKepala), pengesah(d.tempat ?? '', 'Guru mata pelajaran', d.guru, d.nipGuru)], columnGap: 24 }, ...(adaLampiran ? [] : [sumber])] }
-  const titik = '.'.repeat(24)
-  const jati = (a: string, b: string): TableCell[] => [{ text: a, color: ABU }, { text: b, font: 'GeistTebal' }]
+  const ttd: Content = { unbreakable: true, stack: [...ekor.map((x) => ({ ...(x as object), headlineLevel: undefined }) as Content), tandaTangan(d, isi.jenjang), ...(adaLampiran ? [] : [sumber])] }
   const kelas = `Kelas ${isi.kelas}, Fase ${isi.fase}`
 
   return {
@@ -178,14 +201,7 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
     language: 'id',
     pageSize: { width: lebar * MM, height: tinggi * MM },
     pageMargins: [PINGGIR.kiri, PINGGIR.atas, PINGGIR.kanan, PINGGIR.bawah],
-    defaultStyle: { font: 'Geist', fontSize: 10, lineHeight: 1.25, color: HITAM },
-    styles: {
-      kelompok: { font: 'GeistTebal', fontSize: 13, margin: [0, 16, 0, 4] },
-      bagian: { font: 'GeistTebal', fontSize: 11, margin: [0, 8, 0, 3] },
-      lampiran: { font: 'GeistTebal', fontSize: 15, lineHeight: 1.15, margin: [0, 2, 0, 8] },
-      sub: { font: 'GeistTebal', margin: [0, 4, 0, 2] },
-      kecil: { fontSize: 8.5, color: ABU },
-    },
+    ...GAYA,
     header: (hal) => (hal === 1 ? null : { columns: [{ width: '*', text: `${f.nama}: ${isi.judul}` }, { width: 'auto', text: `${MAPEL[isi.mapel]}, kelas ${isi.kelas}` }], columnGap: 16, style: 'kecil', margin: [PINGGIR.kiri, 12 * MM, PINGGIR.kanan, 0] }),
     footer: (hal, jumlah) => ({ columns: [{ width: '*', text: d.sekolah || `Pusat Modul, ${m.id}, versi ${m.versi}` }, { width: 'auto', text: `Halaman ${hal} dari ${jumlah}` }], columnGap: 16, style: 'kecil', margin: [PINGGIR.kiri, 6 * MM, PINGGIR.kanan, 0] }),
     // Judul tidak boleh tertinggal sendirian di kaki halaman.
@@ -194,12 +210,12 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
       { text: f.panjang, color: ABU, fontSize: 11 },
       { text: isi.judul, font: 'GeistTebal', fontSize: 20, lineHeight: 1.1, margin: [0, 2, 0, 0] },
       ...(peringatan ? [{ text: peringatan, margin: [0, 6, 0, 0] } as Content] : []),
-      { table: { widths: [74, '*', 62, 104], body: [
-        [...jati('Sekolah', d.sekolah || titik), ...jati('Kelas', kelas)],
-        [...jati('Mata pelajaran', MAPEL[isi.mapel]), ...jati('Semester', d.semester || '......')],
-        [...jati('Penyusun', d.guru || titik), ...jati('Tahun', d.tahun || titik)],
-        [...jati('Alokasi waktu', `${isi.alokasi.pertemuan} pertemuan x ${isi.alokasi.menitPerPertemuan} menit`), ...jati('Jenjang', isi.jenjang.map((j) => JENJANG[j]).join('/'))],
-      ] }, layout: { hLineWidth: (i, n) => (i === 0 || i === n.table.body.length ? 1 : 0), vLineWidth: () => 0, hLineColor: () => HITAM, paddingLeft: () => 0, paddingRight: () => 8, paddingTop: (i) => (i === 0 ? 7 : 2), paddingBottom: (i, n) => (i === n.table.body.length - 1 ? 7 : 2) }, margin: [0, 12, 0, 0] },
+      tabelIdentitas([
+        [['Sekolah', d.sekolah || TITIK], ['Kelas', kelas]],
+        [['Mata pelajaran', MAPEL[isi.mapel]], ['Semester', d.semester || '......']],
+        [['Penyusun', d.guru || TITIK], ['Tahun', d.tahun || TITIK]],
+        [['Alokasi waktu', `${isi.alokasi.pertemuan} pertemuan x ${isi.alokasi.menitPerPertemuan} menit`], ['Jenjang', isi.jenjang.map((j) => JENJANG[j]).join('/')]],
+      ]),
       ...badan,
       ttd,
       ...lampiran, ...lepas, ...kunci,

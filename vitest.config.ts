@@ -20,7 +20,7 @@ export default defineConfig(async () => {
           ],
           test: { name: 'api', include: ['uji/api.test.ts'], setupFiles: ['uji/siapkan.ts'] },
         },
-        { test: { name: 'isi', include: ['uji/isi.test.ts'] } },
+        { test: { name: 'isi', include: ['uji/isi.test.ts', 'uji/rencana.test.ts'] } },
         { test: { name: 'web', include: ['uji/web.test.tsx'] } },
       ],
     },

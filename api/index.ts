@@ -1,7 +1,7 @@
 import { Hono } from 'hono'
 import { ambilBahan } from './bahan.ts'
 import { dengar } from './dengar.ts'
-import { daftarPeta, satuPeta } from './peta.ts'
+import { daftarPeta, petaSefase, satuPeta } from './peta.ts'
 import { sinkron, skema } from './sinkron.ts'
 import type { IkatanSpeaking } from './dengar.ts'
 import type { RahasiaB2 } from './bahan.ts'
@@ -150,6 +150,7 @@ v1.get('/speaking/:id', async (c) => {
 
 v1.get('/peta', daftarPeta)
 v1.get('/peta/:id', satuPeta)
+v1.get('/peta/:id/fase', petaSefase)
 v1.get('/sinkron', sinkron)
 v1.get('/skema/:jenis', skema)
 

@@ -7,6 +7,7 @@ import { Acuan } from './halaman/Acuan.tsx'
 import { Cetak } from './halaman/Cetak.tsx'
 import { Katalog } from './halaman/Katalog.tsx'
 import { DaftarPeta, Peta } from './halaman/Peta.tsx'
+import { Rencana } from './halaman/Rencana.tsx'
 import { DaftarUjian, Ujian } from './halaman/Ujian.tsx'
 import { DaftarSpeaking, Speaking } from './halaman/Speaking.tsx'
 import { Riset } from './halaman/Riset.tsx'
@@ -33,6 +34,7 @@ createRoot(document.getElementById('akar')!).render(
           <Route path="/acuan" element={<Acuan />} />
           <Route path="/peta" element={<DaftarPeta />} />
           <Route path="/peta/:id" element={<Peta />} />
+          <Route path="/peta/:id/rencana/:jenis" element={<Rencana />} />
           <Route path="/ujian" element={<DaftarUjian />} />
           <Route path="/ujian/:id" element={<Ujian />} />
           <Route path="/speaking" element={<DaftarSpeaking />} />

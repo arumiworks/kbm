@@ -6,12 +6,14 @@ import { JENIS_CATATAN } from '../../skema/capaian.ts'
 import type { Capaian } from '../../skema/capaian.ts'
 import { JENIS_MAPEL } from '../../skema/peta.ts'
 import type { Topik } from '../../skema/peta.ts'
+import { RENCANA } from '../../skema/rencana.ts'
 import { useApi } from '../data.ts'
 import { Keadaan, Memuat } from '../komponen/Dasar.tsx'
 import { Pilih } from '../komponen/Pilih.tsx'
 
 type Baris = { id: string; kode: string; nama: string; jenis: keyof typeof JENIS_MAPEL; kelas: number; jenjang: Jenjang[]; dikurasi: boolean; jumlah: number }
 type Isian = Baris & { terisi: number; terbit: number }
+export type RinciPeta = Rinci
 type Butir = Capaian['capaian'][number]
 type Rinci = Baris & { jamResmi: number | null; naskah: string[]; capaian: Butir[]; topik: (Topik & { modul: { id: string; judul: string; status: Status; varian: string | null }[] })[] }
 
@@ -80,6 +82,11 @@ export function Peta() {
       <p className="kecil" style={{ marginBottom: 16 }}><Link to={`/peta?jenjang=${p.jenjang[0]}`}>Peta kurikulum</Link>, {p.jenjang.map((j) => JENJANG[j]).join(' dan ')}</p>
       <h1>{p.nama} kelas {p.kelas}. <span className="dua">{p.topik.filter((t) => t.modul.length).length} dari {p.jumlah} topik punya modul.</span></h1>
       {!p.dikurasi && <p style={{ marginTop: 24 }}>Daftar topik ini masih ditinjau, jadi urutan dan jamnya bisa berubah.</p>}
+      <section className="bagian" style={{ marginTop: 32 }}>
+        <h2>Rencana setahun</h2>
+        <p>Atur urutan topik dan minggu efektifnya, lalu cetak.</p>
+        <div className="aksi" style={{ marginTop: 16 }}>{Object.entries(RENCANA).map(([k, x]) => <Link className="tombol" key={k} to={`/peta/${p.id}/rencana/${k}`} aria-label={`Cetak ${x.panjang}`}>{x.nama}</Link>)}</div>
+      </section>
       <section className="bagian">
         <h2>Dasar resminya</h2>
         <div className="dasar">
