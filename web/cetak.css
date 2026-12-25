@@ -31,7 +31,7 @@
 .kertas h4 { margin: 8pt 0 3pt; font-size: 10.5pt; font-weight: 500; }
 .kertas .peringatan { margin-top: 6pt; font-weight: 500; }
 .kertas :is(ul, ol) { padding-left: 16pt; }
-.kertas table { min-width: 0; margin-top: 4pt; }
+.kertas table { min-width: 0; margin-top: 4pt; table-layout: fixed; }
 .kertas :is(th, td) { padding: 4pt 6pt; border: 1px solid var(--line); overflow-wrap: anywhere; }
 .kertas tbody th { width: 27%; }
 .kertas td p { margin-top: 3pt; }

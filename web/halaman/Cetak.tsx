@@ -59,7 +59,8 @@ export function Cetak() {
       <style>{`@page { size: ${lebar}mm ${tinggi}mm; margin: 18mm; }`}</style>
       <div className="alat-cetak">
         <p className="kecil"><Link to={`/modul/${id}/versi/${versi}`}>Kembali ke modul</Link></p>
-        <h1>Cetak {m.isi.judul}. <span className="dua">{f.keterangan}</span></h1>
+        <h1>Cetak {f.nama}. <span className="dua">{m.isi.judul}.</span></h1>
+        <p>{f.keterangan}</p>
         <div className="pilihan">
           <Pilih judul="Format" nama="format" nilai={kode} isi={FORMAT} ubah={(k) => pindah(`/modul/${id}/versi/${versi}/cetak/${k}`, { replace: true })} />
           <Pilih judul="Kertas" nama="kertas" nilai={kertas} isi={KERTAS} ubah={setKertas} />
@@ -112,11 +113,12 @@ function Dokumen({ m, kode, identitas: d, lebar }: { m: ModulLengkap; kode: Kode
         {m.status !== 'terbit' && <p className="peringatan">{m.status === 'contoh' ? 'Contoh. Belum ditinjau guru.' : m.status === 'arsip' ? 'Arsip. Modul ini tidak dipakai lagi.' : 'Perlu ditinjau ulang karena acuannya berubah.'}</p>}
       </header>
       <table className="jati-diri"><tbody>{baris.map(([a, b]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>
-      {f.bagian.map((b) => <Seksi key={b} bagian={b} isi={isi} />)}
+      {f.bagian.map((b) => b !== 'bahan' && <Seksi key={b} bagian={b} isi={isi} />)}
       <div className="tanda-tangan">
         <Pengesah peran="Mengetahui, kepala sekolah" nama={d.kepala} nip={d.nipKepala} />
         <Pengesah tempat={d.tempat} peran="Guru" nama={d.guru} nip={d.nipGuru} />
       </div>
+      {f.bagian.some((b) => b === 'bahan') && <Seksi bagian="bahan" isi={isi} />}
       <footer>
         Pusat Modul, {m.id}, versi {m.versi}. {isi.lisensi}. Acuan: {m.acuan.map((a) => a.judul).join('; ')}.
       </footer>
@@ -169,7 +171,7 @@ function Seksi({ bagian, isi }: { bagian: Bagian; isi: IsiUmum }) {
     case 'refleksi': return S('Refleksi', <><h4>Untuk guru</h4><Butir isi={e.refleksiGuru} /><h4>Untuk murid</h4><Butir isi={e.refleksiMurid} /></>)
     case 'bahan': return (
       <>
-        {isi.bahanAjar.map((b) => <section className="lembar" key={b.judul}><h3>{b.judul}</h3><p className="bebas">{b.isi}</p></section>)}
+        {isi.bahanAjar.map((b) => <section className="lembar" key={b.judul}><h3>Lampiran: {b.judul}</h3><p className="bebas">{b.isi}</p></section>)}
         {isi.gambar.map((g) => <figure key={g.berkas}><img src={`/bahan/${g.berkas}`} alt={g.alt} /><figcaption>{g.sumber}, {g.lisensi}</figcaption></figure>)}
       </>
     )

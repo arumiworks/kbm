@@ -69,7 +69,7 @@ describe('cetak', () => {
     fireEvent.click(screen.getByRole('radio', { name: 'RPM' }))
     const rpm = await kertas('RPM')
     expect(rpm).toContain('Kerangka pembelajaran')
-    expect(rpm).toContain('LKPD 1: Kertas lipat')
+    expect(rpm.indexOf('Mengetahui')).toBeLessThan(rpm.indexOf('Lampiran: LKPD 1: Kertas lipat'))
     expect(rpm).not.toContain('Untuk guru')
     fireEvent.click(screen.getByRole('radio', { name: 'Modul ajar' }))
     expect(await kertas('Modul ajar')).toContain('Untuk guru')
