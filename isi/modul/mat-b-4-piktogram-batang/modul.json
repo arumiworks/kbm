@@ -5,6 +5,11 @@
   "topik": [
     "SIGRAK-SD-2026-R1-MTK-K4-06"
   ],
+  "inti": "mat-b-4-piktogram-batang",
+  "varian": {
+    "nama": "Proyek survei",
+    "cocok": "Cocok kalau kelasmu ingin mengumpulkan data sendiri dan memberi usul kepada sekolah."
+  },
   "perubahan": [
     {
       "versi": "1.0.0",

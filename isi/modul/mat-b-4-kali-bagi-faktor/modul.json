@@ -5,6 +5,11 @@
   "topik": [
     "SIGRAK-SD-2026-R1-MTK-K4-01"
   ],
+  "inti": "mat-b-4-kali-bagi-faktor",
+  "varian": {
+    "nama": "Susunan baris",
+    "cocok": "Cocok untuk murid yang masih perlu menyusun benda sebelum mengalikan."
+  },
   "perubahan": [
     {
       "versi": "1.0.0",

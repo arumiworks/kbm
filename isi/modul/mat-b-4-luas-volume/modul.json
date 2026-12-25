@@ -5,6 +5,11 @@
   "topik": [
     "SIGRAK-SD-2026-R1-MTK-K4-04"
   ],
+  "inti": "mat-b-4-luas-volume",
+  "varian": {
+    "nama": "Penyelidikan ukuran",
+    "cocok": "Cocok untuk mengukur benda nyata dan merancang kotak."
+  },
   "perubahan": [
     {
       "versi": "1.0.0",

@@ -1,0 +1,67 @@
+{
+  "id": "mat-b-4-kali-bagi-faktor",
+  "judul": "Perkalian, pembagian, faktor, dan kelipatan kelas 4",
+  "capaian": "melakukan dan menyelesaikan masalah operasi perkalian dan pembagian bilangan cacah sampai 100 dengan bantuan benda konkret, gambar dan simbol; mengenal kelipatan dan faktor.",
+  "kodeCapaian": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+  ],
+  "tujuan": [
+    {
+      "id": "T1",
+      "teks": "Murid menghitung perkalian yang hasilnya sampai 100 dengan susunan baris dan memecah bilangan."
+    },
+    {
+      "id": "T2",
+      "teks": "Murid menyelesaikan pembagian sampai 100 dan menafsirkan sisanya sesuai cerita."
+    },
+    {
+      "id": "T3",
+      "teks": "Murid menemukan semua faktor suatu bilangan dengan menyusun persegi panjang."
+    },
+    {
+      "id": "T4",
+      "teks": "Murid menentukan kelipatan dan memakainya untuk menyelesaikan masalah."
+    }
+  ],
+  "karakteristikMateri": "Satu susunan baris memuat perkalian, pembagian, dan faktor sekaligus. Persegi panjang 4 baris berisi 6 menunjukkan 4 x 6 = 24, 24 : 4 = 6, serta faktor 4 dan 6.",
+  "miskonsepsi": [
+    {
+      "keliru": "Kelipatan 6 adalah 1, 2, 3, dan 6.",
+      "luruskan": "Itu faktor 6. Kelipatan 6 didapat dari mengalikan 6, yaitu 6, 12, 18, dan seterusnya."
+    },
+    {
+      "keliru": "Sisa pembagian selalu dibuang.",
+      "luruskan": "Kembali ke ceritanya. Kalau 75 bibit harus masuk kotak isi 8, sisa 3 bibit tetap membutuhkan satu kotak lagi."
+    },
+    {
+      "keliru": "Bilangan yang lebih besar pasti punya faktor lebih banyak.",
+      "luruskan": "Bandingkan 12 yang punya enam faktor dan 13 yang hanya punya dua faktor."
+    }
+  ],
+  "rubrik": [
+    {
+      "kriteria": "Mengalikan (T1)",
+      "perluBantuan": "Masih menghitung satu per satu",
+      "cukup": "Hasil benar dengan susunan baris",
+      "mahir": "Memilih cara memecah yang tepat dan menjelaskannya"
+    },
+    {
+      "kriteria": "Membagi dan membaca sisa (T2)",
+      "perluBantuan": "Sisa belum ditemukan atau diabaikan",
+      "cukup": "Sisa benar, artinya kadang keliru",
+      "mahir": "Sisa benar dan keputusannya sesuai cerita"
+    },
+    {
+      "kriteria": "Menemukan faktor (T3)",
+      "perluBantuan": "Menemukan sebagian faktor secara acak",
+      "cukup": "Semua faktor ditemukan dengan bantuan tabel",
+      "mahir": "Semua faktor ditemukan berurutan dan dipakai dalam masalah"
+    },
+    {
+      "kriteria": "Memakai kelipatan (T4)",
+      "perluBantuan": "Faktor dan kelipatan masih tertukar",
+      "cukup": "Daftar kelipatannya benar",
+      "mahir": "Menemukan pertemuan kelipatan dan menjelaskan artinya"
+    }
+  ]
+}

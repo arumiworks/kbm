@@ -1,0 +1,67 @@
+{
+  "id": "mat-b-4-pola",
+  "judul": "Pola gambar dan bilangan kelas 4",
+  "capaian": "Murid dapat mengidentifikasi, meniru, dan mengembangkan pola gambar atau objek sederhana dan pola bilangan membesar dan mengecil yang dapat melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100.",
+  "kodeCapaian": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-02"
+  ],
+  "tujuan": [
+    {
+      "id": "T1",
+      "teks": "Murid menirukan pola gambar dan menuliskan banyak benda pada setiap susunannya."
+    },
+    {
+      "id": "T2",
+      "teks": "Murid mengembangkan pola gambar membesar dan mengecil serta memperkirakan susunan berikutnya."
+    },
+    {
+      "id": "T3",
+      "teks": "Murid menemukan aturan pola bilangan sampai 100 yang memakai penjumlahan atau pengurangan."
+    },
+    {
+      "id": "T4",
+      "teks": "Murid merancang pola bilangan dari aturan yang ditentukan dan mengujinya kepada teman."
+    }
+  ],
+  "karakteristikMateri": "Pola berulang mempunyai bagian yang kembali sama. Pada pola membesar atau mengecil, banyak bendanya berubah menurut aturan. Perubahannya bisa tetap atau ikut bertambah.",
+  "miskonsepsi": [
+    {
+      "keliru": "Setiap pola selalu ditambah dengan bilangan yang sama.",
+      "luruskan": "Periksa semua selisihnya. Pada 1, 3, 6, 10, tambahannya 2, 3, lalu 4."
+    },
+    {
+      "keliru": "Satu persegi memakai 4 batang, jadi 3 persegi yang berderet memakai 12 batang.",
+      "luruskan": "Persegi yang bersebelahan memakai satu batang bersama. Tiga persegi memakai 10 batang."
+    },
+    {
+      "keliru": "Dua bilangan pertama sudah cukup untuk memastikan aturan.",
+      "luruskan": "2, 4 bisa dilanjutkan dengan 6 atau 8. Periksa beberapa bilangan dan tulis aturannya."
+    }
+  ],
+  "rubrik": [
+    {
+      "kriteria": "Membaca dan menirukan pola gambar (T1)",
+      "perluBantuan": "Bentuknya ditiru, banyaknya belum tepat",
+      "cukup": "Bentuk dan banyaknya tepat",
+      "mahir": "Tepat dan menunjukkan bagian yang bertambah"
+    },
+    {
+      "kriteria": "Mengembangkan pola gambar (T2)",
+      "perluBantuan": "Baru bisa melanjutkan satu tahap dengan benda",
+      "cukup": "Bisa memperkirakan tahap berikutnya dari tabel",
+      "mahir": "Bisa memperkirakan tahap yang lebih jauh dan menjelaskannya dari bentuk"
+    },
+    {
+      "kriteria": "Menemukan aturan bilangan (T3)",
+      "perluBantuan": "Hanya memeriksa satu selisih",
+      "cukup": "Aturan dengan perubahan tetap ditemukan",
+      "mahir": "Aturan dengan perubahan tetap dan tidak tetap ditemukan"
+    },
+    {
+      "kriteria": "Merancang pola (T4)",
+      "perluBantuan": "Pola belum mengikuti satu aturan",
+      "cukup": "Pola mengikuti aturan yang ditulis",
+      "mahir": "Pola memenuhi semua syarat dan jelas bagi teman"
+    }
+  ]
+}

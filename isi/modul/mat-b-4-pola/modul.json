@@ -5,6 +5,11 @@
   "topik": [
     "SIGRAK-SD-2026-R1-MTK-K4-03"
   ],
+  "inti": "mat-b-4-pola",
+  "varian": {
+    "nama": "Penyelidikan benda",
+    "cocok": "Cocok untuk menemukan aturan dari batang dan kancing, tanpa persiapan khusus."
+  },
   "perubahan": [
     {
       "versi": "1.0.0",

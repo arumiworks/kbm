@@ -1,15 +1,27 @@
 {
   "id": "mat-b-4-pecahan-senilai",
   "status": "contoh",
-  "versiTerbit": "1.0.0",
+  "versiTerbit": "2.0.0",
   "topik": [
     "SIGRAK-SD-2026-R1-MTK-K4-02"
   ],
+  "inti": "mat-b-4-pecahan-senilai",
+  "varian": {
+    "nama": "Kertas lipat",
+    "cocok": "Cocok untuk pertemuan pertama tentang pecahan senilai, dengan bahan yang sangat sederhana."
+  },
   "perubahan": [
     {
       "versi": "1.0.0",
       "tanggal": "2026-12-25",
       "catatan": "Versi pertama, dibuat sebagai contoh format.",
+      "penulis": "Agent",
+      "peninjau": null
+    },
+    {
+      "versi": "2.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Capaian dikutip dari naskah resmi. Miskonsepsi, strategi, skor, dan LKPD takaran ditambahkan.",
       "penulis": "Agent",
       "peninjau": null
     }
