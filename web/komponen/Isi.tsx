@@ -1,24 +1,9 @@
-import { BAHAN, IFP, LEVEL, MODE, PENDEKATAN } from '../../skema/daftar.ts'
+import { LEVEL } from '../../skema/daftar.ts'
 import type { IsiModul } from '../../skema/modul.ts'
-import { Gambar, gambarUntuk } from './Gambar.tsx'
+import { gambarUntuk } from '../../skema/susun.ts'
+import { Gambar } from './Gambar.tsx'
 
-export type Strategi = NonNullable<IsiModul['strategi']>
-
-/** Pasangan nama dan isi, dipakai halaman modul dan dokumen cetak. */
-export function barisStrategi(s: Strategi): [string, string][] {
-  const k = s.konteksLokal
-  return [
-    ['Pendekatan', s.pendekatan.map((p) => PENDEKATAN[p]).join(', ')],
-    ['Perangkat murid', `${MODE[s.mode.pilihan]}. ${s.mode.alasan}`],
-    ['Papan interaktif (IFP)', `${IFP[s.ifp.pilihan]}. ${s.ifp.alasan}${s.ifp.cadangan ? ` Kalau papannya tidak bisa dipakai: ${s.ifp.cadangan}` : ''}`],
-    ...(k ? ([['Konteks lokal', `${k.budaya}, ${k.kabupaten ? `${k.kabupaten}, ` : ''}${k.provinsi}. ${k.kaitan}`], ['Untuk daerah lain', k.padanan]] as [string, string][]) : []),
-    ...(s.ai ? ([['Bantuan AI', `${s.ai.alat}. ${s.ai.kegunaan} Batasnya: ${s.ai.batas} Tanpa AI: ${s.ai.tanpaAi}`]] as [string, string][]) : []),
-  ]
-}
-
-export const namaBahan = (b: IsiModul['bahanAjar'][number]) => (b.judul.toLowerCase().startsWith(BAHAN[b.jenis].toLowerCase()) ? b.judul : `${BAHAN[b.jenis]}: ${b.judul}`)
-
-export function IsiBahan({ b, isi, cetak }: { b: IsiModul['bahanAjar'][number]; isi: IsiModul; cetak?: boolean }) {
+export function IsiBahan({ b, isi }: { b: IsiModul['bahanAjar'][number]; isi: IsiModul }) {
   return (
     <>
       <p className="bebas">{b.isi}</p>
@@ -26,7 +11,7 @@ export function IsiBahan({ b, isi, cetak }: { b: IsiModul['bahanAjar'][number]; 
         <ol className="komik">
           {b.panel.map((p, i) => (
             <li key={i}>
-              {gambarUntuk(isi, b.judul, i + 1).map((g) => <Gambar key={g.berkas} g={g} cetak={cetak} />)}
+              {gambarUntuk(isi, b.judul, i + 1).map((g) => <Gambar key={g.berkas} g={g} />)}
               <p className="adegan">{p.adegan}</p>
               {p.dialog.map((d, n) => <p className="kata" key={n}><b>{d.siapa}</b> {d.kata}</p>)}
             </li>
@@ -41,7 +26,7 @@ export function IsiBahan({ b, isi, cetak }: { b: IsiModul['bahanAjar'][number]; 
           </table>
         </div>
       )}
-      {gambarUntuk(isi, b.judul).map((g) => <Gambar key={g.berkas} g={g} cetak={cetak} />)}
+      {gambarUntuk(isi, b.judul).map((g) => <Gambar key={g.berkas} g={g} />)}
     </>
   )
 }

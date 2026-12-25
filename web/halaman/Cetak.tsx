@@ -1,15 +1,13 @@
-import { useEffect, useState } from 'react'
-import type { ReactNode } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router'
-import { DIMENSI, JENJANG, MAPEL, TAHAP } from '../../skema/daftar.ts'
 import { FORMAT, KERTAS } from '../../skema/format.ts'
-import type { Bagian, KodeFormat, KodeKertas } from '../../skema/format.ts'
-import type { IsiModul } from '../../skema/modul.ts'
+import type { KodeFormat, KodeKertas } from '../../skema/format.ts'
 import { useApi } from '../data.ts'
 import type { ModulLengkap } from '../data.ts'
-import { DaftarSoal, IsiBahan, Kunci, barisStrategi, namaBahan } from '../komponen/Isi.tsx'
-import { Gambar, gambarUntuk } from '../komponen/Gambar.tsx'
-import { Butir, Keadaan, Memuat } from '../komponen/Dasar.tsx'
+import { Keadaan, Memuat } from '../komponen/Dasar.tsx'
+import { buatPdf, siapkanGambar } from '../pdf/buat.ts'
+import { susunPdf } from '../pdf/dokumen.ts'
+import type { Identitas } from '../pdf/dokumen.ts'
 
 const IDENTITAS = {
   sekolah: ['Nama sekolah', 'Contoh: MI Nurul Ilmi'],
@@ -20,10 +18,7 @@ const IDENTITAS = {
   kepala: ['Nama kepala sekolah', ''],
   nipKepala: ['NIP kepala sekolah', 'Boleh dikosongkan'],
   tempat: ['Tempat dan tanggal', 'Contoh: Demak, 4 Januari 2027'],
-} as const
-type Identitas = Partial<Record<keyof typeof IDENTITAS, string>>
-/** Dicetak setelah tanda tangan. */
-const LAMPIRAN: readonly Bagian[] = ['bahan', 'kunci']
+} as const satisfies Record<keyof Identitas, readonly [string, string]>
 const SIMPANAN = 'cetak-identitas'
 
 const bacaSimpanan = (): Identitas => {
@@ -43,8 +38,9 @@ export function Cetak() {
   const kode = format as KodeFormat
   const f = Object.hasOwn(FORMAT, format) ? FORMAT[kode] : undefined
 
-  // Judul halaman menjadi nama berkas saat disimpan sebagai PDF.
-  useEffect(() => { document.title = m && f ? `${f.nama} ${m.isi.judul} kelas ${m.isi.kelas}` : 'Cetak | Pusat Modul' }, [m, f])
+  const nama = m && f ? `${f.nama} ${m.isi.judul} kelas ${m.isi.kelas}` : ''
+  useEffect(() => { document.title = nama || 'Cetak | Pusat Modul' }, [nama])
+  const pdf = usePdf(m, f && kode, identitas, kertas)
 
   const isiIdentitas = (nama: keyof typeof IDENTITAS, nilai: string) => {
     const baru = { ...identitas, [nama]: nilai }
@@ -59,31 +55,61 @@ export function Cetak() {
 
   const { lebar, tinggi } = KERTAS[kertas]
   return (
-    <>
-      <style>{`@page { size: ${lebar}mm ${tinggi}mm; margin: 18mm; }`}</style>
-      <div className="alat-cetak">
-        <p className="kecil"><Link to={`/modul/${id}/versi/${versi}`}>Kembali ke modul</Link></p>
-        <h1>Cetak {f.nama}. <span className="dua">{m.isi.judul}.</span></h1>
-        <p>{f.keterangan}</p>
-        <div className="pilihan">
-          <Pilih judul="Format" nama="format" nilai={kode} isi={FORMAT} ubah={(k) => pindah(`/modul/${id}/versi/${versi}/cetak/${k}`, { replace: true })} />
-          <Pilih judul="Kertas" nama="kertas" nilai={kertas} isi={KERTAS} ubah={setKertas} />
-        </div>
-        <details>
-          <summary>Isi identitas sekolah dan guru</summary>
-          <div className="identitas">
-            {Object.entries(IDENTITAS).map(([k, [label, contoh]]) => (
-              <label key={k}>{label}<input value={identitas[k as keyof Identitas] ?? ''} placeholder={contoh} maxLength={120} onChange={(e) => isiIdentitas(k as keyof Identitas, e.target.value)} /></label>
-            ))}
-          </div>
-          <p className="kecil">Isian ini hanya disimpan di perangkatmu.</p>
-        </details>
-        <button className="tombol utama" onClick={() => window.print()}>Cetak dokumen</button>
-        <p className="kecil">Untuk membuat PDF, pilih "Simpan sebagai PDF" di jendela cetak. Pilih kertas {KERTAS[kertas].nama} juga di sana.</p>
+    <div className="alat-cetak">
+      <p className="kecil"><Link to={`/modul/${id}/versi/${versi}`}>Kembali ke modul</Link></p>
+      <h1>Cetak {f.nama}. <span className="dua">{m.isi.judul}.</span></h1>
+      <p>{f.keterangan}</p>
+      <div className="pilihan">
+        <Pilih judul="Format" nama="format" nilai={kode} isi={FORMAT} ubah={(k) => pindah(`/modul/${id}/versi/${versi}/cetak/${k}`, { replace: true })} />
+        <Pilih judul="Kertas" nama="kertas" nilai={kertas} isi={KERTAS} ubah={setKertas} />
       </div>
-      <Dokumen m={m} kode={kode} identitas={identitas} lebar={lebar} />
-    </>
+      <details>
+        <summary>Isi identitas sekolah dan guru</summary>
+        <div className="identitas">
+          {Object.entries(IDENTITAS).map(([k, [label, contoh]]) => (
+            <label key={k}>{label}<input value={identitas[k as keyof Identitas] ?? ''} placeholder={contoh} maxLength={120} onChange={(e) => isiIdentitas(k as keyof Identitas, e.target.value)} /></label>
+          ))}
+        </div>
+        <p className="kecil">Isian ini hanya disimpan di perangkatmu.</p>
+      </details>
+      {pdf.gagal ? <Keadaan judul="PDF belum bisa dibuat" tindakan={{ label: 'Coba lagi', jalankan: pdf.cobaLagi }}>Periksa sambungan internet, lalu coba lagi.</Keadaan> : (
+        <>
+          <div className="pilihan">
+            <a className="tombol utama" aria-disabled={!pdf.alamat} href={pdf.alamat} download={`${nama.replace(/[\\/:*?"<>|]/g, '')}.pdf`}>Unduh PDF</a>
+            <a className="tombol" aria-disabled={!pdf.alamat} href={pdf.alamat} target="_blank" rel="noreferrer">Buka untuk dicetak</a>
+          </div>
+          <p className="kecil" role="status">{pdf.menyusun ? 'Menyusun PDF' : `PDF siap, kertas ${KERTAS[kertas].nama} ${lebar} x ${tinggi} mm.`}</p>
+          {pdf.alamat && (navigator.pdfViewerEnabled
+            ? <iframe className="lihat-pdf" src={`${pdf.alamat}#view=FitH`} title={`Pratinjau ${nama}`} />
+            : <p>Browser ini tidak menampilkan PDF di dalam halaman. Unduh atau buka PDF untuk melihatnya.</p>)}
+        </>
+      )}
+    </div>
   )
+}
+
+/** Menyusun ulang PDF setiap pilihan atau identitas berubah, setelah berhenti mengetik. */
+function usePdf(m: ModulLengkap | undefined, kode: KodeFormat | undefined, identitas: Identitas, kertas: KodeKertas) {
+  const [hasil, setHasil] = useState<{ alamat?: string; gagal?: boolean; menyusun: boolean }>({ menyusun: true })
+  const [ulang, setUlang] = useState(0)
+  const gambar = useMemo(() => (m ? siapkanGambar(m.isi) : undefined), [m, ulang])
+  useEffect(() => {
+    if (!m || !kode || !gambar) return
+    let batal = false
+    setHasil((h) => ({ ...h, gagal: false, menyusun: true }))
+    const tunda = setTimeout(async () => {
+      try {
+        const data = await buatPdf(susunPdf(m, kode, identitas, kertas, await gambar))
+        if (!batal) setHasil({ alamat: URL.createObjectURL(data), menyusun: false })
+      } catch (e) {
+        console.error(e)
+        if (!batal) setHasil({ gagal: true, menyusun: false })
+      }
+    }, 400)
+    return () => { batal = true; clearTimeout(tunda) }
+  }, [m, kode, identitas, kertas, gambar])
+  useEffect(() => () => { if (hasil.alamat) URL.revokeObjectURL(hasil.alamat) }, [hasil.alamat])
+  return { ...hasil, cobaLagi: () => setUlang((n) => n + 1) }
 }
 
 function Pilih<K extends string>({ judul, nama, nilai, isi, ubah }: { judul: string; nama: string; nilai: K; isi: Record<K, { nama: string }>; ubah: (k: K) => void }) {
@@ -97,100 +123,4 @@ function Pilih<K extends string>({ judul, nama, nilai, isi, ubah }: { judul: str
       </div>
     </fieldset>
   )
-}
-
-function Dokumen({ m, kode, identitas: d, lebar }: { m: ModulLengkap; kode: KodeFormat; identitas: Identitas; lebar: number }) {
-  const { isi } = m
-  const f = FORMAT[kode]
-  const baris: [string, string][] = [
-    ['Sekolah', d.sekolah || '....................'],
-    ['Mata pelajaran', MAPEL[isi.mapel]],
-    ['Jenjang, kelas, fase', `${isi.jenjang.map((j) => JENJANG[j]).join('/')}, kelas ${isi.kelas}, Fase ${isi.fase}`],
-    ['Semester, tahun', `${d.semester || '....'}, ${d.tahun || '....................'}`],
-    ['Alokasi waktu', `${isi.alokasi.pertemuan} pertemuan, masing-masing ${isi.alokasi.menitPerPertemuan} menit`],
-  ]
-  return (
-    <article className="kertas" style={{ maxWidth: `${lebar}mm` }} aria-label={`Pratinjau ${f.nama}`}>
-      <header>
-        <p>{f.panjang}</p>
-        <h2>{isi.judul}</h2>
-        {m.status !== 'terbit' && <p className="peringatan">{m.status === 'contoh' ? 'Contoh. Belum ditinjau guru.' : m.status === 'arsip' ? 'Arsip. Modul ini tidak dipakai lagi.' : 'Perlu ditinjau ulang karena acuannya berubah.'}</p>}
-      </header>
-      <table className="jati-diri"><tbody>{baris.map(([a, b]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>
-      {f.bagian.map((b) => !LAMPIRAN.includes(b) && <Seksi key={b} bagian={b} isi={isi} />)}
-      <div className="tanda-tangan">
-        <Pengesah peran="Mengetahui, kepala sekolah" nama={d.kepala} nip={d.nipKepala} />
-        <Pengesah tempat={d.tempat} peran="Guru" nama={d.guru} nip={d.nipGuru} />
-      </div>
-      {f.bagian.map((b) => LAMPIRAN.includes(b) && <Seksi key={b} bagian={b} isi={isi} />)}
-      <footer>
-        Pusat Modul, {m.id}, versi {m.versi}. {isi.lisensi}. Acuan: {m.acuan.map((a) => a.judul).join('; ')}.
-      </footer>
-    </article>
-  )
-}
-
-function Pengesah({ tempat, peran, nama, nip }: { tempat?: string; peran: string; nama?: string; nip?: string }) {
-  return <div><p>{tempat || '\u00a0'}</p><p>{peran}</p><p className="nama">{nama || '................................'}</p>{nip && <p>NIP {nip}</p>}</div>
-}
-
-function Seksi({ bagian, isi }: { bagian: Bagian; isi: IsiModul }) {
-  const { perencanaan: p, evaluasi: e, strategi: s } = isi
-  const S = (judul: string, anak: ReactNode) => <section><h3>{judul}</h3>{anak}</section>
-  switch (bagian) {
-    case 'capaian': return S('Capaian pembelajaran', <p>{p.capaian}</p>)
-    case 'tujuan': return S('Tujuan pembelajaran', <ol>{p.tujuan.map((t) => <li key={t.id}>{t.teks}</li>)}</ol>)
-    case 'kesiapan': return S('Kesiapan murid', <><h4>Yang sudah dikuasai</h4><Butir isi={p.prasyarat} /><h4>Asesmen awal</h4><Butir isi={p.asesmenAwal} /></>)
-    case 'dimensi': return S('Dimensi profil lulusan', <p>{p.dimensi.map((d) => DIMENSI[d]).join(', ')}</p>)
-    case 'kbc': return p.topikKbc ? S('Topik Kurikulum Berbasis Cinta', <p>{p.topikKbc}</p>) : null
-    case 'strategi': return s ? S('Strategi dan konteks', <table><tbody>{barisStrategi(s).map(([a, b]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td></tr>)}</tbody></table>) : null
-    case 'materi': return p.karakteristikMateri || p.lintasDisiplin || p.miskonsepsi ? S('Materi', <>
-      {p.karakteristikMateri && <p>{p.karakteristikMateri}</p>}
-      {p.lintasDisiplin && <><h4>Lintas disiplin</h4><p>{p.lintasDisiplin}</p></>}
-      {p.miskonsepsi && <><h4>Kekeliruan yang sering muncul</h4><ul>{p.miskonsepsi.map((m) => <li key={m.keliru}>{m.keliru} {m.luruskan}</li>)}</ul></>}
-    </>) : null
-    case 'alat': return S('Alat dan bahan', <Butir isi={p.alatBahan} />)
-    case 'kerangka': return S('Kerangka pembelajaran', (
-      <table><tbody>
-        {[['Praktik pedagogis', p.praktikPedagogis], ['Kemitraan', p.kemitraan], ['Lingkungan belajar', p.lingkungan], ['Teknologi', p.teknologi]].map(([a, b]) => <tr key={a}><th scope="row">{a}</th><td>{b}</td></tr>)}
-      </tbody></table>
-    ))
-    case 'langkah':
-    case 'langkah-lengkap': return S('Langkah pembelajaran', isi.pelaksanaan.map((t, i) => (
-      <div key={t.judul}>
-        <h4>Pertemuan {i + 1}: {t.judul}</h4>
-        <table><tbody>
-          {t.langkah.map((l, n) => (
-            <tr key={n}><th scope="row">{TAHAP[l.tahap]}<br /><small>{l.menit} menit</small></th>
-              <td>{l.kegiatan}
-                {bagian === 'langkah-lengkap' && l.dibantu && <p><i>Untuk murid yang perlu bantuan:</i> {l.dibantu}</p>}
-                {bagian === 'langkah-lengkap' && l.menantang && <p><i>Untuk murid yang siap lebih:</i> {l.menantang}</p>}
-              </td></tr>
-          ))}
-        </tbody></table>
-      </div>
-    )))
-    case 'penilaian': return S('Penilaian', <><h4>Selama pembelajaran</h4><Butir isi={e.formatif} /><h4>Soal</h4><DaftarSoal soal={e.soal} kunci={false} />{e.ketuntasan && <><h4>Mengolah nilai</h4><p>{e.ketuntasan}</p></>}</>)
-    case 'rubrik': return S('Rubrik', (
-      <table>
-        <thead><tr><th scope="col">Kriteria</th><th scope="col">Perlu bantuan</th><th scope="col">Cukup</th><th scope="col">Mahir</th></tr></thead>
-        <tbody>{e.rubrik.map((r) => <tr key={r.kriteria}><th scope="row">{r.kriteria}</th><td>{r.perluBantuan}</td><td>{r.cukup}</td><td>{r.mahir}</td></tr>)}</tbody>
-      </table>
-    ))
-    case 'tindak-lanjut': return S('Tindak lanjut', <><h4>Remedial</h4><Butir isi={e.remedial} /><h4>Pengayaan</h4><Butir isi={e.pengayaan} /></>)
-    case 'refleksi': return S('Refleksi', <><h4>Untuk guru</h4><Butir isi={e.refleksiGuru} /><h4>Untuk murid</h4><Butir isi={e.refleksiMurid} /></>)
-    case 'kunci': return (
-      <section className="lembar">
-        <h3>Kunci jawaban, untuk guru</h3>
-        <ol>{e.soal.map((x) => <li key={x.pertanyaan}>{x.kunci}</li>)}</ol>
-        {isi.bahanAjar.map((b) => b.kunci && <div key={b.judul}><h4>{namaBahan(b)}</h4><Kunci>{b.kunci}</Kunci></div>)}
-      </section>
-    )
-    case 'bahan': return (
-      <>
-        {isi.bahanAjar.map((b) => <section className="lembar" key={b.judul}><h3>Lampiran: {namaBahan(b)}</h3><IsiBahan b={b} isi={isi} cetak /></section>)}
-        {gambarUntuk(isi).map((g) => <Gambar key={g.berkas} g={g} cetak />)}
-      </>
-    )
-  }
 }

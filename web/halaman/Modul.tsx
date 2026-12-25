@@ -5,8 +5,9 @@ import { DIMENSI, MAPEL, PRINSIP, TAHAP } from '../../skema/daftar.ts'
 import type { IsiModul } from '../../skema/modul.ts'
 import { tanggalIndonesia, useApi } from '../data.ts'
 import type { ModulLengkap, Riwayat } from '../data.ts'
-import { DaftarSoal, IsiBahan, Kunci, barisStrategi, namaBahan } from '../komponen/Isi.tsx'
-import { Gambar, gambarUntuk } from '../komponen/Gambar.tsx'
+import { barisStrategi, gambarUntuk, namaBahan } from '../../skema/susun.ts'
+import { DaftarSoal, IsiBahan, Kunci } from '../komponen/Isi.tsx'
+import { Gambar } from '../komponen/Gambar.tsx'
 import { Butir, Keadaan, Memuat, TandaModul } from '../komponen/Dasar.tsx'
 
 const TAB = { perencanaan: 'Perencanaan', pelaksanaan: 'Pelaksanaan', evaluasi: 'Evaluasi', bahan: 'Bahan ajar' } as const

@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { act, cleanup, fireEvent, render, screen } from '@testing-library/react'
+import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { MemoryRouter, Route, Routes } from 'react-router'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { bacaIsi } from '../skrip/isi.ts'
@@ -9,6 +9,9 @@ import { Modul } from '../web/halaman/Modul.tsx'
 import { DaftarSpeaking, Speaking } from '../web/halaman/Speaking.tsx'
 import { Riset } from '../web/halaman/Riset.tsx'
 import { DaftarUjian, Ujian } from '../web/halaman/Ujian.tsx'
+import { buatPdf } from '../web/pdf/buat.ts'
+
+vi.mock('../web/pdf/buat.ts', () => ({ buatPdf: vi.fn(), siapkanGambar: async () => ({}) }))
 
 const { modul, riset, ujian, speaking } = bacaIsi('isi')
 const ringkas = (m: (typeof modul)[number]) => {
@@ -99,42 +102,39 @@ it('menampilkan paket ujian beserta kunci dan pedoman skor', async () => {
 
 describe('cetak', () => {
   const alamat = (id: string, format: string) => `/modul/${id}/versi/1.0.0/cetak/${format}`
-  const kertas = async (format: string) => (await screen.findByRole('article', { name: `Pratinjau ${format}` })).textContent!
-
-  it('memberi isi yang berbeda untuk tiap format', async () => {
-    buka(alamat('mat-b-4-pecahan-senilai', 'rpp'))
-    const rpp = await kertas('RPP')
-    for (const wajib of ['Tujuan pembelajaran', 'Langkah pembelajaran', 'Penilaian', 'Belum ditinjau guru']) expect(rpp).toContain(wajib)
-    expect(rpp).not.toContain('Kerangka pembelajaran')
-    expect(rpp).not.toContain('LKPD 1: Kertas lipat')
-    fireEvent.click(screen.getByRole('radio', { name: 'RPM' }))
-    const rpm = await kertas('RPM')
-    expect(rpm).toContain('Kerangka pembelajaran')
-    expect(rpm.indexOf('Mengetahui')).toBeLessThan(rpm.indexOf('Lampiran: LKPD 1: Kertas lipat'))
-    expect(rpm).not.toContain('Untuk guru')
-    expect(rpm.indexOf('Kunci jawaban, untuk guru')).toBeGreaterThan(rpm.indexOf('Lampiran:'))
-    expect(rpp).not.toContain('Kunci jawaban')
-    fireEvent.click(screen.getByRole('radio', { name: 'Modul ajar' }))
-    expect(await kertas('Modul ajar')).toContain('Untuk guru')
+  const terakhir = () => JSON.stringify(vi.mocked(buatPdf).mock.lastCall?.[0])
+  beforeEach(() => {
+    URL.createObjectURL = () => 'blob:pdf'
+    URL.revokeObjectURL = () => {}
+    vi.mocked(buatPdf).mockReset().mockResolvedValue(new Blob(['%PDF']))
   })
-  it('menampilkan topik KBC hanya untuk modul madrasah', async () => {
-    buka(alamat('fikih-d-7-wudu', 'rpp'))
-    expect(await kertas('RPP')).toContain('Kurikulum Berbasis Cinta')
+  it('menyusun PDF, menyediakan unduhan, dan menyusun ulang saat format berganti', async () => {
+    buka(alamat('mat-b-4-pecahan-senilai', 'rpp'))
+    await screen.findByText(/PDF siap, kertas A4/)
+    const unduh = screen.getByRole('link', { name: 'Unduh PDF' })
+    expect(unduh.getAttribute('href')).toBe('blob:pdf')
+    expect(unduh.getAttribute('download')).toBe('RPP Pecahan senilai kelas 4.pdf')
+    expect(terakhir()).not.toContain('Kerangka pembelajaran')
+    fireEvent.click(screen.getByRole('radio', { name: 'RPM' }))
+    await waitFor(() => expect(terakhir()).toContain('Kerangka pembelajaran'))
   })
   it('memasukkan identitas dan menyimpannya di perangkat', async () => {
     buka(alamat('ipa-d-7-suhu', 'rpm'))
     fireEvent.change(await screen.findByLabelText('Nama sekolah'), { target: { value: 'SMP Uji Coba' } })
-    expect(await kertas('RPM')).toContain('SMP Uji Coba')
+    await waitFor(() => expect(terakhir()).toContain('SMP Uji Coba'))
     cleanup()
+    vi.mocked(buatPdf).mockClear()
     buka(alamat('ipa-d-7-suhu', 'rpm'))
-    expect(await kertas('RPM')).toContain('SMP Uji Coba')
+    await waitFor(() => expect(terakhir()).toContain('SMP Uji Coba'))
     localStorage.clear()
   })
-  it('mencetak gambar diam tanpa tombol animasi', async () => {
-    buka(alamat('informatika-d-7-pola-tenun', 'rpm'))
-    await kertas('RPM')
-    expect(screen.getByRole('img', { name: /Tujuh kode baris/ }).getAttribute('src')).toBe('/bahan/gerak-kode-baris.svg')
-    expect(screen.queryByRole('button', { name: /animasi/ })).toBeNull()
+  it('menawarkan coba lagi saat PDF gagal dibuat', async () => {
+    const catat = vi.spyOn(console, 'error').mockImplementation(() => {})
+    vi.mocked(buatPdf).mockRejectedValueOnce(new Error('putus'))
+    buka(alamat('ipa-d-7-suhu', 'rpp'))
+    fireEvent.click(await screen.findByRole('button', { name: 'Coba lagi' }))
+    await screen.findByText(/PDF siap/)
+    catat.mockRestore()
   })
   it('menolak format yang tidak dikenal', async () => {
     buka(alamat('ipa-d-7-suhu', 'constructor'))

@@ -37,6 +37,7 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 | `npm run modul:baru` | Membuat kerangka modul |
 | `npm run modul:naik` | Membuat versi baru dari versi terakhir |
 | `npm run cek:isi` | Memeriksa semua modul, acuan, dan tugas visual |
+| `npm run pdf -- <id modul> rpm` | Membuat PDF di `.pdf/` untuk dilihat halaman demi halaman |
 | `npm run visual:status` | Keadaan setiap tugas visual |
 | `npm run visual:daftar` | Menulis ulang daftar prompt |
 | `npm run visual:pasang` | Memasang satu hasil visual ke modul |

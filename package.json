@@ -14,6 +14,7 @@
     "modul:baru": "node skrip/modul-baru.ts",
     "modul:naik": "node skrip/modul-naik.ts",
     "db:siap": "wrangler d1 migrations apply DB --local && node skrip/buat-sql.ts && wrangler d1 execute DB --local --yes --file=.sinkron.sql",
+    "pdf": "node skrip/lihat-pdf.ts",
     "visual:daftar": "node skrip/visual-daftar.ts",
     "visual:status": "node skrip/visual-daftar.ts --status",
     "visual:pasang": "node skrip/visual-pasang.ts"
@@ -22,6 +23,7 @@
     "@fontsource-variable/geist": "^6.0.0",
     "aws4fetch": "^1.0.20",
     "hono": "^5.0.5",
+    "pdfmake": "^0.3.16",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-router": "^8.5.5",
@@ -31,6 +33,7 @@
     "@cloudflare/vitest-plugin": "^1.13.2",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.12",
+    "@types/pdfmake": "^0.3.6",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.4.0",
