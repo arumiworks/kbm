@@ -10,6 +10,10 @@ import { bacaIsi } from '../skrip/isi.ts'
 import { kirimBahan } from '../skrip/kirim-bahan.ts'
 import { buatSql } from '../skrip/sql.ts'
 import { bandingkan, kataTerpakai } from '../skema/ucapan.ts'
+import { pdfModul } from '../skrip/lihat-pdf.ts'
+import { susunPdf, teksBebas } from '../web/pdf/dokumen.ts'
+import { FORMAT, KERTAS } from '../skema/format.ts'
+import type { KodeFormat, KodeKertas } from '../skema/format.ts'
 import { susunDaftar } from '../skrip/visual-daftar.ts'
 import { pasangVisual } from '../skrip/visual-pasang.ts'
 import { bacaVisual, svgTidakAman } from '../skrip/visual.ts'
@@ -290,5 +294,43 @@ describe('ucapan', () => {
   })
   it('mengenali kata bantu dalam bentuk lain', () => {
     expect(kataTerpakai(['make', 'there is', 'price'], 'There is a woman making cloth')).toEqual(['make', 'there is'])
+  })
+})
+
+describe('pdf', () => {
+  const isi = bacaIsi('isi')
+  const susun = (id: string, kode: KodeFormat, status = 'contoh') => {
+    const v = isi.modul.find((m) => m.meta.id === id)!.versi[0]!
+    return JSON.stringify(susunPdf({ id, versi: v.versi, status, isi: v.isi, acuan: [] }, kode, {}, 'a4', {}))
+  }
+  it('membuat berkas untuk semua modul dan format', async () => {
+    for (const m of isi.modul)
+      for (const kode of Object.keys(FORMAT) as KodeFormat[]) {
+        const kertas: KodeKertas = kode === 'rpm' ? 'f4' : 'a4'
+        const teks = (await pdfModul(isi, 'isi', m.meta.id, kode, kertas)).toString('latin1')
+        expect(teks.slice(0, 5)).toBe('%PDF-')
+        const halaman = [...teks.matchAll(/\/MediaBox \[0 0 ([\d.]+) ([\d.]+)\]/g)]
+        expect(halaman.length, `${kode} ${m.meta.id}`).toBeGreaterThan(0)
+        expect(halaman.length, `${kode} ${m.meta.id}`).toBeLessThanOrEqual(kode === 'rpp' ? 4 : 16)
+        expect(Math.round((Number(halaman[0]![2]) / 72) * 25.4)).toBe(KERTAS[kertas].tinggi)
+      }
+  }, 60_000)
+  it('memberi isi yang sesuai formatnya', () => {
+    const rpp = susun('mat-b-4-pecahan-senilai', 'rpp')
+    for (const ada of ['A. Tujuan pembelajaran', 'C. Penilaian', 'Belum ditinjau guru']) expect(rpp).toContain(ada)
+    for (const tiada of ['Kunci jawaban', 'LKPD 1: Kertas lipat', 'Perlu bantuan: ']) expect(rpp).not.toContain(tiada)
+    const rpm = susun('mat-b-4-pecahan-senilai', 'rpm')
+    for (const ada of ['A. Identifikasi', 'B. Desain pembelajaran', 'C. Pengalaman belajar', 'D. Asesmen', 'Kunci jawaban']) expect(rpm).toContain(ada)
+    expect(rpm.indexOf('Mengetahui,')).toBeLessThan(rpm.indexOf('LKPD 1: Kertas lipat'))
+    expect(rpm.indexOf('LKPD 1: Kertas lipat')).toBeLessThan(rpm.indexOf('Kunci jawaban'))
+    expect(susun('mat-b-4-pecahan-senilai', 'modul-ajar')).toContain('Untuk murid')
+    expect(susun('fikih-d-7-wudu', 'rpp')).toContain('Kurikulum Berbasis Cinta')
+    expect(susun('fikih-d-7-wudu', 'rpp')).toContain('Kepala madrasah')
+    expect(susun('fikih-d-7-wudu', 'rpp', 'terbit')).not.toContain('Contoh. Belum')
+  })
+  it('mengubah baris bernomor menjadi daftar dan menjaga jorokan', () => {
+    expect(teksBebas('Kerjakan.\n1. Satu\n2. Dua\n\nULANGI:\n  GAMBAR')).toMatchObject([
+      { text: 'Kerjakan.' }, { start: 1, ol: [{ text: 'Satu' }, { text: 'Dua' }] }, { text: 'ULANGI:', margin: [0, 0, 0, 2] }, { text: 'GAMBAR', margin: [12, 0, 0, 2] },
+    ])
   })
 })

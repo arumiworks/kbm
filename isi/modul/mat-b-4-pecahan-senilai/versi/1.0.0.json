@@ -184,6 +184,9 @@
   "gambar": [
     {
       "berkas": "pecahan-setengah.svg",
+      "untuk": {
+        "bahan": "Bacaan: Bagian yang sama besar"
+      },
       "alt": "Tiga persegi panjang sama besar. Yang pertama dibagi 2 dan 1 bagian diarsir, yang kedua dibagi 4 dan 2 bagian diarsir, yang ketiga dibagi 8 dan 4 bagian diarsir. Luas arsirannya sama.",
       "sumber": "Dibuat untuk repositori ini",
       "lisensi": "CC BY-SA 4.0"
