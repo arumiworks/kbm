@@ -1,0 +1,263 @@
+{
+ "kode": "BIN",
+ "nama": "Bahasa Indonesia",
+ "mapel": "bindo",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Teks Deskripsi",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis gagasan dan kesan dari teks deskripsi yang dibacakan atau disimak.",
+    "Murid mampu menemukan informasi tersurat dan tersirat dari teks deskripsi berbentuk visual dan audiovisual.",
+    "Murid mampu menulis teks deskripsi tentang tempat atau benda dengan rincian yang hidup dan runtut.",
+    "Murid mampu menggunakan kata bermakna denotatif dan konotatif untuk menggambarkan objek."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Cerita Fantasi",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis unsur intrinsik cerita fantasi yang dibacakan.",
+    "Murid mampu menginterpretasi pesan tersirat dalam cerita fantasi berbentuk teks visual atau audiovisual.",
+    "Murid mampu menceritakan kembali cerita fantasi secara lisan dengan runtut dan kreatif.",
+    "Murid mampu menulis cerita fantasi dengan alur, tokoh, dan latar yang jelas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Teks Prosedur",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis arahan dan langkah dalam teks prosedur berbentuk teks visual atau audiovisual.",
+    "Murid mampu mengevaluasi kejelasan dan ketepatan teks prosedur dengan membandingkannya dengan sumber lain.",
+    "Murid mampu memeragakan dan mempresentasikan langkah suatu prosedur secara logis.",
+    "Murid mampu menulis teks prosedur dengan kalimat perintah dan kata penghubung urutan yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Laporan Hasil Observasi",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis informasi pokok dari laporan hasil observasi yang disimak.",
+    "Murid mampu membedakan fakta dan pendapat dalam laporan hasil observasi tertulis dan visual.",
+    "Murid mampu mempresentasikan hasil pengamatan secara runtut beserta usul tindak lanjutnya.",
+    "Murid mampu menulis laporan hasil observasi dengan struktur dan istilah yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Puisi Rakyat dan Puisi",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis unsur intrinsik pantun, syair, dan gurindam yang dibacakan.",
+    "Murid mampu menginterpretasi makna kiasan dan pesan dalam puisi.",
+    "Murid mampu membacakan puisi dengan lafal, intonasi, dan ekspresi yang sesuai.",
+    "Murid mampu menulis puisi dengan diksi bermakna kiasan yang indah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Surat Pribadi dan Surat Dinas",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis tujuan dan pesan dalam surat pribadi dan surat dinas.",
+    "Murid mampu membandingkan bahasa dan format surat pribadi dengan surat dinas.",
+    "Murid mampu menyampaikan usul secara lisan sebagai bahan isi surat.",
+    "Murid mampu menulis surat pribadi dan surat dinas sederhana dengan format dan bahasa yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Teks Berita",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis unsur dan pesan berita yang disimak.",
+    "Murid mampu mengevaluasi kredibilitas berita dengan membandingkan beberapa sumber.",
+    "Murid mampu menyajikan berita secara lisan dengan lafal dan intonasi yang jelas.",
+    "Murid mampu menulis teks berita tentang peristiwa di lingkungan sekitar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Iklan, Slogan, dan Poster",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis pesan tersurat dan tersirat dalam iklan, slogan, dan poster.",
+    "Murid mampu menilai kejujuran dan daya bujuk iklan berdasarkan informasi lain.",
+    "Murid mampu mempresentasikan iklan layanan masyarakat yang berisi ajakan peduli.",
+    "Murid mampu membuat slogan dan poster dengan bahasa yang menarik dan santun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Teks Eksposisi",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis gagasan dan pandangan dalam teks eksposisi yang disimak.",
+    "Murid mampu mengidentifikasi pendapat pro dan kontra beserta argumen pendukungnya.",
+    "Murid mampu menyampaikan pendapat secara lisan dengan argumen yang logis.",
+    "Murid mampu menulis teks eksposisi yang memuat tesis, argumen, dan penegasan ulang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Teks Eksplanasi",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis hubungan sebab-akibat dalam teks eksplanasi berbentuk visual dan audiovisual.",
+    "Murid mampu mengevaluasi ketepatan informasi teks eksplanasi dengan sumber lain.",
+    "Murid mampu mempresentasikan penjelasan suatu fenomena dengan bantuan media.",
+    "Murid mampu menulis teks eksplanasi tentang fenomena alam atau sosial."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Teks Ulasan",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis unsur intrinsik karya sastra atau film yang disimak.",
+    "Murid mampu menilai kelebihan dan kekurangan karya berdasarkan bukti dari teks.",
+    "Murid mampu menulis teks ulasan dengan bahasa yang santun dan meyakinkan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Drama",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis unsur intrinsik drama yang disimak atau ditonton.",
+    "Murid mampu menginterpretasi watak tokoh dan pesan dari naskah drama.",
+    "Murid mampu menulis naskah drama pendek dengan dialog yang logis.",
+    "Murid mampu mementaskan drama dengan dialog, ekspresi, dan gerak yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Teks Laporan Percobaan",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis tujuan, langkah, dan hasil dalam teks laporan percobaan.",
+    "Murid mampu mengevaluasi kesesuaian hasil percobaan dengan sumber informasi lain.",
+    "Murid mampu menulis laporan percobaan dengan struktur dan kalimat yang logis.",
+    "Murid mampu mempresentasikan hasil percobaan beserta usul perbaikannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Pidato Persuasif",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis gagasan dan ajakan dalam pidato yang disimak.",
+    "Murid mampu mengevaluasi argumen dan kredibilitas pidato persuasif.",
+    "Murid mampu menulis naskah pidato persuasif yang berisi ajakan dan solusi.",
+    "Murid mampu menyampaikan pidato persuasif dengan lafal, intonasi, dan sikap yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Cerita Pendek",
+   "jp": 30,
+   "tujuan": [
+    "Murid mampu menganalisis unsur intrinsik cerita pendek yang dibacakan.",
+    "Murid mampu menginterpretasi makna tersirat dan nilai kehidupan dalam cerpen.",
+    "Murid mampu menulis cerpen dengan konflik dan diksi kiasan yang menarik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Teks Tanggapan",
+   "jp": 25,
+   "tujuan": [
+    "Murid mampu menganalisis isi teks tanggapan dari media cetak dan daring.",
+    "Murid mampu menginterpretasi informasi untuk menyampaikan kritik, pujian, dan saran.",
+    "Murid mampu menulis teks tanggapan yang santun dan beralasan.",
+    "Murid mampu menyampaikan tanggapan secara lisan dengan santun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Teks Diskusi",
+   "jp": 25,
+   "tujuan": [
+    "Murid mampu menganalisis pandangan pro dan kontra dalam diskusi yang disimak.",
+    "Murid mampu mengevaluasi kekuatan argumen pro dan kontra dengan sumber lain.",
+    "Murid mampu berdiskusi untuk mengajukan usul dan solusi atas suatu isu.",
+    "Murid mampu menulis teks diskusi yang memuat isu, argumen, dan simpulan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIN-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Cerita Inspiratif",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menganalisis nilai dan pesan dari cerita inspiratif yang disimak.",
+    "Murid mampu menginterpretasi pengalaman tokoh untuk mengungkapkan kepedulian.",
+    "Murid mampu menulis cerita inspiratif dari pengalaman sendiri atau orang di sekitar."
+   ]
+  }
+ ]
+}

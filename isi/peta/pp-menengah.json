@@ -1,0 +1,248 @@
+{
+ "kode": "PP",
+ "nama": "Pendidikan Pancasila",
+ "mapel": "pancasila",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Sejarah Kelahiran Pancasila",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan peran BPUPK dalam perumusan dasar negara.",
+    "Murid mampu membandingkan usulan dasar negara dari Mohammad Yamin, Soepomo, dan Soekarno.",
+    "Murid mampu menjelaskan proses lahirnya Piagam Jakarta hingga pengesahan Pancasila pada 18 Agustus 1945.",
+    "Murid mampu meneladani semangat musyawarah para pendiri bangsa dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Norma dan Aturan dalam Kehidupan Bermasyarakat",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian dan macam-macam norma.",
+    "Murid mampu membedakan sanksi dari setiap jenis norma.",
+    "Murid mampu menerapkan norma dan aturan di keluarga, sekolah, dan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Sejarah Perumusan dan Pengesahan UUD 1945",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan proses perumusan rancangan UUD 1945 dalam sidang BPUPK.",
+    "Murid mampu menjelaskan pengesahan UUD 1945 oleh PPKI.",
+    "Murid mampu menguraikan susunan UUD 1945 yang terdiri atas pembukaan dan pasal-pasal.",
+    "Murid mampu menjelaskan makna setiap alinea Pembukaan UUD 1945."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Keberagaman dalam Bingkai Bhinneka Tunggal Ika",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi keberagaman suku bangsa, agama dan kepercayaan, ras, dan antargolongan di Indonesia.",
+    "Murid mampu menjelaskan makna semboyan Bhinneka Tunggal Ika.",
+    "Murid mampu menunjukkan sikap menerima keberagaman di lingkungan sekolah dan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Proklamasi Kemerdekaan Republik Indonesia",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan peristiwa menjelang Proklamasi Kemerdekaan Republik Indonesia.",
+    "Murid mampu menguraikan proses perumusan dan pembacaan teks Proklamasi.",
+    "Murid mampu menjelaskan makna Proklamasi Kemerdekaan bagi bangsa Indonesia.",
+    "Murid mampu meneladani semangat para tokoh Proklamasi dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Wilayah NKRI dalam Konteks Wawasan Nusantara",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan batas wilayah darat, laut, dan udara Negara Kesatuan Republik Indonesia.",
+    "Murid mampu menjelaskan pengertian dan tujuan wawasan nusantara.",
+    "Murid mampu menjelaskan peran Deklarasi Djuanda dalam pembentukan wilayah Indonesia sebagai negara kepulauan.",
+    "Murid mampu menunjukkan sikap bangga sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Pancasila sebagai Dasar Negara, Pandangan Hidup Bangsa, dan Ideologi Negara",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan kedudukan Pancasila sebagai dasar negara.",
+    "Murid mampu menjelaskan Pancasila sebagai pandangan hidup bangsa.",
+    "Murid mampu menjelaskan Pancasila sebagai ideologi negara.",
+    "Murid mampu menjelaskan alasan Pancasila tetap relevan sebagai ideologi terbuka."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Penerapan Nilai-Nilai Pancasila dalam Kehidupan Sehari-hari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menguraikan nilai-nilai yang terkandung dalam setiap sila Pancasila.",
+    "Murid mampu memberi contoh penerapan nilai Pancasila di keluarga, sekolah, dan masyarakat.",
+    "Murid mampu menganalisis contoh perilaku yang sesuai dan tidak sesuai dengan nilai Pancasila.",
+    "Murid mampu menyusun rencana aksi sederhana untuk menerapkan nilai Pancasila."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Fungsi dan Kedudukan UUD 1945",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan kedudukan UUD 1945 sebagai hukum dasar tertulis.",
+    "Murid mampu menjelaskan fungsi UUD 1945 dalam penyelenggaraan negara.",
+    "Murid mampu menjelaskan latar belakang dan hasil perubahan UUD 1945.",
+    "Murid mampu menunjukkan sikap taat konstitusi dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Tata Urutan Peraturan Perundang-undangan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan jenis dan hierarki peraturan perundang-undangan di Indonesia.",
+    "Murid mampu menjelaskan lembaga yang berwenang membentuk setiap jenis peraturan.",
+    "Murid mampu menelaah contoh peraturan daerah di lingkungan sekitar.",
+    "Murid mampu menunjukkan sikap taat pada peraturan perundang-undangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Hidup Rukun dalam Masyarakat yang Beragam",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis potensi konflik akibat perbedaan dalam masyarakat.",
+    "Murid mampu menjelaskan cara menjaga kerukunan dalam keberagaman.",
+    "Murid mampu mempraktikkan sikap toleransi dan kerja sama dengan teman yang berbeda latar belakang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Tradisi, Kearifan Lokal, dan Budaya Daerah sebagai Identitas Nasional",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi tradisi, kearifan lokal, dan budaya daerah di sekitar tempat tinggal.",
+    "Murid mampu menjelaskan pentingnya budaya daerah sebagai identitas nasional.",
+    "Murid mampu menjelaskan cara melestarikan tradisi dan kearifan lokal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Keterkaitan Pancasila, UUD 1945, Bhinneka Tunggal Ika, dan NKRI",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan hubungan Pancasila dengan Pembukaan UUD 1945.",
+    "Murid mampu menjelaskan makna keterkaitan Pancasila dengan Bhinneka Tunggal Ika.",
+    "Murid mampu menjelaskan makna keterkaitan Pancasila dengan Negara Kesatuan Republik Indonesia.",
+    "Murid mampu menyajikan keterkaitan Pancasila, UUD 1945, Bhinneka Tunggal Ika, dan NKRI dalam peta konsep."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Hak dan Kewajiban Warga Negara",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan hak dan kewajiban warga negara menurut UUD 1945.",
+    "Murid mampu menjelaskan pentingnya keseimbangan antara hak dan kewajiban.",
+    "Murid mampu menganalisis kasus pelanggaran hak dan pengingkaran kewajiban warga negara.",
+    "Murid mampu menggunakan hak dan menjalankan kewajiban sebagai warga negara di lingkungan sekitar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Kemerdekaan Berpendapat di Era Keterbukaan Informasi",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan dasar hukum kemerdekaan berpendapat.",
+    "Murid mampu menyampaikan pendapat secara santun dan bertanggung jawab.",
+    "Murid mampu memeriksa kebenaran informasi sebelum menyebarkannya.",
+    "Murid mampu menjelaskan batasan berpendapat di media digital."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Melestarikan Budaya Daerah di Tengah Masyarakat Global",
+   "jp": 14,
+   "tujuan": [
+    "Murid mampu menganalisis pengaruh globalisasi terhadap tradisi, kearifan lokal, dan budaya daerah.",
+    "Murid mampu menunjukkan sikap tanggung jawab dalam melestarikan budaya daerah.",
+    "Murid mampu merancang dan melaksanakan kegiatan pelestarian budaya daerah bersama teman.",
+    "Murid mampu mempromosikan budaya daerah melalui media digital."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PP-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Berpartisipasi Menjaga Keutuhan Wilayah NKRI",
+   "jp": 14,
+   "tujuan": [
+    "Murid mampu mengidentifikasi ancaman terhadap keutuhan wilayah Negara Kesatuan Republik Indonesia.",
+    "Murid mampu menjelaskan upaya menjaga keutuhan wilayah Negara Kesatuan Republik Indonesia.",
+    "Murid mampu menjelaskan peran warga negara dalam bela negara.",
+    "Murid mampu menunjukkan partisipasi aktif menjaga keutuhan NKRI di lingkungan sekitar."
+   ]
+  }
+ ]
+}

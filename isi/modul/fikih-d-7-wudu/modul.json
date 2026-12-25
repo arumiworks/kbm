@@ -2,6 +2,9 @@
   "id": "fikih-d-7-wudu",
   "status": "contoh",
   "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-MTS-2026-R1-FIK-K7-01"
+  ],
   "perubahan": [
     {
       "versi": "1.0.0",

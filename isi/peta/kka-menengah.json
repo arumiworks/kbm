@@ -1,0 +1,313 @@
+{
+ "kode": "KKA",
+ "nama": "Koding dan Kecerdasan Artifisial",
+ "mapel": "kka",
+ "jenis": "pilihan",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Pemecahan Masalah secara Sistematis",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali masalah sederhana dalam kehidupan masyarakat.",
+    "Murid mampu memecahkan masalah dengan langkah dekomposisi, pola, abstraksi, dan algoritma.",
+    "Murid mampu menyajikan langkah penyelesaian masalah secara sistematis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Menulis Instruksi dan Program Blok",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menuliskan instruksi yang runtut dan jelas.",
+    "Murid mampu menyusun program sederhana dengan bahasa pemrograman blok.",
+    "Murid mampu menguji program dan memperbaiki kesalahannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Kecerdasan Artifisial di Sekitar Kita",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali contoh kecerdasan artifisial dalam kehidupan sehari-hari.",
+    "Murid mampu menjelaskan manfaat kecerdasan artifisial bagi masyarakat.",
+    "Murid mampu menjelaskan dampak kecerdasan artifisial pada kehidupan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Membuat Salindia Presentasi",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang isi salindia sesuai tujuan presentasi.",
+    "Murid mampu membuat salindia yang menarik dan mudah dipahami.",
+    "Murid mampu membagikan salindia kepada audiens."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pengelolaan Data Sederhana",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengumpulkan data sederhana dari lingkungan sekitar.",
+    "Murid mampu mengelompokkan dan menyimpan data dengan rapi.",
+    "Murid mampu menggunakan data untuk memecahkan masalah sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Indra Manusia dan Sensor Komputer",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan cara manusia menggabungkan informasi dari beberapa indra.",
+    "Murid mampu menyebutkan jenis sensor pada perangkat digital.",
+    "Murid mampu membandingkan cara manusia dan KA menggabungkan informasi dari beberapa sensor."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menggunakan Perangkat KA Sederhana",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menggunakan perangkat KA sederhana sesuai petunjuk.",
+    "Murid mampu menuliskan input yang jelas ke dalam sistem KA.",
+    "Murid mampu memeriksa hasil keluaran KA dengan kritis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Membuat Infografis",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu memilih informasi penting untuk infografis.",
+    "Murid mampu merancang tata letak infografis.",
+    "Murid mampu membuat dan menyebarkan infografis dengan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Program dengan Percabangan dan Perulangan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menggunakan percabangan dalam program.",
+    "Murid mampu menggunakan perulangan dalam program.",
+    "Murid mampu menggunakan variabel untuk menyimpan data dalam program."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Cara Komputer Memaknai Data Sensor",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan cara sensor mengubah keadaan sekitar menjadi data.",
+    "Murid mampu menjelaskan cara komputer memaknai data dari sensor.",
+    "Murid mampu memberi contoh pengenalan gambar dan suara oleh KA."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Kualitas Data dan Kecerdasan Artifisial",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ciri data yang berkualitas.",
+    "Murid mampu menjelaskan pengaruh kualitas data terhadap hasil KA.",
+    "Murid mampu memeriksa data yang tidak lengkap atau keliru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Membuat Konten Audio",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang naskah konten audio.",
+    "Murid mampu merekam dan menyunting audio sederhana.",
+    "Murid mampu menyebarkan konten audio dengan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Menulis Input Bermakna untuk Sistem KA",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan unsur input yang bermakna bagi sistem KA.",
+    "Murid mampu menuliskan input yang memuat tujuan, konteks, dan batasan.",
+    "Murid mampu memperbaiki input berdasarkan hasil keluaran KA."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Etika Penggunaan Kecerdasan Artifisial",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjaga data pribadi saat menggunakan KA.",
+    "Murid mampu menjelaskan bahwa KA adalah alat bantu yang tidak boleh dipercaya sepenuhnya.",
+    "Murid mampu menerapkan etika penggunaan KA dalam tugas sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Mengelola Data untuk Masalah Masyarakat",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu merumuskan masalah sederhana di masyarakat yang dapat diselesaikan dengan data.",
+    "Murid mampu mengelola data dengan lembar kerja atau program.",
+    "Murid mampu menuliskan instruksi untuk mengolah data menjadi informasi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Membuat Konten Video",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang naskah dan papan cerita video.",
+    "Murid mampu merekam dan menyunting video sederhana.",
+    "Murid mampu menyebarkan konten video dengan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bias, Halusinasi, dan Keluaran KA yang Salah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa KA dapat menghasilkan keluaran yang salah, bias, atau halusinasi.",
+    "Murid mampu memeriksa keluaran KA dengan sumber lain yang tepercaya.",
+    "Murid mampu menggunakan perangkat KA dengan kritis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Menganalisis Konten Deep Fake",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan apa itu deep fake.",
+    "Murid mampu mengenali ciri deep fake dalam bentuk gambar, audio, atau video.",
+    "Murid mampu menyikapi konten deep fake dengan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Proyek Koding untuk Masalah Masyarakat",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu merancang solusi untuk masalah sederhana di masyarakat secara sistematis.",
+    "Murid mampu menuliskan program sebagai solusi masalah.",
+    "Murid mampu menguji, memperbaiki, dan mempresentasikan program."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Menyebarkan Konten Digital dengan Bertanggung Jawab",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu memilih saluran penyebaran konten digital sesuai sasaran.",
+    "Murid mampu menghargai hak cipta saat memproduksi dan menyebarkan konten.",
+    "Murid mampu menilai tanggapan audiens terhadap konten."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Merancang Solusi dengan Bantuan KA",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menggunakan perangkat KA untuk membantu merancang solusi.",
+    "Murid mampu menuliskan rangkaian input bermakna untuk tugas yang bertahap.",
+    "Murid mampu menilai bagian solusi yang perlu dikerjakan sendiri tanpa KA."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Proyek Konten Digital dengan Bantuan KA",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu merencanakan konten digital berupa audio, video, salindia, atau infografis.",
+    "Murid mampu menggunakan perangkat KA secara kritis untuk membantu produksi konten.",
+    "Murid mampu memproduksi dan menyebarkan konten digital dengan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-KKA-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Kecerdasan Artifisial dan Masa Depan Masyarakat",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menganalisis manfaat dan dampak KA pada kehidupan masyarakat.",
+    "Murid mampu menjelaskan sikap yang tepat agar tidak bergantung pada KA.",
+    "Murid mampu menyampaikan pendapat tentang penggunaan KA yang bertanggung jawab."
+   ]
+  }
+ ]
+}

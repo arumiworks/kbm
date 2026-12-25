@@ -1,0 +1,356 @@
+{
+ "kode": "IPAS",
+ "nama": "Ilmu Pengetahuan Alam dan Sosial",
+ "mapel": "ipas",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Keajaiban Tubuhku",
+   "jp": 20,
+   "tujuan": [
+    "Menceritakan hubungan antara bentuk dan fungsi pancaindra serta menjelaskan cara menjaga kesehatannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Dahulu, Kini, dan Nanti",
+   "jp": 23,
+   "tujuan": [
+    "Menjelaskan sejarah keluarga sebagai bagian dari sejarah masyarakat tempat tinggal.",
+    "Mengidentifikasi perubahan sosial budaya masyarakat sekitar dan menarik maknanya bagi kehidupan masa kini serta masa depan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Peduli dan Berbagi",
+   "jp": 22,
+   "tujuan": [
+    "Menceritakan kembali siklus hidup manusia melalui simulasi sederhana.",
+    "Menjelaskan peran, tugas, tanggung jawab, interaksi, nilai, dan norma dalam lingkungan keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Siklus Hidup yang Menakjubkan",
+   "jp": 25,
+   "tujuan": [
+    "Menceritakan kembali siklus hidup hewan dan tumbuhan serta menentukan upaya pelestariannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Bijak Berbelanja Kebutuhan",
+   "jp": 22,
+   "tujuan": [
+    "Merelasikan nilai mata uang dan fungsinya sebagai alat tukar dalam kehidupan sehari-hari.",
+    "Menunjukkan cara sederhana mengelola keuangan secara bijak dengan membedakan kebutuhan dan keinginan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Energi, sang Pemberi Kekuatan",
+   "jp": 23,
+   "tujuan": [
+    "Menelusuri bentuk dan sumber energi di sekitar serta menjelaskan manfaat dan pengaruhnya dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Jejak Penjelajah",
+   "jp": 22,
+   "tujuan": [
+    "Membuat denah sederhana yang menggambarkan tata letak lokasi lingkungan sekitar menggunakan arah mata angin."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Rahasia Tiga Wujud Zat",
+   "jp": 23,
+   "tujuan": [
+    "Menganalisis sifat dan perubahan wujud zat serta menerapkannya untuk menyelesaikan tantangan keseharian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengubah Bentuk Energi",
+   "jp": 22,
+   "tujuan": [
+    "Menjelaskan fenomena perubahan bentuk energi yang terjadi di lingkungan sekitar.",
+    "Mendeskripsikan manfaat perubahan bentuk energi bagi diri dan lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Gaya di Sekitar Kita",
+   "jp": 23,
+   "tujuan": [
+    "Menjelaskan pengaruh gaya terhadap arah, gerak, dan bentuk benda berdasarkan hasil pengamatan.",
+    "Menelusuri dan menjelaskan manfaat gejala kemagnetan dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Di Sini Tempat Tinggalku!",
+   "jp": 22,
+   "tujuan": [
+    "Menelaah letak geografis dan bentang alam wilayah tempat tinggal melalui peta konvensional atau digital."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Iklim dan Perubahannya",
+   "jp": 23,
+   "tujuan": [
+    "Menelaah penyebab, dampak, dan masalah yang berkaitan dengan perubahan iklim."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ini Khas Daerahku!",
+   "jp": 23,
+   "tujuan": [
+    "Menganalisis hubungan bentang alam daerah tempat tinggal dengan keanekaragaman hayati dan profesi masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Peranku di Lingkungan Sekolah dan Masyarakat",
+   "jp": 22,
+   "tujuan": [
+    "Menerapkan peran, tugas, tanggung jawab, dan interaksi sosial yang terjadi di lingkungan sekolah dan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Keragaman Budaya dan Kearifan Lokal",
+   "jp": 22,
+   "tujuan": [
+    "Menceritakan dan menjelaskan keragaman budaya serta kearifan lokal dalam lingkup daerah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Menjadi Pahlawan Lingkungan",
+   "jp": 23,
+   "tujuan": [
+    "Menunjukkan sikap peduli terhadap permasalahan lingkungan di sekitar.",
+    "Berkontribusi dalam mitigasi perubahan iklim melalui aktivitas sederhana sehari-hari.",
+    "Berkontribusi dalam pelestarian budaya dan kearifan lokal di lingkungan sekitar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Di Mana Indonesia Berada?",
+   "jp": 23,
+   "tujuan": [
+    "Peserta didik dapat mengidentifikasi letak geografis Indonesia melalui pengamatan peta.",
+    "Peserta didik dapat menganalisis pengaruh letak geografis Indonesia terhadap kehidupan masyarakatnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Majulah Daerahku",
+   "jp": 23,
+   "tujuan": [
+    "Peserta didik dapat memecahkan masalah kegiatan ekonomi yang ada di daerahnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Harmoni dalam Ekosistem",
+   "jp": 22,
+   "tujuan": [
+    "Peserta didik dapat menganalisis hubungan antarkomponen dalam ekosistem.",
+    "Peserta didik dapat mengevaluasi dampak aktivitas manusia terhadap keseimbangan ekosistem."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Air Sumber Kehidupan",
+   "jp": 22,
+   "tujuan": [
+    "Peserta didik dapat menjelaskan kembali pemahaman mereka tentang siklus air.",
+    "Peserta didik dapat mengusulkan upaya menjaga ketersediaan air di lingkungan sekitarnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Daerahku yang Bersejarah",
+   "jp": 24,
+   "tujuan": [
+    "Peserta didik dapat mengetahui sejarah daerah melalui peninggalan sejarah dan warisan budaya yang ada di daerahnya masing-masing.",
+    "Peserta didik dapat menemukan keterkaitan sejarah daerahnya dengan kehidupan di masa sekarang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Perubahan pada Diriku",
+   "jp": 22,
+   "tujuan": [
+    "Peserta didik dapat menggunakan pemahamannya mengenai perubahan pada dirinya di fase pubertas untuk menjaga kesehatan dirinya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Bermain dengan Cahaya",
+   "jp": 22,
+   "tujuan": [
+    "Peserta didik mampu menjelaskan konsep dasar tentang cahaya dan aplikasinya dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Ramai karena Bunyi",
+   "jp": 22,
+   "tujuan": [
+    "Peserta didik mampu menjelaskan konsep dasar tentang bunyi dan aplikasinya dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Makanan Bergizi untuk Kesehatan Pencernaanmu",
+   "jp": 31,
+   "tujuan": [
+    "Menerapkan cara menjaga kesehatan diri dengan menggunakan pemahaman mengenai sistem pencernaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tarik dan Embuskan",
+   "jp": 29,
+   "tujuan": [
+    "Menerapkan cara menjaga kesehatan diri dengan menggunakan pemahaman mengenai sistem pernapasan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Jejak Sang Pahlawan",
+   "jp": 30,
+   "tujuan": [
+    "Menganalisis dampak perjuangan para pahlawan daerah terhadap perkembangan daerah setempat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K6-04",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kearifan Lokal, Warisan Leluhur untuk Persatuan Bangsa",
+   "jp": 24,
+   "tujuan": [
+    "Menemukan keragaman budaya nasional dalam konteks kebinekaan berdasarkan pemahaman terhadap nilai kearifan lokal di wilayah setempat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Energi untuk Masa Depan",
+   "jp": 23,
+   "tujuan": [
+    "Menganalisis penggunaan energi fosil di lingkungan dan menghasilkan upaya penghematan energi.",
+    "Menjelaskan pemanfaatan sumber energi alternatif dalam upaya mitigasi perubahan iklim."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-IPAS-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Mengembara di Jagat Raya",
+   "jp": 23,
+   "tujuan": [
+    "Menganalisis dan menjelaskan hubungan rotasi dan revolusi dalam sistem tata surya dengan peristiwa kehidupan sehari-hari di Bumi."
+   ]
+  }
+ ]
+}

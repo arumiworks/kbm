@@ -1,0 +1,766 @@
+{
+ "kode": "PAKR",
+ "nama": "Pendidikan Agama Kristen dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aku Ciptaan Allah yang Istimewa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan bahwa dirinya diciptakan oleh Allah.",
+    "Murid mampu menceritakan keistimewaan dirinya sebagai ciptaan Allah.",
+    "Murid mampu mengungkapkan syukur atas dirinya melalui doa dan nyanyian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Allah Memelihara Aku melalui Keluarga",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan anggota keluarga sebagai pemberian Allah.",
+    "Murid mampu menceritakan cara keluarga merawat dirinya.",
+    "Murid mampu menunjukkan sikap berterima kasih kepada keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Aku Bertumbuh dan Berkembang",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan pertumbuhan dirinya sejak bayi.",
+    "Murid mampu menyebutkan kemampuan yang bertambah seiring pertumbuhannya.",
+    "Murid mampu menunjukkan cara merawat diri agar bertumbuh sehat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Berbuat Baik di Rumah",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti kebaikan dengan bahasanya sendiri.",
+    "Murid mampu menunjukkan sikap ramah dan sopan kepada anggota keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-05",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Alam Ciptaan Allah di Sekitarku",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh ciptaan Allah di sekitarnya.",
+    "Murid mampu mengungkapkan syukur atas alam ciptaan Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ramah dan Sopan di Sekolah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh sikap ramah dan sopan di sekolah.",
+    "Murid mampu menunjukkan sikap ramah dan sopan kepada guru dan teman.",
+    "Murid mampu menjelaskan alasan orang Kristen berbuat baik kepada sesama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Gereja Tempat Berkumpul dan Beribadah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan gereja sebagai tempat umat berkumpul dan beribadah.",
+    "Murid mampu menyebutkan kegiatan di gereja.",
+    "Murid mampu menunjukkan sikap tertib saat beribadah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Berdoa dan Memuji Tuhan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa berdoa dan memuji Tuhan adalah kewajiban orang percaya.",
+    "Murid mampu mengucapkan doa sederhana.",
+    "Murid mampu menyanyikan pujian dengan sikap yang baik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-09",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Teman-temanku Beragam Suku",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan keragaman suku teman-temannya.",
+    "Murid mampu menjelaskan bahwa keragaman suku adalah anugerah Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K1-10",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Merawat Alam di Rumah dan di Sekolah",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan cara memelihara lingkungan di rumah dan di sekolah.",
+    "Murid mampu melakukan kegiatan sederhana merawat lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Allah Menciptakan Aku dan Lingkungan Terdekatku",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa Allah menciptakan dirinya dan orang-orang di sekitarnya.",
+    "Murid mampu menceritakan interaksinya dengan lingkungan terdekat.",
+    "Murid mampu menunjukkan sikap menghargai orang di sekitarnya sebagai ciptaan Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Allah Memelihara Aku Setiap Hari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan bentuk pemeliharaan Allah dalam hidupnya setiap hari.",
+    "Murid mampu menceritakan pemeliharaan Allah melalui keluarga.",
+    "Murid mampu menunjukkan rasa syukur atas pemeliharaan Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Aku Bertumbuh bersama Orang Lain",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa ia bertumbuh dengan bantuan orang lain.",
+    "Murid mampu menyebutkan peran orang lain dalam pertumbuhannya.",
+    "Murid mampu menunjukkan sikap menghargai orang yang membantunya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Berbuat Baik kepada Sesama",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh perbuatan baik kepada sesama.",
+    "Murid mampu mempraktikkan perbuatan baik di rumah dan di sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-05",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Indonesia Kaya Suku Bangsa",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan beberapa suku bangsa di Indonesia.",
+    "Murid mampu menjelaskan bahwa keragaman suku bangsa adalah anugerah Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Gerejaku",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan bagaimana gereja ada sebagai persekutuan orang percaya.",
+    "Murid mampu menyebutkan orang-orang yang melayani di gereja.",
+    "Murid mampu menunjukkan sikap menghormati gereja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Doa dan Pujian dalam Hidupku",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti doa dan pujian.",
+    "Murid mampu menyusun doa sederhana dengan kata-katanya sendiri.",
+    "Murid mampu membiasakan diri berdoa setiap hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Sopan Santun dalam Pergaulan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh sopan santun dalam pergaulan.",
+    "Murid mampu mempraktikkan kata tolong, maaf, dan terima kasih.",
+    "Murid mampu menunjukkan sikap ramah kepada orang yang lebih tua."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-09",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Allah Menciptakan Alam dengan Baik",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan kisah penciptaan alam secara sederhana.",
+    "Murid mampu menyebutkan bahwa semua ciptaan Allah baik adanya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K2-10",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Alam Rusak jika Tidak Dirawat",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan akibat lingkungan yang tidak dirawat.",
+    "Murid mampu melakukan tindakan sederhana untuk merawat alam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Allah Menciptakan Flora dan Fauna",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa Allah menciptakan tumbuhan dan hewan.",
+    "Murid mampu menyebutkan manfaat flora dan fauna bagi manusia.",
+    "Murid mampu menunjukkan sikap menyayangi tumbuhan dan hewan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Allah Menciptakan Laki-laki dan Perempuan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa Allah menciptakan laki-laki dan perempuan.",
+    "Murid mampu menyebutkan bahwa laki-laki dan perempuan sama berharga di mata Allah.",
+    "Murid mampu menunjukkan sikap saling menghargai antara anak laki-laki dan perempuan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Allah Memelihara melalui Orang-orang di Sekitarku",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan orang-orang yang dipakai Allah untuk memelihara dirinya.",
+    "Murid mampu menceritakan pengalaman ditolong orang lain.",
+    "Murid mampu menunjukkan rasa terima kasih kepada orang-orang di sekitarnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Aku Makhluk Individu dan Sosial",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan dirinya sebagai makhluk individu dan makhluk sosial.",
+    "Murid mampu menunjukkan sikap bergaul dan bekerja sama dengan orang lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-05",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Disiplin di Rumah",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti disiplin.",
+    "Murid mampu menerapkan sikap disiplin di rumah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Allah Penyelamat Umat-Nya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Allah menyelamatkan umat-Nya dalam Alkitab.",
+    "Murid mampu menjelaskan bahwa Allah adalah penyelamat.",
+    "Murid mampu mengungkapkan syukur atas penyelamatan Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Gereja Bersekutu",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan tugas gereja untuk bersekutu.",
+    "Murid mampu menyebutkan bentuk persekutuan di gereja.",
+    "Murid mampu ikut serta dalam persekutuan dengan sikap yang baik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Keragaman Budaya Anugerah Allah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan keragaman budaya di sekitarnya.",
+    "Murid mampu menjelaskan bahwa keragaman budaya adalah anugerah Allah.",
+    "Murid mampu menunjukkan sikap menghargai budaya orang lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-09",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Allah Hadir dalam Fenomena Alam",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh fenomena alam.",
+    "Murid mampu menjelaskan kehadiran Allah melalui fenomena alam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K3-10",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Memelihara Lingkungan Sekitarku",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan upaya memelihara lingkungan sekitar.",
+    "Murid mampu melakukan upaya sederhana memelihara lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Allah Pembaru",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Allah pembaru.",
+    "Murid mampu menceritakan kisah tokoh Alkitab yang hidupnya diperbarui Allah.",
+    "Murid mampu menyebutkan perubahan baik yang dapat ia lakukan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Bekerja Sama dengan Teman, Saudara, dan Orang Tua",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya bekerja sama.",
+    "Murid mampu menyebutkan contoh kerja sama di rumah dan di sekolah.",
+    "Murid mampu mempraktikkan kerja sama dengan orang lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Disiplin di Sekolah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh sikap disiplin di sekolah.",
+    "Murid mampu menjelaskan manfaat disiplin bagi diri dan orang lain.",
+    "Murid mampu menerapkan sikap disiplin di sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Yesus Sang Penyelamat",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan kelahiran Yesus sebagai penyelamat.",
+    "Murid mampu menjelaskan arti Natal bagi orang percaya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-05",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Bersyukur atas Pemeliharaan Allah",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan bentuk pemeliharaan Allah dalam hidupnya.",
+    "Murid mampu mengungkapkan syukur atas pemeliharaan Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Gereja Bersaksi dan Melayani",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan tugas gereja untuk bersaksi dan melayani.",
+    "Murid mampu menyebutkan contoh pelayanan gereja.",
+    "Murid mampu memberi contoh bersaksi melalui perbuatan baik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Keragaman Agama Anugerah Allah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan agama-agama yang ada di Indonesia.",
+    "Murid mampu menjelaskan bahwa keragaman agama adalah bagian dari anugerah Allah yang patut disyukuri.",
+    "Murid mampu menunjukkan sikap menghormati teman yang berbeda agama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Belajar dari Fenomena Alam",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan beberapa fenomena alam dan manfaatnya.",
+    "Murid mampu menceritakan kehadiran Allah melalui fenomena alam.",
+    "Murid mampu mengungkapkan kekaguman kepada Allah melalui doa atau karya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-09",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Upaya Memelihara Alam",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan upaya memelihara alam dan lingkungan.",
+    "Murid mampu merencanakan kegiatan sederhana memelihara lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K4-10",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Aku Ikut Melayani",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan bentuk pelayanan yang dapat dilakukan anak.",
+    "Murid mampu menunjukkan kesediaan melayani di rumah, sekolah, dan gereja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Allah Berkarya melalui Keluarga",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan keluarga sebagai karya Allah.",
+    "Murid mampu menyebutkan peran anggota keluarga.",
+    "Murid mampu menunjukkan sikap menghargai keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Allah Berkarya melalui Sekolah dan Masyarakat",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan sekolah dan masyarakat sebagai tempat Allah berkarya.",
+    "Murid mampu menyebutkan peran sekolah dan masyarakat bagi dirinya.",
+    "Murid mampu menunjukkan keterlibatan dalam kegiatan sekolah dan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Allah Memelihara Semua Orang",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa Allah memelihara seluruh umat manusia.",
+    "Murid mampu menyebutkan bentuk pemeliharaan Allah bagi mereka yang berkebutuhan khusus.",
+    "Murid mampu menunjukkan sikap peduli kepada teman berkebutuhan khusus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Manusia Makhluk Terbatas",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan keterbatasan manusia.",
+    "Murid mampu menjelaskan bahwa manusia memerlukan pertolongan Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-05",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Buah Roh dalam Hidupku",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan buah Roh.",
+    "Murid mampu memberi contoh buah Roh dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Manusia Jatuh dalam Dosa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah manusia jatuh dalam dosa.",
+    "Murid mampu menjelaskan akibat dosa bagi manusia.",
+    "Murid mampu menjelaskan bahwa manusia memerlukan keselamatan dari Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Keselamatan melalui Yesus Kristus",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa Allah menyelamatkan manusia melalui Yesus Kristus.",
+    "Murid mampu menceritakan kisah kematian dan kebangkitan Yesus.",
+    "Murid mampu mengungkapkan syukur atas keselamatan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Melayani Sesama sebagai Tanggung Jawab Orang Beriman",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pelayanan kepada sesama sebagai tanggung jawab orang beriman.",
+    "Murid mampu menyebutkan contoh pelayanan dalam kehidupan.",
+    "Murid mampu merencanakan tindakan pelayanan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-09",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hidup Rukun dalam Masyarakat Majemuk",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti hidup rukun dan toleransi.",
+    "Murid mampu menunjukkan sikap toleran dalam masyarakat majemuk."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K5-10",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Allah Hadir melalui Alam Ciptaan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan kehadiran Allah melalui alam ciptaan.",
+    "Murid mampu mengungkapkan pujian kepada Allah atas alam ciptaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Allah Membarui Hidup Manusia",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa Allah membarui hidup manusia.",
+    "Murid mampu menceritakan kisah tokoh Alkitab yang hidupnya diperbarui.",
+    "Murid mampu menyebutkan sikap hidup baru yang dapat ia lakukan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Buah Roh dalam Interaksi dengan Sesama",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan wujud buah Roh dalam pergaulan.",
+    "Murid mampu menunjukkan buah Roh dalam interaksi antarsesama.",
+    "Murid mampu mengevaluasi sikapnya berdasarkan buah Roh."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Toleransi tanpa Membeda-bedakan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan sikap tolong-menolong tanpa membeda-bedakan suku, agama, ras, dan golongan.",
+    "Murid mampu menyebutkan contoh toleransi dalam masyarakat.",
+    "Murid mampu menunjukkan sikap toleran kepada sesama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Tanggung Jawab Orang Beriman Memelihara Alam",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan tanggung jawab orang beriman dalam memelihara alam.",
+    "Murid mampu menyebutkan tindakan nyata memelihara lingkungan hidup."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-05",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Membutuhkan Pertolongan Allah",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa manusia terbatas dan membutuhkan pertolongan Allah.",
+    "Murid mampu menunjukkan sikap berserah kepada Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Berbela Rasa dan Tolong-menolong",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti berbela rasa.",
+    "Murid mampu menunjukkan sikap tolong-menolong sebagai pelayanan kepada sesama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Bersahabat dengan Semua Orang",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya bersahabat dengan semua orang.",
+    "Murid mampu menunjukkan sikap bersahabat dalam masyarakat majemuk."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hidup Ugahari dan Menjaga Lingkungan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti hidup ugahari.",
+    "Murid mampu menerapkan sikap hidup ugahari untuk menjaga lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-09",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Pemeliharaan Allah dalam Hidupku",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan pengalaman pemeliharaan Allah dalam hidupnya.",
+    "Murid mampu mengungkapkan syukur atas pemeliharaan Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKR-K6-10",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Hidup Baru yang Berbuah",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa hidup yang diperbarui menghasilkan buah Roh.",
+    "Murid mampu menyusun komitmen hidup baru."
+   ]
+  }
+ ]
+}

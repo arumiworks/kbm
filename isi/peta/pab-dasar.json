@@ -1,0 +1,766 @@
+{
+ "kode": "PAB",
+ "nama": "Pendidikan Agama Buddha dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aku, Keluargaku, dan Temanku",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenalkan identitas diri dan keluarganya.",
+    "Murid mampu menyebutkan perbedaan identitas dan budaya teman-temannya.",
+    "Murid mampu menunjukkan sikap menghargai teman yang berbeda."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Agamaku Agama Buddha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan identitas dirinya sebagai umat Buddha.",
+    "Murid mampu menyebutkan agama dan kepercayaan lain di sekitarnya.",
+    "Murid mampu menunjukkan sikap menghormati teman yang berbeda agama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Aturan dan Sopan Santun di Rumah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan aturan di rumah.",
+    "Murid mampu mempraktikkan sopan santun kepada anggota keluarga.",
+    "Murid mampu menjelaskan manfaat aturan bagi keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kisah Jataka: Kelinci yang Rela Berkorban",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan kembali kisah Jataka tentang kelinci.",
+    "Murid mampu menyebutkan nilai kebaikan dari kisah tersebut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-05",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Cinta Kasih (Metta)",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti cinta kasih.",
+    "Murid mampu menunjukkan cinta kasih kepada sesama dan makhluk lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Menghargai Teman yang Berbeda",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan keragaman identitas dan budaya di sekolah.",
+    "Murid mampu menceritakan pengalaman bermain dengan teman yang berbeda.",
+    "Murid mampu menunjukkan sikap inklusif kepada teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Simbol-simbol Agama Buddha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan simbol-simbol agama Buddha.",
+    "Murid mampu menjelaskan makna sederhana simbol agama Buddha.",
+    "Murid mampu menunjukkan sikap menghormati simbol keagamaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Aturan dan Sopan Santun di Sekolah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan aturan di sekolah.",
+    "Murid mampu mempraktikkan sopan santun kepada guru dan teman.",
+    "Murid mampu menjelaskan pentingnya aturan di sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-09",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Pangeran Siddhattha Menyayangi Makhluk Hidup",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Pangeran Siddhattha menolong angsa.",
+    "Murid mampu menyebutkan sifat welas asih Pangeran Siddhattha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K1-10",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Belas Kasih (Karuna)",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti belas kasih.",
+    "Murid mampu memberi contoh perbuatan belas kasih."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Teladan Para Bodhisattva",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti bodhisattva secara sederhana.",
+    "Murid mampu menceritakan kisah teladan bodhisattva.",
+    "Murid mampu menyebutkan sifat baik bodhisattva yang dapat diteladani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Simbol Agama dan Kepercayaan di Sekitarku",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan simbol agama dan kepercayaan lain di lingkungannya.",
+    "Murid mampu membandingkan simbol agama Buddha dengan simbol agama lain secara hormat.",
+    "Murid mampu menunjukkan sikap menghargai keragaman simbol keagamaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Hukum Karma Sederhana",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum karma secara sederhana.",
+    "Murid mampu menyebutkan contoh akibat perbuatan baik dan buruk.",
+    "Murid mampu memilih perbuatan baik dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Murid-murid Buddha yang Patut Diteladani",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan murid-murid Buddha.",
+    "Murid mampu menceritakan teladan murid Buddha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-05",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Turut Berbahagia (Mudita)",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti turut berbahagia.",
+    "Murid mampu menunjukkan sikap turut berbahagia atas keberhasilan teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Menyayangi Diri Sendiri",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan cara menyayangi diri sendiri.",
+    "Murid mampu menyebutkan cara menjaga kesehatan fisik dan batin.",
+    "Murid mampu membiasakan pola hidup sehat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Kisah Jataka: Berkomunikasi dengan Bijaksana",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Jataka tentang cara berbicara.",
+    "Murid mampu menyebutkan cara berkomunikasi yang hormat dan bijaksana.",
+    "Murid mampu menerapkan komunikasi yang baik di lingkungannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Musyawarah Sederhana di Sekolah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti musyawarah untuk mufakat.",
+    "Murid mampu mengikuti musyawarah sederhana di kelas.",
+    "Murid mampu menerima hasil musyawarah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-09",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Menghargai Keragaman di Rumah dan Sekolah",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa keragaman agama adalah bagian dari kehidupan.",
+    "Murid mampu menunjukkan sikap menghormati ibadah teman yang berbeda agama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K2-10",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Keseimbangan Batin (Upekkha) dan Pancasila",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan keseimbangan batin secara sederhana.",
+    "Murid mampu mengaitkan empat sifat luhur dengan nilai Pancasila dasar negara."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Identitas Buddha Sakyamuni",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kelahiran dan keluarga Pangeran Siddhattha.",
+    "Murid mampu menjelaskan identitas Buddha Sakyamuni.",
+    "Murid mampu menjelaskan Buddha Sakyamuni sebagai dasar keyakinan umat Buddha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Doa Buddhis dalam Kegiatan Sehari-hari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan doa Buddhis sehari-hari.",
+    "Murid mampu mengelompokkan doa sesuai kegiatannya.",
+    "Murid mampu mempraktikkan doa Buddhis dalam kegiatan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Pancasila Buddhis",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan lima sila dalam Pancasila Buddhis.",
+    "Murid mampu menjelaskan makna setiap sila.",
+    "Murid mampu memberi contoh pelaksanaan Pancasila Buddhis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Budaya dan Bahasa dalam Agama Buddha",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan bahasa yang digunakan dalam agama Buddha.",
+    "Murid mampu membandingkan budaya dalam agama Buddha secara hormat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-05",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Hukum Sebab Akibat yang Saling Bergantungan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum sebab akibat secara sederhana.",
+    "Murid mampu memberi contoh hubungan sebab akibat dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Keteladanan Buddha Sakyamuni Menghargai Sesama",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Buddha menghargai sesama manusia.",
+    "Murid mampu menyebutkan sikap Buddha terhadap semua orang.",
+    "Murid mampu menerapkan teladan Buddha dalam pergaulan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Ketuhanan Yang Maha Esa dan Triratna",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan keyakinan kepada Ketuhanan Yang Maha Esa dalam agama Buddha.",
+    "Murid mampu menyebutkan Triratna.",
+    "Murid mampu mengaitkan doa Buddhis dengan keyakinan kepada Triratna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Aturan dan Sopan Santun yang Konsisten",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya melaksanakan aturan secara konsisten.",
+    "Murid mampu menerapkan sopan santun di rumah, sekolah, dan rumah ibadah.",
+    "Murid mampu mengaitkan sopan santun dengan Pancasila Buddhis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-09",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Menghargai Perbedaan Identitas dan Budaya",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan perbedaan identitas dan budaya di lingkungan tempat tinggalnya.",
+    "Murid mampu menunjukkan keterbukaan terhadap perbedaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K3-10",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Tolong-menolong Antarsesama",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya tolong-menolong.",
+    "Murid mampu menunjukkan sikap tolong-menolong."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aliran dan Tradisi dalam Agama Buddha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan aliran atau tradisi dalam agama Buddha.",
+    "Murid mampu membandingkan keunikan setiap tradisi.",
+    "Murid mampu menyebutkan persamaan nilai dalam semua tradisi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Menyelesaikan Masalah Pergaulan seperti Buddha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan cara Buddha menyelesaikan masalah pergaulan.",
+    "Murid mampu menganalisis masalah pergaulan di lingkungannya.",
+    "Murid mampu merancang cara menyelesaikan masalah pergaulan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Kesempurnaan (Pāramī)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti pāramī.",
+    "Murid mampu menyebutkan contoh pāramī.",
+    "Murid mampu menerapkan pāramī dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Satu Kesatuan dalam Keragaman Tradisi",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa semua tradisi berlindung kepada Triratna.",
+    "Murid mampu menunjukkan sikap menghargai tradisi yang berbeda."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-05",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Menjaga Kebersihan dan Kelestarian Lingkungan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya kebersihan dan kelestarian lingkungan.",
+    "Murid mampu melakukan kegiatan menjaga lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Bersatu dalam Perbedaan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan sikap bersatu dalam perbedaan.",
+    "Murid mampu merancang kegiatan bersama dalam komunitas yang beragam.",
+    "Murid mampu menunjukkan sikap bersatu dalam perbedaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Buddha Mendamaikan Perselisihan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Buddha mendamaikan perselisihan.",
+    "Murid mampu mengevaluasi cara Buddha mendamaikan perselisihan.",
+    "Murid mampu menerapkan cara damai dalam menyelesaikan masalah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Musyawarah Mufakat di Rumah, Sekolah, dan Rumah Ibadah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan langkah musyawarah mufakat.",
+    "Murid mampu menyelesaikan masalah sosial secara musyawarah.",
+    "Murid mampu menghargai keputusan bersama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-09",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hidup Moderat dan Ramah Anak",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti hidup moderat.",
+    "Murid mampu menunjukkan sikap ramah dan tidak memaksakan kehendak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K4-10",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Rumah Ibadah dan Lingkungan Terdekatku",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan kegiatan di vihara.",
+    "Murid mampu menunjukkan peran dalam menjaga kerukunan di lingkungan vihara."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Perjuangan Pertapa Siddhattha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan perjuangan Pertapa Siddhattha mencapai pencerahan.",
+    "Murid mampu menganalisis hambatan yang dihadapi Pertapa Siddhattha.",
+    "Murid mampu menjelaskan strategi Pertapa Siddhattha menghadapi hambatan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Upacara Puja dalam Berbagai Tradisi",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti puja.",
+    "Murid mampu menyebutkan perlengkapan puja.",
+    "Murid mampu membandingkan upacara puja dari berbagai tradisi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Nilai-nilai Buddhadharma",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan nilai-nilai Buddhadharma.",
+    "Murid mampu menganalisis nilai Buddhadharma dalam kehidupan.",
+    "Murid mampu menerapkan nilai Buddhadharma."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Mengatasi Tantangan Pribadi",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu mengidentifikasi tantangan pribadinya.",
+    "Murid mampu menerapkan teladan Buddha untuk mengatasi tantangan pribadi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-05",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Pancasila Buddhis dan Pancasila Dasar Negara",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan hubungan Pancasila Buddhis dan Pancasila dasar negara.",
+    "Murid mampu memberi contoh penerapan keduanya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Meditasi Ketenangan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti meditasi ketenangan.",
+    "Murid mampu menyebutkan manfaat meditasi.",
+    "Murid mampu mempraktikkan meditasi ketenangan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Buddha Menyelesaikan Masalah Individu dan Sosial",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan cara Buddha menyelesaikan masalah individu dan sosial.",
+    "Murid mampu mengevaluasi efektivitas cara Buddha.",
+    "Murid mampu menyusun solusi masalah masa kini berdasarkan kebijaksanaan Buddha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hak dan Kewajiban",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan hak dan kewajiban di rumah, sekolah, dan rumah ibadah.",
+    "Murid mampu menganalisis permasalahan terkait hak dan kewajiban.",
+    "Murid mampu menerapkan hak dan kewajiban secara seimbang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-09",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hari Raya Agama Buddha",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan hari raya agama Buddha.",
+    "Murid mampu menjelaskan makna hari raya agama Buddha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K5-10",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Hukum Sebab Akibat dalam Kehidupan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menganalisis contoh hukum sebab akibat dalam kehidupan.",
+    "Murid mampu mengambil keputusan dengan mempertimbangkan akibatnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Musyawarah Mufakat dalam Kehidupan Buddha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan musyawarah dalam kehidupan Buddha dan Sangha.",
+    "Murid mampu menjelaskan konsep dasar musyawarah mufakat.",
+    "Murid mampu mengaitkan musyawarah dalam kehidupan Buddha dengan kehidupan masa kini."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Dialog Moderasi Beragama",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti moderasi beragama.",
+    "Murid mampu menyebutkan contoh dialog antarumat beragama.",
+    "Murid mampu berperan serta dalam dialog sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Permasalahan dan Solusinya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi permasalahan di rumah, sekolah, dan rumah ibadah.",
+    "Murid mampu menganalisis penyebab permasalahan.",
+    "Murid mampu menyusun solusi berdasarkan nilai Buddhadharma."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Pengambilan Keputusan Demokratis",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pengambilan keputusan yang demokratis.",
+    "Murid mampu mempraktikkan pengambilan keputusan demokratis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-05",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Bersatu dalam Keragaman Tradisi",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan keragaman tradisi agama Buddha di Indonesia.",
+    "Murid mampu menunjukkan sikap bersatu dalam perbedaan tradisi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kebijaksanaan Buddha untuk Masa Kini",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu mengaitkan kebijaksanaan Buddha dengan masalah masa kini.",
+    "Murid mampu mengkreasi solusi sederhana berdasarkan kebijaksanaan Buddha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Meditasi dalam Kehidupan Sehari-hari",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan manfaat meditasi dalam kehidupan sehari-hari.",
+    "Murid mampu membiasakan meditasi singkat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hidup Moderat dan Pembelajaran Ramah Anak",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan ciri kehidupan yang moderat.",
+    "Murid mampu menunjukkan sikap ramah anak di lingkungannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-09",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Keyakinan dalam Tindakan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan keyakinan terhadap agama Buddha yang diwujudkan dalam tindakan.",
+    "Murid mampu menyusun komitmen perilaku sebagai umat Buddha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAB-K6-10",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Puja Bersama",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mempraktikkan puja bersama dengan tertib.",
+    "Murid mampu menghargai tata cara puja dari tradisi lain."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,437 @@
+{
+ "kode": "PJOK",
+ "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+ "mapel": "pjok",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Asyiknya Gerak di Tempat",
+   "jp": 18,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan gerak dasar nonlokomotor dalam berbagai situasi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Serunya Gerak Berpindah Tempat",
+   "jp": 18,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan gerak dasar lokomotor dalam berbagai situasi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Bergerak Menggunakan Benda",
+   "jp": 18,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan gerak dasar manipulatif dalam berbagai situasi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K1-04",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Bermain Bersama",
+   "jp": 18,
+   "tujuan": [
+    "Menerapkan aturan, bergiliran secara adil, dan bekerja sama dalam aktivitas jasmani serta permainan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K1-05",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Sehat dan Bugar",
+   "jp": 18,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan aktivitas kebugaran jasmani sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Sehat dan Aman",
+   "jp": 18,
+   "tujuan": [
+    "Menjelaskan dan mengidentifikasi gaya hidup aktif dan sehat.",
+    "Menjelaskan situasi serta potensi risiko keselamatan dalam aktivitas jasmani dan kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Ayo, Gerakkan Badanmu!",
+   "jp": 27,
+   "tujuan": [
+    "Mempraktikkan gerak berpindah tempat, gerak di tempat, dan gerak menggunakan objek melalui permainan sederhana.",
+    "Menjelaskan konsep tubuh, ruang, usaha, dan keterhubungan dalam gerak.",
+    "Menunjukkan keberanian, kemandirian, dan keselamatan saat bergerak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Serunya Bermain!",
+   "jp": 27,
+   "tujuan": [
+    "Menerapkan fair play dalam permainan sederhana.",
+    "Menerapkan strategi kolaborasi dan komunikasi saat bermain.",
+    "Mempraktikkan keterampilan gerak dalam permainan tradisional dan permainan bola sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K2-03",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Sehatkan Badanmu!",
+   "jp": 17,
+   "tujuan": [
+    "Mempraktikkan permainan untuk melatih kecepatan.",
+    "Mempraktikkan aktivitas untuk meningkatkan kelentukan.",
+    "Mempraktikkan latihan keseimbangan dengan aman.",
+    "Mengenali perubahan tubuh setelah aktivitas fisik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K2-04",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pilih Makanan Sehatmu",
+   "jp": 16,
+   "tujuan": [
+    "Mengidentifikasi komponen makanan bergizi seimbang.",
+    "Membaca informasi sederhana pada label makanan.",
+    "Memilih makanan sehat dalam kehidupan sehari-hari.",
+    "Menjelaskan hubungan makanan dengan kesehatan dan aktivitas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K2-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Bergerak dengan Aman",
+   "jp": 21,
+   "tujuan": [
+    "Mengidentifikasi situasi dan potensi risiko saat beraktivitas fisik.",
+    "Menerapkan aturan keselamatan di sekolah, rumah, dan ruang publik.",
+    "Menentukan cara mencari bantuan dari orang dewasa atau petugas kesehatan.",
+    "Menunjukkan tanggung jawab terhadap keselamatan diri dan orang lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aktivitas Variasi Pola Gerak Dasar Lokomotor",
+   "jp": 16,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan variasi pola gerak dasar lokomotor secara benar, aman, kreatif, mandiri, dan bekerja sama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Aktivitas Variasi Pola Gerak Dasar Nonlokomotor",
+   "jp": 15,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan variasi pola gerak dasar nonlokomotor secara benar, aman, kreatif, mandiri, dan bekerja sama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Aktivitas Variasi Pola Gerak Dasar Manipulatif",
+   "jp": 15,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan variasi pola gerak dasar manipulatif secara benar, aman, kreatif, mandiri, dan bekerja sama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Aktivitas Gerak Dominan Senam",
+   "jp": 8,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan pola gerak dominan senam secara benar, aman, mandiri, dan bekerja sama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Aktivitas Gerak Berirama",
+   "jp": 8,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan variasi langkah kaki dan ayunan lengan dalam aktivitas gerak berirama secara benar dan aman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Aktivitas Pengenalan Air",
+   "jp": 34,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan gerak dasar aktivitas air meliputi posisi badan, gerakan kaki, gerakan lengan, dan pengambilan napas dengan memperhatikan keselamatan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Aktivitas Kebugaran untuk Kesehatan",
+   "jp": 6,
+   "tujuan": [
+    "Menjelaskan dan mempraktikkan latihan kebugaran jasmani untuk kesehatan, terutama kekuatan serta daya tahan otot."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Aktivitas Fisik, Istirahat, Waktu Luang, dan Gizi Seimbang",
+   "jp": 6,
+   "tujuan": [
+    "Menjelaskan dan menerapkan keseimbangan aktivitas fisik, istirahat, pengisian waktu luang, serta pemilihan makanan bergizi sesuai pola hidup sehat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Ayo, Bergerak!",
+   "jp": 19,
+   "tujuan": [
+    "Memperagakan konsep gerak dalam situasi gerak yang baru.",
+    "Memecahkan masalah gerak berdasarkan tantangan yang diberikan.",
+    "Menerapkan keterampilan gerak fundamental sesuai potensi dan kreativitas.",
+    "Menunjukkan kemandirian dan gotong royong dalam aktivitas gerak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Ayo, Bermain!",
+   "jp": 16,
+   "tujuan": [
+    "Menyesuaikan strategi gerak melalui aktivitas permainan.",
+    "Memperagakan konsep gerak dalam permainan modifikasi.",
+    "Menerapkan peraturan untuk mengembangkan fair play.",
+    "Mengidentifikasi faktor yang membuat aktivitas jasmani menyenangkan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Ayo, Merangkai Gerak!",
+   "jp": 19,
+   "tujuan": [
+    "Menerapkan konsep gerak dalam rangkaian gerak.",
+    "Merangkai gerak dalam aktivitas gerak berirama.",
+    "Merangkai gerak dalam aktivitas senam dan bela diri pencak silat.",
+    "Menunjukkan berbagai peran secara terhormat untuk mencapai keberhasilan bersama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K4-04",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ayo, Bugarkan Tubuhmu!",
+   "jp": 39,
+   "tujuan": [
+    "Mengenali aktivitas fisik yang berhubungan dengan kesehatan dan kebugaran.",
+    "Mengidentifikasi faktor yang membuat aktivitas fisik menyenangkan.",
+    "Memilih dan berpartisipasi dalam aktivitas fisik secara sukarela.",
+    "Menyesuaikan strategi gerak untuk meningkatkan capaian kebugaran."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Hidup yang Menyehatkan",
+   "jp": 15,
+   "tujuan": [
+    "Menjelaskan risiko gaya hidup tidak sehat.",
+    "Mengeksplorasi pola makan sehat dan gizi seimbang untuk menunjang aktivitas sehari-hari.",
+    "Memilih dan mempraktikkan perilaku makan bergizi seimbang.",
+    "Mengidentifikasi dan mempraktikkan penanganan cedera ringan sesuai prinsip pertolongan pertama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Eksplorasi Gerak",
+   "jp": 29,
+   "tujuan": [
+    "Menyesuaikan keterampilan gerak dalam berbagai situasi.",
+    "Memodifikasi keterampilan gerak sesuai tantangan.",
+    "Menerapkan dan mentransfer strategi gerak ke situasi berbeda."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Berpikir Cerdas, Bergerak Taktis",
+   "jp": 25,
+   "tujuan": [
+    "Memeriksa konsep ruang, usaha, dan hubungan dalam gerak.",
+    "Memperkirakan strategi gerak dalam permainan.",
+    "Menguji dan mengevaluasi efektivitas strategi gerak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K5-03",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Aturan Baru Permainan Seru",
+   "jp": 18,
+   "tujuan": [
+    "Menjelaskan konsep dasar permainan.",
+    "Menjelaskan prinsip modifikasi dan permainan inklusif.",
+    "Merancang aturan alternatif permainan.",
+    "Menguji dan memperbaiki permainan yang dirancang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K5-04",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Komunitas Kesehatan",
+   "jp": 18,
+   "tujuan": [
+    "Mengidentifikasi faktor yang memengaruhi partisipasi dalam komunitas.",
+    "Menjelaskan manfaat komunitas olahraga bagi kesehatan kardiovaskular.",
+    "Menjelaskan manfaat aktivitas komunitas bagi kesehatan mental.",
+    "Berpartisipasi positif dengan peran dan tanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menjadi Sehat dan Aktif",
+   "jp": 18,
+   "tujuan": [
+    "Menjelaskan dampak gaya hidup tidak sehat.",
+    "Membaca dan memahami informasi pada label gizi.",
+    "Menentukan kebutuhan gizi harian secara sederhana.",
+    "Memilih kebiasaan aktivitas fisik dan makanan yang lebih sehat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Jago Bergerak: Taktik Juara",
+   "jp": 20,
+   "tujuan": [
+    "Menyesuaikan keterampilan gerak dasar dalam kondisi permainan atau aktivitas fisik yang lebih kompleks.",
+    "Mentransfer strategi gerak secara efektif ke dalam situasi permainan baru.",
+    "Melakukan investigasi terstruktur tentang pengaruh variasi konsep gerak terhadap efektivitas keterampilan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Sahabat Lapangan: Serunya Main Adil dan Kompak!",
+   "jp": 19,
+   "tujuan": [
+    "Menganalisis kelebihan dan kekurangan strategi gerak serta mengomunikasikan evaluasinya.",
+    "Mengevaluasi dampak aturan atau modifikasi permainan terhadap partisipasi dan inklusivitas.",
+    "Mengevaluasi peran dan kontribusi diri serta teman dalam keberhasilan tim."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Energi Super: Rahasia Tubuh Sehat dan Kuat",
+   "jp": 15,
+   "tujuan": [
+    "Berpartisipasi aktif dalam aktivitas jasmani bervariasi dan menjelaskan dampaknya terhadap jantung, paru-paru, dan suasana hati.",
+    "Merancang strategi pencegahan perilaku sedenter berdasarkan rekomendasi aktivitas jasmani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K6-04",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Makanan Sehat: Bahan Bakar untuk Bergerak",
+   "jp": 31,
+   "tujuan": [
+    "Menganalisis hubungan gaya hidup, risiko kesehatan, dan aktivitas pencegahannya.",
+    "Menganalisis kebutuhan gizi seimbang dan sumber energi untuk aktivitas jasmani.",
+    "Merancang menu sehat harian sesuai kebutuhan aktivitas jasmani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PJOK-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pahlawan Cilik: Siap Menolong dan Jaga Diri",
+   "jp": 11,
+   "tujuan": [
+    "Mempraktikkan penanganan cedera sedang sesuai prosedur pertolongan pertama dalam simulasi."
+   ]
+  }
+ ]
+}

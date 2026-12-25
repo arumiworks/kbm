@@ -1,0 +1,562 @@
+{
+ "kode": "BIG",
+ "nama": "Bahasa Inggris",
+ "mapel": "bing",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Greetings and classroom routines",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu menggunakan salam, ungkapan perpisahan, serta respons terhadap instruksi kelas sangat sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Introducing myself",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu menyebutkan nama, usia, dan perasaan menggunakan pola kalimat sangat sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Alphabet and sounds",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu mengenali huruf alfabet dan menghubungkannya dengan bunyi awal kata familiar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Colours and numbers",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu membaca kata warna dan bilangan sederhana dengan bantuan gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-05",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "My name and labels",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu menyalin nama serta label benda kelas dengan bentuk huruf yang terbaca."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "My family",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu menyebutkan anggota keluarga menggunakan kosakata sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "School objects",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu mencocokkan kata dengan gambar benda yang ada di kelas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Likes and dislikes",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu menyatakan kesukaan atau ketidaksukaan menggunakan ungkapan sangat sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-09",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "My favourite thing",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu membuat kartu bergambar dengan satu atau dua kata tentang benda kesukaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K1-10",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Mini show and tell",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu menunjukkan gambar atau benda dan menyampaikan satu sampai dua kalimat sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Daily greetings and feelings",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu menggunakan salam, menanyakan kabar, dan menyampaikan perasaan dalam dialog pendek."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Classroom instructions",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu memahami dan melaksanakan rangkaian instruksi kelas satu sampai dua langkah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Words and simple sentences",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu membaca kata serta kalimat sangat pendek yang didukung gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Personal information",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu menulis nama, usia, kelas, dan kesukaan menggunakan pola yang dicontohkan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-05",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Family and friends",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu memperkenalkan keluarga atau teman menggunakan frasa sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Animals and abilities",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu memahami kosakata hewan dan kalimat sederhana tentang kemampuan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Describing objects",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu menulis frasa atau kalimat sangat sederhana tentang warna, ukuran, dan jumlah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Food and preferences",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu menyatakan pilihan makanan dan minuman dengan santun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-09",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Short illustrated story",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu mengurutkan dua sampai empat kejadian dalam cerita bergambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K2-10",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "My mini book",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu membuat buku mini berisi gambar, label, dan kalimat sangat sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "My Self",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi kosakata untuk memperkenalkan diri dengan dukungan gambar.",
+    "Menggunakan ungkapan untuk menyebutkan nama, umur, dan kegiatan kesukaan sepulang sekolah secara interaktif.",
+    "Menuliskan kosakata sederhana tentang diri dan mengomunikasikannya melalui gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "My Family",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi kosakata tentang anggota keluarga dan asal daerah dengan dukungan gambar.",
+    "Mendeskripsikan anggota keluarga dan asal daerah secara lisan menggunakan pola kalimat sederhana.",
+    "Menuliskan kosakata sederhana tentang anggota keluarga dan asal daerah serta menyajikannya melalui gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "My Family's Activities at Home",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi kosakata tentang kegiatan dan ruangan di rumah dengan dukungan gambar.",
+    "Mendeskripsikan kegiatan serta tempat berlangsungnya kegiatan di rumah secara lisan.",
+    "Menuliskan kosakata sederhana tentang kegiatan dan ruangan di rumah serta menyajikannya melalui gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K3-04",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "My School",
+   "jp": 12,
+   "tujuan": [
+    "Menggunakan kosakata dan ungkapan tentang ruangan serta tempat di sekolah.",
+    "Mendeskripsikan letak dan keadaan fasilitas sekolah secara lisan menggunakan preposisi dan kata sifat sederhana.",
+    "Menuliskan kosakata serta kalimat sederhana tentang tempat favorit di sekolah dan menyajikannya melalui gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "My Classroom",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi kosakata tentang benda di kelas, jumlah, letak, warna, dan kepemilikan.",
+    "Menggunakan ungkapan bertanya dan merespons tentang benda kelas serta alat tulis secara interaktif.",
+    "Menuliskan kosakata sederhana tentang benda di kelas dan mengomunikasikannya melalui gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "My Teachers",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi kosakata tentang profesi warga sekolah dan kata sifat kepribadian.",
+    "Menggunakan ungkapan bertanya serta merespons tentang profesi dan kepribadian warga sekolah.",
+    "Menuliskan kosakata sederhana tentang warga sekolah dan kepribadiannya serta menyajikannya melalui gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "My Morning Routine",
+   "jp": 9,
+   "tujuan": [
+    "Mengubah unsur kalimat sederhana untuk berinteraksi tentang rutinitas pagi.",
+    "Mengamati dan memahami teks komik pendek tentang rutinitas pagi.",
+    "Menanyakan dan menyebutkan waktu serta kegiatan pagi.",
+    "Mengomunikasikan rutinitas pagi dalam bentuk lisan dan tulisan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Meal Time",
+   "jp": 9,
+   "tujuan": [
+    "Berinteraksi dalam bahasa Inggris untuk mendeskripsikan makanan.",
+    "Membaca dan memirsa teks deskripsi pendek tentang makanan, rasa, dan tekstur.",
+    "Menyatakan kesukaan serta alasan memilih makanan.",
+    "Mengomunikasikan pengalaman tentang makanan secara lisan dan tulisan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "My Toys",
+   "jp": 9,
+   "tujuan": [
+    "Menggunakan ungkapan untuk meminjam dan merespons permintaan meminjam mainan.",
+    "Membaca dan memirsa komik pendek tentang berbagi serta meminjam mainan.",
+    "Mendeskripsikan mainan berdasarkan bentuk, warna, dan cirinya.",
+    "Mengomunikasikan pengalaman tentang mainan secara lisan dan tulisan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "My School Activities",
+   "jp": 9,
+   "tujuan": [
+    "Mengikuti instruksi sederhana tentang kegiatan kelas melalui petunjuk visual.",
+    "Merespons teks pendek multimodal tentang kegiatan di sekolah.",
+    "Menyebutkan kegiatan dan tempat di sekolah dengan kalimat sederhana.",
+    "Menulis dan mempresentasikan kosakata atau kalimat sederhana tentang sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "My PE Class",
+   "jp": 18,
+   "tujuan": [
+    "Mengikuti instruksi sederhana tentang gerakan olahraga melalui petunjuk visual.",
+    "Merespons teks pendek multimodal tentang gerakan dan perasaan.",
+    "Menyatakan kemampuan melakukan gerak serta perasaan setelah beraktivitas.",
+    "Menulis dan mempresentasikan kosakata sederhana tentang olahraga dan perasaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "My School Days",
+   "jp": 18,
+   "tujuan": [
+    "Mengikuti instruksi sederhana tentang hari, bulan, dan mata pelajaran.",
+    "Merespons teks pendek multimodal tentang jadwal, tanggal, dan ulang tahun.",
+    "Menanyakan dan menyampaikan jadwal pelajaran serta tanggal.",
+    "Menulis dan mempresentasikan dialog sederhana tentang jadwal atau ulang tahun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Buying Some Mangoes and Spinach",
+   "jp": 12,
+   "tujuan": [
+    "Berinteraksi dalam situasi jual beli menggunakan ungkapan yang sesuai.",
+    "Mengidentifikasi teks pendek tentang buah, sayur, dan bahan makanan.",
+    "Membaca atau memirsa informasi sederhana tentang bahan belanjaan.",
+    "Mengomunikasikan pengalaman membeli bahan makanan melalui gambar dan kalimat sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "In the Kitchen",
+   "jp": 12,
+   "tujuan": [
+    "Berinteraksi untuk meminta dan memberikan bantuan dalam kegiatan di dapur.",
+    "Mengidentifikasi teks pendek terkait permintaan dan langkah memasak.",
+    "Membaca atau memirsa teks prosedur resep sederhana.",
+    "Menulis dan mempresentasikan urutan langkah memasak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Visiting Bara's House",
+   "jp": 12,
+   "tujuan": [
+    "Berinteraksi untuk menanyakan dan menjelaskan arah atau lokasi.",
+    "Mengubah unsur kalimat untuk mendeskripsikan lingkungan rumah.",
+    "Menemukan informasi arah dan tempat dari teks yang dibaca atau dilihat.",
+    "Membuat dan mempresentasikan peta lingkungan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K5-04",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "A Market Day",
+   "jp": 12,
+   "tujuan": [
+    "Berinteraksi terkait nilai uang, harga, dan barang.",
+    "Mengidentifikasi teks pendek tentang nilai uang.",
+    "Membaca atau memirsa teks sederhana terkait harga barang.",
+    "Menulis dan mempresentasikan dialog jual beli serta deskripsi harga barang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "At the Library",
+   "jp": 12,
+   "tujuan": [
+    "Berinteraksi dalam situasi perpustakaan menggunakan pola kalimat sederhana.",
+    "Mengidentifikasi teks pendek terkait kegiatan dan aturan perpustakaan.",
+    "Membaca atau memirsa teks sederhana tentang buku.",
+    "Membuat dan mempresentasikan ulasan buku sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Reading a Lot of Stories",
+   "jp": 12,
+   "tujuan": [
+    "Berinteraksi terkait cerita imajinatif menggunakan pola kalimat sederhana.",
+    "Melengkapi unsur kalimat dalam cerita imajinatif.",
+    "Menemukan informasi dasar dalam cerita.",
+    "Menulis dan menceritakan kembali cerita imajinatif dengan bantuan gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Healthy Vegetables",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi kosakata nama sayuran dengan bantuan visual atau konteks.",
+    "Berinteraksi untuk mendeskripsikan beragam sayuran.",
+    "Menyusun teks sederhana menggunakan kata atau frasa tentang sayuran serta kesukaan dan ketidaksukaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Our Hygiene Habits",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi informasi penting dari teks lisan tentang tata cara menjaga kebersihan.",
+    "Mengikuti serangkaian instruksi sederhana terkait prosedur kebersihan.",
+    "Menjelaskan topik kebersihan dari teks yang dibaca atau dilihat.",
+    "Menulis kosakata dan tips sederhana tentang kebiasaan menjaga kebersihan diri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "A Trip to the Zoo",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi informasi penting dari teks lisan mengenai pengalaman masa lalu.",
+    "Menjelaskan pengalaman masa lalu dalam teks yang dibaca atau dilihat.",
+    "Menulis teks sederhana mengenai pengalaman masa lalu di lingkungan kelas dan rumah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K6-04",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Let's Play!",
+   "jp": 10,
+   "tujuan": [
+    "Mengidentifikasi kosakata baru mengenai aktivitas fisik.",
+    "Merespons teks cetak atau digital tentang aktivitas fisik.",
+    "Berinteraksi mengenai permainan menggunakan pola kalimat tertentu.",
+    "Menghasilkan teks prosedur sederhana mengenai aktivitas fisik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Having Fun in Our After-School Club",
+   "jp": 9,
+   "tujuan": [
+    "Berinteraksi mengenai kegiatan ekstrakurikuler dalam konteks lampau.",
+    "Mengidentifikasi kosakata kegiatan ekstrakurikuler dengan bantuan visual atau konteks.",
+    "Merespons teks cetak atau digital mengenai pengalaman ekstrakurikuler.",
+    "Menghasilkan teks sederhana tentang pengalaman ekstrakurikuler masa lalu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIG-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Our School Project",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan topik mengenai proses menanam sayuran dari teks yang dibaca atau dilihat.",
+    "Mengidentifikasi informasi penting dari teks lisan mengenai proses menanam.",
+    "Mengikuti serangkaian instruksi sederhana mengenai proses menanam.",
+    "Menulis kosakata dan teks sederhana mengenai proses menanam sayuran."
+   ]
+  }
+ ]
+}

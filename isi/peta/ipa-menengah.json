@@ -1,0 +1,351 @@
+{
+ "kode": "IPA",
+ "nama": "Ilmu Pengetahuan Alam",
+ "mapel": "ipa",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Hakikat IPA dan Pengukuran",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menjelaskan langkah-langkah metode ilmiah serta mengidentifikasi pertanyaan yang dapat diselidiki dan membuat prediksinya.",
+    "Murid mampu mengukur panjang, massa, waktu, dan suhu dengan alat ukur dan satuan yang tepat.",
+    "Murid mampu mengidentifikasi potensi kekeliruan dalam pengukuran dan menjelaskan cara meningkatkan kualitas data.",
+    "Murid mampu menerapkan keselamatan kerja di laboratorium dan mengomunikasikan hasil pengukuran secara sistematis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Klasifikasi Materi",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu mengelompokkan materi menjadi unsur, senyawa, dan campuran berdasarkan hasil pengamatan.",
+    "Murid mampu membedakan campuran homogen dan heterogen serta merencanakan cara memisahkannya.",
+    "Murid mampu mengidentifikasi sifat asam, basa, dan garam dengan indikator."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Sifat dan Perubahan Materi",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan wujud zat, susunan partikelnya, serta sifat fisika dan sifat kimia zat.",
+    "Murid mampu menganalisis perubahan wujud zat.",
+    "Murid mampu membedakan perubahan fisika dan perubahan kimia berdasarkan data pengamatan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Suhu, Kalor, dan Perpindahannya",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menjelaskan konsep suhu dan mengonversi skala termometer.",
+    "Murid mampu menganalisis pengaruh kalor terhadap perubahan suhu dan wujud zat.",
+    "Murid mampu menjelaskan pemuaian zat dan penerapannya dalam kehidupan sehari-hari.",
+    "Murid mampu menyelidiki perpindahan kalor secara konduksi, konveksi, dan radiasi serta mengolah datanya dalam tabel dan grafik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Gerak dan Gaya",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu membedakan gerak lurus beraturan dan gerak lurus berubah beraturan berdasarkan data jarak dan waktu.",
+    "Murid mampu menyajikan data gerak dalam grafik dan menarik kesimpulan dari pola datanya.",
+    "Murid mampu menganalisis jenis-jenis gaya dan pengaruhnya terhadap gerak benda.",
+    "Murid mampu menerapkan hukum Newton pada peristiwa sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Klasifikasi Makhluk Hidup",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu mengidentifikasi ciri-ciri makhluk hidup melalui pengamatan.",
+    "Murid mampu menelaah hasil identifikasi makhluk hidup dan mengelompokkannya berdasarkan karakteristiknya.",
+    "Murid mampu menggunakan kunci determinasi sederhana untuk mengklasifikasi makhluk hidup.",
+    "Murid mampu menjelaskan sistem klasifikasi lima kingdom dan tata nama ilmiah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Interaksi Makhluk Hidup dan Lingkungannya",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan komponen biotik dan abiotik serta tingkatan organisasi dalam ekosistem.",
+    "Murid mampu menganalisis pola interaksi makhluk hidup, rantai makanan, dan jaring-jaring makanan.",
+    "Murid mampu menganalisis pengaruh kegiatan manusia terhadap ekosistem dan keanekaragaman hayati."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Perubahan Iklim",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan efek rumah kaca dan penyebab perubahan iklim.",
+    "Murid mampu menganalisis data tentang akibat perubahan iklim bagi makhluk hidup dan lingkungan sekitarnya.",
+    "Murid mampu merancang upaya untuk mencegah dan mengatasi perubahan iklim di lingkungan sekitarnya.",
+    "Murid mampu mengomunikasikan rancangan upaya mengatasi perubahan iklim dengan argumen yang didukung data."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Sistem Organisasi Kehidupan",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu mengamati sel tumbuhan dan sel hewan dengan mikroskop serta mencatat perbedaannya.",
+    "Murid mampu menjelaskan bagian-bagian sel dan fungsinya.",
+    "Murid mampu menganalisis tingkatan organisasi kehidupan dari sel hingga organisme."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Sistem Gerak Manusia",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan struktur dan fungsi rangka, sendi, dan otot.",
+    "Murid mampu menganalisis mekanisme gerak pada manusia.",
+    "Murid mampu menganalisis kelainan dan gangguan sistem gerak serta cara mencegahnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Usaha, Energi, dan Pesawat Sederhana",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menjelaskan bentuk-bentuk energi dan perubahannya.",
+    "Murid mampu menganalisis hubungan usaha, gaya, dan perpindahan.",
+    "Murid mampu menganalisis hubungan usaha dan energi, termasuk daya.",
+    "Murid mampu menyelidiki keuntungan mekanis pesawat sederhana dan mengomunikasikan hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Sistem Pencernaan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan zat makanan dan kebutuhan gizi seimbang.",
+    "Murid mampu menganalisis organ pencernaan dan fungsinya.",
+    "Murid mampu menganalisis gangguan sistem pencernaan dan cara mencegahnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K8-05",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Zat Aditif dan Zat Adiktif",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi zat aditif alami dan buatan dari label kemasan makanan.",
+    "Murid mampu mengevaluasi keputusan yang tepat untuk menghindari zat aditif dan zat adiktif yang membahayakan diri dan lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Tekanan Zat",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menjelaskan tekanan zat padat.",
+    "Murid mampu menyelidiki tekanan hidrostatis dan hukum Pascal.",
+    "Murid mampu menjelaskan hukum Archimedes serta peristiwa terapung, melayang, dan tenggelam.",
+    "Murid mampu menjelaskan tekanan gas dan tekanan pada makhluk hidup."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Sistem Peredaran Darah",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan komponen darah dan fungsinya.",
+    "Murid mampu menganalisis organ peredaran darah serta mekanisme peredaran darah besar dan kecil.",
+    "Murid mampu mengukur denyut nadi dan menyajikan datanya dalam tabel dan grafik.",
+    "Murid mampu menganalisis kelainan dan gangguan sistem peredaran darah serta cara mencegahnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Sistem Pernapasan",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan organ pernapasan dan fungsinya.",
+    "Murid mampu menganalisis mekanisme pernapasan dada dan pernapasan perut.",
+    "Murid mampu menganalisis gangguan sistem pernapasan, termasuk bahaya asap rokok, serta cara mencegahnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K8-09",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Getaran, Gelombang, Bunyi, dan Cahaya",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menjelaskan getaran beserta periode dan frekuensinya.",
+    "Murid mampu menganalisis gelombang transversal dan gelombang longitudinal.",
+    "Murid mampu menganalisis sifat bunyi dan pemanfaatannya dalam kehidupan sehari-hari.",
+    "Murid mampu menganalisis sifat cahaya serta pemanfaatannya pada cermin, lensa, dan alat optik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Sistem Ekskresi",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan organ ekskresi dan fungsinya.",
+    "Murid mampu menganalisis proses pembentukan urine.",
+    "Murid mampu menganalisis gangguan sistem ekskresi dan cara menjaga kesehatannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Sistem Reproduksi Manusia",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan organ reproduksi laki-laki dan perempuan serta fungsinya.",
+    "Murid mampu menjelaskan perubahan pada masa pubertas.",
+    "Murid mampu menjelaskan proses pembuahan dan perkembangan janin.",
+    "Murid mampu menganalisis gangguan sistem reproduksi dan cara menjaga kesehatannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Pewarisan Sifat",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menjelaskan materi genetik, yaitu gen, DNA, dan kromosom.",
+    "Murid mampu menganalisis pewarisan sifat menurut hukum Mendel pada persilangan monohibrid dan dihibrid.",
+    "Murid mampu memprediksi hasil persilangan dan membandingkannya dengan data hasil simulasi.",
+    "Murid mampu menganalisis penerapan pewarisan sifat pada manusia dan pemuliaan makhluk hidup."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Bioteknologi Konvensional",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan prinsip bioteknologi konvensional dan peran mikroorganisme di dalamnya.",
+    "Murid mampu membuat produk bioteknologi konvensional dari bahan di lingkungan sekitarnya.",
+    "Murid mampu mengevaluasi hasil pembuatan produk dan mengomunikasikannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K9-05",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Listrik Statis",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan muatan listrik dan cara memberi muatan pada benda.",
+    "Murid mampu menganalisis gaya listrik antarmuatan.",
+    "Murid mampu menjelaskan gejala listrik statis dalam kehidupan sehari-hari, termasuk petir dan penangkal petir."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Listrik Dinamis dan Sumber Energi Listrik",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menyelidiki hubungan kuat arus, tegangan, dan hambatan pada rangkaian listrik.",
+    "Murid mampu menganalisis rangkaian listrik seri dan paralel.",
+    "Murid mampu menghitung energi dan daya listrik serta biaya pemakaiannya di rumah.",
+    "Murid mampu mengevaluasi pemanfaatan sumber energi listrik ramah lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Kemagnetan",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan sifat magnet dan cara membuat magnet.",
+    "Murid mampu menganalisis medan magnet di sekitar kawat berarus dan elektromagnet.",
+    "Murid mampu menjelaskan induksi elektromagnetik dan penerapannya pada generator dan transformator."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPA-K9-08",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Bumi, Bulan, dan Matahari dalam Sistem Tata Surya",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menjelaskan anggota sistem tata surya dan karakteristiknya.",
+    "Murid mampu menganalisis rotasi dan revolusi bumi serta akibatnya.",
+    "Murid mampu menganalisis posisi relatif bumi, bulan, dan matahari untuk menjelaskan fase bulan, gerhana, dan pasang surut.",
+    "Murid mampu menghubungkan posisi bumi terhadap matahari dengan musim dan perubahan iklim."
+   ]
+  }
+ ]
+}

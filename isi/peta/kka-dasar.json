@@ -1,0 +1,180 @@
+{
+ "kode": "KKA",
+ "nama": "Koding dan Kecerdasan Artifisial",
+ "mapel": "kka",
+ "jenis": "pilihan",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Berpikir Komputasional: Menemukan Solusi",
+   "jp": 19,
+   "tujuan": [
+    "Menerapkan pemecahan masalah dalam kehidupan sehari-hari.",
+    "Memahami konsep dekomposisi, pola, abstraksi, dan algoritma.",
+    "Menuliskan urutan instruksi secara logis.",
+    "Menguji dan memperbaiki instruksi yang dibuat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Mengenal Teknologi Digital: Canggih, Seru, tetapi Harus Bijak!",
+   "jp": 17,
+   "tujuan": [
+    "Memahami konsep dasar teknologi digital dan perbedaannya dengan teknologi analog.",
+    "Mengidentifikasi perangkat keras dan perangkat lunak beserta fungsinya.",
+    "Menjelaskan hubungan masukan, proses, dan luaran secara sederhana.",
+    "Memahami risiko dan langkah perlindungan informasi pribadi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K5-03",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kecerdasan Artifisial: Teman Baru di Dunia Digital",
+   "jp": 16,
+   "tujuan": [
+    "Menjelaskan pengertian dan contoh kecerdasan artifisial.",
+    "Membandingkan penginderaan manusia dan komputer.",
+    "Membedakan mesin cerdas dan mesin non-cerdas.",
+    "Menganalisis manfaat dan tantangan kecerdasan artifisial dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K5-04",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Belajar Bersama Kecerdasan Artifisial: Si Cerdas yang Terus Belajar",
+   "jp": 20,
+   "tujuan": [
+    "Menerapkan konsep klasifikasi dalam kehidupan sehari-hari.",
+    "Memahami cara KA melakukan klasifikasi berdasarkan ciri dan pola.",
+    "Membandingkan klasifikasi manual dan klasifikasi oleh KA.",
+    "Menjelaskan pengaruh kualitas dan keragaman data input terhadap hasil klasifikasi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Strategi dekomposisi dan pola",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu memilih strategi pemecahan masalah berdasarkan pola."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Algoritma dan debugging",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu menulis langkah terurut, menemukan kesalahan, dan memperbaikinya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Simulasi koding visual atau unplugged",
+   "jp": 8,
+   "tujuan": [
+    "Peserta didik mampu membuat alur keputusan dan pengulangan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Pengolahan dan visualisasi data",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu mengolah data sederhana serta memilih visualisasi yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-05",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Jejak digital dan keamanan",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu menilai risiko privasi, izin, dan jejak digital."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Cara AI belajar dari data",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu menjelaskan secara sederhana hubungan data, pola, dan hasil AI."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Bias, hak cipta, dan tanggung jawab",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu menilai penggunaan AI berdasarkan keadilan, atribusi, dan dampak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Prompt iteratif",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu memperbaiki instruksi berdasarkan evaluasi hasil."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-09",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Kolaborasi manusia dan AI",
+   "jp": 6,
+   "tujuan": [
+    "Peserta didik mampu membandingkan peran manusia dan AI dalam menyelesaikan tugas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KKA-K6-10",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Proyek akhir KKA",
+   "jp": 4,
+   "tujuan": [
+    "Peserta didik mampu mengembangkan solusi, mendokumentasikan proses, dan mempresentasikan evaluasi."
+   ]
+  }
+ ]
+}

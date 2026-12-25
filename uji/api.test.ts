@@ -59,6 +59,18 @@ it('mendaftar acuan beserta jumlah pemakainya', async () => {
   expect(isi.acuan.find((a: any) => a.id === 'standar-proses-1-2026').dipakaiModul).toBe(4)
 })
 
+it('memberi peta kurikulum beserta modul di setiap topik', async () => {
+  const { isi } = await ambil('/peta')
+  expect(isi.peta.reduce((n: number, p: any) => n + p.jumlah, 0)).toBe(1556)
+  expect(isi.peta.find((p: any) => p.id === 'inf-7')).toMatchObject({ jumlah: 8, terisi: 2, terbit: 0, dikurasi: false, jenjang: ['smp', 'mts'] })
+  const mat = (await ambil('/peta/mtk-4')).isi
+  expect(mat.topik.map((t: any) => t.modul.length)).toEqual([0, 1, 0, 0, 0, 0])
+  expect(mat.topik[1].modul[0]).toMatchObject({ id: 'mat-b-4-pecahan-senilai', status: 'contoh' })
+  expect(mat.isi).toBeUndefined()
+  expect((await ambil('/modul/mat-b-4-pecahan-senilai')).isi.topik).toEqual([{ kode: 'SIGRAK-SD-2026-R1-MTK-K4-02', judul: 'Pecahan', peta: 'mtk-4' }])
+  expect((await ambil('/peta/tidak-ada')).r.status).toBe(404)
+})
+
 it('memberi riset menurut tema beserta modul pemakainya', async () => {
   const { isi } = await ambil('/riset?tema=etnomatematika')
   expect(isi.riset.map((r: any) => r.id)).toEqual(['etnomatematika-tenun-troso-2026'])

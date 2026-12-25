@@ -1,0 +1,611 @@
+{
+ "kode": "FIK",
+ "nama": "Fikih",
+ "mapel": "fikih",
+ "jenis": "wajib",
+ "jenjang": [
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-MI-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Rukun Islam",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan lima rukun Islam.",
+    "Murid mampu menjelaskan arti setiap rukun Islam secara sederhana.",
+    "Murid mampu menunjukkan semangat melaksanakan rukun Islam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kalimah Syahadatain",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu meniru dan melafalkan kalimah syahadatain.",
+    "Murid mampu menjelaskan syahadat sebagai rukun Islam pertama.",
+    "Murid mampu melafalkan syahadat dengan fasih."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Najis dan Cara Menyucikannya",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenal benda-benda najis.",
+    "Murid mampu meniru cara menyucikan najis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Wudu",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyebutkan urutan wudu.",
+    "Murid mampu meniru praktik wudu dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K1-05",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Istinja'",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti istinja'.",
+    "Murid mampu meniru cara istinja' dengan benar.",
+    "Murid mampu menerapkan adab di kamar kecil."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Salat Fardu Lima Waktu",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan salat fardu lima waktu dan jumlah rakaatnya.",
+    "Murid mampu menyebutkan waktu salat fardu.",
+    "Murid mampu menunjukkan semangat melaksanakan salat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Gerakan Salat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu meniru gerakan salat dengan benar.",
+    "Murid mampu mengurutkan gerakan salat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Bacaan Salat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu melafalkan bacaan salat.",
+    "Murid mampu menghafal bacaan salat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Tata Cara Salat Fardu",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu meniru tata cara salat fardu dengan gerakan dan bacaan yang benar.",
+    "Murid mampu menyebutkan syarat dan rukun salat secara sederhana.",
+    "Murid mampu mempraktikkan salat fardu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Azan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu meniru dan melafalkan azan.",
+    "Murid mampu menjelaskan arti dan fungsi azan.",
+    "Murid mampu menjawab azan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Ikamah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu meniru dan melafalkan ikamah.",
+    "Murid mampu membedakan azan dan ikamah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Zikir Sesudah Salat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu melafalkan bacaan zikir sesudah salat.",
+    "Murid mampu membiasakan zikir sesudah salat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K2-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Salat Berjemaah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti dan keutamaan salat berjemaah.",
+    "Murid mampu meniru praktik salat berjemaah.",
+    "Murid mampu mengatur saf dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Imam dan Makmum",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan syarat imam dan makmum secara sederhana.",
+    "Murid mampu meniru cara menjadi makmum.",
+    "Murid mampu menjelaskan cara mengingatkan imam yang lupa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Doa Sesudah Salat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu melafalkan doa sesudah salat.",
+    "Murid mampu membiasakan berdoa sesudah salat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Praktik Ibadah Sehari-hari",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mempraktikkan wudu, salat, dan zikir secara berurutan.",
+    "Murid mampu menilai praktik ibadahnya sendiri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Puasa Ramadan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan arti dan hukum puasa Ramadan.",
+    "Murid mampu menyebutkan syarat dan rukun puasa.",
+    "Murid mampu menyebutkan tata cara pelaksanaan puasa Ramadan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Hal yang Membatalkan Puasa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan hal yang membatalkan puasa.",
+    "Murid mampu menyebutkan sunah dalam berpuasa.",
+    "Murid mampu menunjukkan semangat berpuasa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Salat Jumat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyebutkan syarat dan ketentuan salat Jumat.",
+    "Murid mampu meniru tata cara salat Jumat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Salat Sunah Rawatib",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan salat sunah rawatib.",
+    "Murid mampu meniru tata cara salat sunah rawatib."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Salat Sunah Duha dan Tahajud",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan salat Duha dan Tahajud.",
+    "Murid mampu meniru tata cara salat Duha.",
+    "Murid mampu menyebutkan waktu salat Tahajud."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Salat Idulfitri dan Iduladha",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan salat Idulfitri dan Iduladha.",
+    "Murid mampu meniru tata cara salat id.",
+    "Murid mampu menyebutkan sunah-sunah pada hari raya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Rukhsah: Salat Jamak",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan arti rukhsah dalam salat.",
+    "Murid mampu menyebutkan ketentuan salat jamak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Rukhsah: Salat Qasar",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyebutkan ketentuan salat qasar.",
+    "Murid mampu membedakan salat jamak dan qasar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Salat bagi Orang Sakit",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan keringanan salat bagi orang sakit.",
+    "Murid mampu meniru tata cara salat sambil duduk dan berbaring.",
+    "Murid mampu menjelaskan bahwa salat tetap wajib dalam keadaan sakit."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Khitan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan arti dan hukum khitan.",
+    "Murid mampu menyebutkan tata cara dan hikmah khitan.",
+    "Murid mampu menjelaskan hubungan khitan dengan kebersihan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tanda-tanda Balig",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyebutkan tanda-tanda balig.",
+    "Murid mampu menjelaskan kewajiban setelah balig."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Hadas Besar",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan arti hadas besar.",
+    "Murid mampu menyebutkan penyebab hadas besar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mandi Wajib",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan sebab-sebab mandi wajib.",
+    "Murid mampu menyebutkan rukun dan tata cara mandi wajib.",
+    "Murid mampu menyebutkan niat mandi wajib."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Hikmah Salat Jumat dan Salat Sunah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan hikmah salat Jumat.",
+    "Murid mampu menjelaskan hikmah salat sunah.",
+    "Murid mampu menyusun jadwal ibadah sunah pribadi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hikmah Puasa Ramadan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan hikmah puasa Ramadan.",
+    "Murid mampu menerapkan nilai puasa dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Menjaga Kesucian Diri setelah Balig",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan tanggung jawab menjaga kesucian diri setelah balig.",
+    "Murid mampu menerapkan kebiasaan bersuci."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Zakat Fitrah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti dan hukum zakat fitrah.",
+    "Murid mampu menyebutkan ketentuan zakat fitrah.",
+    "Murid mampu menyebutkan golongan penerima zakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Infak dan Sedekah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti infak dan sedekah.",
+    "Murid mampu membedakan zakat fitrah, infak, dan sedekah.",
+    "Murid mampu menunjukkan semangat berinfak dan bersedekah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Jual Beli",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan arti dan rukun jual beli.",
+    "Murid mampu menceritakan pengalaman praktik jual beli."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Hewan Kurban",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan arti dan hukum kurban.",
+    "Murid mampu mengklasifikasikan jenis-jenis hewan kurban."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Hikmah Kurban",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan hikmah pelaksanaan kurban.",
+    "Murid mampu menjelaskan pembagian daging kurban.",
+    "Murid mampu menunjukkan sikap peduli melalui kurban."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pinjam Meminjam",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti pinjam meminjam.",
+    "Murid mampu mengilustrasikan ketentuan pinjam meminjam.",
+    "Murid mampu menerapkan adab pinjam meminjam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Makanan dan Minuman Halal",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan makanan dan minuman halal.",
+    "Murid mampu memilih makanan dan minuman halal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Makanan dan Minuman Haram",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan makanan dan minuman haram.",
+    "Murid mampu menjelaskan akibat mengonsumsi yang haram."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Haji",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti dan hukum haji.",
+    "Murid mampu menyebutkan rukun dan wajib haji.",
+    "Murid mampu mengurutkan tata cara haji."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Umrah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti dan hukum umrah.",
+    "Murid mampu mengurutkan tata cara umrah.",
+    "Murid mampu membedakan haji dan umrah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Gasab",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan arti gasab.",
+    "Murid mampu menjelaskan pentingnya menghindari gasab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Barang Temuan (Luqathah)",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan arti luqathah.",
+    "Murid mampu menjelaskan ketentuan barang temuan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mempraktikkan Manasik Haji",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mempraktikkan urutan manasik haji sederhana.",
+    "Murid mampu merefleksikan nilai ibadah haji."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Jujur dalam Jual Beli",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya kejujuran dalam jual beli.",
+    "Murid mampu menerapkan kejujuran dalam praktik jual beli."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Zakat, Infak, Sedekah, dan Kurban",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu membandingkan zakat fitrah, infak, sedekah, dan kurban.",
+    "Murid mampu menyusun rencana berbagi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-FIK-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Menjaga Hak Orang Lain",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan pinjam meminjam, gasab, dan barang temuan.",
+    "Murid mampu menerapkan sikap menjaga hak orang lain."
+   ]
+  }
+ ]
+}

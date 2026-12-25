@@ -1,0 +1,237 @@
+{
+ "kode": "BIG",
+ "nama": "Bahasa Inggris",
+ "mapel": "bing",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "About Me",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu memperkenalkan diri dan orang lain secara lisan dengan kalimat sederhana.",
+    "Murid mampu memahami informasi rinci dari teks perkenalan diri yang dibaca.",
+    "Murid mampu menulis paragraf pendek tentang diri sendiri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "My Family and My Home",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu mendeskripsikan anggota keluarga dan rumah secara lisan.",
+    "Murid mampu menemukan informasi rinci dari teks deskriptif tentang keluarga dan rumah.",
+    "Murid mampu menulis teks deskriptif sederhana tentang keluarga atau rumah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "My School Life",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menanyakan dan menceritakan kegiatan sehari-hari di sekolah secara lisan.",
+    "Murid mampu memahami jadwal dan teks tentang rutinitas sekolah.",
+    "Murid mampu menulis teks pendek tentang rutinitas harian dengan simple present tense."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Food and Drinks",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menawarkan, menerima, dan menolak makanan atau minuman secara lisan dengan santun.",
+    "Murid mampu memahami menu, label makanan, dan resep sederhana.",
+    "Murid mampu menulis teks prosedur sederhana tentang cara membuat makanan atau minuman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "My Neighbourhood",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menanyakan dan memberi petunjuk arah secara lisan.",
+    "Murid mampu memahami informasi dari peta dan teks tentang lingkungan sekitar.",
+    "Murid mampu menulis teks deskriptif pendek tentang lingkungan tempat tinggal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hobbies and Free Time",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menyatakan dan menanyakan kesukaan serta hobi secara lisan.",
+    "Murid mampu memahami informasi tersurat dan tersirat dari teks tentang hobi.",
+    "Murid mampu menulis teks pendek tentang hobi dengan kalimat sederhana dan majemuk."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Celebrating Special Days",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu mengucapkan selamat dan menanggapi ucapan selamat secara lisan.",
+    "Murid mampu memahami isi undangan dan kartu ucapan.",
+    "Murid mampu menulis undangan dan kartu ucapan untuk acara tertentu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Past Experiences",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu memahami alur peristiwa dalam teks recount lisan.",
+    "Murid mampu menceritakan pengalaman masa lalu secara lisan.",
+    "Murid mampu memahami informasi tersurat dan tersirat dalam teks recount tertulis.",
+    "Murid mampu menulis teks recount tentang pengalaman pribadi dengan simple past tense."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Animals Around Us",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu mendeskripsikan ciri dan kebiasaan hewan secara lisan.",
+    "Murid mampu memahami gagasan utama dan informasi rinci teks tentang hewan.",
+    "Murid mampu menulis teks deskriptif tentang hewan dengan struktur yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Keeping Our Environment Clean",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu memberi dan menanggapi saran tentang menjaga lingkungan secara lisan.",
+    "Murid mampu memahami teks prosedur dan poster tentang kebersihan lingkungan.",
+    "Murid mampu menulis poster atau teks prosedur pendek tentang menjaga lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Healthy Life",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menanyakan keadaan seseorang dan memberi nasihat secara lisan.",
+    "Murid mampu memahami informasi dari teks dan infografik tentang kesehatan.",
+    "Murid mampu menulis teks pendek berisi nasihat hidup sehat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Folktales of Nusantara",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu memahami alur dan pesan cerita rakyat yang disimak.",
+    "Murid mampu memahami informasi tersurat dan tersirat dalam teks naratif.",
+    "Murid mampu menceritakan kembali cerita rakyat secara lisan atau tertulis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Inspiring People",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu memahami informasi rinci dari biografi singkat yang disimak.",
+    "Murid mampu memahami alur informasi dalam teks biografi tertulis.",
+    "Murid mampu menulis biografi singkat tokoh inspiratif dan mempresentasikannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Plans and Dreams",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu membicarakan rencana dan cita-cita secara lisan.",
+    "Murid mampu memahami informasi tentang rencana dari berbagai teks tertulis.",
+    "Murid mampu menulis teks pendek tentang rencana dan cita-cita dengan kalimat sederhana dan majemuk."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "How Things Work",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu memahami penjelasan lisan tentang cara kerja benda atau suatu proses.",
+    "Murid mampu memahami alur informasi dalam teks penjelasan dan teks prosedur multimodal.",
+    "Murid mampu menjelaskan suatu proses secara tertulis dan lisan dengan urutan yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Signs, Notices, and Announcements",
+   "jp": 21,
+   "tujuan": [
+    "Murid mampu memahami pengumuman lisan di tempat umum.",
+    "Murid mampu memahami informasi tersurat dan tersirat dari rambu, pemberitahuan, dan label.",
+    "Murid mampu membuat pengumuman tertulis dan menyampaikannya secara lisan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-BIG-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Sharing Opinions",
+   "jp": 21,
+   "tujuan": [
+    "Murid mampu menyatakan dan menanyakan pendapat tentang isu sehari-hari secara lisan.",
+    "Murid mampu memahami pendapat dan alasan dalam teks tertulis atau multimodal.",
+    "Murid mampu menulis teks pendapat dan mempertahankan argumennya.",
+    "Murid mampu mempresentasikan argumen dalam diskusi kelompok."
+   ]
+  }
+ ]
+}

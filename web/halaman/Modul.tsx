@@ -67,6 +67,7 @@ export function Modul() {
             <h2>Tentang modul</h2>
             <dl>
               <div><dt>Waktu</dt><dd>{isi.alokasi.pertemuan} pertemuan, masing-masing {isi.alokasi.menitPerPertemuan} menit</dd></div>
+              {m.topik.length > 0 && <div><dt>Topik di peta kurikulum</dt>{m.topik.map((t) => <dd key={t.kode}><Link to={`/peta/${t.peta}`}>{t.judul}</Link></dd>)}</div>}
               <div><dt>Penulis</dt><dd>{m.penulis}</dd></div>
               <div><dt>Peninjau</dt><dd>{m.peninjau ?? 'Belum ada'}</dd></div>
               <div><dt>Acuan</dt>{m.acuan.map((a) => <dd key={a.id}>{a.judul}{a.digantikanOleh && ' (sudah diganti)'}</dd>)}</div>

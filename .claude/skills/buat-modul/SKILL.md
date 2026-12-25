@@ -9,13 +9,14 @@ RPP, RPM, dan modul ajar berasal dari satu modul yang sama. Jangan membuat berka
 
 ## Langkah
 
-1. **Pastikan belum ada.** Cari topiknya di `isi/modul/`. Kalau ada, pakai skill `perbarui-modul`.
+1. **Pilih topik dan pastikan belum ada.** `npm run peta:kosong -- 4 MTK` mendaftar topik kelas 4 Matematika yang belum punya modul. Tujuan dan jamnya ada di `isi/peta/`. Cari juga di `isi/modul/`. Kalau ada, pakai skill `perbarui-modul`.
 2. **Tentukan kelas, mata pelajaran, dan topik.** Kalau salah satunya tidak disebut dan tidak bisa disimpulkan, tanyakan.
 3. **Baca acuannya.** Buka `isi/acuan/acuan.json`, pilih acuan yang belum diganti. Cari teks capaian di naskah resmi. Kalau tidak bisa membukanya, tulis itu di pull request. Jangan mengarang kutipan capaian.
 4. **Buat kerangka.**
    ```bash
    npm run modul:baru -- mat 4 pecahan-senilai "Nama penulis"
    ```
+   Tulis kode topiknya di `topik` pada `modul.json`. Tautkan hanya topik yang benar-benar diajarkan. Satu topik besar boleh dibagi menjadi beberapa modul.
 5. **Pilih strateginya** dengan skill `konteks-lokal`, dan cari dukungannya di `isi/riset/`. Kalau belum ada, pakai skill `riset-jurnal`. Bagian `strategi` wajib untuk modul baru.
 6. **Isi berkas versinya.** Bentuknya dijelaskan di `docs/format-modul.md`. Contoh lengkap: `isi/modul/informatika-d-7-pola-tenun/versi/1.0.0.json`.
 7. **Jalankan `npm run cek:isi`** sampai lolos.

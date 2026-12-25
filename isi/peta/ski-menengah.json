@@ -1,0 +1,323 @@
+{
+ "kode": "SKI",
+ "nama": "Sejarah Kebudayaan Islam",
+ "mapel": "ski",
+ "jenis": "wajib",
+ "jenjang": [
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-MTS-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Dakwah Rasulullah saw. pada Periode Makkah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan kondisi masyarakat Arab sebelum Islam.",
+    "Murid mampu menjelaskan tahapan dakwah Rasulullah saw. di Makkah.",
+    "Murid mampu menganalisis prinsip rahmatan lil 'alamin dalam dakwah Rasulullah saw.",
+    "Murid mampu merefleksikan akhlak Rasulullah saw. dalam berdakwah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tantangan Dakwah di Makkah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan reaksi kaum Quraisy terhadap dakwah Rasulullah saw.",
+    "Murid mampu menjelaskan peristiwa penting pada akhir periode Makkah.",
+    "Murid mampu menyusun pertanyaan 5W 1H dan mencari informasi dari berbagai sumber.",
+    "Murid mampu menyimpulkan ibrah dari tantangan dakwah di Makkah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Hijrah dan Membangun Masyarakat Madinah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan peristiwa hijrah Rasulullah saw. ke Madinah.",
+    "Murid mampu menjelaskan langkah awal Rasulullah saw. membangun masyarakat Madinah.",
+    "Murid mampu menganalisis makna persaudaraan kaum Muhajirin dan Ansar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Peradaban Masyarakat Madinah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pembinaan masyarakat Madinah di bidang akidah, ibadah, ekonomi, dan sosial.",
+    "Murid mampu mengumpulkan informasi tentang peristiwa penting periode Madinah.",
+    "Murid mampu merefleksikan ibrah dakwah Rasulullah saw. di Madinah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Prestasi Abu Bakar ash-Shiddiq dan Umar bin Khattab",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan proses pengangkatan dan prestasi Abu Bakar ash-Shiddiq.",
+    "Murid mampu menjelaskan proses pengangkatan dan prestasi Umar bin Khattab.",
+    "Murid mampu mengapresiasi prestasi Khulafaurasyidin dalam membangun peradaban Islam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Prestasi Usman bin Affan dan Ali bin Abi Thalib",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan proses pengangkatan dan prestasi Usman bin Affan.",
+    "Murid mampu menjelaskan proses pengangkatan, prestasi, dan tantangan masa Ali bin Abi Thalib.",
+    "Murid mampu menyajikan prestasi Khulafaurasyidin dalam bentuk infografik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Berdirinya Daulah Umayyah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan proses berdirinya Daulah Umayyah.",
+    "Murid mampu mengidentifikasi khalifah-khalifah besar Daulah Umayyah.",
+    "Murid mampu menganalisis sistem pemerintahan Daulah Umayyah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Perkembangan Peradaban Islam pada Masa Daulah Umayyah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menganalisis kemajuan peradaban Islam pada masa Daulah Umayyah.",
+    "Murid mampu menganalisis sebab kemunduran Daulah Umayyah.",
+    "Murid mampu menyajikan hasil analisis kemajuan dan kemunduran Daulah Umayyah secara lisan atau tulisan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Ulama dan Ilmuwan Muslim Daulah Umayyah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi ulama dan ilmuwan muslim pada masa Daulah Umayyah.",
+    "Murid mampu menganalisis peran ulama dan ilmuwan muslim masa Daulah Umayyah dalam memajukan peradaban Islam.",
+    "Murid mampu meneladan semangat ulama dan ilmuwan Daulah Umayyah dalam belajar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Keteladanan Kepemimpinan Umar bin Abdul Aziz",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan riwayat hidup Umar bin Abdul Aziz.",
+    "Murid mampu menganalisis kebijakan Umar bin Abdul Aziz selama memimpin.",
+    "Murid mampu merefleksikan keteladanan kepemimpinan Umar bin Abdul Aziz."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Berdirinya Daulah Abbasiyah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan proses berdirinya Daulah Abbasiyah.",
+    "Murid mampu mengidentifikasi khalifah-khalifah besar Daulah Abbasiyah.",
+    "Murid mampu menyusun garis waktu Daulah Abbasiyah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Perkembangan Peradaban Islam pada Masa Daulah Abbasiyah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menganalisis kemajuan peradaban Islam pada masa Daulah Abbasiyah.",
+    "Murid mampu menganalisis sebab kemunduran Daulah Abbasiyah.",
+    "Murid mampu membandingkan peradaban Daulah Umayyah dan Daulah Abbasiyah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ulama Daulah Abbasiyah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi ulama fikih dan hadis pada masa Daulah Abbasiyah.",
+    "Murid mampu menganalisis peran ulama dalam perkembangan ilmu agama.",
+    "Murid mampu meneladan semangat belajar para ulama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Ilmuwan Muslim Daulah Abbasiyah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi ilmuwan muslim pada masa Daulah Abbasiyah dan karyanya.",
+    "Murid mampu menganalisis pengaruh karya ilmuwan muslim bagi perkembangan ilmu pengetahuan dunia.",
+    "Murid mampu menyajikan profil ilmuwan muslim secara kolaboratif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Peradaban Islam pada Masa Daulah Ayyubiyah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan proses berdirinya Daulah Ayyubiyah.",
+    "Murid mampu menganalisis kemajuan dan kemunduran peradaban Islam pada masa Daulah Ayyubiyah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Ilmuwan Daulah Ayyubiyah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi ulama dan ilmuwan pada masa Daulah Ayyubiyah serta karyanya.",
+    "Murid mampu meneladan semangat ilmuwan Daulah Ayyubiyah dalam memajukan ilmu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Masuknya Islam ke Indonesia",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menganalisis teori masuknya Islam ke Indonesia.",
+    "Murid mampu menjelaskan saluran penyebaran Islam di Indonesia.",
+    "Murid mampu menyimpulkan proses masuknya Islam berdasarkan sumber yang telah diverifikasi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kerajaan Islam di Indonesia",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan perkembangan kerajaan Islam di berbagai daerah di Indonesia.",
+    "Murid mampu mengidentifikasi peninggalan kerajaan Islam.",
+    "Murid mampu mengumpulkan informasi tentang peninggalan sejarah Islam di daerahnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Wali Sanga dan Dakwah yang Harmonis",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi tokoh Wali Sanga dan daerah dakwahnya.",
+    "Murid mampu menganalisis strategi dakwah Wali Sanga melalui budaya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Meneladan Dakwah Wali Sanga",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi dakwah Sunan Kudus, Sunan Muria, dan Sunan Gunung Jati.",
+    "Murid mampu menganalisis nilai harmoni dalam dakwah Wali Sanga.",
+    "Murid mampu meneladan dakwah Wali Sanga dalam kehidupan masa kini."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Peran Pesantren dalam Dakwah Islam di Indonesia",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan sejarah dan unsur pesantren.",
+    "Murid mampu menganalisis peran pesantren dalam dakwah Islam dan perjuangan bangsa.",
+    "Murid mampu mewawancarai pengasuh atau alumni pesantren dan menyajikan hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Islam dan Kearifan Lokal",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan hubungan Islam dan kearifan lokal di Indonesia.",
+    "Murid mampu menunjukkan sikap tanggung jawab dalam menjaga nilai kearifan lokal.",
+    "Murid mampu merencanakan projek apresiasi kearifan lokal secara kolaboratif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Tokoh Pendiri Muhammadiyah dan Nahdlatul Ulama",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan riwayat perjuangan K.H. Ahmad Dahlan dan K.H. Hasyim Asy'ari.",
+    "Murid mampu merefleksikan keteladanan K.H. Ahmad Dahlan dan K.H. Hasyim Asy'ari sebagai pendiri Muhammadiyah dan Nahdlatul Ulama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-SKI-K9-08",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Tokoh Pendiri Organisasi Islam di Berbagai Daerah",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan perjuangan tokoh pendiri organisasi kemasyarakatan Islam di berbagai daerah.",
+    "Murid mampu merefleksikan keteladanan tokoh pendiri organisasi kemasyarakatan Islam di berbagai daerah.",
+    "Murid mampu merencanakan projek lanjutan tentang tokoh Islam di daerahnya."
+   ]
+  }
+ ]
+}

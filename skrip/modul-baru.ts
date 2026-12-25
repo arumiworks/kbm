@@ -43,7 +43,7 @@ const isi = {
   gambar: [], sumber: [''], lisensi: 'CC BY-SA 4.0',
 }
 const meta = {
-  id, status: 'draf', versiTerbit: '1.0.0',
+  id, status: 'draf', versiTerbit: '1.0.0', topik: [],
   perubahan: [{ versi: '1.0.0', tanggal: new Date().toISOString().slice(0, 10), catatan: 'Versi pertama.', penulis, peninjau: null }],
 }
 mkdirSync(`${folder}/versi`, { recursive: true })

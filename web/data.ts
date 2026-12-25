@@ -12,7 +12,7 @@ export type DaftarModul = { modul: RingkasModul[]; jumlah: number; halaman: numb
 export type AcuanRingkas = { id: string; judul: string; tahun: number; digantikanOleh: string | null }
 export type ModulLengkap = RingkasModul & {
   versiTerbaru: string; tanggal: string; catatan: string; penulis: string; peninjau: string | null
-  acuan: AcuanRingkas[]; isi: IsiModul
+  acuan: AcuanRingkas[]; topik: { kode: string; judul: string; peta: string }[]; isi: IsiModul
 }
 export type Riwayat = { versi: { versi: string; tanggal: string; catatan: string; penulis: string; peninjau: string | null }[] }
 

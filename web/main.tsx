@@ -6,6 +6,7 @@ import './cetak.css'
 import { Acuan } from './halaman/Acuan.tsx'
 import { Cetak } from './halaman/Cetak.tsx'
 import { Katalog } from './halaman/Katalog.tsx'
+import { DaftarPeta, Peta } from './halaman/Peta.tsx'
 import { DaftarUjian, Ujian } from './halaman/Ujian.tsx'
 import { DaftarSpeaking, Speaking } from './halaman/Speaking.tsx'
 import { Riset } from './halaman/Riset.tsx'
@@ -23,13 +24,15 @@ createRoot(document.getElementById('akar')!).render(
       <header className="kepala">
         <div className="wadah">
           <Link className="logo" to="/">Pusat Modul</Link>
-          <nav aria-label="Menu utama"><NavLink to="/" end>Katalog</NavLink><NavLink to="/ujian">Ujian</NavLink><NavLink to="/speaking">Speaking</NavLink><NavLink to="/riset">Riset</NavLink><NavLink to="/acuan">Acuan</NavLink></nav>
+          <nav aria-label="Menu utama"><NavLink to="/" end>Katalog</NavLink><NavLink to="/peta">Peta</NavLink><NavLink to="/ujian">Ujian</NavLink><NavLink to="/speaking">Speaking</NavLink><NavLink to="/riset">Riset</NavLink></nav>
         </div>
       </header>
       <main className="wadah">
         <Routes>
           <Route path="/" element={<Katalog />} />
           <Route path="/acuan" element={<Acuan />} />
+          <Route path="/peta" element={<DaftarPeta />} />
+          <Route path="/peta/:id" element={<Peta />} />
           <Route path="/ujian" element={<DaftarUjian />} />
           <Route path="/ujian/:id" element={<Ujian />} />
           <Route path="/speaking" element={<DaftarSpeaking />} />
@@ -41,7 +44,7 @@ createRoot(document.getElementById('akar')!).render(
           <Route path="*" element={<><h1>Halaman tidak ditemukan. <span className="dua">Alamatnya mungkin salah.</span></h1><p style={{ marginTop: 24 }}><Link to="/">Buka katalog modul</Link></p></>} />
         </Routes>
       </main>
-      <footer className="kaki"><div className="wadah kecil">Modul berlisensi terbuka. Lisensinya tertulis di setiap modul.</div></footer>
+      <footer className="kaki"><div className="wadah kecil">Modul berlisensi terbuka. Lisensinya tertulis di setiap modul. <Link to="/acuan">Acuan kurikulum</Link></div></footer>
     </BrowserRouter>
   </StrictMode>,
 )

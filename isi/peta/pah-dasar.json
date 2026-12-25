@@ -1,0 +1,766 @@
+{
+ "kode": "PAH",
+ "nama": "Pendidikan Agama Hindu dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Kitab Rāmāyaṇa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan Rāmāyaṇa sebagai kitab cerita suci.",
+    "Murid mampu menyebutkan tokoh-tokoh utama dalam Rāmāyaṇa.",
+    "Murid mampu menceritakan teladan bakti Sri Rama kepada orang tua."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Hyang Widhi Wasa Pencipta Alam Semesta",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan Hyang Widhi Wasa sebagai pencipta.",
+    "Murid mampu menyebutkan contoh ciptaan Hyang Widhi Wasa.",
+    "Murid mampu mengungkapkan rasa syukur kepada Hyang Widhi Wasa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Perbuatan Baik (Subha Karma)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Subha Karma.",
+    "Murid mampu menyebutkan contoh Subha Karma di rumah dan di sekolah.",
+    "Murid mampu membiasakan perbuatan baik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Sarana Persembahyangan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan sarana persembahyangan.",
+    "Murid mampu menyiapkan sarana persembahyangan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-05",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Kerajaan Hindu Tertua di Indonesia",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan kerajaan Hindu tertua di Indonesia.",
+    "Murid mampu menyebutkan peninggalan kerajaan Hindu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Kitab Mahābhārata",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan Mahābhārata sebagai kitab cerita suci.",
+    "Murid mampu menyebutkan nama-nama Pandawa.",
+    "Murid mampu menceritakan teladan tokoh Mahābhārata."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Hyang Widhi Wasa Sumber Hidup",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan Hyang Widhi Wasa sebagai sumber hidup.",
+    "Murid mampu menyebutkan anugerah Hyang Widhi untuk kehidupan.",
+    "Murid mampu membiasakan doa sebelum dan sesudah makan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Perbuatan Tidak Baik (Asubha Karma)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Asubha Karma.",
+    "Murid mampu menyebutkan contoh dan akibat Asubha Karma.",
+    "Murid mampu menunjukkan sikap menghindari Asubha Karma."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-09",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Dainika Upasana",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Dainika Upasana.",
+    "Murid mampu mengucapkan doa sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K1-10",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Kerajaan Hindu di Jawa",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan kerajaan Hindu di Jawa.",
+    "Murid mampu menunjukkan sikap menghargai peninggalan sejarah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Tokoh-tokoh dalam Rāmāyaṇa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan sifat tokoh-tokoh Rāmāyaṇa.",
+    "Murid mampu membedakan sifat baik dan buruk tokoh Rāmāyaṇa.",
+    "Murid mampu meneladani sifat baik tokoh Rāmāyaṇa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Hyang Widhi Wasa Maha Kuasa dan Maha Pengasih",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan sifat Hyang Widhi Wasa yang Maha Kuasa dan Maha Pengasih.",
+    "Murid mampu menyebutkan bukti kasih Hyang Widhi.",
+    "Murid mampu menunjukkan sikap bakti kepada Hyang Widhi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tri Kaya Parisudha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Tri Kaya Parisudha.",
+    "Murid mampu menyebutkan bagian-bagian Tri Kaya Parisudha.",
+    "Murid mampu memberi contoh Tri Kaya Parisudha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Tata Cara Sembahyang Sederhana",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan urutan sembahyang sederhana.",
+    "Murid mampu mempraktikkan sikap sembahyang yang benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-05",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Kerajaan Hindu di Bali",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan kerajaan Hindu di Bali.",
+    "Murid mampu menyebutkan peninggalan kerajaan Hindu di Bali."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Tokoh-tokoh dalam Mahābhārata",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan sifat tokoh-tokoh Mahābhārata.",
+    "Murid mampu membedakan sifat baik dan buruk tokoh Mahābhārata.",
+    "Murid mampu meneladani sifat baik tokoh Mahābhārata."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Bersyukur kepada Hyang Widhi Wasa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan cara bersyukur kepada Hyang Widhi Wasa.",
+    "Murid mampu menunjukkan rasa syukur dalam kehidupan sehari-hari.",
+    "Murid mampu menjelaskan alasan bersyukur kepada Hyang Widhi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menerapkan Tri Kaya Parisudha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menerapkan Tri Kaya Parisudha di rumah.",
+    "Murid mampu menerapkan Tri Kaya Parisudha di sekolah.",
+    "Murid mampu membiasakan Tri Kaya Parisudha dalam pergaulan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-09",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Doa Sehari-hari dan Sarananya",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu mengucapkan doa-doa sehari-hari.",
+    "Murid mampu menyebutkan sarana yang menyertai doa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K2-10",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Kerajaan Majapahit",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan Majapahit sebagai kerajaan Hindu besar.",
+    "Murid mampu menyebutkan tokoh dan peninggalan Majapahit."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Kitab Purāṇa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti kitab Purāṇa.",
+    "Murid mampu menyebutkan isi kitab Purāṇa.",
+    "Murid mampu menunjukkan sikap menghormati kitab suci."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tri Murti",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Tri Murti.",
+    "Murid mampu menyebutkan bagian-bagian Tri Murti dan fungsinya.",
+    "Murid mampu menunjukkan sikap bakti kepada Hyang Widhi sebagai Tri Murti."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tri Parartha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Tri Parartha.",
+    "Murid mampu menyebutkan bagian-bagian Tri Parartha.",
+    "Murid mampu memberi contoh penerapan Tri Parartha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Hari Suci Agama Hindu",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti hari suci.",
+    "Murid mampu menyebutkan hari suci agama Hindu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-05",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Maharsi Agastya Penyebar Agama Hindu",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan riwayat Maharsi Agastya.",
+    "Murid mampu menyebutkan teladan Maharsi Agastya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Cerita-cerita dalam Purāṇa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah dalam kitab Purāṇa.",
+    "Murid mampu menyebutkan nilai-nilai dalam cerita Purāṇa.",
+    "Murid mampu meneladani nilai-nilai cerita Purāṇa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Cadu Sakti",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Cadu Sakti.",
+    "Murid mampu menyebutkan bagian-bagian Cadu Sakti.",
+    "Murid mampu menjelaskan kemahakuasaan Hyang Widhi melalui Cadu Sakti."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menerapkan Tri Parartha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menerapkan asih kepada sesama makhluk.",
+    "Murid mampu menerapkan punia di rumah dan di sekolah.",
+    "Murid mampu menerapkan bhakti kepada orang tua dan guru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-09",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hari Suci Lainnya",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan hari suci lain dalam agama Hindu.",
+    "Murid mampu menjelaskan makna hari suci sesuai kearifan lokal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K3-10",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Rsi Markandeya Penyebar Agama Hindu",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan riwayat Rsi Markandeya.",
+    "Murid mampu menyebutkan teladan Rsi Markandeya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Purāṇa sebagai Sumber Ajaran",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan Purāṇa sebagai sumber ajaran agama Hindu.",
+    "Murid mampu menyebutkan ajaran yang terdapat dalam Purāṇa.",
+    "Murid mampu mengaitkan ajaran Purāṇa dengan kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tri Murti dalam Kehidupan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan proses utpeti, sthiti, dan pralina.",
+    "Murid mampu memberi contoh utpeti, sthiti, dan pralina di alam.",
+    "Murid mampu menunjukkan sikap bakti kepada Tri Murti."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Catur Paramitha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Catur Paramitha.",
+    "Murid mampu menyebutkan bagian-bagian Catur Paramitha.",
+    "Murid mampu memberi contoh Catur Paramitha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Tempat Suci Agama Hindu",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti tempat suci.",
+    "Murid mampu menyebutkan tempat suci agama Hindu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-05",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Mpu Kuturan Penyebar Agama Hindu",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan riwayat Mpu Kuturan.",
+    "Murid mampu menyebutkan ajaran dan teladan Mpu Kuturan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Teladan Tokoh dalam Purāṇa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan tokoh-tokoh dalam Purāṇa.",
+    "Murid mampu menjelaskan sifat teladan tokoh Purāṇa.",
+    "Murid mampu menerapkan teladan tokoh Purāṇa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Cadu Sakti dalam Kehidupan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bukti kemahakuasaan Hyang Widhi.",
+    "Murid mampu mengaitkan Cadu Sakti dengan alam semesta.",
+    "Murid mampu menunjukkan sikap bakti kepada Hyang Widhi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menerapkan Catur Paramitha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menerapkan maitri dan karuna dalam pergaulan.",
+    "Murid mampu menerapkan mudita dan upeksa dalam pergaulan.",
+    "Murid mampu membiasakan Catur Paramitha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-09",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Tempat Suci sesuai Kearifan Lokal",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan tempat suci di daerahnya.",
+    "Murid mampu menerapkan tata tertib memasuki tempat suci."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K4-10",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Dang Hyang Nirartha Penyebar Agama Hindu",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan riwayat Dang Hyang Nirartha.",
+    "Murid mampu menyebutkan teladan Dang Hyang Nirartha."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Kitab Weda Śruti",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Weda Śruti.",
+    "Murid mampu menyebutkan bagian-bagian Weda Śruti.",
+    "Murid mampu menunjukkan sikap menghormati kitab suci Weda."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Bhuana Agung",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Bhuana Agung.",
+    "Murid mampu menyebutkan unsur-unsur Bhuana Agung.",
+    "Murid mampu menunjukkan sikap menjaga alam semesta."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Catur Guru",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Catur Guru.",
+    "Murid mampu menyebutkan bagian-bagian Catur Guru.",
+    "Murid mampu memberi contoh bakti kepada Catur Guru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Pañca Yajña",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti yajña.",
+    "Murid mampu menyebutkan bagian-bagian Pañca Yajña."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-05",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Masuknya Agama Hindu ke Indonesia",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan proses masuknya agama Hindu ke Indonesia.",
+    "Murid mampu menyebutkan bukti awal keberadaan agama Hindu di Indonesia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kitab Weda Smṛti",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Weda Smṛti.",
+    "Murid mampu menyebutkan bagian-bagian Weda Smṛti.",
+    "Murid mampu membedakan Weda Śruti dan Weda Smṛti."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Bhuana Alit",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Bhuana Alit.",
+    "Murid mampu menjelaskan hubungan Bhuana Agung dan Bhuana Alit.",
+    "Murid mampu menunjukkan sikap menjaga tubuh sebagai Bhuana Alit."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Bakti kepada Catur Guru",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menerapkan bakti kepada orang tua dan guru.",
+    "Murid mampu menerapkan bakti kepada pemerintah dan Hyang Widhi.",
+    "Murid mampu menjelaskan manfaat bakti kepada Catur Guru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-09",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Pelaksanaan Pañca Yajña Sehari-hari",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu memberi contoh pelaksanaan Pañca Yajña sehari-hari.",
+    "Murid mampu melaksanakan yajña sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K5-10",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Perkembangan Agama Hindu pada Masa Kerajaan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan perkembangan agama Hindu pada masa kerajaan.",
+    "Murid mampu menyebutkan peninggalan dari masa kerajaan Hindu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Weda Śruti dan Weda Smṛti sebagai Pedoman Hidup",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan kedudukan Weda Śruti dan Weda Smṛti.",
+    "Murid mampu menyebutkan ajaran Weda yang dapat diterapkan dalam hidup.",
+    "Murid mampu menunjukkan sikap mempelajari kitab suci."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Keselarasan Bhuana Agung dan Bhuana Alit",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan keselarasan Bhuana Agung dan Bhuana Alit.",
+    "Murid mampu memberi contoh tindakan menjaga keselarasan alam dan diri.",
+    "Murid mampu mengaitkan keselarasan dengan Tri Hita Karana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Catur Asrama",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Catur Asrama.",
+    "Murid mampu menyebutkan tahapan Catur Asrama.",
+    "Murid mampu menerapkan kewajiban sebagai Brahmacari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Manggalaning Yajña",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Manggalaning Yajña.",
+    "Murid mampu menyebutkan pihak-pihak yang berperan dalam yajña."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-05",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Agama Hindu setelah Masa Majapahit",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menceritakan perkembangan agama Hindu setelah Majapahit.",
+    "Murid mampu menyebutkan organisasi keagamaan Hindu di Indonesia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ajaran Weda dalam Kehidupan Sehari-hari",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu memberi contoh ajaran Weda dalam kehidupan.",
+    "Murid mampu menerapkan ajaran Weda dalam perilaku."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Bhuana Agung dan Bhuana Alit dalam Persembahyangan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan makna persembahyangan bagi keselarasan alam dan diri.",
+    "Murid mampu menunjukkan sikap bakti dalam persembahyangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menerapkan Catur Guru dan Catur Asrama",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menerapkan ajaran Catur Guru dalam pergaulan.",
+    "Murid mampu menyusun rencana belajar sebagai Brahmacari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-09",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Melaksanakan Pañca Yajña dengan Tulus",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan yajña yang tulus ikhlas.",
+    "Murid mampu merencanakan pelaksanaan yajña sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAH-K6-10",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Melestarikan Warisan Agama Hindu",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menyebutkan warisan agama Hindu di Indonesia.",
+    "Murid mampu menunjukkan sikap melestarikan warisan agama Hindu."
+   ]
+  }
+ ]
+}

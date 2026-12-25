@@ -1,0 +1,252 @@
+{
+ "kode": "IPS",
+ "nama": "Ilmu Pengetahuan Sosial",
+ "mapel": "ips",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Konsep Dasar Ilmu Sejarah: Manusia, Ruang, dan Waktu",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan konsep manusia, ruang, dan waktu dalam ilmu sejarah.",
+    "Murid mampu menjelaskan konsep kronologi dan perubahan.",
+    "Murid mampu menyusun garis waktu peristiwa dalam kehidupan sendiri dan keluarga.",
+    "Murid mampu mengajukan pertanyaan dengan panduan guru untuk mengumpulkan informasi sejarah dari sumber primer dan sekunder sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Keberagaman Kondisi Geografis Indonesia",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu membaca dan menggunakan peta untuk menunjukkan letak wilayah Indonesia.",
+    "Murid mampu menjelaskan letak astronomis, geografis, dan geologis Indonesia serta pengaruhnya bagi kehidupan.",
+    "Murid mampu menjelaskan keberagaman bentuk muka bumi dan iklim di Indonesia.",
+    "Murid mampu mengamati kondisi geografis lingkungan sekitar secara sistematis dan menyajikan hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Interaksi Sosial dan Lembaga Sosial",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan syarat dan bentuk interaksi sosial.",
+    "Murid mampu membedakan interaksi sosial asosiatif dan disosiatif.",
+    "Murid mampu menjelaskan jenis dan fungsi lembaga sosial dalam masyarakat.",
+    "Murid mampu mengamati interaksi sosial di lingkungan sekitar, menanyakan hal yang belum jelas, dan melaporkan hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kebutuhan Manusia dan Kegiatan Ekonomi",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan jenis kebutuhan manusia dan masalah kelangkaan.",
+    "Murid mampu menjelaskan kegiatan produksi, distribusi, dan konsumsi.",
+    "Murid mampu menjelaskan pelaku ekonomi dan perannya dalam memenuhi kebutuhan masyarakat.",
+    "Murid mampu menyelidiki kegiatan ekonomi di lingkungan sekitar secara berkelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Sejarah Lokal dan Toponimi Wilayah",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian sejarah lokal dan toponimi.",
+    "Murid mampu menyusun pertanyaan penelusuran dan menelusuri asal-usul nama tempat di daerahnya.",
+    "Murid mampu menganalisis keterhubungan masa lampau, masa kini, dan masa yang akan datang dari peristiwa penting di daerahnya.",
+    "Murid mampu menyajikan hasil penelusuran sejarah lokal dengan media yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Asal-Usul Nenek Moyang Bangsa Indonesia",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan kehidupan manusia praaksara di Indonesia.",
+    "Murid mampu menjelaskan teori asal-usul nenek moyang bangsa Indonesia.",
+    "Murid mampu menjelaskan persebaran nenek moyang di Kepulauan Indonesia.",
+    "Murid mampu membandingkan berbagai pendapat tentang asal-usul nenek moyang dan menarik simpulan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Potensi dan Pelestarian Sumber Daya Alam",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu mengklasifikasi sumber daya alam Indonesia.",
+    "Murid mampu menjelaskan persebaran potensi sumber daya alam di Indonesia.",
+    "Murid mampu menjelaskan upaya pemanfaatan dan pelestarian sumber daya alam.",
+    "Murid mampu menyelidiki pemanfaatan sumber daya alam di daerahnya dan menyajikan hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Konektivitas Antarruang",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian konektivitas antarruang.",
+    "Murid mampu menjelaskan faktor pendukung dan penghambat konektivitas antarruang.",
+    "Murid mampu menganalisis pengaruh konektivitas antarruang terhadap pemanfaatan dan pelestarian sumber daya alam.",
+    "Murid mampu menyajikan peta konektivitas sederhana di daerahnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Harga dan Pasar",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan permintaan, penawaran, dan terbentuknya harga.",
+    "Murid mampu membedakan jenis-jenis pasar.",
+    "Murid mampu menjelaskan peran pasar dalam memenuhi kebutuhan masyarakat.",
+    "Murid mampu mengajukan pertanyaan tentang perubahan harga barang di pasar sekitar, menyelidikinya, dan memprediksi penyebabnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Lembaga Keuangan",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian dan fungsi uang.",
+    "Murid mampu membedakan lembaga keuangan bank dan bukan bank.",
+    "Murid mampu menjelaskan peran lembaga keuangan dalam kegiatan ekonomi masyarakat.",
+    "Murid mampu menyusun rencana menabung sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Keberagaman dan Dinamika Sosial dalam Masyarakat Majemuk",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan keberagaman sosial budaya masyarakat Indonesia.",
+    "Murid mampu menjelaskan dinamika sosial dalam masyarakat majemuk.",
+    "Murid mampu menganalisis upaya mewujudkan integrasi bangsa dengan prinsip kebinekaan.",
+    "Murid mampu mengajukan pertanyaan untuk menggali dan mengklarifikasi informasi studi kasus dinamika sosial, lalu menyajikan hasil diskusinya secara kolaboratif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Jalur Rempah Nusantara",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan peran rempah nusantara dalam perdagangan dunia.",
+    "Murid mampu menelusuri rute jalur rempah nusantara.",
+    "Murid mampu menganalisis pengaruh jalur rempah terhadap kehidupan masyarakat pada masa lampau dan masa kini.",
+    "Murid mampu menyajikan hasil penyelidikan jalur rempah dengan media yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Perubahan Iklim dan Dampaknya",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan faktor aktivitas manusia yang memengaruhi perubahan iklim.",
+    "Murid mampu memprediksi dampak perubahan iklim terhadap kehidupan ekonomi, sosial, dan budaya masyarakat.",
+    "Murid mampu merefleksikan pola adaptasi masyarakat terhadap perubahan iklim.",
+    "Murid mampu menyusun rencana aksi sederhana untuk mendukung SDGs di lingkungan sekitar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Potensi Bencana Alam dan Mitigasi",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan jenis dan sebaran potensi bencana alam di Indonesia.",
+    "Murid mampu merumuskan pertanyaan untuk mencari tahu pengaruh aktivitas manusia terhadap potensi bencana alam.",
+    "Murid mampu menjelaskan upaya mitigasi bencana.",
+    "Murid mampu menyusun peta risiko bencana dan rencana evakuasi sederhana di sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Perdagangan Internasional",
+   "jp": 18,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian dan faktor pendorong perdagangan internasional.",
+    "Murid mampu menjelaskan kegiatan ekspor dan impor Indonesia.",
+    "Murid mampu menganalisis manfaat dan tantangan perdagangan internasional bagi Indonesia.",
+    "Murid mampu mengolah data ekspor dan impor sederhana menjadi grafik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pertumbuhan Ekonomi di Era Digital",
+   "jp": 21,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian pertumbuhan ekonomi dan indikatornya.",
+    "Murid mampu menelaah peran masyarakat dan negara dalam mendorong pertumbuhan ekonomi di era digital.",
+    "Murid mampu menganalisis potensi Indonesia menjadi negara maju.",
+    "Murid mampu merancang ide usaha sederhana berbasis digital secara kolaboratif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-IPS-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Perubahan Sosial Budaya dan Integrasi Bangsa",
+   "jp": 21,
+   "tujuan": [
+    "Murid mampu menjelaskan bentuk dan faktor penyebab perubahan sosial budaya.",
+    "Murid mampu menganalisis dampak perubahan sistem sosial budaya bagi masyarakat.",
+    "Murid mampu menjelaskan upaya mewujudkan integrasi bangsa di tengah perubahan sosial budaya.",
+    "Murid mampu merumuskan pertanyaan penyelidikan tentang perubahan sosial budaya di lingkungan sekitar, menyelidikinya, dan menyusun rencana tindak lanjut."
+   ]
+  }
+ ]
+}

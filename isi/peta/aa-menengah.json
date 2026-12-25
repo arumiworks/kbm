@@ -1,0 +1,332 @@
+{
+ "kode": "AA",
+ "nama": "Akidah Akhlak",
+ "mapel": "akidah",
+ "jenis": "wajib",
+ "jenjang": [
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-MTS-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Iman, Islam, dan Ihsan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian iman, Islam, dan ihsan.",
+    "Murid mampu menganalisis hubungan iman, Islam, dan ihsan.",
+    "Murid mampu mengidentifikasi perilaku yang mencerminkan ihsan dalam kehidupan sehari-hari.",
+    "Murid mampu menyajikan hubungan iman, Islam, dan ihsan dalam bentuk peta konsep."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tobat, Taat, dan Istikamah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian tobat, taat, dan istikamah.",
+    "Murid mampu mengidentifikasi contoh perilaku tobat, taat, dan istikamah.",
+    "Murid mampu menerapkan sikap istikamah dalam kebiasaan ibadah.",
+    "Murid mampu merefleksikan kebiasaan diri dan merencanakan perbaikan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Adab Salat dan Zikir",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan adab sebelum, saat, dan sesudah salat.",
+    "Murid mampu menjelaskan adab berzikir.",
+    "Murid mampu menerapkan adab salat dan zikir dalam kegiatan ibadah di madrasah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kisah Nabi Yunus a.s. dan Nabi Ayub a.s.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Nabi Yunus a.s. dan Nabi Ayub a.s.",
+    "Murid mampu menganalisis keteladanan Nabi Yunus a.s. dan Nabi Ayub a.s. dalam bersabar, bertobat, dan tidak berputus asa saat menghadapi ujian.",
+    "Murid mampu menerapkan sikap sabar dan tidak berputus asa dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Asmaulhusna al-Bashith, al-Gani, ar-Ra'uf, al-Barr, dan al-Fattah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna asmaulhusna al-Bashith, al-Gani, ar-Ra'uf, al-Barr, dan al-Fattah.",
+    "Murid mampu mengidentifikasi tanda kebesaran Allah Swt. di alam dan kehidupan sehari-hari yang mencerminkan asmaulhusna al-Bashith, al-Gani, ar-Ra'uf, al-Barr, dan al-Fattah.",
+    "Murid mampu menerapkan sikap dermawan, penyayang, dan suka berbuat baik sebagai cerminan asmaulhusna al-Bashith, al-Gani, ar-Ra'uf, al-Barr, dan al-Fattah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Ikhlas, Ikhtiar, dan Tawakal",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian ikhlas, ikhtiar, dan tawakal.",
+    "Murid mampu menganalisis hubungan ikhtiar dan tawakal.",
+    "Murid mampu mengamati contoh sikap ikhlas, ikhtiar, dan tawakal di masyarakat.",
+    "Murid mampu menerapkan sikap ikhlas, ikhtiar, dan tawakal dalam belajar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Adab Membaca Al-Qur'an dan Berdoa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan adab membaca Al-Qur'an.",
+    "Murid mampu menjelaskan adab berdoa.",
+    "Murid mampu menerapkan adab membaca Al-Qur'an dan berdoa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Menghindari Riya dan Nifak",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian dan ciri riya serta nifak.",
+    "Murid mampu menganalisis akibat riya dan nifak bagi diri dan orang lain.",
+    "Murid mampu menyusun cara menghindari riya dan nifak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Asmaulhusna al-'Adl, al-Wakiil, at-Thawwab, al-Lathif, dan al-Qohhar",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna asmaulhusna al-'Adl, al-Wakiil, at-Thawwab, al-Lathif, dan al-Qohhar.",
+    "Murid mampu menganalisis hubungan asmaulhusna al-'Adl, al-Wakiil, at-Thawwab, al-Lathif, dan al-Qohhar dengan peristiwa dalam kehidupan dan sikap seorang muslim.",
+    "Murid mampu mengevaluasi perilaku diri dan merancang kebiasaan adil, tawakal, mudah memaafkan, lemah lembut, dan mampu mengendalikan diri sebagai cerminan asmaulhusna al-'Adl, al-Wakiil, at-Thawwab, al-Lathif, dan al-Qohhar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kanaah, Sabar, dan Syukur",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian kanaah, sabar, dan syukur.",
+    "Murid mampu mengidentifikasi contoh sikap kanaah, sabar, dan syukur.",
+    "Murid mampu menganalisis manfaat kanaah, sabar, dan syukur bagi diri dan masyarakat.",
+    "Murid mampu merefleksikan sikap syukur melalui jurnal harian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Adab kepada Orang Tua dan Guru",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan adab kepada orang tua.",
+    "Murid mampu menjelaskan adab kepada guru.",
+    "Murid mampu menerapkan dan merefleksikan adab kepada orang tua dan guru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kisah Nabi Daud a.s. dan Nabi Sulaiman a.s.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Nabi Daud a.s. dan Nabi Sulaiman a.s.",
+    "Murid mampu membandingkan keteladanan Nabi Daud a.s. dan Nabi Sulaiman a.s. sebagai pemimpin yang adil, bijaksana, dan bersyukur, lalu mengaitkannya dengan kepemimpinan di madrasah.",
+    "Murid mampu menerapkan sikap adil, bijaksana, dan bersyukur."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Iman kepada Allah dan Malaikat",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna iman kepada Allah Swt.",
+    "Murid mampu menganalisis bukti keberadaan dan keesaan Allah Swt. di alam semesta.",
+    "Murid mampu menjelaskan sifat dan tugas malaikat.",
+    "Murid mampu menerapkan perilaku yang mencerminkan iman kepada Allah Swt. dan malaikat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menghindari Putus Asa, Ananiyah, dan Dendam",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian putus asa, ananiyah, dan dendam.",
+    "Murid mampu menganalisis penyebab dan akibat putus asa, ananiyah, dan dendam.",
+    "Murid mampu mengumpulkan informasi tentang kasus di sekitar dan merumuskan solusinya.",
+    "Murid mampu menyusun strategi menghindari putus asa, ananiyah, dan dendam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Adab kepada Saudara, Tetangga, dan Teman",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan adab kepada saudara, tetangga, dan teman.",
+    "Murid mampu menerapkan adab kepada saudara, tetangga, dan teman dalam pergaulan.",
+    "Murid mampu merefleksikan hubungan dengan orang-orang di sekitarnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Husnuzan, Tawaduk, Tasamuh, dan Ta'awun",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian husnuzan, tawaduk, tasamuh, dan ta'awun.",
+    "Murid mampu menganalisis penerapan husnuzan, tawaduk, tasamuh, dan ta'awun dalam masyarakat yang beragam agama, suku, dan budaya.",
+    "Murid mampu menerapkan husnuzan, tawaduk, tasamuh, dan ta'awun dalam kerja kelompok dengan teman yang berbeda latar belakang, lalu merefleksikan hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Iman kepada Kitab dan Rasul",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna iman kepada kitab-kitab Allah Swt.",
+    "Murid mampu menganalisis kedudukan Al-Qur'an sebagai pedoman hidup.",
+    "Murid mampu menjelaskan sifat dan tugas rasul.",
+    "Murid mampu menerapkan perilaku yang mencerminkan iman kepada kitab dan rasul."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Keteladanan Abu Bakar dan Umar bin Khattab",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menceritakan kisah hidup Abu Bakar dan Umar bin Khattab.",
+    "Murid mampu menganalisis keteladanan Abu Bakar dan Umar bin Khattab.",
+    "Murid mampu menerapkan keteladanan Abu Bakar dan Umar bin Khattab dalam kehidupan sehari-hari.",
+    "Murid mampu menyajikan keteladanan Abu Bakar dan Umar bin Khattab dalam bentuk infografik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Adab Berjalan dan Berpakaian",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan adab berjalan.",
+    "Murid mampu menjelaskan adab berpakaian sesuai syariat.",
+    "Murid mampu menerapkan adab berjalan dan berpakaian dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Menghindari Ghadhab, Khalwat, dan Ikhtilat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian ghadhab, khalwat (pacaran), dan ikhtilat.",
+    "Murid mampu menganalisis akibat ghadhab, khalwat, dan ikhtilat.",
+    "Murid mampu menyusun cara mengendalikan amarah dan menjaga pergaulan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Iman kepada Hari Kiamat serta Qada dan Qadar",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna iman kepada hari kiamat.",
+    "Murid mampu menjelaskan makna iman kepada qada dan qadar.",
+    "Murid mampu menganalisis hubungan qada, qadar, dan ikhtiar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Keteladanan Usman bin Affan dan Ali bin Abi Thalib",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah hidup Usman bin Affan dan Ali bin Abi Thalib.",
+    "Murid mampu menganalisis keteladanan Usman bin Affan dan Ali bin Abi Thalib.",
+    "Murid mampu menerapkan keteladanan Usman bin Affan dan Ali bin Abi Thalib dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Berilmu, Kreatif, Produktif, dan Inovatif",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian berilmu, kreatif, produktif, dan inovatif.",
+    "Murid mampu menerapkan sikap kreatif, produktif, dan inovatif dengan membuat karya sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-AA-K9-08",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Adab Bermedia Sosial",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan adab bermedia sosial.",
+    "Murid mampu menyusun strategi bijak bermedia sosial dan cara menghadapi konten negatif.",
+    "Murid mampu menerapkan dan mengevaluasi strategi bijak bermedia sosial."
+   ]
+  }
+ ]
+}

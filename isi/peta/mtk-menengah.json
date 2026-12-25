@@ -1,0 +1,318 @@
+{
+ "kode": "MTK",
+ "nama": "Matematika",
+ "mapel": "mat",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bilangan Bulat",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu membaca, menulis, dan membandingkan bilangan bulat dengan bantuan garis bilangan.",
+    "Murid mampu melakukan operasi penjumlahan, pengurangan, perkalian, dan pembagian bilangan bulat.",
+    "Murid mampu menyelesaikan masalah sehari-hari yang melibatkan bilangan bulat dan memberikan perkiraan hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Bilangan Rasional",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu membaca, menulis, dan membandingkan bilangan rasional dalam bentuk pecahan dan desimal.",
+    "Murid mampu mengubah bentuk pecahan, desimal, dan persen dari satu bentuk ke bentuk lain.",
+    "Murid mampu melakukan operasi hitung bilangan rasional.",
+    "Murid mampu memberikan perkiraan dan menyelesaikan masalah keuangan sederhana dengan bilangan rasional."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Rasio, Skala, dan Proporsi",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menyatakan perbandingan dua besaran dalam bentuk rasio.",
+    "Murid mampu menggunakan skala pada peta dan denah untuk menghitung jarak sebenarnya.",
+    "Murid mampu membedakan perbandingan senilai dan berbalik nilai serta menggunakannya untuk menyelesaikan masalah.",
+    "Murid mampu menentukan laju perubahan, seperti kecepatan dan harga per satuan, untuk menyelesaikan masalah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Pola Bilangan dan Bentuk Aljabar",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu mengenali, memprediksi, dan menggeneralisasi pola pada susunan benda dan barisan bilangan.",
+    "Murid mampu menyatakan suatu situasi ke dalam bentuk aljabar.",
+    "Murid mampu menggunakan sifat komutatif, asosiatif, dan distributif untuk menghasilkan bentuk aljabar yang ekuivalen."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Persamaan dan Pertidaksamaan Linear Satu Variabel",
+   "jp": 24,
+   "tujuan": [
+    "Murid mampu menyusun persamaan linear satu variabel dari suatu situasi.",
+    "Murid mampu menyelesaikan persamaan linear satu variabel dengan sifat kesetaraan.",
+    "Murid mampu menyelesaikan pertidaksamaan linear satu variabel dan menyajikan himpunan penyelesaiannya pada garis bilangan.",
+    "Murid mampu menyelesaikan masalah sehari-hari dengan persamaan dan pertidaksamaan linear satu variabel."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Garis dan Sudut",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan hubungan antarsudut yang terbentuk oleh dua garis yang berpotongan.",
+    "Murid mampu menggunakan hubungan antarsudut pada dua garis sejajar yang dipotong garis transversal.",
+    "Murid mampu menentukan jumlah besar sudut dalam segitiga dan besar sudut yang belum diketahui."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Jaring-Jaring Bangun Ruang",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu mengenali unsur-unsur prisma, tabung, limas, dan kerucut.",
+    "Murid mampu membuat jaring-jaring prisma, tabung, limas, dan kerucut.",
+    "Murid mampu membuat bangun ruang dari jaring-jaringnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Mengumpulkan dan Menyajikan Data",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu merumuskan pertanyaan dan mengumpulkan data untuk menjawabnya.",
+    "Murid mampu menyajikan data dengan diagram batang dan diagram lingkaran.",
+    "Murid mampu menginterpretasi data pada diagram batang dan diagram lingkaran untuk menjawab pertanyaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bilangan Berpangkat dan Bentuk Akar",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu membaca, menulis, dan membandingkan bilangan berpangkat bulat.",
+    "Murid mampu menerapkan sifat-sifat operasi bilangan berpangkat bulat.",
+    "Murid mampu menyederhanakan dan mengoperasikan bentuk akar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Notasi Ilmiah dan Literasi Finansial",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menulis dan membandingkan bilangan dalam notasi ilmiah.",
+    "Murid mampu menerapkan operasi aritmetika pada bilangan real dan memberikan perkiraan hasilnya.",
+    "Murid mampu menyelesaikan masalah literasi finansial, seperti diskon, untung dan rugi, serta bunga tunggal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Relasi dan Fungsi",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu membedakan relasi dan fungsi.",
+    "Murid mampu menentukan domain, kodomain, dan range suatu fungsi.",
+    "Murid mampu menyajikan relasi dan fungsi dalam bentuk diagram panah, tabel, himpunan pasangan berurutan, dan grafik.",
+    "Murid mampu menyelesaikan masalah dengan menggunakan relasi dan fungsi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Fungsi Linear dan Persamaan Garis",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menggambar grafik fungsi linear pada bidang koordinat Kartesius.",
+    "Murid mampu membedakan fungsi linear dan fungsi nonlinear secara grafik.",
+    "Murid mampu menyajikan, menganalisis, dan menyelesaikan masalah dengan persamaan linear."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Sistem Persamaan Linear Dua Variabel",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menyusun sistem persamaan linear dua variabel dari suatu masalah.",
+    "Murid mampu menyelesaikan sistem persamaan linear dua variabel dengan metode grafik.",
+    "Murid mampu menyelesaikan sistem persamaan linear dua variabel dengan metode substitusi dan eliminasi.",
+    "Murid mampu memilih cara yang tepat untuk menyelesaikan masalah dengan sistem persamaan linear dua variabel."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Teorema Pythagoras",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menunjukkan kebenaran teorema Pythagoras.",
+    "Murid mampu mengenal bilangan irasional melalui panjang sisi segitiga siku-siku.",
+    "Murid mampu menentukan jarak antara dua titik pada bidang koordinat Kartesius dengan teorema Pythagoras.",
+    "Murid mampu menyelesaikan masalah sehari-hari dengan teorema Pythagoras."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Lingkaran",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menentukan keliling dan luas lingkaran.",
+    "Murid mampu menentukan hubungan sudut pusat, panjang busur, dan luas juring.",
+    "Murid mampu menyelesaikan masalah yang berkaitan dengan lingkaran."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Ukuran Pemusatan dan Penyebaran Data",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menentukan rerata, median, modus, dan jangkauan suatu data.",
+    "Murid mampu menafsirkan ukuran pemusatan dan jangkauan untuk membandingkan data dan membuat keputusan.",
+    "Murid mampu menyelidiki perubahan ukuran pemusatan akibat perubahan data."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Luas Permukaan dan Volume Prisma dan Tabung",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu menjelaskan cara menentukan luas permukaan prisma dan tabung.",
+    "Murid mampu menjelaskan cara menentukan volume prisma dan tabung.",
+    "Murid mampu menyelesaikan masalah yang berkaitan dengan luas permukaan dan volume prisma dan tabung."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Luas Permukaan dan Volume Limas, Kerucut, dan Bola",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menjelaskan cara menentukan luas permukaan limas, kerucut, dan bola.",
+    "Murid mampu menjelaskan cara menentukan volume limas, kerucut, dan bola.",
+    "Murid mampu menyelesaikan masalah yang berkaitan dengan luas permukaan dan volume limas, kerucut, dan bola."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Perubahan Ukuran secara Proporsional",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pengaruh perubahan ukuran secara proporsional pada bangun datar terhadap panjang, besar sudut, dan luas.",
+    "Murid mampu menjelaskan pengaruh perubahan ukuran secara proporsional pada bangun ruang terhadap luas permukaan dan volume."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kekongruenan dan Kesebangunan",
+   "jp": 24,
+   "tujuan": [
+    "Murid mampu menjelaskan sifat-sifat kekongruenan pada segitiga dan segiempat.",
+    "Murid mampu menjelaskan sifat-sifat kesebangunan pada segitiga dan segiempat.",
+    "Murid mampu menggunakan kekongruenan dan kesebangunan untuk menyelesaikan masalah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Transformasi Geometri",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu melakukan refleksi dan translasi titik, garis, dan bangun datar pada bidang koordinat Kartesius.",
+    "Murid mampu melakukan rotasi dan dilatasi titik, garis, dan bangun datar pada bidang koordinat Kartesius.",
+    "Murid mampu menggunakan transformasi tunggal untuk menyelesaikan masalah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Sampel dan Analisis Data",
+   "jp": 16,
+   "tujuan": [
+    "Murid mampu mengambil sampel yang mewakili populasi untuk mendapatkan data tentang diri dan lingkungannya.",
+    "Murid mampu menyajikan dan menganalisis data hasil sampel untuk menjawab pertanyaan.",
+    "Murid mampu menggunakan ukuran pemusatan untuk membandingkan data, memprediksi, dan membuat keputusan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-MTK-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Peluang",
+   "jp": 20,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian peluang dan ruang sampel pada percobaan sederhana.",
+    "Murid mampu menentukan frekuensi relatif dari hasil percobaan.",
+    "Murid mampu menentukan frekuensi harapan suatu kejadian."
+   ]
+  }
+ ]
+}

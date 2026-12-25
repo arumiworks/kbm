@@ -54,6 +54,12 @@ describe('pemeriksaan isi', () => {
     ubah('isi/acuan/acuan.json', (a) => (a.find((x: any) => x.id === 'cp-046-2025').digantikanOleh = 'cp-agama-020-2026'))
     expect(baca).toThrow(/perlu_ditinjau/)
   })
+  it('menolak topik yang tidak ada atau untuk kelas lain', () => {
+    ubah(`${MAT}/modul.json`, (m) => (m.topik = ['SIGRAK-SD-2026-R1-MTK-K4-99']))
+    expect(baca).toThrow(/tidak ada di isi\/peta/)
+    ubah(`${MAT}/modul.json`, (m) => (m.topik = ['SIGRAK-SD-2026-R1-MTK-K5-01']))
+    expect(baca).toThrow(/untuk mat kelas 5/)
+  })
   it('meminta angka pertama naik saat tujuan berubah', () => {
     const ganti = (m: any) => (m.perencanaan.tujuan[0].teks = 'Tujuan yang baru sama sekali.')
     ubah(`${MAT}/versi/1.0.0.json`, ganti, `${MAT}/versi/1.1.0.json`)
@@ -220,6 +226,16 @@ describe('sinkronisasi ke D1', () => {
     return db
   }
   const kirim = (db: DatabaseSync) => buatSql(baca()).forEach((s) => db.exec(s))
+
+  it('menjaga setiap perintah di bawah batas 100 KB dan membuang peta yang hilang', () => {
+    const db = siapkan()
+    kirim(db)
+    expect(Math.max(...buatSql(baca()).map((s) => Buffer.byteLength(s)))).toBeLessThan(100_000)
+    rmSync(join(akar, 'isi/peta/bjw-dasar.json'))
+    kirim(db)
+    expect(db.prepare("SELECT count(*) n FROM peta WHERE kode = 'BJW'").get()).toEqual({ n: 0 })
+    expect(db.prepare('SELECT count(*) n FROM modul_topik').get()).toEqual({ n: 5 })
+  })
 
   it('bisa diulang, menahan versi yang belum dipilih, dan membuang yang hilang', () => {
     const db = siapkan()

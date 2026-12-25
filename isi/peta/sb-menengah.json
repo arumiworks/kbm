@@ -1,0 +1,1018 @@
+{
+ "kode": "SB",
+ "nama": "Seni dan Budaya",
+ "mapel": "seni",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Nada, Irama, dan Melodi",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali nada berdasarkan tinggi rendah dan panjang pendek bunyi.",
+    "Murid mampu membaca dan memainkan pola irama sederhana dalam birama yang berbeda.",
+    "Murid mampu menyanyikan melodi sederhana dari notasi angka dengan nada yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Bernyanyi Lagu Daerah Setempat",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyanyikan lagu daerah setempat dengan intonasi, artikulasi, dan pernapasan yang tepat.",
+    "Murid mampu memperbaiki teknik bernyanyi melalui latihan yang bertahap.",
+    "Murid mampu memberi umpan balik atas penampilan bernyanyi diri sendiri dan teman dengan istilah musik yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Alat Musik Ritmis",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali alat musik ritmis tradisional, modern, dan berbasis teknologi yang ada di lingkungan setempat.",
+    "Murid mampu memainkan pola irama dengan alat musik ritmis secara tepat.",
+    "Murid mampu mengiringi lagu dengan alat musik ritmis secara berkelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Alat Musik Melodis",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali alat musik melodis yang sesuai dengan kondisi setempat, termasuk aplikasi alat musik digital.",
+    "Murid mampu memainkan tangga nada dan melodi sederhana dengan alat musik melodis.",
+    "Murid mampu memainkan lagu sederhana dengan alat musik melodis secara individu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Lagu Daerah Nusantara",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik lagu daerah dari berbagai daerah di Indonesia.",
+    "Murid mampu menyanyikan lagu daerah Nusantara dengan ekspresi yang sesuai dengan isi lagu.",
+    "Murid mampu menyajikan lagu daerah Nusantara secara berkelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Bermusik di Lingkungan Sekolah",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi isu di lingkungan sekolah yang dapat disampaikan melalui kegiatan bermusik.",
+    "Murid mampu menampilkan lagu bertema lingkungan sekolah dengan rasa empati dan kepedulian.",
+    "Murid mampu merefleksikan kemampuan bermusik diri sendiri dan teman dengan istilah musik yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Genre Musik",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik musik dari berbagai genre, seperti keroncong, dangdut, pop, jaz, dan rok.",
+    "Murid mampu membandingkan unsur nada, irama, dan melodi pada musik dari genre yang berbeda.",
+    "Murid mampu mengulas karya musik sesuai dengan genrenya dengan istilah musik yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Musik dari Berbagai Era",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik musik dari berbagai era di Indonesia dan dunia.",
+    "Murid mampu menjelaskan perubahan alat musik dan teknologi musik dari masa ke masa.",
+    "Murid mampu memberi tanggapan atas karya musik dari era tertentu dengan istilah musik yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Musik Modern Indonesia",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali karya musik modern Indonesia beserta pencipta dan penyanyinya.",
+    "Murid mampu menyanyikan lagu modern Indonesia dengan interpretasi dan ekspresi yang tepat.",
+    "Murid mampu menyajikan lagu modern Indonesia secara individu atau berkelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ansambel Musik Campuran",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali peran alat musik ritmis, melodis, dan harmonis dalam ansambel campuran, termasuk alat musik berbasis teknologi.",
+    "Murid mampu memainkan bagian alat musiknya dalam ansambel campuran.",
+    "Murid mampu menyajikan lagu Nusantara dalam ansambel campuran secara kompak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Mengembangkan Pola Irama",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali cara mengembangkan pola irama dari pola dasar.",
+    "Murid mampu membuat variasi pola irama dengan alat musik ritmis atau aplikasi musik.",
+    "Murid mampu memainkan pola irama ciptaan sendiri sebagai iringan lagu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Musik untuk Kepedulian Sosial",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi isu sosial di lingkungan sekitar yang dapat diangkat melalui musik.",
+    "Murid mampu menyajikan lagu yang membangun empati terhadap isu sosial di lingkungan sekitar.",
+    "Murid mampu menilai proses dan hasil penampilan kelompok dengan istilah musik yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Unsur dan Struktur Lagu",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis unsur nada, irama, melodi, dan struktur pada lagu sederhana.",
+    "Murid mampu mengenali langkah menciptakan lagu sederhana.",
+    "Murid mampu menulis motif irama dan melodi dengan notasi angka."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Menciptakan Lagu Sederhana",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menulis lirik lagu sederhana sesuai dengan tema.",
+    "Murid mampu mengembangkan irama dan melodi menjadi lagu sederhana dengan alat musik pilihan.",
+    "Murid mampu memperbaiki lagu ciptaan berdasarkan umpan balik teman dan guru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Aransemen Musik Daerah dan Nusantara",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali teknik aransemen sederhana pada musik daerah.",
+    "Murid mampu membuat aransemen sederhana lagu daerah setempat atau Nusantara dengan alat musik yang tersedia, termasuk alat musik digital.",
+    "Murid mampu menyajikan aransemen lagu daerah secara berkelompok dengan interpretasi dan ekspresi yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Merancang Pertunjukan Musik",
+   "cabang": "Seni Musik",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyusun rencana pertunjukan musik bertema isu di lingkungan sekitar.",
+    "Murid mampu membagi peran dan menyiapkan materi pertunjukan secara berkelompok.",
+    "Murid mampu memperbaiki penampilan melalui latihan yang terencana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pergelaran Musik",
+   "cabang": "Seni Musik",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyajikan pertunjukan musik bertema isu di lingkungan sekitar dengan interpretasi dan ekspresi yang tepat.",
+    "Murid mampu menunjukkan minat, empati, dan kepedulian melalui pesan pertunjukan.",
+    "Murid mampu mendokumentasikan pertunjukan dengan teknologi digital."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-MUS-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Refleksi Perjalanan Bermusik",
+   "cabang": "Seni Musik",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengulas pertunjukan kelompok sendiri dan kelompok lain dengan istilah musik yang tepat.",
+    "Murid mampu menyusun portofolio perkembangan keterampilan bermusik selama Fase D."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Unsur Rupa",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi unsur rupa pada benda di sekitar dan karya seni rupa.",
+    "Murid mampu menganalisis peran unsur rupa dalam sebuah karya seni rupa.",
+    "Murid mampu membuat latihan gambar yang menonjolkan unsur rupa tertentu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Menggambar Flora, Fauna, dan Benda",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menggambar flora, fauna, dan benda di sekitar berdasarkan pengamatan.",
+    "Murid mampu menerapkan teknik arsir dan gradasi dengan pensil atau alat lain yang dimiliki.",
+    "Murid mampu mewarnai gambar dengan teknik pewarnaan yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Prinsip Desain",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi prinsip desain pada benda di sekitar dan karya seni rupa.",
+    "Murid mampu membandingkan penerapan unsur rupa dan prinsip desain pada dua karya atau lebih dengan kosakata seni rupa yang sesuai.",
+    "Murid mampu merefleksikan penerapan prinsip desain pada karya sendiri dan karya teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Gambar Ilustrasi",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan fungsi dan jenis gambar ilustrasi.",
+    "Murid mampu membuat gambar ilustrasi berdasarkan pengalaman sehari-hari.",
+    "Murid mampu menyajikan gambar ilustrasi yang mengungkapkan perasaan atau minat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Berkarya dengan Bahan Alam dan Bahan Bekas",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengeksplorasi bahan alam dan bahan bekas di lingkungan sekitar sebagai bahan berkarya.",
+    "Murid mampu mengolah bahan alam dan bahan bekas dengan variasi teknik yang sesuai.",
+    "Murid mampu membuat karya sederhana dari bahan alam atau bahan bekas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Kolase dan Mozaik",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membedakan kolase, mozaik, dan montase.",
+    "Murid mampu membuat kolase atau mozaik dari bahan yang ada di sekitar dengan mempertimbangkan fungsi karya.",
+    "Murid mampu menceritakan proses berkarya dengan kosakata seni rupa yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Gambar Bentuk dan Perspektif",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis bentuk, proporsi, dan gelap terang pada benda di sekitar.",
+    "Murid mampu menggambar benda dengan perspektif satu titik hilang dan dua titik hilang.",
+    "Murid mampu menerapkan teknik arsir untuk menampilkan volume benda."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Seni Lukis",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali aliran dan teknik seni lukis.",
+    "Murid mampu menerapkan variasi teknik melukis dengan alat dan bahan yang dimiliki.",
+    "Murid mampu membuat lukisan berdasarkan pengamatan terhadap lingkungan sekitar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Fungsi Karya Seni Rupa",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membedakan karya seni rupa murni dan seni rupa terapan berdasarkan fungsinya.",
+    "Murid mampu membandingkan unsur rupa, prinsip desain, dan fungsi karya seni rupa daerah setempat dan Nusantara.",
+    "Murid mampu menulis ulasan karya dengan kosakata seni rupa yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Seni Grafis",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali jenis teknik cetak dalam seni grafis.",
+    "Murid mampu membuat acuan cetak dari bahan yang ada di sekitar.",
+    "Murid mampu mencetak karya grafis dengan teknik cetak tinggi atau cetak saring sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Patung dan Karya Tiga Dimensi",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali jenis, bahan, dan teknik pembuatan patung.",
+    "Murid mampu membuat patung sederhana dari bahan lunak atau bahan bekas di lingkungan sekitar.",
+    "Murid mampu menyelesaikan patung dengan mempertimbangkan bentuk, proporsi, dan fungsi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Poster Kepedulian",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan unsur dan prinsip desain poster.",
+    "Murid mampu merancang poster yang merespons pengalaman sehari-hari atau isu di sekitar.",
+    "Murid mampu menyajikan poster dan menjelaskan pesan yang ingin disampaikan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Seni Rupa Terapan Nusantara",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis unsur rupa dan prinsip desain pada karya seni rupa terapan Nusantara, seperti batik, tenun, dan ukiran.",
+    "Murid mampu membandingkan fungsi karya seni rupa terapan dari berbagai daerah.",
+    "Murid mampu mengapresiasi karya seni rupa terapan dengan kosakata seni rupa yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Desain Motif Hias",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu merancang motif hias yang terinspirasi dari lingkungan sekitar.",
+    "Murid mampu menerapkan motif hias pada benda pakai dengan teknik yang telah dipelajari.",
+    "Murid mampu menilai kesesuaian motif dengan fungsi benda."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Seni Rupa Digital",
+   "cabang": "Seni Rupa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali aplikasi dan alat untuk berkarya seni rupa digital.",
+    "Murid mampu membuat karya seni rupa digital berdasarkan pengamatan terhadap lingkungan sekitar.",
+    "Murid mampu menerapkan gaya atau teknik yang telah dipelajari pada karya digital."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Karya Proyek Akhir",
+   "cabang": "Seni Rupa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu merancang karya seni rupa yang merespons pengalaman sehari-hari dan mengungkapkan perasaan atau minat.",
+    "Murid mampu membuat karya dengan gaya atau teknik pilihan.",
+    "Murid mampu menyelesaikan karya untuk dipamerkan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pameran Seni Rupa",
+   "cabang": "Seni Rupa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu merencanakan pameran karya seni rupa di sekolah.",
+    "Murid mampu menata dan menyajikan karya dalam pameran.",
+    "Murid mampu menjelaskan karya kepada pengunjung pameran dengan kosakata seni rupa yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-RUPA-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Refleksi dan Portofolio Seni Rupa",
+   "cabang": "Seni Rupa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merefleksikan dan mengapresiasi karya sendiri serta karya teman dalam pameran.",
+    "Murid mampu menyusun portofolio karya seni rupa selama Fase D."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Tari dalam Budaya",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengamati latar belakang tari tradisi dari daerah setempat.",
+    "Murid mampu mengidentifikasi jenis tari berdasarkan jumlah penari dan bentuk garapannya.",
+    "Murid mampu menjelaskan fungsi dan nilai tari dalam kehidupan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Unsur Utama dan Pendukung Tari",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi unsur utama tari, yaitu gerak, ruang, waktu, dan tenaga.",
+    "Murid mampu mengidentifikasi unsur pendukung tari, yaitu iringan, tata rias, busana, properti, dan tempat pertunjukan.",
+    "Murid mampu mempraktikkan gerak dengan memperhatikan ruang, waktu, dan tenaga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Gerak Tari Tradisi Daerah Setempat",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengamati ragam gerak tari tradisi daerah setempat.",
+    "Murid mampu menirukan ragam gerak tari tradisi sesuai dengan iringan.",
+    "Murid mampu menunjukkan sikap menghargai tari tradisi melalui latihan yang sungguh-sungguh."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Desain Lantai dan Level",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali desain lantai garis lurus dan garis lengkung.",
+    "Murid mampu mengenali level rendah, sedang, dan tinggi dalam gerak tari.",
+    "Murid mampu menerapkan desain lantai dan level pada rangkaian gerak sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Tari Tradisi Nusantara",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengamati latar belakang, jenis, fungsi, dan nilai tari tradisi dari berbagai daerah di Indonesia.",
+    "Murid mampu mengelompokkan tari tradisi Nusantara berdasarkan jenis, fungsi, dan nilainya.",
+    "Murid mampu menyajikan hasil pengelompokan dalam bentuk peta atau tabel."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Pentas Tari Kelas",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menampilkan rangkaian gerak tari tradisi dengan desain lantai dan level.",
+    "Murid mampu mengukur hasil pencapaian penampilan tari dengan kriteria sederhana.",
+    "Murid mampu mengajak teman dan keluarga menghargai tari tradisi melalui pentas kelas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Latar Belakang Budaya Tari Tradisi",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis hubungan tari tradisi dengan latar belakang budaya masyarakat pendukungnya.",
+    "Murid mampu mengelompokkan tari tradisi berdasarkan latar belakang budayanya, seperti tari istana, tari rakyat, dan tari upacara adat.",
+    "Murid mampu menjelaskan nilai yang terkandung dalam tari tradisi tertentu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tari Tradisi Kelompok",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengamati ragam gerak tari tradisi kelompok dari daerah lain.",
+    "Murid mampu menarikan tari tradisi kelompok dengan gerak yang kompak dan sesuai dengan iringan.",
+    "Murid mampu menunjukkan rasa bangga terhadap tari tradisi melalui penampilan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Eksplorasi Gerak",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengeksplorasi gerak berdasarkan rangsang visual, auditif, dan kinestetik.",
+    "Murid mampu mengembangkan gerak tari tradisi dengan mengubah ruang, waktu, dan tenaga.",
+    "Murid mampu menyusun motif gerak baru dari hasil eksplorasi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Konsep Tari Kreasi",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan perbedaan tari tradisi dan tari kreasi.",
+    "Murid mampu merancang tema dan konsep tari kreasi yang bersumber dari tari tradisi.",
+    "Murid mampu merancang unsur pendukung tari kreasi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Gerak Tari Kreasi Berpasangan",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membuat gerak tari kreasi berdasarkan jenis dan fungsi tari tradisi.",
+    "Murid mampu menerapkan desain lantai dan level dalam tari kreasi berpasangan.",
+    "Murid mampu menyelaraskan gerak tari kreasi dengan iringan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menilai Karya Tari",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyusun kriteria penilaian karya tari.",
+    "Murid mampu mengukur hasil pencapaian karya tari sendiri dan teman.",
+    "Murid mampu mengajak orang lain mengenal tari tradisi melalui media digital."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Kajian Tari Tradisi Nusantara",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis latar belakang, jenis, fungsi, dan nilai tari tradisi dari daerah lain.",
+    "Murid mampu membandingkan tari tradisi dari dua daerah atau lebih.",
+    "Murid mampu menulis laporan kajian tari tradisi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Tari Kreasi Kelompok",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu merancang konsep tari kreasi kelompok yang merefleksikan jenis, fungsi, dan nilai tari tradisi.",
+    "Murid mampu menentukan unsur utama dan unsur pendukung tari kreasi kelompok.",
+    "Murid mampu menulis sinopsis tari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat Tari Kreasi Kelompok",
+   "cabang": "Seni Tari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membuat rangkaian gerak tari kreasi kelompok berdasarkan rancangan.",
+    "Murid mampu menerapkan desain lantai dan level yang bervariasi.",
+    "Murid mampu menyelaraskan gerak dengan iringan dan unsur pendukung."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Persiapan Pergelaran Tari",
+   "cabang": "Seni Tari",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu merencanakan pergelaran tari bersama kelompok.",
+    "Murid mampu menyiapkan unsur pendukung pergelaran.",
+    "Murid mampu memperbaiki penampilan melalui latihan dan gladi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pergelaran Tari",
+   "cabang": "Seni Tari",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menampilkan tari kreasi yang bersumber dari tari tradisi dalam pergelaran.",
+    "Murid mampu mengajak penonton mencintai dan bangga terhadap tari tradisi.",
+    "Murid mampu mendokumentasikan pergelaran."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TARI-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Refleksi Karya Tari",
+   "cabang": "Seni Tari",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengukur hasil pencapaian karya tari kelompok.",
+    "Murid mampu menyusun portofolio perjalanan berkarya tari selama Fase D."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Olah Tubuh, Mimik, dan Vokal",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu melakukan olah tubuh untuk melenturkan dan mengendalikan gerak.",
+    "Murid mampu mengungkapkan berbagai emosi melalui mimik wajah.",
+    "Murid mampu melakukan olah vokal dengan artikulasi, intonasi, dan volume yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Mengenal Bentuk Teater",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenal bentuk teater tradisional dari daerah setempat dan Nusantara.",
+    "Murid mampu mengenal bentuk teater modern.",
+    "Murid mampu membandingkan ciri teater tradisional dan teater modern."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Bermain Peran Sederhana",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membuat dan memainkan karakter sederhana dengan imajinasi.",
+    "Murid mampu berimprovisasi dalam situasi sehari-hari.",
+    "Murid mampu menjelaskan pengalaman bermain peran dan dampaknya bagi diri sendiri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pantomim",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan ciri dan teknik pantomim.",
+    "Murid mampu memainkan adegan pantomim berdasarkan kegiatan sehari-hari.",
+    "Murid mampu memberi umpan balik atas pertunjukan pantomim teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Karakter dalam Cerita",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakter tokoh dalam sebuah cerita.",
+    "Murid mampu menganalisis karakteristik dan latar sosiologis tokoh.",
+    "Murid mampu memainkan tokoh sesuai dengan hasil analisis karakter."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Pertunjukan Cerita Rakyat di Kelas",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyusun alur cerita sederhana dari cerita rakyat setempat.",
+    "Murid mampu memainkan peran dalam pertunjukan sederhana di kelas.",
+    "Murid mampu memberi apresiasi dan umpan balik atas pertunjukan sesuai dengan pengalaman pribadi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Analisis Karakter Tokoh",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis karakter tokoh dari segi fisik, psikologis, dan sosiologis.",
+    "Murid mampu membuat beragam karakter dengan imajinasi dan kreativitas.",
+    "Murid mampu memainkan beragam karakter dengan olah tubuh, mimik, dan vokal yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Monolog",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali ciri monolog.",
+    "Murid mampu memainkan monolog pendek dengan penghayatan.",
+    "Murid mampu menjelaskan pengalaman bermain monolog dan dampaknya bagi diri sendiri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Menyusun Alur Cerita",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengidentifikasi tahapan alur, yaitu pengenalan, konflik, klimaks, dan penyelesaian.",
+    "Murid mampu menyusun alur cerita sederhana yang jelas dan mudah dipahami.",
+    "Murid mampu menulis naskah drama pendek berdasarkan alur yang disusun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Tata Artistik Panggung",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengenali unsur tata artistik, yaitu tata panggung, tata rias, tata busana, tata cahaya, dan tata suara.",
+    "Murid mampu mengeksplorasi elemen rupa sederhana dari bahan di lingkungan sekitar untuk tata artistik.",
+    "Murid mampu merancang tata artistik untuk satu adegan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Teknologi Digital untuk Teater",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu memanfaatkan teknologi digital untuk tata cahaya, tata suara, atau latar panggung.",
+    "Murid mampu merancang latar digital sederhana untuk pertunjukan.",
+    "Murid mampu mendokumentasikan latihan teater dengan gawai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Pertunjukan Drama Pendek",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu memainkan lakon dengan satu gaya yang sederhana.",
+    "Murid mampu memainkan peran dalam pertunjukan drama pendek di sekolah.",
+    "Murid mampu memberi apresiasi dan umpan balik atas pertunjukan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Teater Tradisional Nusantara",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis ciri bentuk teater tradisional dari berbagai daerah.",
+    "Murid mampu memperagakan cuplikan adegan teater tradisional.",
+    "Murid mampu mengapresiasi pertunjukan teater tradisional sesuai dengan pengalaman pribadi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Naskah dari Kehidupan Murid",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menggali isu dari kehidupan murid sebagai bahan cerita.",
+    "Murid mampu menyusun alur cerita dan naskah pertunjukan.",
+    "Murid mampu mengidentifikasi karakter tokoh dalam naskah yang disusun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Merancang Produksi Teater",
+   "cabang": "Seni Teater",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyusun struktur organisasi produksi teater.",
+    "Murid mampu merancang tata artistik panggung dari bahan di lingkungan sekitar dan teknologi digital.",
+    "Murid mampu menyusun jadwal latihan dan produksi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Latihan Produksi Teater",
+   "cabang": "Seni Teater",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu berlatih memainkan peran sesuai dengan karakter tokoh.",
+    "Murid mampu memadukan pemeranan dengan tata artistik.",
+    "Murid mampu memperbaiki adegan melalui latihan dan gladi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pementasan Teater",
+   "cabang": "Seni Teater",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mementaskan teater yang relevan dengan kehidupan murid.",
+    "Murid mampu menyampaikan pesan pertunjukan kepada penonton.",
+    "Murid mampu mendokumentasikan pementasan dengan teknologi digital."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-SB-TEATER-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Refleksi Pengalaman Berteater",
+   "cabang": "Seni Teater",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pengalaman bermain peran dan dampaknya terhadap diri sendiri.",
+    "Murid mampu memberi apresiasi dan umpan balik atas pementasan kelompok lain."
+   ]
+  }
+ ]
+}
