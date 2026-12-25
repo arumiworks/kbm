@@ -1,0 +1,566 @@
+{
+ "kode": "MTK",
+ "nama": "Matematika",
+ "mapel": "mat",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Ayo Membilang sampai dengan 10",
+   "jp": 21,
+   "tujuan": [
+    "Menghitung, membaca, dan menulis bilangan 0 sampai 10.",
+    "Membandingkan dua kelompok benda dengan konsep sama banyak, lebih banyak, dan lebih sedikit.",
+    "Menghitung maju dan mundur sampai 10.",
+    "Menyusun dan mengurai bilangan menggunakan model konkret."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Penjumlahan sampai dengan 10",
+   "jp": 18,
+   "tujuan": [
+    "Menunjukkan konsep penjumlahan sampai 10 dengan benda konkret, gambar, dan cerita.",
+    "Menggunakan strategi menghitung maju dan pasangan bilangan.",
+    "Menyelesaikan masalah penjumlahan satu langkah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Pengurangan sampai dengan 10",
+   "jp": 18,
+   "tujuan": [
+    "Menunjukkan konsep pengurangan sampai 10 dengan benda konkret, gambar, dan cerita.",
+    "Menggunakan strategi menghitung mundur serta pasangan bilangan.",
+    "Menjelaskan hubungan penjumlahan dan pengurangan.",
+    "Menyelesaikan masalah pengurangan satu langkah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Mengenal Bentuk",
+   "jp": 15,
+   "tujuan": [
+    "Mendeskripsikan dan memberi nama bentuk dasar.",
+    "Mengelompokkan benda berdasarkan bentuk, warna, dan ukuran.",
+    "Menyusun serta mengurai bentuk bangun datar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K1-05",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ayo Membilang sampai dengan 20",
+   "jp": 23,
+   "tujuan": [
+    "Menghitung, membaca, dan menulis bilangan sampai 20.",
+    "Menghitung maju dan mundur sampai 20.",
+    "Menunjukkan nilai tempat satuan dan puluhan.",
+    "Membandingkan serta mengurutkan bilangan sampai 20."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Penjumlahan dan Pengurangan sampai dengan 20",
+   "jp": 18,
+   "tujuan": [
+    "Menentukan lebih dari, kurang dari, dan selisih dua bilangan.",
+    "Menggunakan strategi penjumlahan yang hasilnya sampai 20.",
+    "Menggunakan strategi pengurangan pada bilangan sampai 20.",
+    "Menuliskan operasi hitung untuk memecahkan masalah sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Mengukur Panjang Benda",
+   "jp": 14,
+   "tujuan": [
+    "Membandingkan dan mengurutkan benda berdasarkan panjang.",
+    "Mengestimasi panjang benda.",
+    "Mengukur panjang menggunakan satuan tidak baku."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Mengenal Diagram",
+   "jp": 17,
+   "tujuan": [
+    "Menyortir dan mengelompokkan objek.",
+    "Membaca daftar dan tabel paling banyak empat kategori.",
+    "Membaca serta menginterpretasikan diagram gambar sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Ayo Membilang sampai dengan 50",
+   "jp": 26,
+   "tujuan": [
+    "Membilang dan menulis lambang bilangan cacah sampai 50.",
+    "Memperkirakan banyak benda sampai 50.",
+    "Menyusun dan mengurai bilangan menggunakan model konkret.",
+    "Menentukan nilai tempat puluhan dan satuan.",
+    "Membandingkan serta mengurutkan bilangan sampai 50."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Penjumlahan dan Pengurangan",
+   "jp": 26,
+   "tujuan": [
+    "Menggunakan strategi menghitung maju, bersusun, dan pasangan bilangan untuk penjumlahan kurang dari 20.",
+    "Menggunakan strategi menghitung mundur, bersusun, dan pasangan bilangan untuk pengurangan kurang dari 20.",
+    "Menyelesaikan masalah penjumlahan dan pengurangan dengan dua langkah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Bentuk di Sekitar Kita",
+   "jp": 22,
+   "tujuan": [
+    "Membedakan segi banyak dan bukan segi banyak.",
+    "Menjelaskan ciri bangun datar sederhana.",
+    "Mengurai dan menyusun bangun datar.",
+    "Mengenal serta menamai balok, kubus, kerucut, dan bola.",
+    "Mendeskripsikan perbedaan bangun datar dan bangun ruang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Posisi Benda dan Pola di Sekitar Kita",
+   "jp": 16,
+   "tujuan": [
+    "Mendeskripsikan posisi benda menggunakan kanan, kiri, depan, belakang, atas, dan bawah.",
+    "Mengidentifikasi pola gambar, warna, dan suara.",
+    "Melanjutkan serta membuat pola sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K2-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pecahan",
+   "jp": 30,
+   "tujuan": [
+    "Menunjukkan dan menamai pecahan setengah dari benda utuh.",
+    "Menunjukkan dan menamai pecahan setengah dari kumpulan benda.",
+    "Menunjukkan dan menamai pecahan seperempat dari benda utuh."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pengukuran",
+   "jp": 20,
+   "tujuan": [
+    "Membandingkan berat benda melalui eksplorasi.",
+    "Menggunakan istilah lebih berat, lebih ringan, sama berat, paling berat, dan paling ringan.",
+    "Mengukur berat benda menggunakan satuan tidak baku.",
+    "Membaca waktu tepat pada jam analog dan digital.",
+    "Membandingkan durasi kegiatan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Ayo Membilang sampai dengan 100",
+   "jp": 20,
+   "tujuan": [
+    "Membilang dan menulis lambang bilangan sampai 100.",
+    "Memperkirakan banyak benda sampai 100.",
+    "Menyusun dan mengurai bilangan sampai 100.",
+    "Menentukan nilai tempat puluhan dan satuan.",
+    "Membandingkan serta mengurutkan bilangan sampai 100."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Berbagai Diagram",
+   "jp": 20,
+   "tujuan": [
+    "Membaca dan menginterpretasikan data dalam bentuk turus paling banyak empat kategori.",
+    "Menyajikan data menggunakan turus.",
+    "Membaca dan menginterpretasikan diagram gambar paling banyak empat kategori.",
+    "Menyajikan data menggunakan diagram gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bilangan Cacah sampai 1.000",
+   "jp": 80,
+   "tujuan": [
+    "Membaca dan menulis bilangan cacah sampai 1.000.",
+    "Menentukan serta menggunakan nilai tempat bilangan cacah sampai 1.000.",
+    "Membandingkan dan mengurutkan bilangan cacah sampai 1.000.",
+    "Menentukan hasil penjumlahan dan pengurangan bilangan cacah sampai 100.",
+    "Menentukan hasil perkalian dan pembagian bilangan cacah sampai 100."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kalimat Matematika",
+   "jp": 10,
+   "tujuan": [
+    "Menjelaskan langkah dan mengisi nilai yang belum diketahui dalam kalimat matematika penjumlahan sampai 100.",
+    "Menjelaskan langkah dan mengisi nilai yang belum diketahui dalam kalimat matematika pengurangan sampai 100."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K3-03",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pengukuran Panjang dan Berat",
+   "jp": 40,
+   "tujuan": [
+    "Mengukur panjang benda menggunakan satuan baku.",
+    "Menentukan hubungan antarsatuan baku panjang.",
+    "Mengukur berat benda menggunakan satuan baku.",
+    "Menentukan hubungan antarsatuan baku berat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K3-04",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Unsur-Unsur Bangun Datar",
+   "jp": 40,
+   "tujuan": [
+    "Mendeskripsikan garis, sinar garis, ruas garis, dan kurva.",
+    "Mendeskripsikan sudut, pengukuran sudut tidak baku, dan jenis sudut.",
+    "Mendeskripsikan hubungan garis tegak lurus dan garis sejajar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Penyajian Data dalam Tabel",
+   "jp": 10,
+   "tujuan": [
+    "Mengurutkan data dari nilai terkecil ke terbesar.",
+    "Membandingkan data.",
+    "Menyajikan data dalam bentuk tabel.",
+    "Menentukan data paling banyak dan paling sedikit dalam tabel."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bilangan Cacah Sampai 10.000",
+   "jp": 55,
+   "tujuan": [
+    "Membaca, menulis, dan menentukan nilai tempat bilangan cacah sampai 10.000.",
+    "Membandingkan, mengurutkan, menyusun, dan mengurai bilangan cacah sampai 10.000.",
+    "Menentukan hasil penjumlahan dan pengurangan bilangan cacah sampai 1.000.",
+    "Menentukan hasil perkalian dan pembagian bilangan cacah sampai 100 serta menyelesaikan masalah faktor dan kelipatan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Pecahan",
+   "jp": 25,
+   "tujuan": [
+    "Membandingkan dan mengurutkan pecahan dengan pembilang satu.",
+    "Membandingkan dan mengurutkan pecahan dengan penyebut sama.",
+    "Mengenali pecahan senilai menggunakan gambar dan simbol matematika.",
+    "Menyatakan pecahan desimal persepuluhan dan perseratusan serta menghubungkannya dengan persen."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Pola Gambar dan Pola Bilangan",
+   "jp": 10,
+   "tujuan": [
+    "Mengidentifikasi pola gambar membesar dan mengecil pada bilangan cacah sampai 100.",
+    "Mengembangkan pola gambar membesar dan mengecil.",
+    "Mengidentifikasi pola bilangan membesar dan mengecil.",
+    "Mengembangkan pola bilangan berdasarkan aturan penjumlahan atau pengurangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K4-04",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pengukuran Luas dan Volume",
+   "jp": 35,
+   "tujuan": [
+    "Mengukur dan mengestimasi luas menggunakan satuan tidak baku dan satuan baku.",
+    "Menentukan hubungan antarsatuan luas sederhana.",
+    "Mengukur dan mengestimasi volume menggunakan satuan tidak baku dan satuan baku.",
+    "Menyelesaikan masalah kontekstual yang berkaitan dengan luas dan volume."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Bangun Datar",
+   "jp": 35,
+   "tujuan": [
+    "Mendeskripsikan ciri segitiga, segiempat, dan segibanyak.",
+    "Mengelompokkan bangun datar berdasarkan sifatnya.",
+    "Menyusun berbagai bangun datar menjadi bentuk baru dengan lebih dari satu cara.",
+    "Mengurai bangun datar menjadi beberapa bangun sederhana dengan lebih dari satu cara."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Piktogram dan Diagram Batang",
+   "jp": 20,
+   "tujuan": [
+    "Menyajikan data dalam bentuk piktogram.",
+    "Menginterpretasikan informasi dalam piktogram.",
+    "Menyajikan data dalam bentuk diagram batang.",
+    "Menginterpretasikan dan membandingkan data pada diagram batang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bilangan Cacah Sampai 100.000",
+   "jp": 18,
+   "tujuan": [
+    "Membaca, menulis, dan menentukan nilai tempat bilangan cacah sampai 100.000.",
+    "Membandingkan dan mengurutkan bilangan cacah sampai 100.000.",
+    "Menentukan komposisi dan dekomposisi bilangan cacah sampai 100.000.",
+    "Melakukan penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah sampai 100.000."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "KPK dan FPB",
+   "jp": 26,
+   "tujuan": [
+    "Menentukan kelipatan, kelipatan persekutuan, dan KPK.",
+    "Menentukan faktor, faktor persekutuan, dan FPB.",
+    "Memahami bilangan prima dan faktorisasi prima.",
+    "Menyelesaikan masalah yang berkaitan dengan KPK dan FPB."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Bilangan Pecahan",
+   "jp": 28,
+   "tujuan": [
+    "Membandingkan berbagai bilangan pecahan.",
+    "Mengurutkan berbagai bilangan pecahan.",
+    "Menjumlahkan pecahan berpenyebut sama dan berbeda.",
+    "Mengurangkan pecahan berpenyebut sama dan berbeda."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Keliling Bangun Datar",
+   "jp": 18,
+   "tujuan": [
+    "Mengenali konteks yang melibatkan keliling bangun datar.",
+    "Menemukan konsep keliling sebagai jumlah panjang sisi.",
+    "Menentukan keliling berbagai segitiga dan segi empat.",
+    "Menentukan keliling segi banyak beraturan dan bangun gabungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Luas Daerah Bangun Datar",
+   "jp": 15,
+   "tujuan": [
+    "Memahami konsep luas daerah bangun datar.",
+    "Menentukan luas persegi panjang, persegi, segitiga, jajargenjang, belah ketupat, layang-layang, dan trapesium.",
+    "Menentukan luas bangun datar gabungan.",
+    "Mengenali hubungan keliling dan luas daerah bangun datar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Sudut",
+   "jp": 15,
+   "tujuan": [
+    "Menemukan sudut siku-siku dan memahami bagian-bagian sudut.",
+    "Mengidentifikasi serta mengelompokkan jenis sudut.",
+    "Mengukur dan membandingkan besar sudut menggunakan busur derajat.",
+    "Melukis sudut dan menyelesaikan masalah yang berkaitan dengan sudut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membandingkan Ciri-Ciri Bangun Datar",
+   "jp": 23,
+   "tujuan": [
+    "Menentukan syarat ruas garis membentuk segitiga.",
+    "Membandingkan segitiga berdasarkan sudut dan panjang sisi.",
+    "Menemukan jumlah sudut dalam segitiga.",
+    "Membandingkan karakteristik berbagai segi empat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Data",
+   "jp": 26,
+   "tujuan": [
+    "Mengumpulkan data sederhana dan menyajikannya dalam tabel frekuensi.",
+    "Membuat, membaca, dan menganalisis piktogram.",
+    "Membuat diagram batang vertikal, horizontal, dan ganda.",
+    "Membaca dan menganalisis informasi dari diagram batang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K5-09",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Bilangan Cacah Sampai 1.000.000",
+   "jp": 11,
+   "tujuan": [
+    "Membaca, menulis, dan menentukan nilai tempat bilangan cacah sampai 1.000.000.",
+    "Membandingkan dan mengurutkan bilangan cacah sampai 1.000.000.",
+    "Menentukan komposisi dan dekomposisi bilangan cacah sampai 1.000.000."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Pecahan dan Desimal",
+   "jp": 42,
+   "tujuan": [
+    "Memahami perkalian pecahan dengan bilangan asli dan menghitung hasilnya.",
+    "Memahami pembagian pecahan dengan bilangan asli dan menghitung hasilnya.",
+    "Mengubah pecahan menjadi desimal serta membandingkan dan mengurutkan bilangan desimal satu angka di belakang koma."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Rasio",
+   "jp": 48,
+   "tujuan": [
+    "Memahami konsep rasio dan menggunakan bahasa rasio untuk menjelaskan hubungan dua besaran.",
+    "Menentukan kesamaan rasio dengan bantuan tabel rasio.",
+    "Menentukan rasio satuan.",
+    "Menentukan rasio bagian terhadap bagian dan bagian terhadap keseluruhan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K6-03",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kubus dan Balok",
+   "jp": 39,
+   "tujuan": [
+    "Mengonstruksi dan mengurai kubus, balok, serta gabungannya.",
+    "Mengonstruksi bangun ruang dari representasi dua dimensi dan sebaliknya.",
+    "Menggunakan sistem berpetak untuk menyatakan lokasi, mendeskripsikan jalur, dan menentukan jarak horizontal serta vertikal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MTK-K6-04",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Peluang",
+   "jp": 31,
+   "tujuan": [
+    "Menjelaskan kemungkinan kejadian secara kualitatif.",
+    "Merepresentasikan semua hasil kejadian sederhana melalui daftar, tabel, atau diagram pohon.",
+    "Memahami peluang sebagai bilangan antara 0 dan 1.",
+    "Mengenali kejadian dengan peluang setara dan tidak setara."
+   ]
+  }
+ ]
+}

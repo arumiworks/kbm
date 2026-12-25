@@ -1,0 +1,411 @@
+{
+ "kode": "SKI",
+ "nama": "Sejarah Kebudayaan Islam",
+ "mapel": "ski",
+ "jenis": "wajib",
+ "jenjang": [
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-MI-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Jazirah Arab",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menunjukkan letak Jazirah Arab.",
+    "Murid mampu mendeskripsikan keadaan alam Jazirah Arab.",
+    "Murid mampu menyebutkan kota-kota penting di Jazirah Arab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Masyarakat Arab sebelum Islam",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi kehidupan masyarakat Arab sebelum Islam.",
+    "Murid mampu menyebutkan kebiasaan baik dan buruk masyarakat Arab sebelum Islam.",
+    "Murid mampu menjelaskan alasan masa itu disebut masa jahiliah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Kelahiran Nabi Muhammad saw.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan peristiwa kelahiran Nabi Muhammad saw.",
+    "Murid mampu menjelaskan peristiwa Tahun Gajah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Masa Kanak-kanak Nabi Muhammad saw.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menggambarkan masa kanak-kanak Nabi Muhammad saw.",
+    "Murid mampu meneladani kepribadian Nabi sejak kecil."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Masa Remaja Nabi Muhammad saw.",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menggambarkan kehidupan Nabi Muhammad saw. pada masa remaja.",
+    "Murid mampu menceritakan Nabi menggembala dan berdagang.",
+    "Murid mampu meneladani kemandirian Nabi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Kepribadian Nabi Muhammad saw.",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menggambarkan kepribadian Nabi Muhammad saw.",
+    "Murid mampu menceritakan peristiwa peletakan Hajar Aswad.",
+    "Murid mampu meneladani kejujuran Nabi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Pernikahan Nabi dengan Khadijah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan pernikahan Nabi Muhammad saw. dengan Khadijah.",
+    "Murid mampu meneladani kehidupan keluarga Nabi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Peristiwa Kerasulan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mendeskripsikan peristiwa kerasulan Nabi Muhammad saw.",
+    "Murid mampu menjelaskan wahyu pertama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Dakwah secara Sembunyi-sembunyi",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menceritakan dakwah Rasulullah saw. secara sembunyi-sembunyi.",
+    "Murid mampu menyebutkan orang-orang yang pertama masuk Islam.",
+    "Murid mampu meneladani keteguhan para sahabat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Dakwah secara Terang-terangan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menceritakan dakwah Rasulullah saw. secara terang-terangan.",
+    "Murid mampu menjelaskan tantangan dakwah di Makkah.",
+    "Murid mampu menceritakan ketabahan Rasulullah saw."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Ketabahan Rasulullah saw. dan Para Sahabat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan ketabahan para sahabat dalam berdakwah.",
+    "Murid mampu meneladani sikap tabah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Tahun Kesedihan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan peristiwa tahun kesedihan.",
+    "Murid mampu menceritakan dakwah Rasulullah saw. ke Thaif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Peristiwa Isra Mikraj",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menceritakan peristiwa Isra Mikraj.",
+    "Murid mampu menjelaskan perintah salat lima waktu.",
+    "Murid mampu merefleksikan peristiwa Isra Mikraj dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Baiat Aqabah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menceritakan peristiwa Baiat Aqabah.",
+    "Murid mampu menjelaskan sebab-sebab hijrah.",
+    "Murid mampu menyebutkan persiapan hijrah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Kronologi Hijrah ke Madinah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengurutkan kronologi hijrah Rasulullah saw.",
+    "Murid mampu meneladani keberanian dan pengorbanan para sahabat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Rasulullah saw. Tiba di Madinah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan sambutan penduduk Madinah.",
+    "Murid mampu menjelaskan makna hijrah bagi umat Islam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Membangun Masyarakat Madinah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menceritakan langkah Rasulullah saw. membangun masyarakat Madinah.",
+    "Murid mampu menjelaskan persaudaraan Muhajirin dan Ansar.",
+    "Murid mampu merefleksikan nilai persaudaraan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Piagam Madinah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan isi pokok Piagam Madinah.",
+    "Murid mampu merefleksikan dakwah Rasulullah saw. kepada kelompok nonmuslim di Madinah.",
+    "Murid mampu menerapkan sikap hidup rukun dalam keberagaman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Dakwah kepada Kelompok Nonmuslim",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan cara Rasulullah saw. berdakwah kepada kelompok nonmuslim.",
+    "Murid mampu meneladani akhlak Rasulullah saw. dalam bergaul."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Haji Wada'",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan peristiwa Haji Wada'.",
+    "Murid mampu menyebutkan isi pokok khotbah Haji Wada'."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Wafatnya Rasulullah saw.",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menceritakan peristiwa menjelang akhir hayat Rasulullah saw.",
+    "Murid mampu merefleksikan peristiwa itu dalam kehidupan sehari-hari.",
+    "Murid mampu menunjukkan rasa cinta kepada Rasulullah saw."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Abu Bakar ash-Shiddiq",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menceritakan riwayat Abu Bakar ash-Shiddiq.",
+    "Murid mampu menjelaskan jasa Abu Bakar ash-Shiddiq.",
+    "Murid mampu merefleksikan keteladanannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Umar bin Khattab",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan riwayat Umar bin Khattab.",
+    "Murid mampu merefleksikan keteladanannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Usman bin Affan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan riwayat Usman bin Affan.",
+    "Murid mampu merefleksikan keteladanannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Ali bin Abi Thalib",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menceritakan riwayat Ali bin Abi Thalib.",
+    "Murid mampu menjelaskan jasa Ali bin Abi Thalib.",
+    "Murid mampu merefleksikan keteladanannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Meneladani Khulafaurrasyidin",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membandingkan keteladanan keempat khalifah.",
+    "Murid mampu merefleksikan keteladanan khulafaurrasyidin dalam kehidupan sehari-hari.",
+    "Murid mampu menyusun rencana meneladani mereka."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Wali Sanga: Sunan Gresik dan Sunan Ampel",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menganalisis biografi Sunan Gresik dan Sunan Ampel.",
+    "Murid mampu menjelaskan cara dakwah keduanya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Wali Sanga: Sunan Giri dan Sunan Bonang",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menganalisis biografi Sunan Giri dan Sunan Bonang.",
+    "Murid mampu menjelaskan cara dakwah keduanya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Wali Sanga: Sunan Drajat dan Sunan Kalijaga",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menganalisis biografi Sunan Drajat dan Sunan Kalijaga.",
+    "Murid mampu menjelaskan cara dakwah keduanya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Wali Sanga: Sunan Kudus dan Sunan Muria",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menganalisis biografi Sunan Kudus dan Sunan Muria.",
+    "Murid mampu menjelaskan cara dakwah keduanya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Wali Sanga: Sunan Gunung Jati",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menganalisis biografi Sunan Gunung Jati.",
+    "Murid mampu menjelaskan cara dakwahnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-SKI-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Meneladani Dakwah Wali Sanga",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu membandingkan cara dakwah para wali.",
+    "Murid mampu merefleksikan keteladanan Wali Sanga."
+   ]
+  }
+ ]
+}

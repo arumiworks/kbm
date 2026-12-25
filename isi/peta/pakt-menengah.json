@@ -1,0 +1,313 @@
+{
+ "kode": "PAKT",
+ "nama": "Pendidikan Agama Katolik dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aku Citra Allah yang Unik",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna manusia sebagai citra Allah.",
+    "Murid mampu menjelaskan keunikan dirinya sebagai ciptaan Allah.",
+    "Murid mampu mensyukuri dirinya dengan menghargai diri sendiri dan orang lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Laki-Laki dan Perempuan Sederajat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa laki-laki dan perempuan diciptakan sederajat sebagai citra Allah.",
+    "Murid mampu menjelaskan bahwa laki-laki dan perempuan saling melengkapi.",
+    "Murid mampu bersikap hormat kepada teman laki-laki dan perempuan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Kemampuan dan Keterbatasanku",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali kemampuan dan keterbatasan dirinya.",
+    "Murid mampu mengembangkan kemampuan dirinya sebagai anugerah Allah.",
+    "Murid mampu menerima keterbatasan diri dan orang lain dengan iman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Tumbuh Bersama Keluarga, Teman, Sekolah, dan Gereja",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan peran keluarga dalam pertumbuhan dirinya.",
+    "Murid mampu menjelaskan peran teman dan sekolah dalam perkembangan dirinya.",
+    "Murid mampu menjelaskan peran gereja dalam pertumbuhan imannya.",
+    "Murid mampu mengambil peran yang baik di keluarga, sekolah, dan gereja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Yesus Pemenuhan Janji Allah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan janji keselamatan Allah dalam Perjanjian Lama.",
+    "Murid mampu menjelaskan pribadi dan karya Yesus sebagai pemenuhan janji Allah.",
+    "Murid mampu mensyukuri kesetiaan Allah pada janji-Nya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Yesus Mewartakan Kerajaan Allah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna kerajaan Allah yang diwartakan Yesus.",
+    "Murid mampu menjelaskan pewartaan kerajaan Allah melalui sabda, perbuatan, dan mukjizat Yesus.",
+    "Murid mampu mewujudkan nilai kerajaan Allah dalam hidup sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Yesus Berbelas Kasih, Pengampun, dan Pendoa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pribadi Yesus yang berbelas kasih, pengampun, dan pendoa.",
+    "Murid mampu meneladani Yesus dengan berbelas kasih dan mengampuni sesama.",
+    "Murid mampu membiasakan doa pribadi seperti Yesus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Yesus Memanggil dan Mengutus Para Murid",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan kisah Yesus memanggil para murid-Nya.",
+    "Murid mampu menjelaskan tugas perutusan para murid.",
+    "Murid mampu menanggapi panggilan Yesus dalam hidupnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Sengsara, Wafat, dan Kebangkitan Yesus",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan peristiwa sengsara dan wafat Yesus.",
+    "Murid mampu menjelaskan makna kebangkitan Yesus.",
+    "Murid mampu menghayati makna Paskah dalam hidupnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kenaikan Yesus dan Pengutusan Roh Kudus",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan peristiwa Yesus naik ke surga.",
+    "Murid mampu menjelaskan Yesus yang mengutus Roh Kudus untuk menguatkan para murid dan umat manusia.",
+    "Murid mampu merefleksikan karya Roh Kudus dalam hidupnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Gereja sebagai Komunitas dan Sakramen",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan gereja sebagai komunitas umat Allah.",
+    "Murid mampu menjelaskan gereja sebagai sakramen keselamatan.",
+    "Murid mampu mengambil peran dalam komunitas gereja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Lima Karya Pelayanan Gereja",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan lima karya pelayanan gereja, yaitu Kerygma, Liturgia, Martyria, Koinonia, dan Diakonia.",
+    "Murid mampu memberi contoh karya pelayanan gereja di paroki.",
+    "Murid mampu terlibat dalam satu karya pelayanan gereja sesuai usianya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Sakramen Inisiasi",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna sakramen dalam hidup gereja.",
+    "Murid mampu menjelaskan sakramen inisiasi, yaitu baptis, ekaristi, dan krisma.",
+    "Murid mampu menghayati sakramen inisiasi dalam hidup sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Sakramen Tobat dan Pengurapan Orang Sakit",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna sakramen tobat.",
+    "Murid mampu mempersiapkan diri untuk menerima sakramen tobat.",
+    "Murid mampu menjelaskan sakramen pengurapan orang sakit dan menunjukkan kepedulian kepada orang sakit."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Sakramen Perkawinan dan Imamat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna sakramen perkawinan.",
+    "Murid mampu menjelaskan makna sakramen imamat.",
+    "Murid mampu merefleksikan panggilan hidupnya dalam membangun masa depan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Kebebasan Anak-Anak Allah dan Sabda Bahagia",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna kebebasan sebagai anak-anak Allah.",
+    "Murid mampu menjelaskan isi sabda bahagia.",
+    "Murid mampu menerapkan sabda bahagia dalam membangun kehidupan bersama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Allah Sumber Keselamatan Sejati",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan Allah sebagai sumber keselamatan sejati.",
+    "Murid mampu menanggapi Allah dengan beriman dan hidup dalam kebersamaan dengan jemaat.",
+    "Murid mampu meneladani iman Bunda Maria."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Hak dan Kewajiban sebagai Anggota Gereja dan Masyarakat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan hak dan kewajiban sebagai anggota gereja.",
+    "Murid mampu menjelaskan hak dan kewajiban sebagai anggota masyarakat.",
+    "Murid mampu melaksanakan kewajibannya di sekolah, paroki, dan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Menghargai Keluhuran Martabat Manusia",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya menghargai keluhuran martabat manusia.",
+    "Murid mampu menjelaskan budaya kehidupan, keadilan, dan kejujuran.",
+    "Murid mampu menolak tindakan yang merendahkan martabat manusia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Alam Rumah Kita Bersama",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan alam sebagai rumah kita bersama menurut Ensiklik Laudato Si.",
+    "Murid mampu mengidentifikasi krisis lingkungan di sekitarnya.",
+    "Murid mampu melakukan pertobatan ekologis melalui tindakan nyata."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Sikap Gereja terhadap Agama dan Kepercayaan Lain",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan kemajemukan agama dan kepercayaan di Indonesia.",
+    "Murid mampu menjelaskan sikap gereja Katolik terhadap agama dan kepercayaan lain menurut Nostra Aetate.",
+    "Murid mampu membangun kebersamaan dengan semua orang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Mengikuti Yesus dalam Hidup Sehari-hari",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan panggilan Yesus kepada setiap orang beriman.",
+    "Murid mampu meneladani belas kasih Yesus dalam tindakan nyata.",
+    "Murid mampu menyusun komitmen menjadi saksi Kristus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKT-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Mengembangkan Diri Menuju Masa Depan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali kemampuan, minat, dan cita-citanya menjelang jenjang pendidikan berikutnya.",
+    "Murid mampu menerima keterbatasan dan dukungan orang lain dalam mengembangkan diri.",
+    "Murid mampu menyusun rencana masa depan sebagai pribadi citra Allah."
+   ]
+  }
+ ]
+}

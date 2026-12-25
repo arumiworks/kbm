@@ -1,0 +1,331 @@
+{
+ "kode": "FIK",
+ "nama": "Fikih",
+ "mapel": "fikih",
+ "jenis": "wajib",
+ "jenjang": [
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-MTS-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Taharah dari Hadas",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian taharah serta macam-macam hadas.",
+    "Murid mampu menjelaskan ketentuan wudu, mandi wajib, dan tayamum.",
+    "Murid mampu mempraktikkan wudu dan tayamum dengan benar.",
+    "Murid mampu menganalisis kesalahan bersuci yang sering terjadi di masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Taharah dari Najis",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan macam-macam najis.",
+    "Murid mampu menjelaskan cara menyucikan najis sesuai jenisnya.",
+    "Murid mampu mempraktikkan cara menyucikan najis dan beristinja.",
+    "Murid mampu mengamati kebersihan sarana bersuci di madrasah dan menyajikan hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Macam-macam Salat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan salat fardu.",
+    "Murid mampu membedakan macam-macam salat sunah.",
+    "Murid mampu menganalisis keutamaan salat berjamaah dan salat Jumat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Makna Bacaan Salat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menerjemahkan bacaan salat.",
+    "Murid mampu menjelaskan makna bacaan salat.",
+    "Murid mampu merefleksikan kekhusyukan salat berdasarkan makna bacaannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Salat dan Rukhsahnya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian rukhsah dalam salat.",
+    "Murid mampu menjelaskan ketentuan salat jamak dan salat qasar.",
+    "Murid mampu menjelaskan tata cara salat bagi orang sakit.",
+    "Murid mampu mempraktikkan salat jamak dan salat qasar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Macam-macam Sujud",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membedakan sujud sahwi, sujud tilawah, dan sujud syukur.",
+    "Murid mampu menganalisis sebab dan tata cara setiap jenis sujud.",
+    "Murid mampu mempraktikkan sujud sahwi, sujud tilawah, dan sujud syukur."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Makanan dan Minuman yang Halal dan Haram",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengklasifikasi makanan dan minuman yang halal dan haram.",
+    "Murid mampu menganalisis hikmah mengonsumsi makanan dan minuman yang halal.",
+    "Murid mampu mengamati label halal pada produk di sekitarnya dan mencatat hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hewan yang Halal dan Haram",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengklasifikasi hewan yang halal dan haram dimakan.",
+    "Murid mampu menjelaskan ketentuan penyembelihan hewan.",
+    "Murid mampu menganalisis kasus makanan dari hewan di masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Puasa Ramadan dan Ibadah Sunah yang Menyertainya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan puasa Ramadan.",
+    "Murid mampu menganalisis hal yang membatalkan puasa serta rukhsahnya.",
+    "Murid mampu menjelaskan ibadah sunah yang menyertai bulan Ramadan.",
+    "Murid mampu menyusun rencana ibadah selama bulan Ramadan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Puasa Sunah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan macam-macam puasa sunah dan waktunya.",
+    "Murid mampu menerapkan puasa sunah sesuai kemampuan.",
+    "Murid mampu menganalisis hikmah puasa sunah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Zakat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu membedakan zakat fitrah dan zakat mal.",
+    "Murid mampu menjelaskan golongan yang berhak menerima zakat.",
+    "Murid mampu menghitung zakat dalam contoh sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Jenis-jenis Infak",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian dan jenis-jenis infak.",
+    "Murid mampu membedakan infak, sedekah, hibah, hadiah, dan wakaf.",
+    "Murid mampu mengumpulkan data kegiatan infak di masyarakat dan membandingkannya dengan ketentuan syariat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Haji",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan syarat, rukun, dan wajib haji.",
+    "Murid mampu menjelaskan urutan pelaksanaan haji.",
+    "Murid mampu mempraktikkan manasik haji."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Umrah dan Macam-macam Haji",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan umrah.",
+    "Murid mampu membedakan haji ifrad, haji tamatu, dan haji qiran.",
+    "Murid mampu menganalisis hikmah haji dan umrah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Kurban dan Akikah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan kurban.",
+    "Murid mampu menjelaskan ketentuan akikah.",
+    "Murid mampu membedakan ketentuan kurban dan akikah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Jual Beli dan Khiyar",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan rukun dan syarat jual beli.",
+    "Murid mampu menjelaskan macam-macam khiyar.",
+    "Murid mampu menganalisis praktik jual beli di sekitarnya berdasarkan ketentuan syariat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Pemulasaraan Jenazah: Memandikan dan Mengafani",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan kewajiban muslim terhadap jenazah.",
+    "Murid mampu menjelaskan tata cara memandikan jenazah.",
+    "Murid mampu menjelaskan tata cara mengafani jenazah.",
+    "Murid mampu mempraktikkan cara memandikan dan mengafani jenazah dengan alat peraga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Pemulasaraan Jenazah: Menyalatkan dan Menguburkan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan syarat dan rukun salat jenazah.",
+    "Murid mampu menjelaskan tata cara menguburkan jenazah.",
+    "Murid mampu mempraktikkan salat jenazah.",
+    "Murid mampu menjelaskan adab takziah dan ziarah kubur."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Qiradl",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian, rukun, dan syarat qiradl.",
+    "Murid mampu menganalisis pembagian keuntungan dan kerugian dalam qiradl.",
+    "Murid mampu membandingkan qiradl dengan praktik usaha bersama di masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Larangan Riba",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian, hukum, dan macam-macam riba.",
+    "Murid mampu menganalisis akibat riba bagi pribadi dan masyarakat.",
+    "Murid mampu membandingkan sistem bunga dan sistem bagi hasil."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "'Ariyah dan Wadi'ah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan 'ariyah atau pinjam-meminjam.",
+    "Murid mampu menjelaskan ketentuan wadi'ah atau titipan.",
+    "Murid mampu menerapkan sikap amanah dalam pinjaman dan titipan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Utang-piutang dan Gadai",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan utang-piutang dan adabnya.",
+    "Murid mampu menjelaskan ketentuan gadai.",
+    "Murid mampu menganalisis praktik utang-piutang dan gadai di masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hiwalah dan Ijarah",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan hiwalah.",
+    "Murid mampu menjelaskan ketentuan ijarah.",
+    "Murid mampu mengidentifikasi contoh hiwalah dan ijarah di sekitarnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MTS-2026-R1-FIK-K9-08",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Ketentuan Warisan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian, sebab, dan penghalang warisan.",
+    "Murid mampu menjelaskan ahli waris dan bagiannya secara garis besar.",
+    "Murid mampu menghargai pembagian warisan yang adil sesuai syariat."
+   ]
+  }
+ ]
+}

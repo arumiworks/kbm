@@ -1,6 +1,7 @@
 import { Hono } from 'hono'
 import { ambilBahan } from './bahan.ts'
 import { dengar } from './dengar.ts'
+import { daftarPeta, satuPeta } from './peta.ts'
 import { sinkron, skema } from './sinkron.ts'
 import type { IkatanSpeaking } from './dengar.ts'
 import type { RahasiaB2 } from './bahan.ts'
@@ -73,14 +74,15 @@ v1.get('/modul', async (c) => {
 const ambil = async (db: D1Database, id: string, versi?: string) => {
   const m = await db.prepare(`SELECT ${KOLOM_MODUL} FROM modul WHERE id = ?`).bind(id).first<BarisModul>()
   if (!m) throw new HTTPException(404, { message: 'Modul ini tidak ada.' })
-  const [v, a] = await db.batch([
+  const [v, a, t] = await db.batch([
     db.prepare('SELECT versi, tanggal, catatan, penulis, peninjau, sidik, isi FROM modul_versi WHERE modul_id = ? AND versi = ?').bind(id, versi ?? m.versi),
     db.prepare('SELECT a.id, a.judul, a.jenis, a.tahun, a.digantikan_oleh AS digantikanOleh FROM modul_acuan ma JOIN acuan a ON a.id = ma.acuan_id WHERE ma.modul_id = ? ORDER BY a.tahun DESC, a.id').bind(id),
+    db.prepare('SELECT topik AS kode, judul, peta_id AS peta FROM modul_topik WHERE modul_id = ? ORDER BY topik').bind(id),
   ])
   const baris = v!.results[0] as { isi: string; versi: string } | undefined
   if (!baris) throw new HTTPException(404, { message: `Versi ${versi} tidak ada.` })
   const { isi, ...rincian } = baris
-  return { ...rapikan(m), versiTerbaru: m.versi, ...rincian, acuan: a!.results, isi: JSON.parse(isi) as IsiModul }
+  return { ...rapikan(m), versiTerbaru: m.versi, ...rincian, acuan: a!.results, topik: t!.results, isi: JSON.parse(isi) as IsiModul }
 }
 
 v1.get('/modul/:id', async (c) => c.json(await ambil(c.env.DB, c.req.param('id'))))
@@ -145,6 +147,8 @@ v1.get('/speaking/:id', async (c) => {
   return c.json(JSON.parse(b.isi) as Speaking)
 })
 
+v1.get('/peta', daftarPeta)
+v1.get('/peta/:id', satuPeta)
 v1.get('/sinkron', sinkron)
 v1.get('/skema/:jenis', skema)
 

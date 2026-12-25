@@ -147,6 +147,8 @@ export const SkemaMeta = z
     id: z.string().regex(/^[a-z]+-[a-d]-[1-9]-[a-z0-9]+(-[a-z0-9]+)*$/, 'Pola id: mapel-fase-kelas-topik'),
     status: z.enum(kunci(STATUS)),
     versiTerbit: z.string().regex(POLA_VERSI),
+    /** Kode topik di isi/peta yang diajarkan modul ini. */
+    topik: z.array(z.string()).default([]),
     perubahan: z.array(z.strictObject({
       versi: z.string().regex(POLA_VERSI),
       tanggal,

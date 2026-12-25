@@ -1,0 +1,235 @@
+{
+ "kode": "PAKH",
+ "nama": "Pendidikan Agama Khonghucu dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Nabi Purba dan Raja Suci",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti wahyu dalam agama Khonghucu.",
+    "Murid mampu menceritakan nabi purba, seperti Fúxī, Shénnóng, dan Huángdì, beserta jasanya.",
+    "Murid mampu menceritakan raja suci Yáo, Shùn, dan Yǔ beserta keteladanannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Sifat-Sifat Kebajikan Tiān (天)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan Tiān (天) sebagai Tuhan Yang Maha Esa dalam agama Khonghucu.",
+    "Murid mampu menguraikan sifat-sifat kebajikan Tiān (天): Yuán (元), Hēng (亨), Lì (利), dan Zhēn (贞).",
+    "Murid mampu menunjukkan sikap syukur dan hormat kepada Tiān (天) dalam keseharian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Mengenal Kitab Sìshū (四书)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan kedudukan kitab Sìshū (四书) sebagai kitab suci agama Khonghucu.",
+    "Murid mampu menyebutkan empat bagian kitab Sìshū (四书): Dàxué (大学), Zhōngyōng (中庸), Lúnyǔ (论语), dan Mèngzǐ (孟子).",
+    "Murid mampu menginterpretasikan ayat pilihan kitab Sìshū (四书) untuk kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ibadah kepada Tiān (天)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan makna ibadah kepada Tiān (天).",
+    "Murid mampu mengenali sarana dan tata cara sembahyang kepada Tiān (天).",
+    "Murid mampu menerapkan sikap sembahyang yang benar dalam ibadah kepada Tiān (天)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Berbakti sebagai Diri Pribadi dan Anggota Keluarga",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan predikat diri sebagai pribadi dan sebagai anggota keluarga.",
+    "Murid mampu menginterpretasikan ajaran Dìziguī (弟子规) tentang bakti kepada orang tua dan hormat kepada saudara.",
+    "Murid mampu menerapkan perilaku Jūnzǐ (君子) di rumah dengan berpedoman pada Dìziguī (弟子规)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Kitab Xiàojīng (孝经): Ajaran Bakti",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan kedudukan kitab Xiàojīng (孝经).",
+    "Murid mampu menginterpretasikan ayat Xiàojīng (孝经) tentang bakti sebagai pokok kebajikan.",
+    "Murid mampu menghubungkan ajaran bakti dalam Xiàojīng (孝经) dengan perilaku Jūnzǐ (君子)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Riwayat Nabi Kǒngzǐ (孔子)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan riwayat hidup Nabi Kǒngzǐ (孔子).",
+    "Murid mampu menjelaskan tugas Nabi Kǒngzǐ (孔子) sebagai penerus dan penyempurna ajaran nabi purba dan raja suci.",
+    "Murid mampu meneladani semangat belajar Nabi Kǒngzǐ (孔子)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kenabian Nabi Kǒngzǐ (孔子)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis tanda-tanda kenabian Nabi Kǒngzǐ (孔子).",
+    "Murid mampu menjelaskan Nabi Kǒngzǐ (孔子) sebagai Mùduó (木铎), genta rohani Tiān (天).",
+    "Murid mampu menunjukkan keimanan kepada Nabi Kǒngzǐ (孔子) melalui perilaku sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Mengenal Kitab Wǔjīng (五经)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan kedudukan kitab Wǔjīng (五经).",
+    "Murid mampu menguraikan isi kelima kitab: Shījīng (诗经), Shūjīng (书经), Yìjīng (易经), Lǐjì (礼记), dan Chūnqiū (春秋).",
+    "Murid mampu menginterpretasikan ayat pilihan Wǔjīng (五经) sebagai landasan sejarah suci dan tata ibadah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ibadah kepada dì (地) dan rén (人)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan makna ibadah kepada dì (地) sebagai penghormatan kepada bumi dan alam.",
+    "Murid mampu menjelaskan makna ibadah kepada rén (人), yaitu kepada leluhur, nabi, dan para suci.",
+    "Murid mampu mempraktikkan tata cara sembahyang kepada leluhur dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Wǔcháng 五常 dalam Bermasyarakat",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan lima kebajikan wǔcháng 五常: rén (仁), yì (义), lǐ (礼), zhì (智), dan xìn (信).",
+    "Murid mampu menjelaskan predikat diri sebagai anggota masyarakat.",
+    "Murid mampu menerapkan wǔcháng 五常 dalam pergaulan di sekolah dan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Murid-Murid Nabi Kǒngzǐ (孔子) dan Orang-Orang Besar",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan keteladanan murid-murid Nabi Kǒngzǐ (孔子), seperti Yán Huí, Zēngzǐ, dan Zǐgòng.",
+    "Murid mampu menceritakan keteladanan orang-orang besar penerus ajaran, seperti Zǐsī dan Mèngzǐ (孟子).",
+    "Murid mampu meneladani sikap murid-murid dan orang-orang besar dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Watak Sejati (xìng 性)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menganalisis watak sejati (xìng 性) sebagai firman Tiān (天) dalam diri manusia.",
+    "Murid mampu menguraikan empat benih kebajikan dalam watak sejati menurut Mèngzǐ (孟子).",
+    "Murid mampu merancang cara mengembangkan watak sejati dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Sìshū, Wǔjīng, dan Xiàojīng sebagai Sumber Ajaran",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menginterpretasikan teks Sìshū (四书) yang melandasi keimanan dan perilaku Jūnzǐ (君子).",
+    "Murid mampu menginterpretasikan teks Wǔjīng (五经) yang melandasi sejarah suci dan tata ibadah.",
+    "Murid mampu menginterpretasikan teks Xiàojīng (孝经) tentang bakti dalam masyarakat dan negara.",
+    "Murid mampu menghubungkan ayat kitab suci dengan masalah kehidupan remaja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Jūnzǐ (君子) bagi Bangsa, Negara, dan Dunia",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan delapan kebajikan (bādé 八德): xiào, tì, zhōng, xìn, lǐ, yì, lián, dan chǐ.",
+    "Murid mampu menjelaskan predikat diri sebagai warga bangsa, negara, dan dunia.",
+    "Murid mampu menerapkan delapan kebajikan dalam peran sebagai pelajar dan warga negara."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kehidupan Beragama dan Bernegara di Indonesia",
+   "jp": 14,
+   "tujuan": [
+    "Murid mampu menguraikan sejarah masuk dan berkembangnya agama Khonghucu di Indonesia.",
+    "Murid mampu menjelaskan peran umat Khonghucu dalam kehidupan berbangsa dan bernegara.",
+    "Murid mampu menunjukkan sikap rukun dan cinta tanah air sebagai umat Khonghucu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKH-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Ritual kepada Tiān (天), dì (地), dan rén (人) pada Hari Raya",
+   "jp": 14,
+   "tujuan": [
+    "Murid mampu menjelaskan hari-hari raya agama Khonghucu dan maknanya.",
+    "Murid mampu menerapkan tata cara ibadah kepada Tiān (天), dì (地), dan rén (人) pada hari raya.",
+    "Murid mampu merancang kegiatan ibadah bersama di sekolah atau tempat ibadah."
+   ]
+  }
+ ]
+}

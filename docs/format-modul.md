@@ -12,6 +12,7 @@ Sumber kebenarannya `skema/modul.ts`. `npm run cek:isi` menyebut setiap bagian y
 |---|---|
 | `status` | `draf`, `contoh`, `terbit`, `perlu_ditinjau`, atau `arsip`. Draf tidak pernah tampil di aplikasi |
 | `versiTerbit` | Versi yang dilihat guru |
+| `topik` | Kode topik dari `isi/peta/` yang diajarkan modul ini. Harus sama mata pelajaran dan kelasnya |
 | `perubahan` | Catatan setiap versi, yang terbaru di atas. `peninjau` berisi `null` sampai guru memeriksa |
 
 ## versi/<nomor>.json

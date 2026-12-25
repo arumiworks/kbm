@@ -6,6 +6,7 @@ import { bacaIsi } from '../skrip/isi.ts'
 import { Cetak } from '../web/halaman/Cetak.tsx'
 import { Katalog } from '../web/halaman/Katalog.tsx'
 import { Modul } from '../web/halaman/Modul.tsx'
+import { DaftarPeta, Peta } from '../web/halaman/Peta.tsx'
 import { DaftarSpeaking, Speaking } from '../web/halaman/Speaking.tsx'
 import { Riset } from '../web/halaman/Riset.tsx'
 import { DaftarUjian, Ujian } from '../web/halaman/Ujian.tsx'
@@ -13,15 +14,19 @@ import { buatPdf } from '../web/pdf/buat.ts'
 
 vi.mock('../web/pdf/buat.ts', () => ({ buatPdf: vi.fn(), siapkanGambar: async () => ({}) }))
 
-const { modul, riset, ujian, speaking } = bacaIsi('isi')
+const { modul, riset, ujian, speaking, peta } = bacaIsi('isi')
 const ringkas = (m: (typeof modul)[number]) => {
   const { isi, versi } = m.versi[0]!
   return { ...isi, id: m.meta.id, status: m.meta.status, versi, pertemuan: isi.alokasi.pertemuan, diperbarui: '2026-12-25', mode: isi.strategi?.mode.pilihan ?? null, pendekatan: isi.strategi?.pendekatan ?? [], daerah: isi.strategi?.konteksLokal?.kabupaten ?? null }
 }
+const mtk = peta.find((p) => p.kode === 'MTK' && p.jenjang.includes('sd'))!
+const mat4 = { ...mtk, id: 'mtk-4', kelas: 4, topik: mtk.topik.filter((t) => t.kelas === 4) }
 let dengarBalas: () => Response
 let balas: (url: string) => Response
 beforeEach(() => {
   balas = (url) => {
+    if (url.endsWith('/peta')) return Response.json({ peta: [{ ...mat4, jumlah: 6, terisi: 1, terbit: 0 }] })
+    if (url.includes('/peta/')) return Response.json({ ...mat4, jumlah: 6, topik: mat4.topik.map((t, i) => ({ ...t, modul: i === 1 ? [{ id: 'mat-b-4-pecahan-senilai', judul: 'Pecahan senilai', status: 'contoh' }] : [] })) })
     if (url.includes('/riset')) return Response.json({ riset: riset.map((r) => ({ ...r, modul: [] })) })
     if (url.endsWith('/ujian')) return Response.json({ ujian: ujian.map(({ soal, ...u }) => ({ ...u, jumlahSoal: soal.length })) })
     if (url.endsWith('/speaking')) return Response.json({ speaking: speaking.map((x) => ({ ...x, jumlahBaca: x.baca.length, jumlahJawab: x.jawab.length })) })
@@ -32,14 +37,14 @@ beforeEach(() => {
     if (!m) return Response.json({ modul: modul.map(ringkas), jumlah: modul.length, halaman: 1, perHalaman: 24 })
     const catatan = m.meta.perubahan[0]!
     if (url.endsWith('/versi')) return Response.json({ versi: m.meta.perubahan })
-    return Response.json({ ...ringkas(m), ...catatan, versiTerbaru: '1.0.0', acuan: [], isi: m.versi[0]!.isi })
+    return Response.json({ ...ringkas(m), ...catatan, versiTerbaru: '1.0.0', acuan: [], topik: [], isi: m.versi[0]!.isi })
   }
   vi.stubGlobal('fetch', async (url: string) => balas(url))
 })
 afterEach(() => (cleanup(), vi.unstubAllGlobals()))
 
 const buka = (alamat: string) =>
-  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/riset" element={<Riset />} /><Route path="/speaking" element={<DaftarSpeaking />} /><Route path="/speaking/:id" element={<Speaking />} /><Route path="/ujian" element={<DaftarUjian />} /><Route path="/ujian/:id" element={<Ujian />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
+  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/riset" element={<Riset />} /><Route path="/peta" element={<DaftarPeta />} /><Route path="/peta/:id" element={<Peta />} /><Route path="/speaking" element={<DaftarSpeaking />} /><Route path="/speaking/:id" element={<Speaking />} /><Route path="/ujian" element={<DaftarUjian />} /><Route path="/ujian/:id" element={<Ujian />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
 
 it('menampilkan katalog dengan tautan ke modul', async () => {
   buka('/')
@@ -82,6 +87,21 @@ it('menampilkan kunci, strategi, dan komik di modul lengkap', async () => {
   expect(gambar.getAttribute('src')).toBe('/bahan/gerak-kode-baris-gerak.svg')
   fireEvent.click(screen.getByRole('button', { name: 'Hentikan animasi' }))
   expect(gambar.getAttribute('src')).toBe('/bahan/gerak-kode-baris.svg')
+})
+
+it('menampilkan peta kurikulum dan menyalin perintah untuk topik kosong', async () => {
+  const writeText = vi.fn(async () => {})
+  vi.stubGlobal('navigator', { ...navigator, clipboard: { writeText } })
+  buka('/peta?jenjang=mi')
+  expect((await screen.findByRole('link', { name: 'Matematika kelas 4: 1 dari 6 topik punya modul' })).getAttribute('href')).toBe('/peta/mtk-4')
+  cleanup()
+  buka('/peta/mtk-4')
+  expect((await screen.findByRole('link', { name: 'Pecahan senilai' })).getAttribute('href')).toBe('/modul/mat-b-4-pecahan-senilai')
+  const tombol = screen.getAllByRole('button', { name: /Salin perintah/ })
+  expect(tombol).toHaveLength(5)
+  fireEvent.click(tombol[0]!)
+  await screen.findByText('Perintah disalin')
+  expect(writeText).toHaveBeenCalledWith(expect.stringContaining('SIGRAK-SD-2026-R1-MTK-K4-01'))
 })
 
 it('menampilkan artikel riset beserta batasnya', async () => {

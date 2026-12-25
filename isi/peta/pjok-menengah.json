@@ -1,0 +1,314 @@
+{
+ "kode": "PJOK",
+ "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+ "mapel": "pjok",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Permainan Invasi: Sepak Bola",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menerapkan keterampilan menendang, menahan, dan menggiring bola dalam permainan sepak bola.",
+    "Murid mampu memperagakan strategi menyerang dan bertahan dalam permainan sepak bola.",
+    "Murid mampu bekerja sama dan mengambil keputusan kelompok dalam permainan sepak bola."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Permainan Net: Bola Voli",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menerapkan keterampilan passing bawah, passing atas, dan servis dalam permainan bola voli.",
+    "Murid mampu memperagakan strategi menempatkan bola ke daerah lawan yang kosong.",
+    "Murid mampu bekerja sama dan menghargai lawan dalam permainan bola voli."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Atletik: Jalan Cepat dan Lari",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menerapkan teknik jalan cepat.",
+    "Murid mampu menerapkan teknik lari jarak pendek dari start sampai finis.",
+    "Murid mampu memperagakan strategi lari jarak menengah untuk memperbaiki catatan waktu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Aktivitas Jasmani dan Reaksi Tubuh",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu berpartisipasi dalam aktivitas jasmani dengan intensitas rendah, sedang, dan tinggi.",
+    "Murid mampu menjelaskan reaksi tubuh pada denyut nadi, napas, dan keringat saat intensitas aktivitas berbeda.",
+    "Murid mampu mengukur denyut nadi sebelum dan sesudah aktivitas jasmani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Permainan Lapangan: Kasti",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menerapkan keterampilan melempar, menangkap, dan memukul bola dalam permainan kasti.",
+    "Murid mampu memperagakan strategi memukul bola dan berlari ke tiang hinggap.",
+    "Murid mampu menerapkan kepemimpinan dan kerja sama regu dalam permainan kasti."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Senam Lantai",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menerapkan gerak guling depan dan guling belakang.",
+    "Murid mampu memperagakan sikap lilin dan kayang dengan aman.",
+    "Murid mampu merangkai beberapa gerak senam lantai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Aktivitas Gerak Berirama",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menerapkan gerak langkah kaki dan ayunan lengan sesuai irama.",
+    "Murid mampu merangkai gerak berirama dengan iringan musik.",
+    "Murid mampu menampilkan rangkaian gerak berirama secara berkelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Pola Makan Sehat dan Gizi Seimbang",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan zat gizi dan fungsinya bagi tubuh.",
+    "Murid mampu menganalisis kandungan gizi makanan dari label kemasan.",
+    "Murid mampu merancang pola makan sehat sesuai kebutuhan aktivitas jasmani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Permainan Invasi: Bola Basket",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menerapkan keterampilan mengoper, menggiring, dan menembak bola dalam permainan bola basket.",
+    "Murid mampu memperagakan strategi menyerang dan bertahan dalam permainan bola basket.",
+    "Murid mampu berkolaborasi dan mengambil keputusan kelompok dalam permainan bola basket."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Permainan Net: Bulu Tangkis",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menerapkan keterampilan memegang raket, servis, dan pukulan dalam permainan bulu tangkis.",
+    "Murid mampu memperagakan strategi menempatkan kok ke daerah lawan.",
+    "Murid mampu bermain bulu tangkis secara sportif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Atletik: Lompat Jauh dan Tolak Peluru",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menerapkan teknik awalan, tumpuan, melayang, dan mendarat pada lompat jauh.",
+    "Murid mampu menerapkan teknik tolak peluru.",
+    "Murid mampu memperagakan strategi untuk menambah jarak lompatan dan tolakan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kebugaran Jasmani dan Intensitas Latihan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan komponen kebugaran jasmani yang berkaitan dengan kesehatan.",
+    "Murid mampu mempraktikkan latihan daya tahan, kekuatan, dan kelenturan.",
+    "Murid mampu menjelaskan reaksi tubuh dan zona latihan berdasarkan denyut nadi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pencak Silat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menerapkan sikap pasang, kuda-kuda, dan pola langkah pencak silat.",
+    "Murid mampu menerapkan gerak pukulan, tendangan, dan tangkisan.",
+    "Murid mampu merangkai gerak dasar pencak silat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Aktivitas Air: Renang Gaya Bebas",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menerapkan gerak pengenalan air dan meluncur.",
+    "Murid mampu menerapkan gerak kaki, gerak lengan, dan pernapasan renang gaya bebas.",
+    "Murid mampu menerapkan aturan keselamatan di air."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Modifikasi Peraturan, Fair Play, dan Partisipasi Inklusif",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna fair play dalam aktivitas jasmani.",
+    "Murid mampu menginvestigasi modifikasi peraturan permainan yang mendukung partisipasi semua teman.",
+    "Murid mampu membuktikan strategi gerak yang paling efektif dalam situasi permainan yang berbeda.",
+    "Murid mampu menerapkan kepemimpinan dan pengambilan keputusan kelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Pertolongan Pertama pada Cedera",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi jenis cedera dalam aktivitas jasmani.",
+    "Murid mampu menjelaskan prinsip pertolongan pertama.",
+    "Murid mampu mempraktikkan prosedur penanganan cedera ringan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Permainan Invasi: Futsal",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menerapkan keterampilan mengumpan, mengontrol, dan menembak bola dalam permainan futsal.",
+    "Murid mampu memperagakan strategi menyerang dan bertahan dalam permainan futsal.",
+    "Murid mampu mengambil keputusan kelompok secara cepat dalam permainan futsal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Permainan Net: Tenis Meja",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menerapkan keterampilan memegang bet, servis, dan pukulan dalam permainan tenis meja.",
+    "Murid mampu memperagakan strategi menempatkan bola ke daerah lawan.",
+    "Murid mampu bermain tenis meja secara sportif dan saling menghargai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Senam Lantai: Kombinasi Gerak",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menerapkan gerak berdiri dengan tangan dan meroda.",
+    "Murid mampu merangkai kombinasi gerak senam lantai.",
+    "Murid mampu menerapkan prinsip bantuan dan keselamatan dalam senam lantai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Hidup Aktif dan Pencegahan Perilaku Sedenter",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan perilaku sedenter dan risikonya bagi kesehatan.",
+    "Murid mampu menjelaskan strategi meningkatkan aktivitas jasmani harian.",
+    "Murid mampu mencatat dan mengevaluasi aktivitas jasmani hariannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kepemimpinan dan Strategi dalam Permainan Beregu",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menganalisis situasi permainan beregu, lalu membuktikan dan menyesuaikan strategi gerak yang paling efektif berdasarkan hasil uji coba.",
+    "Murid mampu menerapkan kepemimpinan dan kolaborasi dalam permainan beregu.",
+    "Murid mampu mengambil keputusan kelompok saat berpartisipasi dalam aktivitas jasmani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Risiko Kesehatan Akibat Gaya Hidup",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menganalisis risiko kesehatan akibat gaya hidup tidak sehat.",
+    "Murid mampu menjelaskan rekomendasi otoritas kesehatan tentang aktivitas jasmani.",
+    "Murid mampu merancang tindakan pencegahan melalui aktivitas jasmani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PJOK-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Program Latihan Kebugaran Pribadi",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyusun program latihan kebugaran pribadi dengan prinsip frekuensi, intensitas, waktu, dan jenis latihan.",
+    "Murid mampu melaksanakan dan memantau program latihan kebugaran pribadi.",
+    "Murid mampu mengevaluasi hasil program latihan dan merencanakan perbaikannya."
+   ]
+  }
+ ]
+}

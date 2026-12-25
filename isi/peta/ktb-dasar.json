@@ -1,0 +1,117 @@
+{
+ "kode": "KTB",
+ "nama": "Keterampilan Tata Boga",
+ "mapel": "mulok",
+ "jenis": "mulok",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-KTB-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Persiapan Pengolahan",
+   "jp": 36,
+   "tujuan": [
+    "Mengelompokkan aneka bahan makanan yang ada di sekelilingnya/lingkungan rumahnya.",
+    "Memilih peralatan sederhana sesuai dengan fungsinya.",
+    "Menerapkan sanitasi hygiene pribadi dan lingkungan secara sederhana.",
+    "Memahami zat gizi yang terdapat pada makanan secara sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KTB-K3-02",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pengolahan Makanan",
+   "jp": 36,
+   "tujuan": [
+    "Memahami teknik olah sederhana yakni merebus, mengukus, dan menggoreng.",
+    "Mengolah makanan dengan teknik merebus di bawah pengawasan orang dewasa untuk dirinya sendiri dan keluarga.",
+    "Mengolah makanan dengan teknik mengukus di bawah pengawasan orang dewasa untuk dirinya sendiri dan keluarga.",
+    "Mengolah makanan dengan teknik menggoreng di bawah pengawasan orang dewasa untuk dirinya sendiri dan keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KTB-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Penyajian Makanan",
+   "jp": 36,
+   "tujuan": [
+    "Memahami porsi penyajian makanan sederhana dengan memperhatikan kerapian dan kebersihan.",
+    "Menyajikan makanan sederhana dengan menggunakan alat saji yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KTB-K4-04",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Wirausaha Bidang Boga",
+   "jp": 36,
+   "tujuan": [
+    "Menunjukkan produk hasil makanan sederhana untuk diri sendiri dan keluarga untuk mendapatkan respon."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KTB-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Persiapan Pengolahan (mise en place)",
+   "jp": 36,
+   "tujuan": [
+    "Memahami aneka bahan makanan yang ada di sekelilingnya atau tempat tinggal.",
+    "Menerapkan peralatan sederhana sesuai dengan fungsi dan jenisnya.",
+    "Menerapkan sanitasi hygiene untuk pribadi, lingkungan, dan makanan secara sederhana.",
+    "Memahami zat-zat gizi dalam bahan makanan yang meliputi bahan pangan nabati dan hewani.",
+    "Memahami bahan tambahan makanan pewarna, pemanis, perisa, pengenyal, pengawet."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KTB-K5-02",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pengolahan Makanan",
+   "jp": 36,
+   "tujuan": [
+    "Menerapkan teknik olah panas basah untuk keperluan diri dan keluarga dengan memperhatikan keselamatan dan kesehatan kerja.",
+    "Menerapkan teknik olah panas kering untuk keperluan diri dan keluarga dengan memperhatikan keselamatan dan kesehatan kerja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KTB-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Penyajian Makanan",
+   "jp": 36,
+   "tujuan": [
+    "Menerapkan porsi standar penyajian makanan dengan memperhatikan kerapian dan kebersihan penyajian makanan.",
+    "Menggunakan alat saji sesuai dengan fungsinya.",
+    "Menerapkan penggunaan garnis sesuai dengan jenis dan porsi makanan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-KTB-K6-04",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Wirausaha Bidang Boga",
+   "jp": 28,
+   "tujuan": [
+    "Menampilkan produk dari berbagai bahan makanan yang diolah dengan teknik panas basah dan panas kering.",
+    "Menunjukkan kelebihan produk makanan yang diolah kepada masyarakat sekitar."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,883 @@
+{
+ "kode": "SB",
+ "nama": "Seni dan Budaya",
+ "mapel": "seni",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-MUS-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bermain dan Bernyanyi",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi lagu nasional dan lagu daerah melalui kegiatan bernyanyi bersama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MUS-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tepuk Tangan dan Entakkan Kakimu",
+   "cabang": "Seni Musik",
+   "jp": 15,
+   "tujuan": [
+    "Mengidentifikasi unsur tempo dan ketukan.",
+    "Mengimitasi pulsa, ketukan, tempo, dan pola irama sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MUS-K1-03",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Dengarkan dan Bunyikan",
+   "cabang": "Seni Musik",
+   "jp": 15,
+   "tujuan": [
+    "Mengidentifikasi warna bunyi dan nada.",
+    "Mengimitasi bunyi bernada serta susunan nada sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-MUS-K1-04",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Mari Bermain Musik",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi lagu dalam berbagai tempo dan birama.",
+    "Merespons permainan imitasi bunyi dan bernyanyi bersama.",
+    "Mengekspresikan nyanyian menggunakan anggota tubuh.",
+    "Mempraktikkan lagu dolanan, lagu daerah, dan lagu nasional yang berdampak positif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Eksplorasi Media Berkarya Seni Rupa",
+   "cabang": "Seni Rupa",
+   "jp": 18,
+   "tujuan": [
+    "Menggunakan variasi alat dan bahan yang tersedia di lingkungan sekitar untuk berkarya secara tepat dan aman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Menceritakan Hasil Pengamatan",
+   "cabang": "Seni Rupa",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan hasil pengamatan bentuk, garis, dan warna di lingkungan sekitar menggunakan bahasa sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K1-03",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Menyimpulkan Karakteristik Alat dan Bahan",
+   "cabang": "Seni Rupa",
+   "jp": 9,
+   "tujuan": [
+    "Menyimpulkan persamaan, perbedaan, dan karakteristik alat serta bahan yang digunakan dalam berkarya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K1-04",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menyimpulkan Hasil Temuan Tiga Unsur Rupa di Sekitar",
+   "cabang": "Seni Rupa",
+   "jp": 18,
+   "tujuan": [
+    "Menyimpulkan hasil temuan tentang garis, bentuk, dan warna di lingkungan sekitar serta menerapkannya dalam karya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Musik dan Unsurnya",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Mengidentifikasi tempo, warna suara, dan tinggi-rendah nada melalui lagu.",
+    "Mengenal lagu nasional, lagu daerah, dan lagu populer anak.",
+    "Membedakan alat musik melodis, ritmis, dan bunyi tubuh.",
+    "Merespons unsur musik melalui gerak, nyanyian, dan komentar sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Bermain Melalui Musik",
+   "cabang": "Seni Musik",
+   "jp": 8,
+   "tujuan": [
+    "Mengimitasi melodi dan ritme sederhana.",
+    "Bernyanyi serta bermain musik menggunakan alat melodis, ritmis, dan tubuh.",
+    "Memberikan respons musikal dan verbal terhadap praktik bermusik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Berkreasi dengan Alat Musik Sederhana",
+   "cabang": "Seni Musik",
+   "jp": 8,
+   "tujuan": [
+    "Mengenali jenis alat musik, cara memainkan, dan cara merawatnya.",
+    "Mengimitasi pola irama menggunakan alat musik sederhana.",
+    "Membedakan bunyi ritmis dan melodis serta mengenali timbre alat musik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K2-04",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Menggali Kekuatan Bunyi",
+   "cabang": "Seni Musik",
+   "jp": 16,
+   "tujuan": [
+    "Mengidentifikasi bunyi alam, lingkungan, dan anggota tubuh.",
+    "Mengeksplorasi bunyi melodis dan ritmis.",
+    "Mengembangkan pola bunyi sederhana untuk mengiringi lagu anak.",
+    "Menjaga kesehatan pendengaran saat bereksplorasi bunyi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K2-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Bermain Alat Musik Ensambel",
+   "cabang": "Seni Musik",
+   "jp": 11,
+   "tujuan": [
+    "Bernyanyi bersama menggunakan lagu anak dan lagu daerah dengan birama berbeda.",
+    "Memainkan alat musik sederhana dalam ensambel.",
+    "Menjaga tempo, peran, dan keseimbangan bunyi dalam kelompok.",
+    "Menunjukkan kerja sama, disiplin, dan apresiasi dalam pertunjukan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bermain dengan Garis, Bidang, dan Warna",
+   "cabang": "Seni Rupa",
+   "jp": 11,
+   "tujuan": [
+    "Mengelompokkan dan menggunakan garis, bidang, serta warna dalam karya.",
+    "Mengenali warna hangat dan sejuk.",
+    "Membuat komposisi dua dimensi berdasarkan pengamatan lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Berpendapat Mengenai Karya Seni Rupa",
+   "cabang": "Seni Rupa",
+   "jp": 4,
+   "tujuan": [
+    "Mengamati unsur garis, bidang, dan warna pada karya seni.",
+    "Menyampaikan pendapat tentang karya secara santun dan sederhana.",
+    "Mendengarkan serta menghargai tanggapan orang lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Menggali Ide untuk Berkarya",
+   "cabang": "Seni Rupa",
+   "jp": 4,
+   "tujuan": [
+    "Menemukan ide karya dari pengalaman dan lingkungan sekitar.",
+    "Mengembangkan beberapa alternatif gagasan melalui sketsa atau cerita visual.",
+    "Memilih gagasan yang akan diwujudkan menjadi karya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Eksplorasi Teknik, Alat, dan Bahan untuk Berkarya",
+   "cabang": "Seni Rupa",
+   "jp": 7,
+   "tujuan": [
+    "Mengenali fungsi dan cara aman menggunakan alat serta bahan seni.",
+    "Mengeksplorasi teknik menggambar, mewarnai, menggunting, menempel, dan membentuk.",
+    "Memilih teknik, alat, dan bahan sesuai gagasan karya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K2-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Berkarya Seni Dua Dimensi dan Tiga Dimensi",
+   "cabang": "Seni Rupa",
+   "jp": 6,
+   "tujuan": [
+    "Membedakan karya dua dimensi dan tiga dimensi.",
+    "Memilih serta mengurutkan langkah berkarya.",
+    "Menyiapkan alat dan bahan berdasarkan rencana karya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Berkreasi Karya Seni Rupa",
+   "cabang": "Seni Rupa",
+   "jp": 11,
+   "tujuan": [
+    "Membuat karya dua dimensi menggunakan teknik yang dipilih.",
+    "Membuat karya tiga dimensi menggunakan teknik yang dipilih.",
+    "Menyelesaikan karya secara mandiri atau bekerja sama dengan memperhatikan kerapian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Pengalaman dan Perasaan Berkreasi Seni Rupa",
+   "cabang": "Seni Rupa",
+   "jp": 4,
+   "tujuan": [
+    "Menceritakan pengalaman selama proses berkarya.",
+    "Mengungkapkan perasaan melalui kata, gambar, atau gestur.",
+    "Mengidentifikasi bagian proses yang menyenangkan, menantang, dan perlu diperbaiki."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hal Baik dari Sebuah Karya Seni",
+   "cabang": "Seni Rupa",
+   "jp": 6,
+   "tujuan": [
+    "Menjelaskan dampak suatu karya terhadap diri sendiri.",
+    "Menemukan pesan atau hal baik dalam karya.",
+    "Memberikan apresiasi dan saran sederhana secara santun.",
+    "Menunjukkan kepedulian terhadap lingkungan dan orang lain melalui karya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mari Mendengar dan Mainkan!",
+   "cabang": "Seni Musik",
+   "jp": 15,
+   "tujuan": [
+    "Mengenali bentuk, warna bunyi, teknik, dan penyajian alat musik perkusi.",
+    "Mengenali, menirukan, menata, dan mengembangkan pola ritme sederhana.",
+    "Membuat alat musik perkusi dari bahan sekitar dengan memperhatikan pelestarian lingkungan.",
+    "Memainkan alat musik perkusi sederhana dengan percaya diri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Coba Dengarkan dan Tirukan!",
+   "cabang": "Seni Musik",
+   "jp": 15,
+   "tujuan": [
+    "Mengenali dan menirukan tangga nada diatonik mayor, minor, dan tangga nada Nusantara.",
+    "Menata serta mengembangkan melodi sederhana melalui nyanyian dan alat musik melodis.",
+    "Mendemonstrasikan kemampuan bermusik dengan penghayatan dan ekspresi yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K3-03",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Ayo Berlatih!",
+   "cabang": "Seni Musik",
+   "jp": 20,
+   "tujuan": [
+    "Mengidentifikasi unsur dan peran dalam pertunjukan musik.",
+    "Memilih peran sesuai minat serta kemampuan dan bekerja sama menyelesaikan masalah selama latihan.",
+    "Membiasakan latihan musik secara mandiri atau berkelompok untuk menyiapkan pertunjukan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K3-04",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Buat Musiknya dan Tampilkan!",
+   "cabang": "Seni Musik",
+   "jp": 16,
+   "tujuan": [
+    "Mengidentifikasi dan menghargai keberagaman bentuk seni pertunjukan Indonesia.",
+    "Merancang pertunjukan seni dengan menentukan tema, penampil, tata artistik, serta pembagian peran.",
+    "Mengolaborasikan musik dengan tari, teater, puisi, atau bentuk seni lain dalam pertunjukan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Seni Rupa di Sekitarku",
+   "cabang": "Seni Rupa",
+   "jp": 8,
+   "tujuan": [
+    "Mengidentifikasi titik, garis, bidang, bentuk, dan warna pada benda di sekitar.",
+    "Menyampaikan pendapat mengenai kelebihan karya diri sendiri.",
+    "Mengenali karakteristik alat tulis, alat potong, alat tempel, dan pewarna kering."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Bicara tentang Karya",
+   "cabang": "Seni Rupa",
+   "jp": 8,
+   "tujuan": [
+    "Mengidentifikasi unsur rupa dalam karya diri dan karya orang lain.",
+    "Menggunakan kosakata seni rupa sederhana untuk menjelaskan karya.",
+    "Memberikan tanggapan dan apresiasi terhadap karya secara positif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Berkreasi dengan Warna",
+   "cabang": "Seni Rupa",
+   "jp": 8,
+   "tujuan": [
+    "Mengenali karakteristik warna serta alat dan bahan pewarna.",
+    "Menerapkan prosedur penggunaan alat dan bahan berkarya dua dimensi secara tepat dan aman.",
+    "Mengekspresikan pengalaman serta lingkungan sekitar melalui eksplorasi warna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K3-04",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kisah Gunting dan Tempel",
+   "cabang": "Seni Rupa",
+   "jp": 9,
+   "tujuan": [
+    "Mengenali karakteristik alat potong, alat tempel, dan bahan kolase.",
+    "Menerapkan prosedur menggunting dan menempel secara tepat serta aman.",
+    "Membuat karya kolase yang merespons pengalaman atau lingkungan sekitar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Eksplorasi Membuat Bentuk 3 Dimensi: Hewan di Sekitarku",
+   "cabang": "Seni Rupa",
+   "jp": 9,
+   "tujuan": [
+    "Mengidentifikasi bentuk dan ciri khas hewan Indonesia melalui pengamatan.",
+    "Membuat karya tiga dimensi berdasarkan pengalaman pribadi dan pengamatan lingkungan melalui tahapan mengamati, menirukan, dan memodifikasi.",
+    "Mengapresiasi karya teman serta menunjukkan kerja sama dan kepedulian terhadap pemanfaatan bahan bekas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Irama dan Ragam Alat Musik",
+   "cabang": "Seni Musik",
+   "jp": 15,
+   "tujuan": [
+    "Mengidentifikasi karakteristik ragam alat musik dan bunyi yang dihasilkannya.",
+    "Mengimitasi tempo menggunakan alat musik ritmis atau melodis.",
+    "Mengimitasi pola irama dan pola bunyi menggunakan anggota tubuh atau alat musik.",
+    "Memainkan pola irama sederhana secara individu dan kelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Birama dan Bunyi",
+   "cabang": "Seni Musik",
+   "jp": 15,
+   "tujuan": [
+    "Membaca dan mengimitasi irama dalam partitur notasi angka.",
+    "Mengidentifikasi serta mempraktikkan birama 2/4, 3/4, dan 4/4.",
+    "Menggunakan dinamika dan gerakan dirigen dalam lagu.",
+    "Memainkan dasar-dasar alat musik melodis serta memberikan umpan balik dengan istilah musik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K4-03",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Melodi dan Notasi Angka",
+   "cabang": "Seni Musik",
+   "jp": 13,
+   "tujuan": [
+    "Mengidentifikasi dan mengimitasi nada dalam notasi angka.",
+    "Membaca serta menyanyikan pola melodi dalam lagu anak.",
+    "Mempraktikkan harmoni dasar menggunakan akor primer.",
+    "Memainkan harmonisasi lagu dalam format ansambel serta merawat instrumen."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K4-04",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Musik Kreasi",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Mengembangkan pola irama menggunakan anggota tubuh atau alat musik ritmis.",
+    "Mengembangkan pola irama menggunakan alat musik melodis yang tersedia.",
+    "Menyusun dan menampilkan kreasi musik sederhana secara berkelompok.",
+    "Menjalankan praktik bermusik yang memberikan dampak positif bagi diri dan lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Menggambar Sketsa",
+   "cabang": "Seni Rupa",
+   "jp": 5,
+   "tujuan": [
+    "Menggambar sketsa yang terinspirasi dari pengalaman.",
+    "Menggambar bentuk dengan proporsi yang sesuai.",
+    "Menerapkan komposisi yang seimbang dalam sketsa.",
+    "Menambahkan keterangan pendukung pada rancangan sketsa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Menelaah Karakteristik Alat dan Bahan",
+   "cabang": "Seni Rupa",
+   "jp": 6,
+   "tujuan": [
+    "Menelaah karakteristik alat dan bahan berkarya berdasarkan ketersediaan lingkungan.",
+    "Membedakan bahan lunak dan bahan keras untuk karya dua atau tiga dimensi.",
+    "Membedakan pewarna kering dan pewarna basah.",
+    "Memilih alat menggambar, membentuk, memotong, dan mengukur secara aman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Mengkreasikan Karya Seni Rupa Dua Dimensi dan Tiga Dimensi",
+   "cabang": "Seni Rupa",
+   "jp": 13,
+   "tujuan": [
+    "Membuat karya dua atau tiga dimensi dengan menerapkan lima unsur rupa.",
+    "Menerapkan prinsip keseimbangan dalam komposisi karya.",
+    "Memilih teknik, alat, dan bahan sesuai gagasan karya.",
+    "Mempresentasikan proses dan hasil karya secara santun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K4-04",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Membuat Konstruksi Sederhana",
+   "cabang": "Seni Rupa",
+   "jp": 11,
+   "tujuan": [
+    "Merancang konstruksi sederhana berdasarkan gagasan dan kebutuhan.",
+    "Mengidentifikasi bentuk geometris serta prinsip kekokohan konstruksi.",
+    "Menggunakan alat dan bahan secara tepat, aman, dan hemat.",
+    "Membuat miniatur bangunan sederhana melalui proses komposisi bentuk."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menanggapi Karya Seni Rupa",
+   "cabang": "Seni Rupa",
+   "jp": 7,
+   "tujuan": [
+    "Mengamati tema, pesan, dan unsur visual pada karya seni rupa.",
+    "Menjelaskan perasaan atau tanggapan yang muncul setelah melihat karya.",
+    "Menemukan nilai positif karya bagi diri sendiri dan lingkungan terdekat.",
+    "Memberikan umpan balik terhadap karya secara santun melalui jurnal visual."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat Karya Seni yang Berdampak",
+   "cabang": "Seni Rupa",
+   "jp": 11,
+   "tujuan": [
+    "Merancang karya seni rupa yang mengandung nilai positif.",
+    "Membuat karya dua atau tiga dimensi yang merespons lingkungan sekitar.",
+    "Menjelaskan muatan positif dan dampak yang diharapkan dari karya.",
+    "Mempresentasikan karya pribadi atau kelompok secara bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SMU-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Alat Musik Ritmis dan Melodis",
+   "cabang": "Seni Musik",
+   "jp": 14,
+   "tujuan": [
+    "Mengidentifikasi ciri dan bunyi alat musik ritmis.",
+    "Mengidentifikasi ciri dan bunyi alat musik melodis.",
+    "Memadukan alat musik ritmis dan melodis.",
+    "Menggunakan unsur nada, irama, dan melodi dalam kegiatan bermusik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SMU-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Unsur-Unsur Musik",
+   "cabang": "Seni Musik",
+   "jp": 14,
+   "tujuan": [
+    "Menjelaskan unsur nada, irama, dan melodi.",
+    "Menjelaskan nilai not dan tanda birama.",
+    "Menjelaskan interval dan tangga nada.",
+    "Mengeksplorasi pola irama, tempo, dan melodi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SMU-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Apresiasi Musik",
+   "cabang": "Seni Musik",
+   "jp": 14,
+   "tujuan": [
+    "Memahami istilah musik yang digunakan dalam pertunjukan.",
+    "Mengidentifikasi unsur dan alat musik dalam pertunjukan.",
+    "Menceritakan pengalaman bermusik melalui lisan, tulisan, atau gambar.",
+    "Memberikan apresiasi dan penilaian yang santun terhadap penampilan musik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SMU-K5-04",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Bermain Alat Musik Sederhana",
+   "cabang": "Seni Musik",
+   "jp": 14,
+   "tujuan": [
+    "Mengeksplorasi bunyi benda di lingkungan sekitar.",
+    "Menggunakan benda sekitar sebagai alat musik ritmis.",
+    "Menggunakan anggota tubuh sebagai sumber bunyi.",
+    "Memainkan pola irama sederhana secara individu dan kelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SMU-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menyanyikan Lagu",
+   "cabang": "Seni Musik",
+   "jp": 14,
+   "tujuan": [
+    "Menjelaskan organ tubuh penghasil suara.",
+    "Menerapkan postur, pernapasan, artikulasi, dan intonasi.",
+    "Menyanyikan lagu populer bertema anak dan lagu daerah.",
+    "Menyanyikan lagu daerah dalam paduan suara."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SMU-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat Kreasi Musik Sederhana",
+   "cabang": "Seni Musik",
+   "jp": 14,
+   "tujuan": [
+    "Merancang dan membuat alat musik melodis sederhana dari material sekitar.",
+    "Menguji dan memperbaiki bunyi alat musik buatan.",
+    "Menyusun kreasi musik sederhana berbasis lagu daerah.",
+    "Memainkan dan menampilkan kreasi musik secara kelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SRP-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Unsur dan Prinsip Seni Rupa di Sekitar Kita",
+   "cabang": "Seni Rupa",
+   "jp": 4,
+   "tujuan": [
+    "Memahami unsur rupa dan prinsip desain.",
+    "Menemukan unsur seni rupa pada benda di lingkungan sekitar.",
+    "Mengidentifikasi prinsip ritme pada objek.",
+    "Menggambar objek sekitar dengan menerapkan prinsip ritme."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SRP-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Mengeksplorasi Ritme dalam Objek di Sekitar Kita",
+   "cabang": "Seni Rupa",
+   "jp": 4,
+   "tujuan": [
+    "Menemukan ritme dalam karya atau benda sekitar.",
+    "Membandingkan ritme berdasarkan unsur visual.",
+    "Menguraikan pola pengulangan pada karya.",
+    "Menggambar bentuk atau objek dengan menerapkan ritme."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SRP-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Menggambar Objek dengan Proporsi dan Komposisi",
+   "cabang": "Seni Rupa",
+   "jp": 4,
+   "tujuan": [
+    "Menemukan prinsip proporsi dan komposisi pada karya atau objek.",
+    "Membandingkan karya berdasarkan proporsi dan komposisi.",
+    "Menyimpulkan penerapan proporsi dan komposisi.",
+    "Menggambar objek dengan proporsi dan komposisi yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SRP-K5-04",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengeksplorasi Simpul dan Berkarya Makrame",
+   "cabang": "Seni Rupa",
+   "jp": 4,
+   "tujuan": [
+    "Menunjukkan produk seni dari teknik simpul.",
+    "Menganalisis jenis dan teknik simpul makrame.",
+    "Memilih bahan yang sesuai.",
+    "Merancang dan menciptakan karya makrame."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SRP-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Mengeksplorasi dan Berkarya Anyaman",
+   "cabang": "Seni Rupa",
+   "jp": 4,
+   "tujuan": [
+    "Mengidentifikasi benda atau karya dengan teknik anyaman.",
+    "Menguraikan bahan dan memilih alat menganyam.",
+    "Menjelaskan tahapan pembuatan karya anyaman.",
+    "Membuat cendera mata anyaman secara kreatif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SRP-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Berkarya Seni Rupa dari Limbah",
+   "cabang": "Seni Rupa",
+   "jp": 4,
+   "tujuan": [
+    "Menemukan dan mengelompokkan limbah di lingkungan sekitar.",
+    "Menyeleksi limbah yang aman sebagai bahan karya.",
+    "Menjelaskan tahapan pembuatan karya dari limbah.",
+    "Merancang dan menciptakan karya seni dari limbah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bernyanyi dengan Baik",
+   "cabang": "Seni Musik",
+   "jp": 13,
+   "tujuan": [
+    "Menunjukkan kepekaan terhadap unsur musik dalam bernyanyi.",
+    "Menerapkan teknik vokal secara bertahap dan rutin.",
+    "Memahami simbol not angka atau not balok yang dibutuhkan untuk latihan mandiri.",
+    "Mengamati dan merekam pengalaman bernyanyi lagu daerah dan modern."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Bermain Alat Musik",
+   "cabang": "Seni Musik",
+   "jp": 13,
+   "tujuan": [
+    "Menunjukkan kepekaan terhadap jenis dan fungsi alat musik.",
+    "Mengalami proses memainkan alat musik tradisional dan modern.",
+    "Mempraktikkan alat musik secara bertahap dengan teknik yang benar.",
+    "Merekam pengalaman bermain alat musik secara individu atau kelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K6-03",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Membuat Karya Musik Sederhana",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Menunjukkan kepekaan terhadap unsur dan karya musik.",
+    "Memahami dasar notasi musik untuk latihan mandiri.",
+    "Membuat karya musik sederhana secara bertahap.",
+    "Mendokumentasikan karya musik sederhana individu atau kelompok."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SM-K6-04",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menampilkan Karya Musik",
+   "cabang": "Seni Musik",
+   "jp": 12,
+   "tujuan": [
+    "Mengapresiasi pertunjukan karya musik.",
+    "Memahami proses persiapan dan pelaksanaan pementasan musik.",
+    "Menampilkan karya musik secara bertahap dan bertanggung jawab.",
+    "Merekam pengalaman menampilkan karya musik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Menemukan Keindahan di Sekitar Kita",
+   "cabang": "Seni Rupa",
+   "jp": 10,
+   "tujuan": [
+    "Menganalisis hubungan unsur seni rupa dan prinsip desain dalam komposisi visual.",
+    "Menggunakan kosakata seni rupa yang sesuai dalam menyampaikan pendapat atau ulasan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Belajar dari Karya Orang Lain",
+   "cabang": "Seni Rupa",
+   "jp": 9,
+   "tujuan": [
+    "Menyampaikan apresiasi terhadap karya diri dan teman dengan sikap terbuka dan kosakata seni rupa yang tepat.",
+    "Mengekspresikan gagasan dan perasaan dalam karya dua dimensi dengan teknik, alat, dan bahan yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Ideku, Gagasanku",
+   "cabang": "Seni Rupa",
+   "jp": 9,
+   "tujuan": [
+    "Mengekspresikan gagasan dan perasaan dalam karya tiga dimensi secara kreatif dan orisinal dengan bahan sekitar.",
+    "Merefleksikan proses berkarya untuk memahami perkembangan diri dan meningkatkan kualitas karya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K6-04",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Karya yang Mewakili Diriku",
+   "cabang": "Seni Rupa",
+   "jp": 9,
+   "tujuan": [
+    "Menemukan ide dari pengalaman, hobi, atau hal yang disukai sebagai dasar karya yang mewakili perasaan dan harapan.",
+    "Merancang sketsa kreatif tiga dimensi dengan teknik, alat, dan bahan yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SR-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Aku Seniman Cilik",
+   "cabang": "Seni Rupa",
+   "jp": 9,
+   "tujuan": [
+    "Memamerkan karya seni rupa yang mencerminkan minat, perasaan, dan harapan secara kreatif.",
+    "Menyampaikan apresiasi lisan atau tulisan terhadap karya diri dan teman dengan kosakata seni rupa yang sesuai."
+   ]
+  }
+ ]
+}

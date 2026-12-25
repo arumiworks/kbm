@@ -2,6 +2,10 @@
   "id": "informatika-d-7-pola-tenun",
   "status": "contoh",
   "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SMP-2026-R1-INF-K7-01",
+    "SIGRAK-SMP-2026-R1-INF-K7-08"
+  ],
   "perubahan": [
     {
       "versi": "1.0.0",

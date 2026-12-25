@@ -1,0 +1,766 @@
+{
+ "kode": "PAKT",
+ "nama": "Pendidikan Agama Katolik dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aku Dicintai Tuhan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan bahwa dirinya diciptakan dan dicintai Tuhan.",
+    "Murid mampu menceritakan identitas dirinya.",
+    "Murid mampu mengungkapkan syukur karena dicintai Tuhan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tubuhku yang Berguna",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan anggota tubuh dan kegunaannya.",
+    "Murid mampu menjelaskan bahwa tubuh adalah anugerah Tuhan.",
+    "Murid mampu menunjukkan cara merawat tubuh."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tuhan Menciptakan Langit, Bumi, dan Seluruh Isinya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah penciptaan secara sederhana.",
+    "Murid mampu menyebutkan ciptaan Tuhan di langit dan di bumi.",
+    "Murid mampu mengungkapkan syukur atas ciptaan Tuhan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Tanda Salib dan Doa Bapa Kami",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu membuat tanda salib dengan benar.",
+    "Murid mampu mengucapkan doa Bapa Kami."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-05",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Keluargaku",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan anggota keluarganya.",
+    "Murid mampu menunjukkan sikap saling menyayangi dalam keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Nuh dan Abraham, Tokoh Iman Perjanjian Lama",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Nuh.",
+    "Murid mampu menceritakan kisah panggilan Abraham.",
+    "Murid mampu menyebutkan teladan iman Nuh dan Abraham."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Kelahiran Tuhan Yesus",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah kelahiran Tuhan Yesus.",
+    "Murid mampu menyebutkan tokoh-tokoh dalam kisah kelahiran Yesus.",
+    "Murid mampu mengungkapkan sukacita Natal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Doa Salam Maria dan Kemuliaan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengucapkan doa Salam Maria.",
+    "Murid mampu mengucapkan doa Kemuliaan.",
+    "Murid mampu berdoa bersama dengan sikap yang baik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-09",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Teman-teman dan Sekolahku",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan teman-teman dan lingkungan sekolahnya.",
+    "Murid mampu menjelaskan sekolah sebagai tempat mengembangkan diri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K1-10",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Bekerja Sama dengan Keluarga dan Teman",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh kerja sama dengan keluarga dan teman.",
+    "Murid mampu mempraktikkan kerja sama sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Merawat Tubuhku",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan cara merawat tubuh.",
+    "Murid mampu menjelaskan alasan merawat tubuh sebagai anugerah Tuhan.",
+    "Murid mampu membiasakan hidup bersih dan sehat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Ishak dan Yakub",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Ishak.",
+    "Murid mampu menceritakan kisah Yakub.",
+    "Murid mampu menyebutkan teladan dari Ishak dan Yakub."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Kisah Tiga Orang Majus",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah tiga orang Majus.",
+    "Murid mampu menyebutkan persembahan orang Majus.",
+    "Murid mampu menjelaskan makna mempersembahkan yang terbaik bagi Tuhan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Melaksanakan Perintah Allah",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh perintah Allah.",
+    "Murid mampu menunjukkan ketaatan pada perintah Allah dalam hidup sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-05",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Hidup Rukun dengan Tetangga",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh hidup rukun dengan tetangga.",
+    "Murid mampu menunjukkan sikap ramah kepada tetangga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Masa Kanak-kanak Yesus di Nazaret",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kehidupan Yesus di Nazaret.",
+    "Murid mampu menyebutkan teladan Yesus kepada orang tua.",
+    "Murid mampu meneladani Yesus dalam keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Yesus di Bait Allah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Yesus dipersembahkan di Bait Allah.",
+    "Murid mampu menceritakan kisah Yesus di Bait Allah pada umur 12 tahun.",
+    "Murid mampu menjelaskan pentingnya rumah Tuhan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Doa Pujian, Syukur, dan Permohonan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membedakan doa pujian, syukur, dan permohonan.",
+    "Murid mampu menyusun doa sederhana.",
+    "Murid mampu membiasakan diri berdoa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-09",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Rumah dan Sekolah Tempat Aku Berkembang",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan rumah dan sekolah sebagai tempat mengembangkan potensi diri.",
+    "Murid mampu menyebutkan potensi dirinya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K2-10",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Bergotong Royong Merawat Lingkungan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti gotong royong.",
+    "Murid mampu ikut bergotong royong merawat lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aku Tumbuh dan Berkembang",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan dirinya sebagai pribadi yang tumbuh dan berkembang.",
+    "Murid mampu menyebutkan perubahan pada dirinya.",
+    "Murid mampu mewujudkan iman dengan perbuatan baik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Yusuf dan Musa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Yusuf.",
+    "Murid mampu menceritakan kisah Musa.",
+    "Murid mampu menjelaskan karya keselamatan Allah melalui Yusuf dan Musa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Sepuluh Perintah Allah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan Sepuluh Perintah Allah.",
+    "Murid mampu menjelaskan Sepuluh Perintah Allah sebagai pedoman hidup.",
+    "Murid mampu memberi contoh pelaksanaan perintah Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Sakramen Baptis",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan makna Sakramen Baptis.",
+    "Murid mampu menyebutkan tanda-tanda dalam Sakramen Baptis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-05",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Menghormati Pemimpin Masyarakat",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan pemimpin di masyarakat.",
+    "Murid mampu menunjukkan sikap menghormati pemimpin masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Aku Pribadi yang Unik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan keunikan dirinya.",
+    "Murid mampu menyebutkan kemampuan yang ingin ia kembangkan.",
+    "Murid mampu bersyukur atas keunikan dirinya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Yosua Memimpin ke Tanah Terjanji",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah bangsa Israel memasuki tanah terjanji.",
+    "Murid mampu menyebutkan teladan Yosua.",
+    "Murid mampu menjelaskan kesetiaan Allah pada janji-Nya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Sakramen Ekaristi",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan makna Sakramen Ekaristi.",
+    "Murid mampu menyebutkan bagian-bagian Perayaan Ekaristi.",
+    "Murid mampu menunjukkan sikap hormat dalam Perayaan Ekaristi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-09",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Menghargai Tradisi Masyarakat",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan tradisi di masyarakat sekitarnya.",
+    "Murid mampu menunjukkan sikap menghargai tradisi masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K3-10",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Mewujudkan Iman dengan Perbuatan Baik",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan contoh perbuatan baik sebagai wujud iman.",
+    "Murid mampu melakukan perbuatan baik bersama orang lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Samuel, Saul, dan Daud",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Samuel.",
+    "Murid mampu menceritakan kisah Saul dan Daud.",
+    "Murid mampu menjelaskan bahwa Allah memberkati pemimpin Israel."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Yesus Pemenuhan Janji Allah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan janji Allah tentang Mesias.",
+    "Murid mampu menjelaskan Yesus sebagai pemenuhan janji Allah.",
+    "Murid mampu menceritakan pembaptisan Yesus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Sakramen Tobat",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan makna Sakramen Tobat.",
+    "Murid mampu menyebutkan langkah-langkah Sakramen Tobat.",
+    "Murid mampu menunjukkan sikap mau memperbaiki diri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Menghormati Orang Tua",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya menghormati orang tua.",
+    "Murid mampu menunjukkan rasa hormat terhadap orang tua."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-05",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Mengembangkan Keunikan Diri bersama Orang Lain",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya mengembangkan diri bersama orang lain.",
+    "Murid mampu menunjukkan kesediaan mengembangkan kemampuan bersama teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Yesus Mewartakan Kerajaan Allah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan Kerajaan Allah yang diwartakan Yesus.",
+    "Murid mampu menceritakan perumpamaan dan mukjizat Yesus.",
+    "Murid mampu menyebutkan teladan Yesus dalam perkataan dan perbuatan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Doa Pribadi dan Doa Bersama",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membedakan doa pribadi dan doa bersama.",
+    "Murid mampu mengungkapkan rasa syukur dalam doa.",
+    "Murid mampu memimpin doa bersama sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Mewujudkan Doa dalam Hidup Sehari-hari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan hubungan doa dan tindakan.",
+    "Murid mampu mewujudkan makna doa melalui sikap dan tindakan.",
+    "Murid mampu merencanakan tindakan nyata dari doanya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-09",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Menghormati Hidup Pribadi dan Milik Orang Lain",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya menghormati hidup dan milik orang lain.",
+    "Murid mampu menunjukkan sikap menghormati milik orang lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K4-10",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Melestarikan Lingkungan Alam",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya melestarikan lingkungan alam.",
+    "Murid mampu melakukan kegiatan sederhana melestarikan lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Laki-laki dan Perempuan Citra Allah",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan manusia sebagai citra Allah.",
+    "Murid mampu menjelaskan laki-laki dan perempuan sederajat dan saling melengkapi.",
+    "Murid mampu menunjukkan sikap saling menghargai antara laki-laki dan perempuan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Daud, Salomo, dan Ester",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan perjuangan Daud sebagai pemimpin yang tangguh.",
+    "Murid mampu menceritakan kebijaksanaan Salomo.",
+    "Murid mampu menceritakan keberanian Ester."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Maria dan Elisabet",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Maria menerima kabar gembira.",
+    "Murid mampu menceritakan kisah Maria mengunjungi Elisabet.",
+    "Murid mampu meneladani kesetiaan dan sikap berserah kepada Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Terlibat dalam Hidup Menggereja",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan bentuk keterlibatan dalam kehidupan menggereja.",
+    "Murid mampu menunjukkan keterlibatan dalam kegiatan gereja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-05",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Terlibat Aktif dalam Pelestarian Lingkungan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya terlibat aktif dalam pelestarian lingkungan.",
+    "Murid mampu merencanakan aksi pelestarian lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Yesus Taat kepada Allah dan Mengajarkan Pengampunan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan ketaatan Yesus kepada Allah.",
+    "Murid mampu menceritakan ajaran Yesus tentang pengampunan.",
+    "Murid mampu menceritakan Yesus memanggil orang berdosa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Sengsara, Wafat, dan Kebangkitan Yesus",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah sengsara dan wafat Yesus.",
+    "Murid mampu menceritakan kebangkitan Yesus.",
+    "Murid mampu menjelaskan makna Paskah bagi orang beriman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Roh Kudus Menjiwai Gereja",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan peristiwa Pentakosta.",
+    "Murid mampu menjelaskan kehidupan bersama yang dijiwai Roh Kudus.",
+    "Murid mampu menyebutkan karunia Roh Kudus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-09",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hak dan Kewajiban sebagai Warga Negara",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan hak dan kewajibannya sebagai warga negara.",
+    "Murid mampu menunjukkan sikap melaksanakan kewajiban."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K5-10",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Jujur dan Bertindak menurut Hati Nurani",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan peran hati nurani.",
+    "Murid mampu menunjukkan sikap jujur dalam hidup sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Nabi Elia, Amos, dan Yesaya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan perjuangan Nabi Elia menobatkan bangsa Israel.",
+    "Murid mampu menceritakan Nabi Amos sebagai pejuang keadilan.",
+    "Murid mampu menceritakan nubuat Nabi Yesaya tentang Juru Selamat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Gereja yang Satu, Kudus, Katolik, dan Apostolik",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan sifat-sifat Gereja.",
+    "Murid mampu menyebutkan contoh sifat Gereja dalam kehidupan.",
+    "Murid mampu menunjukkan sikap sebagai anggota Gereja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Bangga sebagai Bangsa Indonesia",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan alasan bangga sebagai bangsa Indonesia.",
+    "Murid mampu menyebutkan tokoh Katolik yang berjasa bagi bangsa.",
+    "Murid mampu menunjukkan sikap cinta tanah air."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Menegakkan Keadilan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti keadilan.",
+    "Murid mampu menunjukkan sikap adil dalam hidup sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-05",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Roh Kudus Menguatkan Para Rasul",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan Yesus mengutus Roh Kudus.",
+    "Murid mampu menceritakan para rasul yang dikuatkan Roh Kudus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Persekutuan Para Kudus dan Pengampunan Dosa",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan persekutuan para kudus.",
+    "Murid mampu menjelaskan makna pengampunan dosa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Kebangkitan Badan dan Kehidupan Kekal",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan makna kebangkitan badan.",
+    "Murid mampu menjelaskan makna kehidupan kekal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Aku Warga Dunia",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan dirinya sebagai warga dunia.",
+    "Murid mampu menunjukkan kepedulian terhadap sesama di dunia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-09",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Dialog Antarumat Beragama",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya dialog antarumat beragama.",
+    "Murid mampu menunjukkan sikap terbuka dan menghargai umat beragama lain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKT-K6-10",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Mewartakan Kerajaan Allah dengan Perkataan dan Perbuatan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan cara Yesus mewartakan Kerajaan Allah.",
+    "Murid mampu menyusun komitmen mewartakan Kerajaan Allah dalam hidupnya."
+   ]
+  }
+ ]
+}

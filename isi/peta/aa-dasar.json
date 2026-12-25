@@ -1,0 +1,611 @@
+{
+ "kode": "AA",
+ "nama": "Akidah Akhlak",
+ "mapel": "akidah",
+ "jenis": "wajib",
+ "jenjang": [
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-MI-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Dua Kalimah Syahadat",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu melafalkan dan menghafal dua kalimah syahadat.",
+    "Murid mampu menjelaskan arti dua kalimah syahadat.",
+    "Murid mampu menunjukkan sikap meyakini Allah dan Rasul-Nya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kalimah Thayyibah Basmalah dan Hamdalah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal lafal basmalah dan hamdalah.",
+    "Murid mampu menjelaskan arti basmalah dan hamdalah.",
+    "Murid mampu membiasakan membaca basmalah dan hamdalah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Adab Belajar",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi adab belajar.",
+    "Murid mampu menerapkan adab belajar di rumah dan madrasah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kisah Masa Kecil Nabi Muhammad saw.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah masa kecil Nabi Muhammad saw.",
+    "Murid mampu meneladani sifat Nabi Muhammad saw. sejak kecil."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K1-05",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Rukun Iman",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal enam rukun iman.",
+    "Murid mampu menjelaskan arti setiap rukun iman secara sederhana.",
+    "Murid mampu menunjukkan sikap meyakini rukun iman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Hidup Sehat dan Bersih",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi pola hidup sehat dan bersih.",
+    "Murid mampu menerapkan pola hidup sehat dan bersih.",
+    "Murid mampu menjelaskan alasan menjaga kebersihan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Adab Mandi dan Berpakaian",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi adab mandi dan berpakaian.",
+    "Murid mampu menerapkan adab mandi dan berpakaian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Keteladanan Nabi Muhammad saw.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan sifat-sifat mulia Nabi Muhammad saw.",
+    "Murid mampu meneladani sifat Nabi dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Sifat Wajib bagi Allah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan sifat wajib bagi Allah.",
+    "Murid mampu menjelaskan arti sifat wajib bagi Allah secara sederhana.",
+    "Murid mampu menunjukkan sikap mengagungkan Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Taawuz, Jujur, dan Terima Kasih",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal dan menjelaskan taawuz.",
+    "Murid mampu menerapkan sikap jujur.",
+    "Murid mampu menerapkan sikap berterima kasih."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Adab Bersin dan Menguap",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi adab bersin dan menguap.",
+    "Murid mampu menerapkan adab bersin dan menguap."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kisah Nabi Nuh a.s.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Nabi Nuh a.s.",
+    "Murid mampu meneladani kesabaran dan ketaatan Nabi Nuh a.s."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K2-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Iman kepada Malaikat Allah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti iman kepada malaikat.",
+    "Murid mampu menyebutkan nama dan tugas malaikat.",
+    "Murid mampu menunjukkan perilaku beriman kepada malaikat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Asmaulhusna",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan asmaulhusna ar-Rahman, ar-Rahim, al-Malik, al-Quddus, as-Salam, al-Mukmin, al-Muhaimin, dan al-Aziz.",
+    "Murid mampu menemukan contoh asmaulhusna dalam kehidupan.",
+    "Murid mampu meneladani sifat asmaulhusna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Rendah Hati dan Menghindari Malas, Kasar, dan Bohong",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menerapkan sikap rendah hati.",
+    "Murid mampu menjelaskan cara menghindari sikap malas, berkata kasar, dan berbohong."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Adab Makan dan Minum",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi adab makan dan minum.",
+    "Murid mampu menerapkan adab makan dan minum."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Asmaulhusna al-Halim, al-Wahhab, al-Kabir, dan al-'Adhim",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti asmaulhusna al-Halim, al-Wahhab, al-Kabir, dan al-'Adhim.",
+    "Murid mampu menemukan contoh keempat asmaulhusna dalam kehidupan.",
+    "Murid mampu meneladani sifat keempat asmaulhusna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kalimah Thayyibah Subhanallah, Allahu Akbar, dan Masya Allah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal lafal tasbih, takbir, dan masya Allah.",
+    "Murid mampu menjelaskan arti dan waktu membacanya.",
+    "Murid mampu membiasakan kalimah thayyibah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Adab kepada Kedua Orang Tua",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan adab kepada kedua orang tua.",
+    "Murid mampu menerapkan adab kepada kedua orang tua."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kisah Nabi Ibrahim a.s.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Nabi Ibrahim a.s.",
+    "Murid mampu meneladani ketaatan Nabi Ibrahim a.s."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Iman kepada Kitab-kitab Allah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti iman kepada kitab-kitab Allah.",
+    "Murid mampu menyebutkan kitab-kitab Allah dan rasul penerimanya.",
+    "Murid mampu menunjukkan perilaku beriman kepada kitab Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Bersyukur dan Pantang Menyerah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan sikap bersyukur dan pantang menyerah.",
+    "Murid mampu menerapkan sikap bersyukur.",
+    "Murid mampu menerapkan sikap pantang menyerah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Adab kepada Guru",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan adab kepada guru.",
+    "Murid mampu menerapkan adab kepada guru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Kisah Nabi Ismail a.s.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Nabi Ismail a.s.",
+    "Murid mampu meneladani ketaatan Nabi Ismail a.s."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Asmaulhusna as-Sami', al-Bashir, al-Waliy, dan al-'Alim",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti asmaulhusna as-Sami', al-Bashir, al-Waliy, dan al-'Alim.",
+    "Murid mampu menemukan contoh keempat asmaulhusna dalam kehidupan.",
+    "Murid mampu meneladani sifat keempat asmaulhusna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Pemberani, Tolong-menolong, dan Amanah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan sikap pemberani, tolong-menolong, dan amanah.",
+    "Murid mampu menerapkan ketiga sikap tersebut.",
+    "Murid mampu menunjukkan contoh ketiga sikap dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Adab kepada Teman",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan adab kepada teman.",
+    "Murid mampu menerapkan adab kepada teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kisah Kurban Nabi Ibrahim a.s. dan Nabi Ismail a.s.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah kurban Nabi Ibrahim a.s. dan Nabi Ismail a.s.",
+    "Murid mampu menerapkan perilaku taat dari kisah tersebut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Iman kepada Nabi dan Rasul",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti iman kepada nabi dan rasul.",
+    "Murid mampu menyebutkan nama-nama nabi dan rasul.",
+    "Murid mampu menyebutkan sifat wajib rasul."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menghindari Serakah, Kikir, dan Kufur Nikmat",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan sikap serakah, kikir, dan kufur nikmat.",
+    "Murid mampu menjelaskan akibat sikap tersebut.",
+    "Murid mampu menerapkan cara menghindarinya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Adab kepada Orang Tua, Guru, dan Teman dalam Keseharian",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merefleksikan adab kepada orang tua, guru, dan teman.",
+    "Murid mampu menyusun rencana memperbaiki adab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Nabi Ibrahim a.s. dan Nabi Ismail a.s. Membangun Ka'bah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah pembangunan Ka'bah.",
+    "Murid mampu meneladani kerja sama dan ketaatan kedua nabi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Asmaulhusna al-Qawiyy, al-Khabir, al-Muhyi, dan al-Wahid",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti asmaulhusna al-Qawiyy, al-Khabir, al-Muhyi, dan al-Wahid.",
+    "Murid mampu menerapkan perilaku yang mencerminkan keempat asmaulhusna.",
+    "Murid mampu merefleksikan perilakunya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Istigfar dan Hauqalah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti istigfar dan hauqalah.",
+    "Murid mampu menerapkan bacaan istigfar dan hauqalah.",
+    "Murid mampu membiasakan bertobat dan berserah kepada Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Adab Bertamu",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi adab bertamu dan menerima tamu.",
+    "Murid mampu menerapkan adab bertamu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kisah Nabi Musa a.s.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Nabi Musa a.s.",
+    "Murid mampu menerapkan sikap berani dan teguh pendirian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Iman kepada Hari Akhir",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti iman kepada hari akhir.",
+    "Murid mampu menyebutkan peristiwa-peristiwa hari akhir.",
+    "Murid mampu menunjukkan perilaku beriman kepada hari akhir."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Sabar, Disiplin, dan Mandiri",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan sikap sabar, disiplin, dan mandiri.",
+    "Murid mampu menerapkan ketiga sikap tersebut.",
+    "Murid mampu merefleksikan sikapnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Adab kepada Tetangga",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi adab kepada tetangga.",
+    "Murid mampu menerapkan adab kepada tetangga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Kisah Nabi Isa a.s.",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menceritakan kisah Nabi Isa a.s.",
+    "Murid mampu menerapkan sikap sabar dari kisah Nabi Isa a.s."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Asmaulhusna al-Ahad, as-Samad, al-Ghaffar, dan al-Waasi'",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti asmaulhusna al-Ahad, as-Samad, al-Ghaffar, dan al-Waasi'.",
+    "Murid mampu menerapkan perilaku yang mencerminkan keempat asmaulhusna.",
+    "Murid mampu merefleksikan perilakunya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tarji', Tahlil, Pemaaf, dan Tanggung Jawab",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan arti tarji' dan tahlil.",
+    "Murid mampu menerapkan sikap pemaaf dan tanggung jawab.",
+    "Murid mampu merefleksikan sikapnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Adab terhadap Lingkungan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi adab terhadap lingkungan.",
+    "Murid mampu menerapkan adab terhadap lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Qada dan Qadar",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan arti qada dan qadar.",
+    "Murid mampu menunjukkan sikap ikhtiar dan tawakal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Adil dan Bijaksana",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan sikap adil dan bijaksana.",
+    "Murid mampu menerapkan sikap adil dan bijaksana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menghindari Akhlak Tercela",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan sikap pemarah, fasik, pilih kasih, iri hati, dan egois.",
+    "Murid mampu menerapkan cara menghindari akhlak tercela."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Meneladani Nabi Musa a.s. dan Nabi Isa a.s.",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu membandingkan keteladanan Nabi Musa a.s. dan Nabi Isa a.s.",
+    "Murid mampu menyusun rencana meneladani keduanya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-AA-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Adab dalam Kehidupan Bermasyarakat",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan adab bertamu, bertetangga, dan menjaga lingkungan.",
+    "Murid mampu mengomunikasikan pengalaman menerapkan adab."
+   ]
+  }
+ ]
+}

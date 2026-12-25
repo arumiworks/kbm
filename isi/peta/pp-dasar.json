@@ -1,0 +1,360 @@
+{
+ "kode": "PP",
+ "nama": "Pendidikan Pancasila",
+ "mapel": "pancasila",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aku dan Teman-Temanku",
+   "jp": 33,
+   "tujuan": [
+    "Mengenal dan menerima identitas diri.",
+    "Mengidentifikasi perbedaan identitas diri sesuai jenis kelamin.",
+    "Mengenal dan menerapkan aturan di lingkungan bermain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Aku Patuh pada Aturan",
+   "jp": 39,
+   "tujuan": [
+    "Mengenal aturan di lingkungan keluarga.",
+    "Menceritakan pengalaman serta menunjukkan sikap mematuhi aturan di lingkungan keluarga.",
+    "Menunjukkan sikap peduli terhadap lingkungan tempat tinggal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K1-03",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Aku Mengenal Indonesia",
+   "jp": 41,
+   "tujuan": [
+    "Mengenali bendera negara Indonesia.",
+    "Mengenali lagu kebangsaan Indonesia Raya.",
+    "Menyebutkan simbol-simbol dalam lambang negara Garuda Pancasila."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K1-04",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Aku dan Lingkunganku",
+   "jp": 31,
+   "tujuan": [
+    "Mengenali lingkungan tempat tinggal.",
+    "Menerapkan nilai gotong royong di lingkungan keluarga.",
+    "Mengenali lingkungan sekolah.",
+    "Menunjukkan hidup bersih, sehat, dan bertanggung jawab terhadap kebersihan sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aku Patuh Aturan",
+   "jp": 36,
+   "tujuan": [
+    "Menunjukkan perilaku mematuhi aturan di lingkungan keluarga.",
+    "Mengidentifikasi berbagai aturan di lingkungan keluarga.",
+    "Menceritakan contoh sikap mematuhi aturan di lingkungan keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Aku Berperilaku Pancasila",
+   "jp": 36,
+   "tujuan": [
+    "Mengidentifikasi simbol dan sila-sila Pancasila dalam lambang negara Garuda Pancasila.",
+    "Mengurutkan simbol dan bunyi sila Pancasila sesuai urutannya.",
+    "Mengenal para perumus Pancasila dan meneladani sikap baiknya.",
+    "Menunjukkan perilaku yang sesuai dengan nilai-nilai Pancasila di rumah dan sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K2-03",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Aku dan Teman-Temanku",
+   "jp": 36,
+   "tujuan": [
+    "Menyebutkan identitas diri berdasarkan hobi di lingkungan rumah dan sekolah.",
+    "Menerima perbedaan diri dan orang lain berdasarkan ciri fisik, hobi, agama, dan kepercayaan.",
+    "Mengenal simbol keberagaman agama dan kepercayaan.",
+    "Menghargai perbedaan dalam pertemanan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K2-04",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Aku Peduli Lingkungan",
+   "jp": 36,
+   "tujuan": [
+    "Menunjukkan sikap peduli terhadap lingkungan sekolah dan tempat tinggal.",
+    "Mengidentifikasi serta mempraktikkan perilaku menjaga lingkungan sekitar.",
+    "Mengidentifikasi bentuk kerja sama di lingkungan tempat tinggal dan sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aku Anak Indonesia",
+   "jp": 36,
+   "tujuan": [
+    "Mengidentifikasi dan menghargai identitas diri, teman, dan keluarga berdasarkan budaya, suku bangsa, bahasa, agama, dan kepercayaan.",
+    "Mengidentifikasi alamat serta lingkungan tempat tinggal sebagai bagian yang tidak terpisahkan dari wilayah Negara Kesatuan Republik Indonesia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Aku Patuh Aturan",
+   "jp": 36,
+   "tujuan": [
+    "Mengidentifikasi dan melaksanakan aturan di sekolah serta lingkungan tempat tinggal.",
+    "Mengidentifikasi dan melaksanakan hak dan kewajiban sebagai anggota keluarga dan warga sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K3-03",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Berbeda Itu Indah",
+   "jp": 36,
+   "tujuan": [
+    "Mengidentifikasi dan membedakan identitas diri, keluarga, dan teman berdasarkan budaya, suku bangsa, serta bahasa.",
+    "Menunjukkan sikap menghargai keberagaman dan menggunakan bahasa Indonesia sebagai bahasa persatuan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K3-04",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Ayo Mengenal Pancasila",
+   "jp": 36,
+   "tujuan": [
+    "Mempraktikkan makna sila-sila Pancasila dalam kehidupan sehari-hari di lingkungan keluarga dan sekolah.",
+    "Mengidentifikasi dan meneladani karakter para perumus Pancasila."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Lingkungan Sekitar",
+   "jp": 38,
+   "tujuan": [
+    "Mengidentifikasi dan membedakan identitas masyarakat berdasarkan budaya, suku bangsa, bahasa, agama, dan kepercayaan.",
+    "Menunjukkan serta mempraktikkan sikap menghargai perbedaan identitas masyarakat.",
+    "Mengidentifikasi perangkat desa dan kelurahan beserta fungsi dasarnya.",
+    "Mengenali dan menceritakan lingkungan desa/kelurahan serta kecamatan sebagai bagian wilayah NKRI."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Aku Anak yang Disiplin",
+   "jp": 34,
+   "tujuan": [
+    "Menjelaskan perbedaan aturan pada berbagai lingkungan kehidupan.",
+    "Mengidentifikasi penerapan aturan dan merancang aturan sederhana yang disepakati bersama.",
+    "Mengidentifikasi hak dan kewajiban sebagai warga sekolah dan masyarakat.",
+    "Melaksanakan hak, kewajiban, dan aturan secara disiplin dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K4-03",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kerja Sama di Lingkunganku",
+   "jp": 34,
+   "tujuan": [
+    "Mengidentifikasi keberagaman sosial dan budaya Indonesia yang berkaitan dengan persatuan dan kesatuan.",
+    "Menunjukkan tugas dan peran yang mencerminkan sikap gotong royong.",
+    "Mempraktikkan sikap kompak, saling membantu, dan bersatu dalam keberagaman.",
+    "Menunjukkan kebanggaan menggunakan bahasa Indonesia sebagai bahasa persatuan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K4-04",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pancasila dalam Diriku",
+   "jp": 38,
+   "tujuan": [
+    "Mengidentifikasi makna sila-sila Pancasila dalam kehidupan masyarakat.",
+    "Menunjukkan dan mempraktikkan perilaku yang sesuai dengan nilai-nilai Pancasila.",
+    "Menjelaskan sejarah perumusan Pancasila dan peran para tokohnya.",
+    "Mengidentifikasi serta meneladani karakter para perumus Pancasila."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Pancasila dalam Kehidupanku",
+   "jp": 36,
+   "tujuan": [
+    "Memahami kronologi sejarah kelahiran Pancasila.",
+    "Meneladani sikap para perumus Pancasila.",
+    "Menerapkan nilai-nilai Pancasila di lingkungan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Norma dalam Kehidupanku",
+   "jp": 36,
+   "tujuan": [
+    "Mengidentifikasi bentuk norma, hak, dan kewajiban serta contoh penerapannya sebagai anggota keluarga dan warga sekolah.",
+    "Menyajikan hasil identifikasi norma, hak, dan kewajiban.",
+    "Mempraktikkan norma, hak, dan kewajiban sebagai anggota keluarga dan warga sekolah.",
+    "Mempraktikkan musyawarah dalam kehidupan keluarga dan sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K5-03",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Keragaman Budaya Indonesiaku",
+   "jp": 36,
+   "tujuan": [
+    "Menunjukkan keragaman budaya daerah Indonesia.",
+    "Mengidentifikasi sikap menghormati dan menjaga perbedaan budaya dan agama.",
+    "Menyajikan kegiatan pelestarian budaya daerah.",
+    "Mempraktikkan perilaku toleransi dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K5-04",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Aku dan Lingkungan Sekitarku",
+   "jp": 36,
+   "tujuan": [
+    "Mengidentifikasi kabupaten/kota dan provinsi sebagai bagian wilayah Negara Kesatuan Republik Indonesia.",
+    "Menyajikan contoh praktik gotong royong di lingkungan sekitar.",
+    "Mempraktikkan gotong royong sebagai wujud bela negara di sekolah dan lingkungan sekitar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Belajar Pancasila dengan Menyenangkan",
+   "jp": 16,
+   "tujuan": [
+    "Menjelaskan makna yang terkandung dalam sila-sila Pancasila serta keterhubungan antarsila sebagai satu kesatuan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Mengamalkan Pancasila untuk Kebahagiaan Bersama",
+   "jp": 21,
+   "tujuan": [
+    "Menguraikan makna Pancasila sebagai dasar negara, pandangan hidup, dan ideologi bangsa dan negara."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Mengenal Norma, Hak, dan Kewajiban dalam Kehidupan Berbangsa dan Bernegara",
+   "jp": 19,
+   "tujuan": [
+    "Mengidentifikasi bentuk norma, hak, dan kewajiban warga negara beserta contoh penerapannya.",
+    "Menyajikan hasil identifikasi norma, hak, dan kewajiban dalam kedudukan sebagai warga negara."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Belajar Bermusyawarah",
+   "jp": 16,
+   "tujuan": [
+    "Mensimulasikan kegiatan musyawarah yang ada di lingkungan masyarakat untuk mencapai mufakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Menghormati Perbedaan Budaya dan Agama dalam Kehidupan Sehari-hari",
+   "jp": 21,
+   "tujuan": [
+    "Mengidentifikasi sikap menghormati dan menjaga perbedaan budaya dan agama di keluarga, sekolah, dan masyarakat.",
+    "Mempraktikkan perilaku toleransi budaya dan agama dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Provinsiku Bagian dari Wilayah Negara Kesatuan Republik Indonesia",
+   "jp": 18,
+   "tujuan": [
+    "Mengidentifikasi karakteristik wilayah provinsi tempat tinggal sebagai bagian dari Negara Kesatuan Republik Indonesia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PP-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menjaga Persatuan dan Kesatuan dengan Gotong Royong",
+   "jp": 17,
+   "tujuan": [
+    "Memahami makna gotong royong untuk menjaga persatuan dan kesatuan.",
+    "Menyajikan contoh praktik gotong royong di lingkungan sekitar.",
+    "Mempraktikkan gotong royong sebagai wujud bela negara di lingkungan sekitar."
+   ]
+  }
+ ]
+}

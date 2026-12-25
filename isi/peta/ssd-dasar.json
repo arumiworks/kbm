@@ -1,0 +1,423 @@
+{
+ "kode": "SSD",
+ "nama": "Seni Suara Daerah",
+ "mapel": "mulok",
+ "jenis": "mulok",
+ "jenjang": [
+  "sd"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Apresiasi Seni Suara Daerah Jawa Tengah",
+   "jp": 18,
+   "tujuan": [
+    "Menyebutkan tembang-tembang dolanan anak yang pernah didengarkan.",
+    "Menyanyikan tembang dolanan (Gajah-Gajah, Menthok-Menthok) dengan baik dan benar.",
+    "Mengidentifikasi seperangkat gamelan.",
+    "Memainkan salah satu instrumen gamelan (saron)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Ekspresi Diri melalui Seni Suara Daerah Jawa Tengah",
+   "jp": 18,
+   "tujuan": [
+    "Melafalkan cakepan tembang dolanan anak-anak dengan benar.",
+    "Menyanyikan tembang dolanan Menthok-Menthok dan Gajah-Gajah.",
+    "Menampilkan pola gerak tangan sesuai dengan tembang Menthok-Menthok dan Gajah-Gajah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K1-03",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Apresiasi Seni Suara Daerah Jawa Tengah (Gamelan dan Watak Tembang)",
+   "jp": 18,
+   "tujuan": [
+    "Mengidentifikasi instrumen gamelan yang mudah dimainkan.",
+    "Memahami watak tembang dolanan sesuai dengan judulnya.",
+    "Menirukan gerak lagu \"Gajah-Gajah\" dengan gayanya sendiri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K1-04",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Ekspresi Diri melalui Seni Suara Daerah Jawa Tengah (Gerak, Titi Laras, Lagu)",
+   "jp": 18,
+   "tujuan": [
+    "Menyanyikan lagu \"Jaranan\" disertai dengan gerak.",
+    "Membaca titi laras nada gamelan slendro.",
+    "Menyanyikan lagu \"Cublak-Cublak Suweng\" dengan baik dan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengapresiasi Seni Suara Daerah Jawa Tengah",
+   "jp": 18,
+   "tujuan": [
+    "Menyebutkan nama-nama tembang dolanan dari Jawa Tengah.",
+    "Membedakan tembang dolanan dengan tembang lainnya.",
+    "Menyanyikan beberapa tembang dolanan dari Jawa Tengah dengan baik dan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Gamelan dan Cara Menabuh",
+   "jp": 18,
+   "tujuan": [
+    "Menyebutkan sedikitnya 3 nama ricikan dari seperangkat gamelan.",
+    "Menyebutkan sedikitnya 3 ricikan gamelan yang dibunyikan dengan cara dipukul dan 1 yang ditiup.",
+    "Menirukan bunyi ricikan gamelan yang dipukul dan ditiup.",
+    "Memeragakan cara menabuh gamelan dengan dipukul (saron, bonang, gambang).",
+    "Memeragakan cara memainkan gamelan dengan digesek (rebab).",
+    "Memeragakan cara memainkan gamelan dengan dikeplak (kendhang).",
+    "Membedakan cara menabuh gamelan yang dipukul, digesek, dan dikeplak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K2-03",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengapresiasikan Diri melalui Seni Suara Daerah Jawa Tengah",
+   "jp": 18,
+   "tujuan": [
+    "Memainkan instrumen gamelan yang paling sederhana (saron).",
+    "Menampilkan vokal tembang dolanan anak-anak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K2-04",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Mengenal Unsur Instrumen Perangkat Gamelan Daerah Jawa Tengah",
+   "jp": 18,
+   "tujuan": [
+    "Menyebutkan instrumen musik gamelan dengan satu alat pemukul dan dengan dua alat pemukul.",
+    "Menyebutkan berbagai sumber bunyi yang dihasilkan oleh instrumen gamelan.",
+    "Membedakan bunyi alat musik tiup dengan alat musik melodis dalam gamelan.",
+    "Membedakan alat musik ritmis dengan alat musik melodis dalam gamelan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengapresiasikan Macam-Macam Seni Daerah",
+   "jp": 12,
+   "tujuan": [
+    "Mencari informasi tentang macam-macam kesenian daerah Jawa Tengah.",
+    "Menyebutkan macam-macam alat musik yang digunakan dalam kesenian daerah Jawa Tengah.",
+    "Mempraktikkan salah satu jenis kesenian daerah Jawa Tengah.",
+    "Menyebutkan nama-nama lagu daerah Jawa Tengah.",
+    "Menyanyikan salah satu lagu daerah Jawa Tengah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tembang Dolanan",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan pengertian tembang dolanan.",
+    "Membuat cakepan (lirik) tembang dolanan sederhana.",
+    "Membaca titi laras pada tembang dolanan.",
+    "Menyanyikan tembang dolanan dengan gerak sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Macam-Macam Alat Musik (Instrumen) di Jawa",
+   "jp": 12,
+   "tujuan": [
+    "Menyebutkan macam-macam nama ricikan dari seperangkat gamelan.",
+    "Memberi contoh nama ricikan gamelan yang dibunyikan dengan cara dipukul, ditiup, dan dipetik.",
+    "Menirukan bunyi ricikan gamelan yang dipukul.",
+    "Memainkan salah satu ricikan gamelan daerah Jawa Tengah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K3-04",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Titi Laras (Not) Lagu Daerah (1)",
+   "jp": 18,
+   "tujuan": [
+    "Mendengarkan contoh titi laras (not) dari rekaman.",
+    "Membaca titi laras (not) tembang dolanan.",
+    "Menyanyikan titi laras (not) tembang dolanan \"Kroto Pentile Mlinjo\".",
+    "Menyanyikan titi laras (not) tembang macapat \"Pocung\"."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Titi Laras (Not) Lagu Daerah (2)",
+   "jp": 18,
+   "tujuan": [
+    "Mendengarkan contoh titi laras dari rekaman.",
+    "Membaca titi laras tembang dolanan.",
+    "Menyanyikan titi laras tembang dolanan \"Jago Kate\".",
+    "Menyanyikan titi laras tembang macapat \"Gambuh\"."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengapresiasi Tembang Dolanan dari Jawa Tengah",
+   "jp": 8,
+   "tujuan": [
+    "Menjelaskan pengertian dan ciri-ciri tembang dolanan.",
+    "Membaca titi laras tembang dolanan (Lindri, Ul Kembang Jagung, Jago Tukung, Cempa Rowa, Menthok-Menthok, dll.).",
+    "Menyanyikan tembang dolanan (Lindri, Ul Kembang Jagung, Jago Tukung, Cempa Rowa, Menthok-Menthok, dll.)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Mengekspresikan Tembang Dolanan dari Jawa Tengah",
+   "jp": 10,
+   "tujuan": [
+    "Membaca titi laras tembang dolanan Cempa Rowa, Lindri, Ul Kembang Jagung, dan Jago Tukung.",
+    "Menyanyikan tembang dolanan Cempa Rowa, Lindri, Ul Kembang Jagung, dan Jago Tukung dengan titi laras yang benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Mengapresiasi Tembang Macapat",
+   "jp": 10,
+   "tujuan": [
+    "Menjelaskan pengertian tembang serta laras dan pathet.",
+    "Mengidentifikasi tembang macapat.",
+    "Melagukan tembang macapat Maskumambang dan Megatruh dengan menggunakan gamelan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Mengekspresikan Tembang Macapat",
+   "jp": 8,
+   "tujuan": [
+    "Menyanyikan tembang macapat Maskumambang dengan menggunakan titi laras."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengapresiasi Tembang Dolanan Daerah Jawa Tengah",
+   "jp": 8,
+   "tujuan": [
+    "Mengidentifikasi tembang dolanan dari Jawa Tengah.",
+    "Melagukan tembang dolanan dari Jawa Tengah dengan menggunakan gamelan saron."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Mengekspresikan Tembang Dolanan dari Daerah Jawa Tengah",
+   "jp": 10,
+   "tujuan": [
+    "Mendengarkan dan memainkan instrumen gamelan (saron).",
+    "Membaca titi laras tembang dolanan dari Jawa Tengah (Embleg-Embleg Dudu Tape, Kroto-Kroto, Aja Ngewak-Ewakake, Gajah-Gajah).",
+    "Menyanyikan tembang dolanan dari Jawa Tengah dengan titi laras yang benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Mengapresiasi Tembang Macapat (2)",
+   "jp": 10,
+   "tujuan": [
+    "Mengidentifikasi tembang macapat (watak, guru gatra, guru wilangan, guru lagu).",
+    "Melagukan tembang macapat Kinanthi dengan instrumen gamelan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Mengekspresikan Tembang Macapat (2)",
+   "jp": 8,
+   "tujuan": [
+    "Menyanyikan tembang macapat Kinanthi dengan menggunakan titi laras.",
+    "Menyanyikan tembang macapat Kinanthi tanpa menggunakan titi laras."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Menunjukkan Jenis-Jenis Tembang",
+   "jp": 12,
+   "tujuan": [
+    "Menyebutkan jenis-jenis tembang Seni Suara Daerah di Jawa Tengah.",
+    "Memberi contoh jenis-jenis tembang Seni Suara Daerah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Mengidentifikasi Jenis-Jenis Tembang",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan isi tembang dolanan, tembang macapat, dan tembang tengahan.",
+    "Menjelaskan watak, guru lagu, guru wilangan, dan guru gatra tembang.",
+    "Menjelaskan unjal napas, luk, gregel, dan sastra winengku lagu tembang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Menyanyikan Tembang",
+   "jp": 12,
+   "tujuan": [
+    "Membaca titi laras tembang dolanan.",
+    "Membaca titi laras tembang macapat.",
+    "Menyanyikan tembang dolanan dengan baik.",
+    "Menyanyikan tembang macapat dengan baik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K5-04",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Tembang",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan isi tembang dolanan Kembang Mlathi.",
+    "Menjelaskan isi tembang dolanan Kupu Kuwi.",
+    "Menjelaskan watak, guru lagu, guru wilangan, dan guru gatra pada tembang macapat Pangkur.",
+    "Menyanyikan tembang dolanan dan tembang macapat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Laras dan Pathet Gamelan",
+   "jp": 12,
+   "tujuan": [
+    "Menyebutkan jenis-jenis laras dalam gamelan.",
+    "Menyebutkan jenis-jenis pathet dalam gamelan.",
+    "Membedakan titi laras pelog dan slendro dalam gamelan atau tembang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menyanyikan Tembang (2)",
+   "jp": 12,
+   "tujuan": [
+    "Melagukan tembang dolanan \"Kembang Mlathi\".",
+    "Melagukan tembang dolanan \"Kupu Kuwi\".",
+    "Melagukan tembang macapat \"Pangkur\".",
+    "Melagukan tembang tengahan \"Balabak\"."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Watak Tembang",
+   "jp": 18,
+   "tujuan": [
+    "Menjelaskan arti watak tembang Asmaradana, Sinom, dan Dhandhanggula.",
+    "Menerapkan nilai watak tembang dalam kehidupan sehari-hari untuk membentuk pribadi.",
+    "Menyanyikan tembang Sinom Grandhel laras pelog pathet nem."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Mengekspresikan Diri melalui Tembang Dolanan dan Sekar Ageng",
+   "jp": 18,
+   "tujuan": [
+    "Mengidentifikasi lagu-lagu dolanan.",
+    "Menyanyikan lagu dolanan untuk mengekspresikan diri.",
+    "Mengekspresikan diri melalui sekar ageng."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K6-03",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengekspresikan Diri melalui Tembang Macapat",
+   "jp": 14,
+   "tujuan": [
+    "Menjelaskan pengertian tembang macapat.",
+    "Menyanyikan tembang Dhandhanggula Buminatan laras slendro pathet sanga.",
+    "Menerapkan watak tembang Dhandhanggula dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-SSD-K6-04",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menyanyikan Tembang Gagrag Anyar",
+   "jp": 14,
+   "tujuan": [
+    "Memahami dan mengekspresikan diri melalui tembang Gagrag Anyar dalam tingkah laku sehari-hari.",
+    "Menyanyikan tembang Gagrag Anyar (Ngundha Layangan, Aja Lamis, Praon) dengan baik dan benar.",
+    "Menyanyikan sekar tengahan Kuswarini laras pelog pathet barang dengan baik dan benar."
+   ]
+  }
+ ]
+}

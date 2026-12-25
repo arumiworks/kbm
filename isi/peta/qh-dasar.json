@@ -1,0 +1,619 @@
+{
+ "kode": "QH",
+ "nama": "Al-Qur'an Hadis",
+ "mapel": "quran",
+ "jenis": "wajib",
+ "jenjang": [
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-MI-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenal dan melafalkan huruf hijaiyah dengan benar.",
+    "Murid mampu menulis huruf hijaiyah secara terpisah.",
+    "Murid mampu membedakan huruf hijaiyah yang bentuknya mirip."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Surah al-Fatihah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membaca Surah al-Fatihah dengan benar.",
+    "Murid mampu menghafal Surah al-Fatihah.",
+    "Murid mampu menjelaskan isi pokok Surah al-Fatihah secara sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Hadis tentang Kebersihan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal hadis tentang kebersihan.",
+    "Murid mampu menjelaskan isi hadis tentang kebersihan.",
+    "Murid mampu menerapkan hidup bersih dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Harakat Fathah, Kasrah, dan Dammah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenal harakat fathah, kasrah, dan dammah.",
+    "Murid mampu membaca huruf hijaiyah berharakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K1-05",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenal bentuk huruf hijaiyah di awal, tengah, dan akhir kata.",
+    "Murid mampu menulis huruf hijaiyah bersambung.",
+    "Murid mampu membaca kata dengan huruf bersambung."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Surah an-Nas dan al-Falaq",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membaca Surah an-Nas dan al-Falaq dengan benar.",
+    "Murid mampu menghafal Surah an-Nas dan al-Falaq.",
+    "Murid mampu menjelaskan isi pokok kedua surah dan menerapkannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hadis tentang Keutamaan Belajar",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal hadis tentang keutamaan belajar.",
+    "Murid mampu menjelaskan isi hadis tentang keutamaan belajar.",
+    "Murid mampu menunjukkan semangat belajar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Tanwin dan Sukun",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenal tanda tanwin dan sukun.",
+    "Murid mampu membaca kata bertanwin dan bersukun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Tasydid dan Mad",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenal tanda tasydid dan tanda panjang.",
+    "Murid mampu membaca kata bertasydid dan berharakat panjang.",
+    "Murid mampu menulis kata bertasydid."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Surah al-Ikhlas dan al-Lahab",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membaca dan menghafal Surah al-Ikhlas dan al-Lahab.",
+    "Murid mampu menjelaskan isi pokok kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Hadis tentang Berbakti kepada Orang Tua",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal hadis tentang berbakti kepada orang tua.",
+    "Murid mampu menjelaskan isi hadis.",
+    "Murid mampu menerapkan sikap berbakti kepada orang tua."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Hukum Bacaan Gunnah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenal hukum bacaan gunnah.",
+    "Murid mampu membaca bacaan gunnah dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K2-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Alif Lam Qamariyah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenal hukum bacaan alif lam qamariyah.",
+    "Murid mampu menunjukkan contoh alif lam qamariyah.",
+    "Murid mampu membaca alif lam qamariyah dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Surah an-Nasr dan al-Kafirun",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membaca dan menghafal Surah an-Nasr dan al-Kafirun.",
+    "Murid mampu menjelaskan isi pokok kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Alif Lam Syamsiyah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenal hukum bacaan alif lam syamsiyah.",
+    "Murid mampu membedakan alif lam syamsiyah dan qamariyah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Surah al-Kautsar dan al-Ma'un",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu membaca dan menghafal Surah al-Kautsar dan al-Ma'un.",
+    "Murid mampu menjelaskan isi pokok kedua surah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Kalkalah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum bacaan kalkalah.",
+    "Murid mampu menyebutkan huruf-huruf kalkalah.",
+    "Murid mampu membaca bacaan kalkalah dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Surah Quraisy dan al-Fil",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis Surah Quraisy dan al-Fil.",
+    "Murid mampu menjelaskan arti dan isi kandungan kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Hadis tentang Salat Berjemaah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis hadis tentang salat berjemaah.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu membiasakan salat berjemaah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Mad Tabi'i",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum bacaan mad tabi'i.",
+    "Murid mampu membaca mad tabi'i dengan panjang yang benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Izhar Halqi",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum bacaan izhar halqi.",
+    "Murid mampu menyebutkan huruf-huruf izhar halqi.",
+    "Murid mampu membaca izhar halqi dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Surah al-Humazah dan al-'Asr",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis Surah al-Humazah dan al-'Asr.",
+    "Murid mampu menjelaskan arti dan isi kandungan kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hadis tentang Persaudaraan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis hadis tentang persaudaraan.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu menunjukkan sikap persaudaraan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hadis tentang Takwa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal hadis tentang takwa.",
+    "Murid mampu menjelaskan arti dan isi hadis serta menerapkannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Ikhfa' Hakiki",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum bacaan ikhfa' hakiki.",
+    "Murid mampu menyebutkan huruf-huruf ikhfa'.",
+    "Murid mampu membaca ikhfa' hakiki dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Surah at-Takatsur dan al-Qari'ah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis Surah at-Takatsur dan al-Qari'ah.",
+    "Murid mampu menjelaskan arti dan isi kandungan kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Hadis tentang Niat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis hadis tentang niat.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu membiasakan niat yang baik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Iqlab",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum bacaan iqlab.",
+    "Murid mampu membaca iqlab dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Idgam Bigunnah dan Idgam Bilagunnah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum bacaan idgam bigunnah dan bilagunnah.",
+    "Murid mampu membedakan idgam bigunnah dan bilagunnah.",
+    "Murid mampu membaca keduanya dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Surah al-'Adiyat dan az-Zalzalah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis Surah al-'Adiyat dan az-Zalzalah.",
+    "Murid mampu menjelaskan arti dan isi kandungan kedua surah.",
+    "Murid mampu menerapkan pesan kedua surah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hadis tentang Silaturahmi",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis hadis tentang silaturahmi.",
+    "Murid mampu menjelaskan arti dan isi hadis serta menerapkannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Mengamalkan Kandungan Surah-surah Pendek",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan kembali isi kandungan surah-surah pendek yang dipelajari.",
+    "Murid mampu menyusun rencana mengamalkan isi surah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Hukum Mim Sukun",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum bacaan mim sukun.",
+    "Murid mampu membedakan ikhfa' syafawi, idgam mimi, dan izhar syafawi.",
+    "Murid mampu membaca hukum mim sukun dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Ayat tentang Ciri-ciri Orang Munafik",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis ayat tentang ciri-ciri orang munafik.",
+    "Murid mampu menjelaskan arti dan isi kandungan ayat.",
+    "Murid mampu menghindari sifat-sifat orang munafik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Hadis tentang Ciri-ciri Orang Munafik",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis hadis tentang tanda-tanda orang munafik.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu bersikap jujur, menepati janji, dan amanah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Ayat tentang Menyayangi Anak Yatim",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal ayat tentang menyayangi anak yatim.",
+    "Murid mampu menjelaskan arti dan isi kandungan ayat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Waqaf dan Wasal",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian waqaf dan wasal.",
+    "Murid mampu mengenal tanda-tanda waqaf.",
+    "Murid mampu membaca ayat dengan waqaf dan wasal yang benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Hadis tentang Menyayangi Anak Yatim",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis hadis tentang menyayangi anak yatim.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu menunjukkan kepedulian kepada anak yatim."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Ayat tentang Keutamaan Memberi",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal ayat tentang keutamaan memberi.",
+    "Murid mampu menjelaskan arti dan isi kandungan ayat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hadis tentang Keutamaan Memberi",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis hadis tentang keutamaan memberi.",
+    "Murid mampu menjelaskan arti dan isi hadis serta menerapkannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Ra' Tafkhim dan Tarqiq",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan hukum bacaan ra' tafkhim dan tarqiq.",
+    "Murid mampu membedakan ra' tafkhim dan tarqiq.",
+    "Murid mampu membaca ra' dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Ayat tentang Amal Saleh",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis ayat tentang amal saleh.",
+    "Murid mampu menjelaskan arti dan isi kandungan ayat.",
+    "Murid mampu merencanakan amal saleh dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Hadis tentang Amal Saleh",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal dan menulis hadis tentang amal saleh.",
+    "Murid mampu menjelaskan arti dan isi hadis.",
+    "Murid mampu menerapkan amal saleh."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Jawazul Wajhain",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian jawazul wajhain.",
+    "Murid mampu membaca contoh jawazul wajhain."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Menghafal dan Menulis Ayat Pilihan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal ayat-ayat yang telah dipelajari.",
+    "Murid mampu menulis ayat-ayat tersebut dengan benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Mengamalkan Hadis Pilihan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menghafal hadis-hadis yang telah dipelajari.",
+    "Murid mampu menerapkan isi hadis dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Praktik Membaca Al-Qur'an dengan Tajwid",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menerapkan hukum tajwid dalam membaca Al-Qur'an.",
+    "Murid mampu mengevaluasi bacaan sendiri dan teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-QH-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Mengamalkan Kandungan Ayat dalam Kehidupan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengaitkan isi kandungan ayat dengan kehidupan sehari-hari.",
+    "Murid mampu mengomunikasikan pengalaman mengamalkan ayat."
+   ]
+  }
+ ]
+}

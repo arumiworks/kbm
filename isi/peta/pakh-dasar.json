@@ -1,0 +1,766 @@
+{
+ "kode": "PAKH",
+ "nama": "Pendidikan Agama Khonghucu dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Kelahiran Nabi Kǒngzǐ (孔子)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kelahiran Nabi Kǒngzǐ.",
+    "Murid mampu menyebutkan orang tua Nabi Kǒngzǐ.",
+    "Murid mampu menyebutkan teladan masa kecil Nabi Kǒngzǐ."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kitab Bakti (Xiàojīng 孝经)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan Xiàojīng sebagai Kitab Bakti.",
+    "Murid mampu menjelaskan ayat tentang bakti sebagai pokok kebajikan.",
+    "Murid mampu memberi contoh mengamalkan ayat bakti."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tiān (天) Maha Pencipta",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan Tiān sebagai pencipta alam semesta.",
+    "Murid mampu menjelaskan bahwa manusia diciptakan Tiān melalui kedua orang tua.",
+    "Murid mampu mengungkapkan syukur kepada Tiān."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Sikap Berdoa dan Menghormat",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu mempraktikkan sikap tangan saat berdoa.",
+    "Murid mampu mempraktikkan sikap menghormat kepada orang tua dan guru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-05",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Berbakti kepada Orang Tua",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti bakti kepada orang tua.",
+    "Murid mampu menunjukkan sikap bakti di rumah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kisah Keteladanan Anak Berbakti",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan kisah anak berbakti.",
+    "Murid mampu menyebutkan nilai bakti dari kisah tersebut.",
+    "Murid mampu meneladani anak berbakti dalam kehidupannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Ayat Suci tentang Anak Berbakti",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan ayat suci tentang anak berbakti dalam Sìshū (四书).",
+    "Murid mampu menjelaskan makna ayat tentang bakti.",
+    "Murid mampu menghubungkan ayat bakti dengan perilakunya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Menghormati Leluhur",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan peran leluhur dalam kehidupan manusia.",
+    "Murid mampu menyebutkan cara menghormati leluhur.",
+    "Murid mampu menunjukkan sikap hormat kepada leluhur."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-09",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Sembahyang kepada Tiān, Nabi Kǒngzǐ, dan Leluhur",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan sembahyang kepada Tiān, Nabi Kǒngzǐ, dan leluhur.",
+    "Murid mampu mempraktikkan sikap sembahyang yang benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K1-10",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Berdoa Sebelum dan Sesudah Beraktivitas",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan saat-saat berdoa dalam sehari.",
+    "Murid mampu membiasakan berdoa sebelum dan sesudah beraktivitas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Keluarga Nabi Kǒngzǐ (孔子)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan anggota keluarga Nabi Kǒngzǐ.",
+    "Murid mampu menceritakan kasih sayang dalam keluarga Nabi Kǒngzǐ.",
+    "Murid mampu meneladani kehidupan keluarga Nabi Kǒngzǐ."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Ayat Suci tentang Keteladanan Nabi Kǒngzǐ",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan ayat Sìshū (四书) dan Wǔjīng (五经) tentang keteladanan Nabi Kǒngzǐ.",
+    "Murid mampu menjelaskan keteladanan Nabi Kǒngzǐ dalam ayat tersebut.",
+    "Murid mampu meneladani sikap Nabi Kǒngzǐ."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Nabi Kǒngzǐ Genta Rohani Tiān",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti Tiān Zhī Mùduó (天之木铎).",
+    "Murid mampu menjelaskan peran Nabi Kǒngzǐ sebagai genta rohani Tiān.",
+    "Murid mampu menunjukkan sikap hormat kepada Nabi Kǒngzǐ."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Perlengkapan Sembahyang di Altar",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan perlengkapan sembahyang di altar.",
+    "Murid mampu menjelaskan kegunaan perlengkapan sembahyang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-05",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Toleransi dengan Teman",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti toleransi.",
+    "Murid mampu menunjukkan sikap toleransi dengan teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Nabi Kǒngzǐ Gemar Belajar",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan masa muda Nabi Kǒngzǐ.",
+    "Murid mampu menyebutkan semangat belajar Nabi Kǒngzǐ.",
+    "Murid mampu meneladani semangat belajar Nabi Kǒngzǐ."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Ayat Bakti dalam Kitab Bakti",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan ayat-ayat dalam Xiàojīng (孝经).",
+    "Murid mampu menjelaskan isi ayat bakti.",
+    "Murid mampu menerapkan ayat bakti dalam keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Peran Leluhur dalam Kehidupanku",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan peran leluhur bagi keluarganya.",
+    "Murid mampu menceritakan jasa leluhur.",
+    "Murid mampu menunjukkan sikap menghormati leluhur."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-09",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Tata Cara Sembahyang di Rumah",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan urutan sembahyang di rumah.",
+    "Murid mampu mempraktikkan sembahyang di rumah dengan tertib."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K2-10",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Bertanggung Jawab atas Kebutuhan Diri Sendiri",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan kebutuhan diri yang dapat dipenuhi sendiri.",
+    "Murid mampu menunjukkan sikap tanggung jawab terhadap kebutuhan diri sendiri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Keteladanan Ibunda Nabi Kǒngzǐ dan Ibunda Mèngzǐ",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan keteladanan ibunda Nabi Kǒngzǐ.",
+    "Murid mampu menceritakan keteladanan ibunda Mèngzǐ (孟子).",
+    "Murid mampu menyebutkan nilai yang dapat diteladani dari kedua ibunda."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kitab Sìshū (四书)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan bagian-bagian kitab Sìshū.",
+    "Murid mampu menjelaskan isi pokok setiap bagian Sìshū.",
+    "Murid mampu menunjukkan sikap menghormati kitab suci."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Makna Sembahyang kepada Tiān (天)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan makna sembahyang kepada Tiān.",
+    "Murid mampu menyebutkan waktu-waktu sembahyang kepada Tiān.",
+    "Murid mampu menunjukkan sikap khusyuk dalam sembahyang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Peralatan dan Perlengkapan Sembahyang",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan peralatan dan perlengkapan sembahyang.",
+    "Murid mampu menjelaskan makna peralatan sembahyang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-05",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Menghargai Waktu dan Berhati-hati",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan pentingnya menghargai waktu.",
+    "Murid mampu menunjukkan sikap berhati-hati dalam bertindak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Keteladanan Ibunda Ōuyáng Xiū dan Ibunda Yuè Fēi",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan keteladanan ibunda Ōuyáng Xiū (欧阳修).",
+    "Murid mampu menceritakan keteladanan ibunda Yuè Fēi (岳飞).",
+    "Murid mampu menyebutkan nilai yang dapat diteladani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Kitab Wǔjīng (五经)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan bagian-bagian kitab Wǔjīng.",
+    "Murid mampu menjelaskan isi pokok setiap bagian Wǔjīng.",
+    "Murid mampu menjelaskan hubungan Sìshū dan Wǔjīng."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Para Suci (shénmíng 神明)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti shénmíng.",
+    "Murid mampu menyebutkan contoh para suci.",
+    "Murid mampu menjelaskan makna sembahyang kepada para suci."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-09",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Penataan Altar Leluhur",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan penataan altar leluhur.",
+    "Murid mampu menata altar leluhur sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K3-10",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Saling Mengasihi Sesama Manusia",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan arti cinta kasih (rén 仁).",
+    "Murid mampu menunjukkan sikap mengasihi sesama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Watak Sejati menurut Mèngzǐ dan Zhū Xī",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan watak sejati (xìng 性) menurut Mèngzǐ (孟子).",
+    "Murid mampu menyebutkan empat benih kebajikan.",
+    "Murid mampu menjelaskan peran Zhū Xī (朱熹) sebagai tokoh pembaharuan Rújiào (儒教)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Delapan Kebajikan (bādé 八德)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan delapan kebajikan.",
+    "Murid mampu menjelaskan ayat Sìshū tentang delapan kebajikan.",
+    "Murid mampu memberi contoh penerapan delapan kebajikan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Delapan Keimanan (bāchéngzhēnguī 八诚箴规)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan delapan keimanan.",
+    "Murid mampu menjelaskan makna delapan keimanan.",
+    "Murid mampu menerapkan nilai delapan keimanan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Sikap Berdoa Bào Xīn Bādé (抱心八德)",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan makna sikap bào xīn bādé.",
+    "Murid mampu mempraktikkan sikap bào xīn bādé."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-05",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Delapan Kebajikan dalam Perilaku",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu memberi contoh perilaku sesuai delapan kebajikan.",
+    "Murid mampu menerapkan delapan kebajikan dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Teladan Murid-murid Nabi Kǒngzǐ",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan murid-murid Nabi Kǒngzǐ.",
+    "Murid mampu menceritakan sikap teladan murid-murid Nabi Kǒngzǐ.",
+    "Murid mampu menceritakan riwayat Nabi Kǒngzǐ sebagai Genta Rohani Tiān."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Tiga Kesukaan yang Berfaedah dan yang Mencelakakan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan tiga kesukaan yang membawa faedah.",
+    "Murid mampu menyebutkan tiga kesukaan yang membawa celaka.",
+    "Murid mampu memilih kesukaan yang membawa faedah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Cita-cita Mulia dan Wafat Nabi Kǒngzǐ",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan cita-cita mulia Nabi Kǒngzǐ.",
+    "Murid mampu menjelaskan semangat belajar Nabi Kǒngzǐ.",
+    "Murid mampu menceritakan tanda-tanda khusus menjelang wafat Nabi Kǒngzǐ."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-09",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Ibadah di Kelenteng, Miào (庙), dan Lǐtáng (礼堂)",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan tempat ibadah umat Khonghucu.",
+    "Murid mampu menjelaskan tata cara ibadah di tempat ibadah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K4-10",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Mudah Bergaul dan Berani Mengakui Kesalahan",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menunjukkan sikap mudah bergaul tanpa membeda-bedakan.",
+    "Murid mampu menunjukkan sikap berani mengakui kesalahan dan memperbaiki diri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Nabi dan Raja Suci Penerima Wahyu Tiān",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan para nabi dan raja suci penerima wahyu Tiān.",
+    "Murid mampu menceritakan jasa para nabi dan raja suci.",
+    "Murid mampu menyebutkan teladan para nabi dan raja suci."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Nabi Kǒngzǐ sebagai Tiān Zhī Mùduó dalam Kitab Suci",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan ayat tentang Nabi Kǒngzǐ sebagai Tiān Zhī Mùduó (天之木铎).",
+    "Murid mampu menginterpretasikan makna ayat tersebut.",
+    "Murid mampu menjelaskan peran Nabi Kǒngzǐ bagi umat manusia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Sembahyang adalah Pokok Agama",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa sembahyang adalah pokok dari agama.",
+    "Murid mampu menjelaskan tujuan sembahyang.",
+    "Murid mampu menunjukkan kesungguhan dalam sembahyang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Hari Raya Keagamaan Khonghucu",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan hari raya keagamaan Khonghucu.",
+    "Murid mampu menjelaskan makna hari raya keagamaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-05",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Cinta Kasih kepada Seluruh Makhluk",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan cinta kasih kepada seluruh makhluk ciptaan Tiān.",
+    "Murid mampu menunjukkan sikap cinta kasih kepada makhluk hidup."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Tokoh-tokoh Rújiào (儒教) dan Pemikirannya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan tokoh-tokoh Rújiào.",
+    "Murid mampu menjelaskan sumbangsih pemikiran tokoh Rújiào.",
+    "Murid mampu meneladani tokoh Rújiào."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Persaudaraan dan Cinta Tanah Air dalam Kitab Suci",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan ayat tentang persaudaraan dalam pergaulan.",
+    "Murid mampu menyebutkan ayat tentang cinta tanah air.",
+    "Murid mampu menginterpretasikan ayat tersebut dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Definisi Iman dan Hukum Yīnyáng (阴阳)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan definisi iman.",
+    "Murid mampu menjelaskan hukum yīnyáng sebagai dasar hukum alam semesta.",
+    "Murid mampu memberi contoh yīnyáng di alam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-09",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Kesusilaan (lǐ 礼) dalam Sembahyang",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan sembahyang sebagai wujud kesusilaan (lǐ).",
+    "Murid mampu mempraktikkan kesusilaan dalam sembahyang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K5-10",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Cinta Tanah Air dan Hidup Tepasalira",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan sikap cinta tanah air.",
+    "Murid mampu menunjukkan sikap tepasalira dan harmonis kepada sesama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Sejarah Agama Khonghucu di Indonesia",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menceritakan masuknya agama Khonghucu ke Indonesia.",
+    "Murid mampu menyebutkan perkembangan agama Khonghucu di Indonesia.",
+    "Murid mampu menyebutkan lembaga agama Khonghucu di Indonesia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Empat Pantangan (sìwù 四勿)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyebutkan ayat tentang empat pantangan.",
+    "Murid mampu menjelaskan isi empat pantangan.",
+    "Murid mampu menerapkan empat pantangan dalam kehidupan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tiga Dasar Kenyataan (sāncái 三才)",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan konsep sāncái.",
+    "Murid mampu menjelaskan hubungan Tiān, Dì, dan Rén.",
+    "Murid mampu menunjukkan sikap selaras dengan sāncái."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Perlengkapan Sembahyang yang Menumbuhkan Iman",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan makna perlengkapan dan peralatan sembahyang.",
+    "Murid mampu menjelaskan hubungan sembahyang dengan pembentukan kepribadian luhur."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-05",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Lima Hubungan Kemasyarakatan (wǔlún 五伦)",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan lima hubungan kemasyarakatan.",
+    "Murid mampu menerapkan wǔlún dalam keseharian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Teladan Para Nabi dan Tokoh untuk Masa Kini",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu mengaitkan teladan para nabi dan tokoh dengan kehidupan masa kini.",
+    "Murid mampu menyusun rencana meneladani tokoh pilihannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Ayat tentang Sāncái (三才)",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menyebutkan ayat yang berhubungan dengan konsep sāncái.",
+    "Murid mampu menginterpretasikan ayat tersebut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Hidup Selaras dengan Hukum Yīnyáng",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menjelaskan keseimbangan yīnyáng dalam kehidupan.",
+    "Murid mampu menerapkan keseimbangan dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-09",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Sembahyang sebagai Wujud Lǐ (礼)",
+   "jp": 9,
+   "tujuan": [
+    "Murid mampu menginterpretasikan sembahyang hari raya sebagai wujud lǐ.",
+    "Murid mampu menunjukkan sikap susila dalam ibadah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAKH-K6-10",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Bakti kepada Tiāndìrén (天地人)",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan bakti kepada Tiān, bumi, dan sesama manusia.",
+    "Murid mampu menyusun komitmen perilaku Jūnzǐ."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "kode": "PAKR",
+ "nama": "Pendidikan Agama Kristen dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Karya Allah yang Mengubah Masa Depan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan karya Allah dalam hidup manusia yang mengubah masa depan manusia dan dunia.",
+    "Murid mampu menceritakan tokoh Alkitab yang hidupnya diubah oleh karya Allah.",
+    "Murid mampu menghubungkan karya Allah dengan perubahan dalam hidupnya sendiri.",
+    "Murid mampu menyusun rencana masa depan dengan bergantung kepada Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Allah Memelihara Seluruh Ciptaan-Nya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa Allah memelihara seluruh ciptaan-Nya.",
+    "Murid mampu menjelaskan kehidupan manusia yang dinamis dalam pemeliharaan Allah.",
+    "Murid mampu mengungkapkan syukur atas pemeliharaan Allah melalui doa dan nyanyian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Pergaulan Remaja Masa Kini",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ciri pergaulan remaja masa kini, termasuk di media sosial.",
+    "Murid mampu membedakan pergaulan yang sehat dan yang tidak sehat.",
+    "Murid mampu menjalani pergaulan dengan meneladani hidup Yesus Kristus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Alam dalam Pemeliharaan Allah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan bahwa pemeliharaan Allah terus berlangsung terhadap alam dan manusia.",
+    "Murid mampu menyebutkan contoh pemeliharaan Allah di alam sekitarnya.",
+    "Murid mampu mengungkapkan kekaguman dan syukur atas alam ciptaan Allah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Teladan Yesus Kristus dalam Hidup Beriman",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan Yesus Kristus sebagai Juruselamat dan teladan hidup beriman.",
+    "Murid mampu menceritakan sikap Yesus yang taat kepada Bapa.",
+    "Murid mampu meneladani sikap Yesus dalam berdoa dan melayani sesama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Rendah Hati",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna rendah hati menurut iman Kristen.",
+    "Murid mampu menceritakan teladan kerendahan hati Yesus dalam Alkitab.",
+    "Murid mampu menerapkan sikap rendah hati di rumah dan di sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Gereja Hadir dan Melayani",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan makna kehadiran gereja di tengah dunia.",
+    "Murid mampu menjelaskan tugas panggilan gereja untuk bersekutu, bersaksi, dan melayani.",
+    "Murid mampu mengambil bagian dalam pelayanan gereja sesuai usianya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Tugas Mengolah dan Memelihara Alam",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan tugas dari Allah kepada manusia untuk mengolah dan memelihara alam.",
+    "Murid mampu menunjukkan contoh kerusakan alam akibat ulah manusia.",
+    "Murid mampu melakukan tindakan sederhana untuk memelihara lingkungan hidup."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Karya Allah dan Perkembangan IPTEK",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan perkembangan IPTEK sebagai bagian dari karya Allah.",
+    "Murid mampu menjelaskan karya Allah melalui perubahan yang dihadirkan gereja.",
+    "Murid mampu memanfaatkan IPTEK secara bertanggung jawab dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Karya Roh Kudus Memimpin Orang Beriman",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan karya Roh Kudus dalam hidup orang beriman.",
+    "Murid mampu menyebutkan buah Roh dalam kehidupan sehari-hari.",
+    "Murid mampu menunjukkan sikap hidup yang dipimpin Roh Kudus ketika menghadapi tantangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Penguasaan Diri",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna penguasaan diri menurut iman Kristen.",
+    "Murid mampu mengenali situasi yang menguji penguasaan diri remaja.",
+    "Murid mampu menerapkan cara menguasai diri dalam ucapan, emosi, dan penggunaan gawai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Dialog Antarumat Beragama",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan kemajemukan masyarakat Indonesia.",
+    "Murid mampu menjelaskan model dialog antarumat beragama.",
+    "Murid mampu mempraktikkan dialog yang saling menghormati dengan teman yang berbeda agama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pemeliharaan Allah Memberi Inspirasi",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pemeliharaan Allah dalam kisah tokoh Alkitab.",
+    "Murid mampu menjelaskan bahwa pemeliharaan Allah memberi inspirasi dalam kehidupan.",
+    "Murid mampu membagikan pengalaman pemeliharaan Allah dalam hidupnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Meneladani Yesus dalam Pergaulan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan identitas diri sebagai remaja Kristen.",
+    "Murid mampu menjelaskan sikap Yesus ketika bergaul dengan semua orang.",
+    "Murid mampu menolak pengaruh buruk pergaulan dengan meneladani hidup Yesus Kristus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Gereja Membawa Pembaruan bagi Dunia",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan pelayanan gereja yang membawa pembaruan bagi dunia.",
+    "Murid mampu memberi contoh pelayanan gereja di bidang pendidikan, kesehatan, dan sosial.",
+    "Murid mampu merancang pelayanan sederhana bersama kelompok remaja gereja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Pemeliharaan Allah di Segala Situasi",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan pemeliharaan Allah dalam situasi sulit, seperti bencana alam.",
+    "Murid mampu menunjukkan sikap beriman ketika menghadapi situasi sulit.",
+    "Murid mampu menolong sesama yang terkena bencana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Meneladani Iman Yesus Kristus",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan keteladanan Yesus ketika menghadapi pencobaan dan penderitaan.",
+    "Murid mampu menjelaskan makna karya penyelamatan Yesus Kristus.",
+    "Murid mampu menerapkan keteladanan Yesus ketika mengambil keputusan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Roh Kudus Menguatkan dalam Tantangan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan karya Roh Kudus dalam kehidupan gereja mula-mula.",
+    "Murid mampu mengidentifikasi tantangan iman remaja masa kini.",
+    "Murid mampu menunjukkan sikap setia dan berani karena dipimpin Roh Kudus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Persahabatan dan Peduli terhadap Sesama",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna persahabatan menurut Alkitab.",
+    "Murid mampu menjelaskan prinsip peduli terhadap sesama.",
+    "Murid mampu menunjukkan kepedulian kepada teman dan sesama dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Kerja Sama dan Moderasi Beragama",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna moderasi beragama.",
+    "Murid mampu menjelaskan bentuk kerja sama antarumat beragama.",
+    "Murid mampu merancang kegiatan kerja sama lintas agama di sekolah atau masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Remaja Kristen Menyongsong Masa Depan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan tantangan pergaulan remaja menjelang jenjang pendidikan berikutnya.",
+    "Murid mampu menerapkan sikap hidup Yesus dalam pergaulan dan pilihan masa depan.",
+    "Murid mampu menyusun rencana hidup yang berpusat pada Yesus Kristus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menjadi Pengelola Alam yang Setia",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan masalah lingkungan hidup di sekitarnya.",
+    "Murid mampu menjelaskan tanggung jawab orang Kristen untuk mengolah dan memelihara alam.",
+    "Murid mampu melaksanakan proyek sederhana memelihara lingkungan hidup."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAKR-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Remaja dalam Pelayanan Gereja",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan peran remaja dalam pelayanan gereja yang membarui dunia.",
+    "Murid mampu mengambil bagian dalam pelayanan gereja dan masyarakat.",
+    "Murid mampu merefleksikan pengalaman melayani sebagai wujud iman."
+   ]
+  }
+ ]
+}

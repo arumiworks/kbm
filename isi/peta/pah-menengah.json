@@ -1,0 +1,236 @@
+{
+ "kode": "PAH",
+ "nama": "Pendidikan Agama Hindu dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Atman sebagai Sumber Hidup",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian Atman sebagai percikan terkecil Brahman dalam diri setiap makhluk.",
+    "Murid mampu menguraikan sifat-sifat Atman dan hubungannya dengan badan.",
+    "Murid mampu menunjukkan sikap menghargai semua makhluk karena setiap makhluk memiliki Atman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kitab Upaweda",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan kedudukan Upaweda sebagai bagian dari kitab suci Weda.",
+    "Murid mampu menguraikan isi Itihasa, Purana, Arthasastra, Ayurweda, dan Gandharwaweda.",
+    "Murid mampu menerapkan ajaran Upaweda dalam kehidupan sehari-hari, misalnya menjaga kesehatan dan menghargai seni."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tri Hita Karana",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan arti dan bagian Tri Hita Karana: Parhyangan, Pawongan, dan Palemahan.",
+    "Murid mampu menerapkan hubungan harmonis dengan Tuhan, sesama manusia, dan alam di lingkungannya.",
+    "Murid mampu merancang kegiatan sederhana untuk menjaga keharmonisan lingkungan sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K7-04",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Upakara: Sarana Persembahan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian dan fungsi upakara dalam yajña.",
+    "Murid mampu mengenali jenis dan bahan upakara sederhana, seperti canang sari.",
+    "Murid mampu mempraktikkan pembuatan upakara sederhana dengan tulus."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Awal Perkembangan Agama Hindu di India",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan tempat dan masa awal agama Hindu di Lembah Sungai Sindhu.",
+    "Murid mampu menguraikan perkembangan agama Hindu pada zaman Weda, Brahmana, dan Upanisad.",
+    "Murid mampu merefleksikan nilai yang dapat diteladani dari awal perkembangan agama Hindu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Perkembangan Agama Hindu di India sampai Masa Kini",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menguraikan perkembangan agama Hindu pada masa kerajaan-kerajaan besar di India.",
+    "Murid mampu mengenali tokoh pembaru dan tempat suci agama Hindu di India.",
+    "Murid mampu merefleksikan keteladanan tokoh Hindu untuk sikap hidup sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Asta Aiswarya: Delapan Kemahakuasaan Tuhan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian Asta Aiswarya sebagai delapan sifat kemahakuasaan Sang Hyang Widhi.",
+    "Murid mampu menguraikan delapan bagian Asta Aiswarya: Anima, Laghima, Mahima, Prapti, Prakamya, Isitwa, Wasitwa, dan Yatrakamawasayitwa.",
+    "Murid mampu menunjukkan sikap bhakti kepada Sang Hyang Widhi berdasarkan pemahaman Asta Aiswarya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kitab Wedāngga",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan kedudukan Wedāngga sebagai pelengkap untuk memahami Weda.",
+    "Murid mampu menguraikan enam bagian Wedāngga: Siksa, Wyakarana, Chanda, Nirukta, Jyotisa, dan Kalpa.",
+    "Murid mampu menerapkan ajaran Wedāngga, seperti ketepatan bahasa dan perhitungan waktu, dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Catur Purusa Artha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian dan bagian Catur Purusa Artha: Dharma, Artha, Kama, dan Moksa.",
+    "Murid mampu menguraikan hubungan keempat tujuan hidup dengan dharma sebagai dasarnya.",
+    "Murid mampu menerapkan nilai Catur Purusa Artha dalam mengatur tujuan dan kebiasaan hidup."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K8-04",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Dharma Gita: Sekar Rare dan Sekar Alit",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian, fungsi, dan jenis Dharma Gita.",
+    "Murid mampu melantunkan contoh Sekar Rare dengan nada yang tepat.",
+    "Murid mampu melantunkan contoh Sekar Alit sesuai dengan aturan pupuh."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Dharma Gita: Sekar Madya dan Sekar Agung",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan ciri Sekar Madya (kidung) dan Sekar Agung (kakawin).",
+    "Murid mampu melantunkan contoh kidung dan kakawin dalam suasana upacara.",
+    "Murid mampu mengartikan pesan ajaran dalam kidung dan kakawin yang dilantunkan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Agama Hindu di Asia Tenggara",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menguraikan proses masuknya agama Hindu ke Asia Tenggara.",
+    "Murid mampu menjelaskan peninggalan agama Hindu di Kamboja, Vietnam, Thailand, dan Indonesia.",
+    "Murid mampu merefleksikan nilai persaudaraan dan toleransi dari sejarah agama Hindu di Asia Tenggara."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Catur Marga: Empat Jalan Menuju Tuhan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian Catur Marga sebagai empat jalan untuk mendekatkan diri kepada Sang Hyang Widhi.",
+    "Murid mampu menguraikan Bhakti Marga, Karma Marga, Jnana Marga, dan Raja Marga.",
+    "Murid mampu memilih dan mempraktikkan jalan Catur Marga yang sesuai dengan dirinya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kitab Nibandha",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian Nibandha sebagai kitab yang menguraikan dan menafsirkan ajaran Weda.",
+    "Murid mampu mengenali contoh kitab Nibandha beserta pokok isinya.",
+    "Murid mampu menerapkan ajaran kitab Nibandha dalam sikap dan perilaku sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Pañca Yama Brata dan Pañca Niyama Brata",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menjelaskan Pañca Yama Brata dan Pañca Niyama Brata sebagai ajaran pengendalian diri.",
+    "Murid mampu menguraikan bagian Pañca Yama Brata: Ahimsa, Brahmacari, Satya, Awyawaharika, dan Astainya.",
+    "Murid mampu menguraikan bagian Pañca Niyama Brata: Akrodha, Guru Susrusa, Sauca, Aharalaghawa, dan Apramada.",
+    "Murid mampu menerapkan pengendalian diri dalam pergaulan di rumah, sekolah, dan masyarakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K9-04",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pañca Yajña",
+   "jp": 14,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian dan dasar pelaksanaan Pañca Yajña.",
+    "Murid mampu menguraikan Dewa Yajña, Rsi Yajña, Pitra Yajña, Manusa Yajña, dan Bhuta Yajña.",
+    "Murid mampu mempraktikkan yajña sederhana di lingkungan keluarga dan sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAH-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Agama Hindu di Asia Masa Kini",
+   "jp": 14,
+   "tujuan": [
+    "Murid mampu menguraikan perkembangan agama Hindu di Asia Selatan, seperti di Nepal, Sri Lanka, dan Bangladesh.",
+    "Murid mampu menjelaskan perkembangan umat Hindu di negara-negara Asia lain, termasuk Indonesia.",
+    "Murid mampu membandingkan perkembangan agama Hindu di beberapa negara Asia.",
+    "Murid mampu merefleksikan sejarah perkembangan agama Hindu di Asia untuk hidup rukun di tengah keragaman."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,552 @@
+{
+ "kode": "BIN",
+ "nama": "Bahasa Indonesia",
+ "mapel": "bindo",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Bunyi Apa?",
+   "jp": 32,
+   "tujuan": [
+    "Menyimak dan menanggapi bacaan tentang bunyi dan pancaindra secara lisan.",
+    "Mengenali abjad serta merangkai suku kata berawalan huruf b.",
+    "Menulis huruf B dan b serta menulis nama sendiri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Ayo, Bermain!",
+   "jp": 32,
+   "tujuan": [
+    "Menyimak dan menanggapi bacaan tentang tempat serta aturan bermain.",
+    "Mengenali penggunaan tanda tanya dan tanda seru.",
+    "Membaca dan menulis suku kata yang diawali huruf h dan c."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Awas Kuman!",
+   "jp": 31,
+   "tujuan": [
+    "Menyimak dan menanggapi bacaan tentang cara menjaga kebersihan diri.",
+    "Membaca suku kata dan kata yang diawali huruf k.",
+    "Menulis suku kata serta nama benda atau binatang yang diawali huruf k."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Aku Bisa!",
+   "jp": 31,
+   "tujuan": [
+    "Menyimak, menanggapi, dan menirukan gerakan dalam bacaan tentang aneka gerak.",
+    "Melaksanakan instruksi lisan sederhana.",
+    "Membaca dan menulis suku kata yang diawali huruf l."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K1-05",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Teman Baru",
+   "jp": 32,
+   "tujuan": [
+    "Menyimak dan menanggapi bacaan tentang sikap baik kepada teman.",
+    "Mengenali tanda titik pada akhir kalimat.",
+    "Membaca dan menulis kata-kata yang diawali huruf m."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Temanku Berbeda",
+   "jp": 32,
+   "tujuan": [
+    "Menyimak dan menanggapi bacaan tentang keragaman di sekitar.",
+    "Menghargai perbedaan melalui percakapan dan diskusi sederhana.",
+    "Membaca dan menulis kata yang diawali huruf g."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Aku Ingin",
+   "jp": 31,
+   "tujuan": [
+    "Menyimak dan menanggapi bacaan tentang hidup hemat.",
+    "Membedakan keinginan dan kebutuhan melalui percakapan sederhana.",
+    "Membaca dan menulis kata yang sering ditemui sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Di Sekitar Rumah",
+   "jp": 31,
+   "tujuan": [
+    "Menyimak dan menanggapi bacaan tentang lingkungan serta pekerja di sekitar rumah.",
+    "Membaca kata yang menunjukkan letak dan posisi.",
+    "Menulis kata yang sering ditemui, termasuk nama profesi dan keterangan tempat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Perasaan",
+   "jp": 37,
+   "tujuan": [
+    "Menyimak puisi tentang perasaan dengan perhatian dan menjelaskan informasinya.",
+    "Membaca teks fiksi sederhana serta memaknai kosakata tentang perasaan.",
+    "Berbicara, bertanya jawab, dan mengungkapkan perasaan secara santun.",
+    "Menceritakan kembali teks menggunakan gambar berseri.",
+    "Menulis kalimat tentang perasaan dengan huruf kapital dan tanda baca yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Menjaga Kesehatan",
+   "jp": 34,
+   "tujuan": [
+    "Menyimak informasi tentang kesehatan mata dengan penuh perhatian.",
+    "Membaca teks fiksi tentang kesehatan dan memaknai kosakata baru.",
+    "Mengurutkan gambar dan menceritakan kebiasaan menjaga kesehatan.",
+    "Berdiskusi serta mempresentasikan informasi sederhana tentang olahraga.",
+    "Menulis kalimat berpola subjek-predikat-objek dengan bantuan gambar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Berhati-hati di Mana Saja",
+   "jp": 37,
+   "tujuan": [
+    "Memahami dan melakukan instruksi lisan sederhana tentang keselamatan.",
+    "Membaca teks serta menjelaskan informasi penting tentang keselamatan.",
+    "Mengidentifikasi dan menggunakan kalimat perintah.",
+    "Membedakan kata depan di dengan imbuhan di- dalam kalimat sederhana.",
+    "Menulis pengalaman dan langkah aman di jalan atau tempat umum."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Keluargaku Unik",
+   "jp": 36,
+   "tujuan": [
+    "Menyimak teks bergambar tentang keluarga dan memasangkannya dengan gambar yang tepat.",
+    "Membaca teks fiksi tentang keluarga serta memaknai kosakata baru.",
+    "Mengidentifikasi kalimat aktif dan pasif.",
+    "Menceritakan pembagian tugas rumah tangga secara santun.",
+    "Menulis teks petunjuk sederhana menggunakan kata kunci."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K2-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Berteman dalam Keragaman",
+   "jp": 37,
+   "tujuan": [
+    "Menyimak poster dan fabel tentang keragaman serta menjelaskan informasinya.",
+    "Membaca percakapan dan fabel serta memaknai kosakata baru.",
+    "Mengidentifikasi kata benda, kata sifat, dan antonim.",
+    "Berbicara dan berdiskusi tentang keragaman dengan santun.",
+    "Menulis fabel sederhana dengan ejaan dan tanda baca yang benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Bijak Memakai Uang",
+   "jp": 34,
+   "tujuan": [
+    "Menyimak pantun tentang menabung dan mengenali rima.",
+    "Membaca infografik serta teks fiksi tentang penggunaan uang secara bijak.",
+    "Memaknai kosakata baru dan peribahasa sederhana.",
+    "Membedakan keinginan dan keperluan serta menyampaikan gagasan secara lisan.",
+    "Menulis kalimat sederhana tentang pekerjaan dan cara memperoleh uang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Sayang Lingkungan",
+   "jp": 37,
+   "tujuan": [
+    "Menyimak prosedur daur ulang dan menjelaskan langkahnya secara runtut.",
+    "Membaca puisi lingkungan serta memahami kosakata baru.",
+    "Mengidentifikasi kata ulang dan kalimat imbauan atau ajakan.",
+    "Berdiskusi dan membuat percakapan sederhana tentang lingkungan.",
+    "Menulis puisi atau kalimat ajakan bertema lingkungan dengan ejaan yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Hobi yang Jadi Prestasi",
+   "jp": 36,
+   "tujuan": [
+    "Menyimak dan mengikuti instruksi sederhana dalam kegiatan kreatif.",
+    "Membaca teks fiksi tentang hobi yang menjadi prestasi dan memaknai kosakata baru.",
+    "Menanggapi serta mempresentasikan informasi dari brosur kegiatan sekolah.",
+    "Menceritakan hubungan antara hobi, latihan, dan prestasi.",
+    "Menulis kalimat tentang hobi menggunakan kata sambung dan serta tetapi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Kawan Seiring",
+   "jp": 54,
+   "tujuan": [
+    "Menemukan ide pokok dan ide pendukung dalam teks eksposisi.",
+    "Menemukan dan menggunakan kosakata baru dari teks eksposisi dalam kalimat.",
+    "Menceritakan kembali isi serta informasi penting teks eksposisi.",
+    "Menulis kalimat menggunakan tanda titik, koma, seru, tanya, dan huruf kapital secara tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Yuk, Berpendapat!",
+   "jp": 54,
+   "tujuan": [
+    "Memahami ide pokok, ide pendukung, dan alasan dalam teks argumentasi.",
+    "Menemukan kosakata baru serta menggunakan KBBI untuk memahami makna denotatif.",
+    "Mengemukakan pendapat setuju atau tidak setuju secara lisan dengan intonasi dan sikap yang sesuai.",
+    "Menceritakan kembali isi teks argumentasi menggunakan kata-kata sendiri.",
+    "Menulis teks argumentasi sederhana dan poster yang memuat pendapat beserta alasannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K3-03",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Pribadi yang Hebat",
+   "jp": 54,
+   "tujuan": [
+    "Memahami tokoh, latar, peristiwa, dan isi cerita inspiratif berbentuk teks aural.",
+    "Membaca kosakata baru dengan fasih serta menggunakan tanda baca secara tepat.",
+    "Menemukan ide pokok, ide pendukung, pesan, dan informasi dalam cerita inspiratif.",
+    "Menyampaikan pendapat dan menanggapi diskusi dengan volume, intonasi, pilihan kata, serta gestur yang sesuai.",
+    "Menceritakan kembali dan menulis cerita inspiratif secara runtut menggunakan rangkaian kalimat yang beragam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K3-04",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Menyelamatkan Lingkungan",
+   "jp": 54,
+   "tujuan": [
+    "Memahami tokoh, latar, alur, dan isi dongeng berbentuk teks aural.",
+    "Membaca dan menggunakan kosakata baru dari dongeng dengan fasih serta ekspresif.",
+    "Menemukan ide pokok, ide pendukung, pesan moral, dan informasi dalam dongeng cetak atau elektronik.",
+    "Menyampaikan pendapat serta menanggapi diskusi tentang dongeng secara santun.",
+    "Menceritakan kembali dan menulis dongeng bertema lingkungan secara runtut dengan kalimat yang beragam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Sudah Besar",
+   "jp": 26,
+   "tujuan": [
+    "Memaknai teks narasi yang dibacakan dan menjelaskan informasi penting di dalamnya.",
+    "Menggunakan kalimat transitif dan intransitif serta tanda baca secara tepat.",
+    "Memaknai dan menggunakan kosakata baru bermakna denotatif.",
+    "Menulis kalimat dan surat sederhana dengan tulisan tegak bersambung."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Di Bawah Atap",
+   "jp": 28,
+   "tujuan": [
+    "Memahami informasi dan pesan dalam teks narasi tentang tugas di rumah dan sekolah.",
+    "Mengidentifikasi homonim serta menggunakan kata berimbuhan me- secara tepat.",
+    "Berpartisipasi dalam diskusi dan presentasi dengan tata cara yang santun.",
+    "Menulis paragraf deskripsi menggunakan struktur SPOK dan kalimat majemuk."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Lihat Sekitar",
+   "jp": 26,
+   "tujuan": [
+    "Memaknai kosakata dan informasi tentang lalu lintas serta lingkungan sekitar.",
+    "Menulis teks argumentasi berdasarkan alasan yang logis.",
+    "Berpartisipasi aktif dalam diskusi sesuai tata cara dan menggunakan awalan ber- dengan tepat.",
+    "Memahami instruksi lisan serta menulis deskripsi rute atau arah berdasarkan denah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Meliuk dan Menerjang",
+   "jp": 28,
+   "tujuan": [
+    "Memahami ide pokok pesan lisan serta ide pokok dan pendukung pada teks informatif.",
+    "Berbicara dengan volume dan intonasi yang sesuai konteks.",
+    "Menyusun pertanyaan, melakukan wawancara, dan melaporkan hasilnya.",
+    "Menulis informasi tentang kegiatan gerak dan budaya di lingkungan sekitar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Bertukar atau Membayar",
+   "jp": 26,
+   "tujuan": [
+    "Memahami pesan dan informasi dari teks narasi serta infografik tentang transaksi dan menabung.",
+    "Menulis nilai uang menggunakan angka dan huruf secara tepat.",
+    "Berdiskusi tentang penggunaan uang dan menabung dengan bahasa serta sikap yang santun.",
+    "Menulis teks prosedur dan pengalaman sederhana berkaitan dengan literasi keuangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Satu Titik",
+   "jp": 28,
+   "tujuan": [
+    "Mengidentifikasi dan memahami kosakata baru dari teks tentang bentang alam Indonesia.",
+    "Menggunakan kalimat efektif dan memahami makna puisi.",
+    "Menceritakan kembali informasi dari teks narasi dan informatif.",
+    "Menulis puisi dan laporan perjalanan dengan struktur awal, tengah, dan akhir."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Asal-Usul",
+   "jp": 28,
+   "tujuan": [
+    "Memahami teks yang diperdengarkan melalui media audio.",
+    "Memahami pesan dan informasi dalam teks narasi tentang asal-usul dan pembauran budaya.",
+    "Menyampaikan pendapat secara santun dalam diskusi.",
+    "Menulis teks menggunakan rima dan kata penghubung antarkalimat secara tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Sehatlah Ragaku",
+   "jp": 26,
+   "tujuan": [
+    "Memahami pesan dan informasi tentang kesehatan dalam teks lisan dan tulis.",
+    "Mengidentifikasi ide pokok serta ide pendukung pada teks informatif dan narasi.",
+    "Menceritakan kembali informasi yang dibaca atau didengar.",
+    "Menulis informasi kesehatan dengan membedakan fakta dan opini serta menerapkan kaidah kebahasaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Aku yang Unik",
+   "jp": 40,
+   "tujuan": [
+    "Peserta didik dapat mengidentifikasi dan menjelaskan ciri-ciri fisik dan nonfisik seseorang secara jelas dan detail.",
+    "Peserta didik dapat mengapresiasi perbedaan karakter dan nilai-nilai positif setiap individu serta mengungkapkannya dengan bahasa yang baik.",
+    "Peserta didik dapat menyampaikan hasil deskripsinya secara lisan dengan percaya diri.",
+    "Peserta didik dapat menyusun cerita sederhana yang memuat deskripsi ciri-ciri seseorang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Buku Jendela Dunia",
+   "jp": 40,
+   "tujuan": [
+    "Peserta didik dapat menjelaskan dampak kegiatan membaca buku melalui kegiatan membaca reflektif terhadap kisah Kartini.",
+    "Peserta didik dapat memaparkan proses kreatif dalam penyusunan buku.",
+    "Peserta didik dapat menerapkan langkah-langkah memahami bacaan.",
+    "Peserta didik dapat memilih buku yang disukai secara mandiri dan menjelaskan pemahamannya terhadap isi buku tersebut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Ekspresi Diri Melalui Hobi",
+   "jp": 28,
+   "tujuan": [
+    "Peserta didik mampu mengidentifikasi dan memahami informasi utama dalam teks.",
+    "Peserta didik dapat menjelaskan informasi dengan kata-kata sendiri tanpa mengubah makna.",
+    "Peserta didik mampu mengidentifikasi makna informasi visual.",
+    "Peserta didik mampu menceritakan sesuatu secara kreatif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K5-04",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Belajar Berwirausaha",
+   "jp": 34,
+   "tujuan": [
+    "Peserta didik dapat menjelaskan proses munculnya ide wirausaha berdasarkan cerita tentang wirausaha cilik.",
+    "Peserta didik dapat mengidentifikasi tantangan dan masalah yang dihadapi tokoh serta menganalisis pengaruhnya dalam perjalanan usaha tokoh.",
+    "Peserta didik dapat mengevaluasi cara tokoh wirausaha cilik memecahkan masalah dan mengidentifikasi langkah-langkah yang dijalani.",
+    "Peserta didik dapat merefleksikan tindakan tokoh wirausaha cilik dan menghubungkannya dengan pengalaman atau gagasan sendiri sebagai dasar merancang kegiatan wirausaha sederhana.",
+    "Peserta didik dapat menyusun dan memaparkan rancangan ide wirausaha sederhana dengan percaya diri."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Cinta Indonesia",
+   "jp": 34,
+   "tujuan": [
+    "Peserta didik dapat menemukan informasi yang relevan di dalam bacaan.",
+    "Peserta didik dapat menjelaskan hubungan sebab-akibat.",
+    "Peserta didik dapat menuliskan angka, bilangan, dan huruf kapital dengan benar di dalam tulisan.",
+    "Peserta didik dapat menuliskan pengalaman mengunjungi suatu tempat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Sayangi Bumi",
+   "jp": 40,
+   "tujuan": [
+    "Peserta didik dapat mengidentifikasi informasi yang relevan.",
+    "Peserta didik dapat menelusuri kebenaran informasi.",
+    "Peserta didik dapat menafsirkan informasi dan pesan tentang lingkungan dari cerita bisu dengan bahasa sendiri.",
+    "Peserta didik dapat melakukan observasi secara berkelompok di bawah panduan guru.",
+    "Peserta didik dapat menjelaskan hasil observasi.",
+    "Peserta didik dapat menerapkan praktik baik memelihara lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Anak-Anak yang Mengubah Dunia",
+   "jp": 50,
+   "tujuan": [
+    "Menjawab pertanyaan dari teks eksplanasi sederhana yang disimak.",
+    "Menjawab pertanyaan tersirat dari gambar dan membaca teks eksplanasi dengan lancar.",
+    "Menyampaikan ide atau pendapat secara lisan menggunakan kosakata bervariasi.",
+    "Menulis teks eksplanasi sederhana secara runtut serta menggunakan kata penghubung secara tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Nusantara Berjuta Cerita",
+   "jp": 58,
+   "tujuan": [
+    "Menjawab pertanyaan tentang teks sastra bergambar dan nilai dalam cerita rakyat.",
+    "Membaca kata dengan berbagai pola kombinasi huruf dalam cerita rakyat.",
+    "Menyampaikan perasaan dan gagasan berkaitan dengan nilai cerita rakyat menggunakan pilihan kata beragam.",
+    "Menulis cerita rakyat sederhana serta memahami makna denotatif dan konotatif."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K6-03",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Temukan Minat, Tunjukkan Bakat",
+   "jp": 42,
+   "tujuan": [
+    "Menjawab pertanyaan inferensial dari teks hasil wawancara yang disimak.",
+    "Menjawab pertanyaan inferensial dari hasil wawancara visual atau audiovisual.",
+    "Menyajikan gagasan melalui teks hasil wawancara dengan pilihan kata beragam.",
+    "Menulis laporan hasil wawancara dengan memperhatikan kaidah kebahasaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BIN-K6-04",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Dari Hobi Menjadi Profesi",
+   "jp": 42,
+   "tujuan": [
+    "Menjawab pertanyaan inferensial dari laporan hasil observasi yang disimak.",
+    "Membaca teks laporan observasi dengan fasih dan memahami informasi visual atau audiovisual.",
+    "Menyajikan gagasan melalui laporan observasi dengan kosakata deskriptif dan urutan logis.",
+    "Menulis laporan hasil observasi sederhana dengan struktur, ejaan, dan tanda baca yang tepat."
+   ]
+  }
+ ]
+}

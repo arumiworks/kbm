@@ -1,0 +1,313 @@
+{
+ "kode": "INF",
+ "nama": "Informatika",
+ "mapel": "informatika",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Berpikir Komputasional dalam Kehidupan Sehari-hari",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan empat fondasi berpikir komputasional: dekomposisi, pengenalan pola, abstraksi, dan algoritma.",
+    "Murid mampu memecah masalah sehari-hari menjadi bagian-bagian yang lebih kecil.",
+    "Murid mampu menyusun langkah penyelesaian masalah secara runtut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Komponen, Fungsi, dan Cara Kerja Komputer",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyebutkan komponen perangkat keras komputer beserta fungsinya.",
+    "Murid mampu menjelaskan peran perangkat lunak dan sistem operasi.",
+    "Murid mampu mendeskripsikan alur kerja komputer dari masukan, pemrosesan, penyimpanan, sampai keluaran."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Mesin Pencari dan Kredibilitas Informasi",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan cara kerja mesin pencari di internet.",
+    "Murid mampu menggunakan kata kunci yang tepat untuk menemukan informasi.",
+    "Murid mampu menilai kualitas informasi dan kredibilitas sumber informasi digital."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Pengolah Dokumen",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu membuat dokumen dengan aplikasi pengolah dokumen.",
+    "Murid mampu memformat teks, paragraf, dan halaman dokumen.",
+    "Murid mampu menyisipkan tabel dan gambar ke dalam dokumen."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Himpunan Data Terstruktur",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali himpunan data terstruktur dalam kehidupan sehari-hari.",
+    "Murid mampu membedakan data terstruktur dan data tidak terstruktur.",
+    "Murid mampu menyajikan data sederhana dalam bentuk tabel."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Lembar Kerja Pengolah Data",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan konsep lembar kerja: sel, baris, kolom, dan rentang.",
+    "Murid mampu memasukkan dan memformat data pada lembar kerja.",
+    "Murid mampu menggunakan rumus aritmetika sederhana pada lembar kerja."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Kata Sandi Aman dan Rekam Jejak Digital",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membuat kata sandi yang aman.",
+    "Murid mampu menjelaskan pentingnya menjaga rekam jejak digital.",
+    "Murid mampu memilah informasi yang bersifat privat dan publik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Instruksi dan Pseudocode Sederhana",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menuliskan instruksi dengan kosakata terbatas atau simbol.",
+    "Murid mampu menuliskan algoritma sederhana dalam format pseudocode.",
+    "Murid mampu menguji urutan instruksi dan memperbaikinya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Jaringan Lokal dan Internet",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan konsep jaringan lokal dan internet.",
+    "Murid mampu membedakan konektivitas kabel dan nirkabel.",
+    "Murid mampu menjelaskan penerapan jaringan dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Media Pers Digital, Fakta, Opini, dan Hoaks",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenal ekosistem media pers digital.",
+    "Murid mampu membedakan fakta, opini, dan hoaks.",
+    "Murid mampu memeriksa kebenaran informasi sebelum membagikannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Berpikir Komputasional untuk Data Berstruktur",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menerapkan berpikir komputasional pada persoalan dengan himpunan data berstruktur sederhana.",
+    "Murid mampu menjelaskan cara mencari data pada himpunan data bervolume kecil.",
+    "Murid mampu mengurutkan data dengan langkah yang runtut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Rumus dan Fungsi Lembar Kerja",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menggunakan fungsi statistik dasar pada lembar kerja.",
+    "Murid mampu menggunakan referensi sel relatif dan absolut.",
+    "Murid mampu menggunakan fungsi logika sederhana untuk mengolah data."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Presentasi Digital",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu membuat salindia dengan aplikasi presentasi.",
+    "Murid mampu menata teks, gambar, dan grafik agar salindia mudah dipahami.",
+    "Murid mampu menyampaikan presentasi dengan runtut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pseudocode dengan Percabangan dan Perulangan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menuliskan percabangan dalam pseudocode.",
+    "Murid mampu menuliskan perulangan dalam pseudocode.",
+    "Murid mampu menelusuri jalannya pseudocode untuk memeriksa hasilnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Ruang Publik Virtual, Toleransi, dan Empati",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali jenis ruang publik virtual.",
+    "Murid mampu menerapkan toleransi dan empati saat berinteraksi di dunia digital.",
+    "Murid mampu menjelaskan dampak perundungan digital dan cara menghadapinya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Menyajikan dan Membaca Data dengan Grafik",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu memilih jenis grafik yang sesuai dengan data.",
+    "Murid mampu membuat grafik dari data pada lembar kerja.",
+    "Murid mampu menarik kesimpulan sederhana dari data yang disajikan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Berpikir Komputasional untuk Masalah Komputasi",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menerapkan berpikir komputasional pada masalah komputasi.",
+    "Murid mampu memodelkan hubungan antarobjek dengan graf sederhana.",
+    "Murid mampu membandingkan beberapa cara penyelesaian dan memilih yang paling efisien."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Produksi Konten Digital",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu merencanakan konten digital sesuai tujuan dan sasaran.",
+    "Murid mampu memanfaatkan perangkat teknologi digital untuk memproduksi konten.",
+    "Murid mampu menilai dan memperbaiki konten yang dibuat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Diseminasi Konten Digital",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu memilih saluran yang tepat untuk menyebarkan konten digital.",
+    "Murid mampu menghargai hak cipta saat menyebarkan konten.",
+    "Murid mampu menyebarkan konten dengan memperhatikan etika dan keamanan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Pseudocode untuk Mengolah Data",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menuliskan pseudocode untuk mengolah himpunan data sederhana.",
+    "Murid mampu menggabungkan urutan, percabangan, dan perulangan dalam satu solusi.",
+    "Murid mampu menguji pseudocode dengan beberapa contoh data."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Keamanan Perangkat dari Malware",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyebutkan jenis malware dan cara penyebarannya.",
+    "Murid mampu menerapkan langkah pengamanan perangkat dari malware.",
+    "Murid mampu mengenali tanda perangkat yang terkena malware."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Data Pribadi, Identitas Digital, dan Kesadaran Penuh",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu melindungi data pribadi dan identitas digital.",
+    "Murid mampu mengatur privasi akun dan aplikasi.",
+    "Murid mampu menggunakan teknologi digital dengan kesadaran penuh (mindfulness)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-INF-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Proyek Mengolah Data untuk Masalah Sehari-hari",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu merumuskan masalah sehari-hari yang dapat diselesaikan dengan data.",
+    "Murid mampu mengolah data dengan lembar kerja untuk menyelesaikan masalah.",
+    "Murid mampu menyajikan hasil pengolahan data dengan aplikasi presentasi."
+   ]
+  }
+ ]
+}

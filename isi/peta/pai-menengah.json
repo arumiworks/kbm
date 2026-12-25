@@ -1,0 +1,392 @@
+{
+ "kode": "PAI",
+ "nama": "Pendidikan Agama Islam dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Semangat Menuntut Ilmu dalam Al-Qur'an",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu membaca ayat Al-Qur'an tentang semangat keilmuan dengan tartil sesuai kaidah tajwid.",
+    "Murid mampu menghafal dan menulis ayat Al-Qur'an tentang semangat keilmuan dengan benar.",
+    "Murid mampu menjelaskan kandungan ayat Al-Qur'an dan hadis terkait tentang semangat keilmuan.",
+    "Murid mampu menunjukkan semangat belajar dalam kegiatan sehari-hari di sekolah dan di rumah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Cinta Ilmu",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan makna cinta ilmu dan keutamaan orang berilmu.",
+    "Murid mampu menerapkan adab menuntut ilmu kepada guru, teman, dan sumber belajar.",
+    "Murid mampu menggunakan buku dan internet sebagai sumber belajar secara jujur dan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Mengenal Allah Swt. melalui Asmaulhusna",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna iman kepada Allah Swt. sebagai rukun iman yang pertama.",
+    "Murid mampu menjelaskan makna asmaulhusna yang dipelajari beserta contoh sifat Allah Swt. di dalamnya.",
+    "Murid mampu merefleksikan kehadiran Allah Swt. dalam kehidupan sehari-hari melalui asmaulhusna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Ikhlas dan Bersyukur kepada Allah Swt.",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan makna ikhlas dan bersyukur kepada Allah Swt.",
+    "Murid mampu menerapkan sikap ikhlas dalam belajar, beribadah, dan membantu orang lain.",
+    "Murid mampu mengungkapkan rasa syukur kepada Allah Swt. dengan lisan, hati, dan perbuatan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-05",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Sujud Syukur, Sujud Tilawah, dan Sujud Sahwi",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan sujud di luar rukun salat, yaitu sujud syukur, sujud tilawah, dan sujud sahwi.",
+    "Murid mampu mempraktikkan tata cara sujud syukur dan sujud tilawah dengan benar.",
+    "Murid mampu mempraktikkan sujud sahwi sesuai sebab-sebabnya dalam salat.",
+    "Murid mampu membiasakan sujud syukur ketika mendapat nikmat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Sabar Menghadapi Musibah dan Ujian",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu membaca ayat Al-Qur'an tentang sabar dalam menghadapi musibah dan ujian dengan tartil sesuai kaidah tajwid.",
+    "Murid mampu menghafal dan menulis ayat Al-Qur'an tentang sabar dalam menghadapi musibah dan ujian dengan benar.",
+    "Murid mampu menjelaskan kandungan ayat Al-Qur'an dan hadis terkait tentang sabar dalam menghadapi musibah dan ujian.",
+    "Murid mampu menunjukkan sikap sabar ketika menghadapi kesulitan dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Iman kepada Malaikat",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna iman kepada malaikat beserta dalilnya.",
+    "Murid mampu menyebutkan nama dan tugas malaikat yang wajib diketahui.",
+    "Murid mampu merefleksikan pengaruh iman kepada malaikat dalam perilaku sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Rukhsah dalam Ibadah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna dan ketentuan rukhsah dalam ibadah.",
+    "Murid mampu mempraktikkan salat jamak dan qasar bagi musafir sesuai ketentuannya.",
+    "Murid mampu menjelaskan rukhsah dalam salat, bersuci, dan puasa bagi orang sakit dan musafir.",
+    "Murid mampu menunjukkan bahwa rukhsah adalah kemudahan dari Allah Swt. yang tidak boleh disalahgunakan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-09",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Cinta Diri Sendiri dan Sesama",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan makna mencintai diri sendiri dan sesama dalam ajaran Islam.",
+    "Murid mampu merawat diri dengan menjaga kesehatan, kebersihan, dan kehormatan diri.",
+    "Murid mampu menunjukkan kepedulian kepada teman, keluarga, dan tetangga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K7-10",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Kekhalifahan Bani Umayyah",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan sejarah berdirinya Kekhalifahan Bani Umayyah.",
+    "Murid mampu menjelaskan peran Kekhalifahan Bani Umayyah dalam perkembangan ilmu pengetahuan dan peradaban Islam.",
+    "Murid mampu merefleksikan pelajaran dari sejarah Bani Umayyah untuk kehidupan masa kini."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Iman dan Takwa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu membaca ayat Al-Qur'an tentang iman dan takwa dengan tartil sesuai kaidah tajwid.",
+    "Murid mampu menghafal dan menulis ayat Al-Qur'an tentang iman dan takwa dengan benar.",
+    "Murid mampu menjelaskan kandungan ayat Al-Qur'an dan hadis terkait tentang iman dan takwa.",
+    "Murid mampu menunjukkan ciri orang beriman dan bertakwa dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Iman kepada Kitab-Kitab Allah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna iman kepada kitab-kitab Allah.",
+    "Murid mampu menyebutkan kitab-kitab Allah dan rasul yang menerimanya.",
+    "Murid mampu menjelaskan kedudukan Al-Qur'an sebagai kitab suci terakhir dan pedoman hidup.",
+    "Murid mampu membiasakan membaca dan mengamalkan Al-Qur'an."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Cinta Rasul",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan makna cinta rasul dan tanda-tandanya.",
+    "Murid mampu meneladani akhlak Nabi Muhammad saw. dalam pergaulan sehari-hari.",
+    "Murid mampu membiasakan membaca selawat dan mengamalkan sunah rasul."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Penyembelihan Hewan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan penyembelihan hewan dalam Islam.",
+    "Murid mampu menjelaskan syarat penyembelih, alat, dan hewan yang disembelih.",
+    "Murid mampu memperagakan tata cara penyembelihan sesuai syariat dengan memperhatikan kesejahteraan hewan.",
+    "Murid mampu membedakan hewan yang halal dan yang haram dimakan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-05",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Kekhalifahan Bani Abbasiyah",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan sejarah berdirinya Kekhalifahan Bani Abbasiyah.",
+    "Murid mampu menjelaskan kemajuan ilmu pengetahuan dan peradaban Islam pada masa Bani Abbasiyah.",
+    "Murid mampu meneladani semangat keilmuan para ilmuwan muslim pada masa Bani Abbasiyah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Toleransi dalam Al-Qur'an",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu membaca ayat Al-Qur'an tentang toleransi dengan tartil sesuai kaidah tajwid.",
+    "Murid mampu menghafal dan menulis ayat Al-Qur'an tentang toleransi dengan benar.",
+    "Murid mampu menjelaskan kandungan ayat Al-Qur'an dan hadis terkait tentang toleransi.",
+    "Murid mampu menunjukkan sikap toleran dan hidup rukun dengan orang yang berbeda agama dan pendapat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Iman kepada Rasul-Rasul Allah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna iman kepada rasul-rasul Allah.",
+    "Murid mampu menjelaskan sifat wajib dan tugas para rasul.",
+    "Murid mampu menjelaskan kedudukan Nabi Muhammad saw. sebagai rasul terakhir.",
+    "Murid mampu meneladani sifat jujur, amanah, dan cerdas para rasul dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Cinta Lingkungan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan tugas manusia sebagai khalifah untuk menjaga lingkungan.",
+    "Murid mampu menerapkan kebiasaan menjaga kebersihan dan kelestarian lingkungan sekolah dan rumah.",
+    "Murid mampu merancang aksi sederhana peduli lingkungan bersama teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-09",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Kurban dan Akikah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan ketentuan ibadah kurban.",
+    "Murid mampu menjelaskan ketentuan akikah.",
+    "Murid mampu membedakan ketentuan kurban dan akikah.",
+    "Murid mampu menjelaskan tata cara pelaksanaan dan pembagian daging kurban dan akikah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K8-10",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Wakaf",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan pengertian dan ketentuan wakaf.",
+    "Murid mampu menjelaskan rukun wakaf dan contoh wakaf di masyarakat.",
+    "Murid mampu menunjukkan manfaat wakaf bagi kesejahteraan umat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Cinta Tanah Air",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu membaca ayat Al-Qur'an tentang cinta tanah air dengan tartil sesuai kaidah tajwid.",
+    "Murid mampu menghafal dan menulis ayat Al-Qur'an tentang cinta tanah air dengan benar.",
+    "Murid mampu menjelaskan kandungan ayat Al-Qur'an dan hadis terkait tentang cinta tanah air.",
+    "Murid mampu menunjukkan sikap cinta tanah air dalam kehidupan sebagai pelajar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Iman kepada Hari Akhir",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna iman kepada hari akhir beserta dalilnya.",
+    "Murid mampu menjelaskan tanda-tanda hari akhir dan peristiwa sesudahnya.",
+    "Murid mampu merefleksikan iman kepada hari akhir dengan membiasakan amal saleh."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Kewajiban terhadap Jenazah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan empat kewajiban terhadap jenazah, yaitu memandikan, mengafani, menyalatkan, dan menguburkan.",
+    "Murid mampu mempraktikkan tata cara memandikan dan mengafani jenazah.",
+    "Murid mampu mempraktikkan tata cara salat jenazah.",
+    "Murid mampu menjelaskan tata cara menguburkan jenazah dan adab takziah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Masuknya Islam di Indonesia",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan teori dan jalur masuknya Islam di Indonesia.",
+    "Murid mampu menjelaskan peran pedagang, ulama, dan kerajaan Islam dalam penyebaran Islam di Indonesia.",
+    "Murid mampu menjelaskan cara dakwah yang damai melalui perdagangan, pendidikan, seni, dan budaya.",
+    "Murid mampu merefleksikan keteladanan para penyebar Islam di Indonesia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Iman kepada Qada dan Qadar serta Meneguhkan Iman",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan makna iman kepada qada dan qadar.",
+    "Murid mampu menjelaskan hubungan ikhtiar, doa, dan tawakal.",
+    "Murid mampu menjelaskan hal-hal yang dapat meneguhkan iman, seperti ilmu, ibadah, dan teman yang baik.",
+    "Murid mampu merefleksikan keenam rukun iman dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Haji dan Umrah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan syarat, rukun, dan wajib haji.",
+    "Murid mampu menjelaskan ketentuan umrah dan perbedaannya dengan haji.",
+    "Murid mampu memperagakan manasik haji dan umrah.",
+    "Murid mampu menjelaskan hikmah ibadah haji dan umrah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Kekhalifahan Turki Usmani dan Nusantara",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menjelaskan sejarah dan kemajuan Kekhalifahan Turki Usmani.",
+    "Murid mampu menjelaskan hubungan Kekhalifahan Turki Usmani dengan kerajaan Islam di Nusantara.",
+    "Murid mampu merefleksikan peran kekhalifahan setelah masa Khulafaur Rasyidin bagi peradaban Islam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PAI-K9-08",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Ikhlas, Syukur, dan Peduli Sesama",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menerapkan sikap ikhlas dan bersyukur dalam menerima hasil belajar.",
+    "Murid mampu menunjukkan kepedulian kepada sesama melalui kegiatan sosial.",
+    "Murid mampu menyusun komitmen berakhlak mulia untuk jenjang pendidikan berikutnya."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1300 @@
+{
+ "kode": "PKY",
+ "nama": "Prakarya",
+ "mapel": "seni",
+ "jenis": "wajib",
+ "jenjang": [
+  "smp",
+  "mts"
+ ],
+ "dikurasi": false,
+ "sumber": "SIGRAK-SMP-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Budi Daya Sayuran Daun",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan aspek penting budi daya sayuran daun berdasarkan hasil observasi.",
+    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya sayuran daun sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil eksplorasi budi daya sayuran daun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merencanakan Budi Daya Sayuran Daun",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyusun rencana kegiatan budi daya sayuran daun yang memuat bahan, alat, langkah kerja, dan jadwal.",
+    "Murid mampu menentukan modifikasi wadah dan media tanam sesuai potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Menanam dan Merawat Sayuran Daun",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyiapkan media tanam dan menyemai benih sayuran daun dengan teknik yang benar.",
+    "Murid mampu merawat tanaman sayuran daun secara teratur dan aman.",
+    "Murid mampu memanen sayuran daun dan menampilkannya dalam kemasan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Evaluasi Budi Daya Sayuran Daun",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi proses dan produk budi daya sayuran daun yang dihasilkan.",
+    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya sayuran daun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Tanaman Obat Keluarga",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan aspek penting budi daya tanaman obat keluarga (toga) berdasarkan hasil observasi.",
+    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya tanaman obat keluarga (toga) sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil eksplorasi budi daya tanaman obat keluarga (toga)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merencanakan Kebun Toga",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyusun rencana kegiatan budi daya tanaman obat keluarga (toga) yang memuat bahan, alat, langkah kerja, dan jadwal.",
+    "Murid mampu menentukan modifikasi teknik perbanyakan dan media tanam sesuai potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Memperbanyak dan Merawat Toga",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu memperbanyak tanaman obat keluarga dengan setek, rimpang, atau biji.",
+    "Murid mampu merawat tanaman obat keluarga dengan aman dan teratur.",
+    "Murid mampu memanen bagian tanaman obat dan mengemasnya secara sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Evaluasi Budi Daya Toga",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi proses dan produk budi daya tanaman obat keluarga (toga) yang dihasilkan.",
+    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya tanaman obat keluarga (toga)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Budi Daya Hidroponik",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan aspek penting budi daya sayuran secara hidroponik berdasarkan hasil observasi.",
+    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya sayuran secara hidroponik sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil eksplorasi budi daya sayuran secara hidroponik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Instalasi Hidroponik Sederhana",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyusun rencana kegiatan budi daya sayuran secara hidroponik yang memuat bahan, alat, langkah kerja, dan jadwal.",
+    "Murid mampu menentukan modifikasi instalasi hidroponik dari bahan bekas sesuai potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Menanam Sayuran secara Hidroponik",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu merakit instalasi hidroponik sederhana dan menyemai benih pada media tanam.",
+    "Murid mampu merawat tanaman hidroponik dengan mengatur larutan nutrisi dan air.",
+    "Murid mampu memanen sayuran hidroponik dan menampilkannya dalam kemasan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Evaluasi Budi Daya Hidroponik",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi proses dan produk budi daya sayuran secara hidroponik yang dihasilkan.",
+    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya sayuran secara hidroponik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Budi Daya Ikan Konsumsi",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan aspek penting budi daya ikan konsumsi berdasarkan hasil observasi.",
+    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya ikan konsumsi sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil eksplorasi budi daya ikan konsumsi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merencanakan Budi Daya Ikan dalam Ember",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyusun rencana kegiatan budi daya ikan konsumsi yang memuat bahan, alat, langkah kerja, dan jadwal.",
+    "Murid mampu menentukan modifikasi wadah pemeliharaan dan pakan sesuai potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Memelihara Ikan Konsumsi",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyiapkan wadah dan menebar benih ikan dengan benar.",
+    "Murid mampu memelihara ikan dengan mengatur pakan dan kualitas air.",
+    "Murid mampu memanen ikan secara higienis dan menampilkannya dalam kemasan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Evaluasi Budi Daya Ikan Konsumsi",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi proses dan produk budi daya ikan konsumsi yang dihasilkan.",
+    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya ikan konsumsi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Budi Daya Tanaman Hias",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menjelaskan aspek penting budi daya tanaman hias berdasarkan hasil observasi.",
+    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya tanaman hias sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil eksplorasi budi daya tanaman hias."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merencanakan Perbanyakan Tanaman Hias",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menyusun rencana kegiatan budi daya tanaman hias yang memuat bahan, alat, langkah kerja, dan jadwal.",
+    "Murid mampu menentukan modifikasi teknik perbanyakan vegetatif, media tanam, dan pot sesuai potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Memperbanyak dan Merawat Tanaman Hias",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu memperbanyak tanaman hias dengan teknik vegetatif yang sesuai.",
+    "Murid mampu merawat tanaman hias hingga siap dipasarkan.",
+    "Murid mampu menampilkan tanaman hias dalam kemasan sederhana yang menarik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Evaluasi Budi Daya Tanaman Hias",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi proses dan produk budi daya tanaman hias yang dihasilkan.",
+    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya tanaman hias."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Budi Daya Sayuran Muda",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menjelaskan aspek penting budi daya sayuran muda (microgreens) berdasarkan hasil observasi.",
+    "Murid mampu menjelaskan bahan, alat, dan teknik budi daya sayuran muda (microgreens) sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil eksplorasi budi daya sayuran muda (microgreens)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merencanakan Produksi Sayuran Muda",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu menyusun rencana kegiatan budi daya sayuran muda (microgreens) yang memuat bahan, alat, langkah kerja, dan jadwal.",
+    "Murid mampu menentukan modifikasi media tanam, wadah, dan kemasan sesuai potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Memproduksi dan Mengemas Sayuran Muda",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menyemai dan merawat sayuran muda dengan teknik yang benar.",
+    "Murid mampu memanen sayuran muda dan mengemasnya secara aman dan higienis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-BUDIDAYA-K9-08",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Refleksi Budi Daya Fase D",
+   "cabang": "Prakarya Budi Daya",
+   "jp": 4,
+   "tujuan": [
+    "Murid mampu mengevaluasi proses dan produk budi daya sayuran muda (microgreens) yang dihasilkan.",
+    "Murid mampu merefleksikan kendala dan perbaikan dalam budi daya sayuran muda (microgreens)."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Kerajinan Anyaman Bahan Alam",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan anyaman bahan alam melalui observasi.",
+    "Murid mampu menjelaskan prosedur pembuatan kerajinan anyaman bahan alam sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan anyaman bahan alam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Kerajinan Anyaman",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain kerajinan anyaman bahan alam dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+    "Murid mampu menyusun prosedur pembuatan kerajinan anyaman bahan alam dengan mempertimbangkan potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat Kerajinan Anyaman",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyiapkan bahan alam untuk anyaman dengan prosedur yang benar.",
+    "Murid mampu membuat produk anyaman sesuai rancangan dengan teknik yang tepat.",
+    "Murid mampu menampilkan produk anyaman melalui displai yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Refleksi dan Evaluasi Kerajinan Anyaman",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan anyaman bahan alam.",
+    "Murid mampu mengevaluasi produk kerajinan anyaman bahan alam berdasarkan fungsi, keindahan, dan kerapian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Kerajinan Bahan Lunak",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan bahan lunak melalui observasi.",
+    "Murid mampu menjelaskan prosedur pembuatan kerajinan bahan lunak sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan bahan lunak."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merancang Kerajinan Bahan Lunak",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain kerajinan bahan lunak dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+    "Murid mampu menyusun prosedur pembuatan kerajinan bahan lunak dengan mempertimbangkan potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat Kerajinan Bahan Lunak",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyiapkan bahan lunak dan membentuk produk dengan teknik pilin, lempeng, atau cetak.",
+    "Murid mampu mengeringkan, mewarnai, dan menyelesaikan produk sesuai rancangan.",
+    "Murid mampu menampilkan produk kerajinan bahan lunak melalui displai yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Refleksi dan Evaluasi Kerajinan Bahan Lunak",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan bahan lunak.",
+    "Murid mampu mengevaluasi produk kerajinan bahan lunak berdasarkan fungsi, keindahan, dan kerapian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Kerajinan Bahan Limbah",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan bahan limbah melalui observasi.",
+    "Murid mampu menjelaskan prosedur pembuatan kerajinan bahan limbah sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan bahan limbah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Kerajinan Bahan Limbah",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain kerajinan bahan limbah dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+    "Murid mampu menyusun prosedur pembuatan kerajinan bahan limbah dengan mempertimbangkan potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat Kerajinan Bahan Limbah",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengumpulkan dan membersihkan bahan limbah sesuai prosedur.",
+    "Murid mampu membuat produk kerajinan bahan limbah sesuai rancangan.",
+    "Murid mampu menampilkan produk kerajinan bahan limbah melalui displai yang menarik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Refleksi dan Evaluasi Kerajinan Bahan Limbah",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan bahan limbah.",
+    "Murid mampu mengevaluasi produk kerajinan bahan limbah berdasarkan fungsi, keindahan, dan kerapian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Kerajinan Tekstil",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan tekstil melalui observasi.",
+    "Murid mampu menjelaskan prosedur pembuatan kerajinan tekstil sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan tekstil."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merancang Motif Jumputan",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain kerajinan tekstil dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+    "Murid mampu menyusun prosedur pembuatan kerajinan tekstil dengan mempertimbangkan potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat Kerajinan Jumputan",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengikat kain dan menyiapkan pewarna sesuai rancangan.",
+    "Murid mampu mewarnai, membilas, dan mengeringkan kain dengan prosedur yang aman.",
+    "Murid mampu menampilkan produk tekstil melalui displai yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Refleksi dan Evaluasi Kerajinan Tekstil",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan tekstil.",
+    "Murid mampu mengevaluasi produk kerajinan tekstil berdasarkan fungsi, keindahan, dan kerapian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Kerajinan Bahan Keras",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan bahan keras melalui observasi.",
+    "Murid mampu menjelaskan prosedur pembuatan kerajinan bahan keras sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan bahan keras."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Kerajinan Bahan Keras",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain kerajinan bahan keras dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+    "Murid mampu menyusun prosedur pembuatan kerajinan bahan keras dengan mempertimbangkan potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat Kerajinan Bahan Keras",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu memotong dan membentuk komponen dari bahan keras dengan alat yang aman.",
+    "Murid mampu merakit dan menyelesaikan produk kerajinan bahan keras sesuai rancangan.",
+    "Murid mampu menampilkan produk kerajinan bahan keras melalui displai yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Refleksi dan Evaluasi Kerajinan Bahan Keras",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan bahan keras.",
+    "Murid mampu mengevaluasi produk kerajinan bahan keras berdasarkan fungsi, keindahan, dan kerapian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Suvenir Khas Daerah",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bentuk, bahan, alat, dan teknik produk kerajinan suvenir khas daerah melalui observasi.",
+    "Murid mampu menjelaskan prosedur pembuatan kerajinan suvenir khas daerah sesuai potensi lingkungan dan kearifan lokal.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi kerajinan suvenir khas daerah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merancang Suvenir Khas Daerah",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merancang desain kerajinan suvenir khas daerah dalam bentuk sketsa yang memuat bahan, alat, dan teknik.",
+    "Murid mampu menyusun prosedur pembuatan kerajinan suvenir khas daerah dengan mempertimbangkan potensi lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat dan Memamerkan Suvenir",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membuat suvenir khas daerah sesuai rancangan.",
+    "Murid mampu menampilkan suvenir melalui displai dan pameran sekolah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-KERAJINAN-K9-08",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Refleksi dan Evaluasi Kerajinan Fase D",
+   "cabang": "Prakarya Kerajinan",
+   "jp": 4,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kerajinan suvenir khas daerah.",
+    "Murid mampu mengevaluasi produk kerajinan suvenir khas daerah berdasarkan fungsi, keindahan, dan kerapian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Teknologi Penjernih Air",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan alat penjernih air sederhana.",
+    "Murid mampu mengeksplorasi alat penjernih air sederhana berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+    "Murid mampu menjelaskan nilai ergonomis dan kegunaan alat penjernih air sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Alat Penjernih Air",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain alat penjernih air sederhana yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan alat penjernih air sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat Model Alat Penjernih Air",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu menyiapkan bahan dan alat untuk model penjernih air dengan aman.",
+    "Murid mampu membuat model alat penjernih air sesuai rancangan.",
+    "Murid mampu menguji fungsi alat penjernih air dan memperbaikinya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Refleksi Alat Penjernih Air",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain alat penjernih air sederhana.",
+    "Murid mampu mengevaluasi alat penjernih air sederhana berdasarkan fungsi dan nilai guna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Sistem Mekanik Sederhana",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan produk mekanik sederhana.",
+    "Murid mampu mengeksplorasi produk mekanik sederhana berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+    "Murid mampu menjelaskan nilai ergonomis dan kegunaan produk mekanik sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merancang Produk Mekanik Sederhana",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain produk mekanik sederhana yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan produk mekanik sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat Model Produk Mekanik",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membuat komponen produk mekanik sesuai gambar kerja.",
+    "Murid mampu merakit dan menguji gerak model produk mekanik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Refleksi Produk Mekanik Sederhana",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain produk mekanik sederhana.",
+    "Murid mampu mengevaluasi produk mekanik sederhana berdasarkan fungsi dan nilai guna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Rangkaian Listrik Sederhana",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan lampu belajar hemat energi.",
+    "Murid mampu mengeksplorasi lampu belajar hemat energi berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+    "Murid mampu menjelaskan nilai ergonomis dan kegunaan lampu belajar hemat energi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Lampu Belajar Ergonomis",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain lampu belajar hemat energi yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan lampu belajar hemat energi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat Prototipe Lampu Belajar",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu merangkai komponen listrik lampu belajar dengan aman.",
+    "Murid mampu membuat rangka lampu belajar yang ergonomis sesuai rancangan.",
+    "Murid mampu menguji fungsi dan kenyamanan prototipe lampu belajar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Refleksi Lampu Belajar Hemat Energi",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain lampu belajar hemat energi.",
+    "Murid mampu mengevaluasi lampu belajar hemat energi berdasarkan fungsi dan nilai guna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Teknologi Tepat Guna Pertanian",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan alat penyiram tanaman tetes.",
+    "Murid mampu mengeksplorasi alat penyiram tanaman tetes berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+    "Murid mampu menjelaskan nilai ergonomis dan kegunaan alat penyiram tanaman tetes."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merancang Alat Penyiram Tetes",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain alat penyiram tanaman tetes yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan alat penyiram tanaman tetes."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat Model Alat Penyiram Tetes",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membuat komponen penyiram tetes dari bahan bekas.",
+    "Murid mampu merakit model alat penyiram tetes sesuai rancangan.",
+    "Murid mampu menguji debit tetesan dan memperbaiki model."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Refleksi Alat Penyiram Tetes",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain alat penyiram tanaman tetes.",
+    "Murid mampu mengevaluasi alat penyiram tanaman tetes berdasarkan fungsi dan nilai guna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Energi Terbarukan",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan kipas angin tenaga surya.",
+    "Murid mampu mengeksplorasi kipas angin tenaga surya berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+    "Murid mampu menjelaskan nilai ergonomis dan kegunaan kipas angin tenaga surya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Kipas Angin Tenaga Surya",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang desain kipas angin tenaga surya yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan kipas angin tenaga surya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat Prototipe Kipas Tenaga Surya",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu merangkai panel surya, motor, dan baling-baling dengan aman.",
+    "Murid mampu membuat rangka kipas yang ergonomis sesuai rancangan.",
+    "Murid mampu menguji kinerja prototipe kipas tenaga surya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Refleksi Kipas Angin Tenaga Surya",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain kipas angin tenaga surya.",
+    "Murid mampu mengevaluasi kipas angin tenaga surya berdasarkan fungsi dan nilai guna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengamati Masalah Sehari-hari",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu menganalisis aspek penting yang perlu diobservasi dalam pengembangan alat bantu sehari-hari yang ergonomis.",
+    "Murid mampu mengeksplorasi alat bantu sehari-hari yang ergonomis berdasarkan karakteristik bahan, alat, teknik, dan prosedur pembuatan.",
+    "Murid mampu menjelaskan nilai ergonomis dan kegunaan alat bantu sehari-hari yang ergonomis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merancang Alat Bantu Ergonomis",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merancang desain alat bantu sehari-hari yang ergonomis yang ergonomis melalui modifikasi bahan, alat, teknik, atau prosedur pembuatan.",
+    "Murid mampu mempertimbangkan potensi dan dampak lingkungan dalam rancangan alat bantu sehari-hari yang ergonomis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat Prototipe Alat Bantu",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membuat prototipe alat bantu sesuai rancangan.",
+    "Murid mampu menguji fungsi dan kenyamanan prototipe pada pengguna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-REKAYASA-K9-08",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Refleksi Rekayasa Fase D",
+   "cabang": "Prakarya Rekayasa",
+   "jp": 4,
+   "tujuan": [
+    "Murid mampu merefleksikan proses observasi, eksplorasi, dan desain alat bantu sehari-hari yang ergonomis.",
+    "Murid mampu mengevaluasi alat bantu sehari-hari yang ergonomis berdasarkan fungsi dan nilai guna."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-01",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Olahan Umbi-umbian",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan pangan dari umbi-umbian.",
+    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan pangan dari umbi-umbian sesuai potensi lingkungan.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan pangan dari umbi-umbian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-02",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Olahan Umbi-umbian",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan pangan dari umbi-umbian.",
+    "Murid mampu merancang kemasan atau penyajian olahan pangan dari umbi-umbian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-03",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat dan Menyajikan Olahan Umbi",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengolah umbi-umbian menjadi produk pangan dengan menerapkan K3.",
+    "Murid mampu mengemas dan menyajikan olahan umbi-umbian secara menarik dan higienis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-04",
+   "kelas": 7,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Evaluasi Olahan Umbi-umbian",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi setiap tahapan pembuatan olahan pangan dari umbi-umbian.",
+    "Murid mampu merefleksikan proses dan hasil modifikasi olahan pangan dari umbi-umbian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-05",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Olahan Buah dan Sayuran",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan buah dan sayuran.",
+    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan buah dan sayuran sesuai potensi lingkungan.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan buah dan sayuran."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-06",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merancang Olahan Buah dan Sayuran",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan buah dan sayuran.",
+    "Murid mampu merancang kemasan atau penyajian olahan buah dan sayuran."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-07",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat dan Mengemas Olahan Buah",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengolah buah dan sayuran menjadi produk olahan dengan menerapkan K3.",
+    "Murid mampu mengemas dan menyajikan olahan buah dan sayuran secara higienis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K7-08",
+   "kelas": 7,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Evaluasi Olahan Buah dan Sayuran",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi setiap tahapan pembuatan olahan buah dan sayuran.",
+    "Murid mampu merefleksikan proses dan hasil modifikasi olahan buah dan sayuran."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-01",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Olahan Pangan Hewani",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan pangan hewani.",
+    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan pangan hewani sesuai potensi lingkungan.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan pangan hewani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-02",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Olahan Pangan Hewani",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan pangan hewani.",
+    "Murid mampu merancang kemasan atau penyajian olahan pangan hewani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-03",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat dan Mengemas Olahan Hewani",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu mengolah bahan pangan hewani dengan teknik yang tepat dan menerapkan K3.",
+    "Murid mampu mengemas dan menyajikan olahan pangan hewani secara higienis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-04",
+   "kelas": 8,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Evaluasi Olahan Pangan Hewani",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi setiap tahapan pembuatan olahan pangan hewani.",
+    "Murid mampu merefleksikan proses dan hasil modifikasi olahan pangan hewani."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-05",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Olahan Nonpangan",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat olahan nonpangan.",
+    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian olahan nonpangan sesuai potensi lingkungan.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang olahan nonpangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-06",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merancang Lilin Aromaterapi",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan olahan nonpangan.",
+    "Murid mampu merancang kemasan atau penyajian olahan nonpangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-07",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat dan Mengemas Lilin Aromaterapi",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membuat lilin aromaterapi dari bahan nonpangan dengan menerapkan K3.",
+    "Murid mampu mengemas dan menampilkan lilin aromaterapi secara menarik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K8-08",
+   "kelas": 8,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Evaluasi Olahan Nonpangan",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi setiap tahapan pembuatan olahan nonpangan.",
+    "Murid mampu merefleksikan proses dan hasil modifikasi olahan nonpangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-01",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Mengenal Makanan Khas Daerah",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat makanan khas daerah.",
+    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian makanan khas daerah sesuai potensi lingkungan.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang makanan khas daerah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-02",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Merancang Modifikasi Makanan Khas",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan makanan khas daerah.",
+    "Murid mampu merancang kemasan atau penyajian makanan khas daerah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-03",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Membuat dan Menyajikan Makanan Khas",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 12,
+   "tujuan": [
+    "Murid mampu membuat makanan khas daerah hasil modifikasi dengan menerapkan K3.",
+    "Murid mampu mengemas dan menyajikan makanan khas daerah secara menarik dan higienis."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-04",
+   "kelas": 9,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Evaluasi Makanan Khas Daerah",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengevaluasi setiap tahapan pembuatan makanan khas daerah.",
+    "Murid mampu merefleksikan proses dan hasil modifikasi makanan khas daerah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-05",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Mengenal Produk Olahan Siap Jual",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengidentifikasi karakteristik bahan dan alat untuk membuat produk olahan siap jual.",
+    "Murid mampu mengidentifikasi teknik pengolahan, pengemasan, dan penyajian produk olahan siap jual sesuai potensi lingkungan.",
+    "Murid mampu mengomunikasikan hasil observasi dan eksplorasi tentang produk olahan siap jual."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-06",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Merancang Produk dan Kemasan",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu merancang modifikasi bahan, alat, atau teknik pembuatan produk olahan siap jual.",
+    "Murid mampu merancang kemasan atau penyajian produk olahan siap jual."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-07",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Membuat dan Memasarkan Produk Olahan",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu membuat produk olahan siap jual dengan menerapkan K3.",
+    "Murid mampu mengemas dan menyajikan produk olahan untuk dipasarkan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SMP-2026-R1-PKY-PENGOLAHAN-K9-08",
+   "kelas": 9,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Evaluasi Pengolahan Fase D",
+   "cabang": "Prakarya Pengolahan",
+   "jp": 4,
+   "tujuan": [
+    "Murid mampu mengevaluasi setiap tahapan pembuatan produk olahan siap jual.",
+    "Murid mampu merefleksikan proses dan hasil modifikasi produk olahan siap jual."
+   ]
+  }
+ ]
+}

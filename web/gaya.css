@@ -80,6 +80,15 @@ main { padding-block: 64px 80px; }
 .dibaca .nama { color: var(--tertiary); }
 .bagian { margin-top: 56px; }
 .bagian > p { margin-top: 8px; }
+.peta { min-width: 0; margin-top: 16px; }
+.peta :is(th, td):not(:first-child) { width: 104px; }
+.peta td a { display: block; min-height: 44px; margin-block: -10px; padding-block: 10px; font-variant-numeric: tabular-nums; }
+.peta .ada { font-weight: 600; }
+.topik { list-style: none; padding: 0; margin-top: 12px; border-top: 1px solid var(--line); }
+.topik > li { max-width: 760px; padding-block: 20px; border-bottom: 1px solid var(--line); }
+.topik h3 { font-size: 18px; letter-spacing: -0.01em; }
+.topik :is(ul, p) { margin-top: 6px; }
+.topik ul { padding-left: 20px; }
 .saring.satu { grid-template-columns: minmax(0, 320px); }
 .artikel { padding-block: 32px; }
 .artikel h2 { max-width: 34em; }

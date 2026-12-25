@@ -5,6 +5,7 @@ import type { KodeFormat, KodeKertas } from '../../skema/format.ts'
 import { useApi } from '../data.ts'
 import type { ModulLengkap } from '../data.ts'
 import { Keadaan, Memuat } from '../komponen/Dasar.tsx'
+import { Pilih } from '../komponen/Pilih.tsx'
 import { buatPdf, siapkanGambar } from '../pdf/buat.ts'
 import { susunPdf } from '../pdf/dokumen.ts'
 import type { Identitas } from '../pdf/dokumen.ts'
@@ -110,17 +111,4 @@ function usePdf(m: ModulLengkap | undefined, kode: KodeFormat | undefined, ident
   }, [m, kode, identitas, kertas, gambar])
   useEffect(() => () => { if (hasil.alamat) URL.revokeObjectURL(hasil.alamat) }, [hasil.alamat])
   return { ...hasil, cobaLagi: () => setUlang((n) => n + 1) }
-}
-
-function Pilih<K extends string>({ judul, nama, nilai, isi, ubah }: { judul: string; nama: string; nilai: K; isi: Record<K, { nama: string }>; ubah: (k: K) => void }) {
-  return (
-    <fieldset className="sakelar">
-      <legend>{judul}</legend>
-      <div>
-        {(Object.keys(isi) as K[]).map((k) => (
-          <label key={k}><input type="radio" name={nama} checked={k === nilai} onChange={() => ubah(k)} /><span>{isi[k].nama}</span></label>
-        ))}
-      </div>
-    </fieldset>
-  )
 }

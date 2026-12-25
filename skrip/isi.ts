@@ -5,6 +5,8 @@ import type { z } from 'zod'
 import { SkemaAcuan, SkemaIsi, SkemaMeta, urutVersi } from '../skema/modul.ts'
 import { SkemaRiset } from '../skema/riset.ts'
 import type { Riset } from '../skema/riset.ts'
+import { SkemaPeta } from '../skema/peta.ts'
+import type { Peta } from '../skema/peta.ts'
 import { SkemaSpeaking } from '../skema/speaking.ts'
 import type { Speaking } from '../skema/speaking.ts'
 import { SkemaUjian } from '../skema/ujian.ts'
@@ -15,7 +17,7 @@ import type { Acuan, IsiModul, MetaModul } from '../skema/modul.ts'
 
 export type Versi = { versi: string; isi: IsiModul; sidik: string }
 export type Modul = { meta: MetaModul; versi: Versi[] }
-export type Isi = { acuan: Acuan[]; modul: Modul[]; ujian: Ujian[]; riset: Riset[]; speaking: Speaking[] }
+export type Isi = { acuan: Acuan[]; modul: Modul[]; ujian: Ujian[]; riset: Riset[]; speaking: Speaking[]; peta: Peta[] }
 
 export class IsiSalah extends Error {
   readonly daftar: string[]
@@ -77,6 +79,21 @@ export function bacaIsi(akar: string): Isi {
     if (data.length > (gerak ? BATAS_GERAK : BATAS_GAMBAR)) salah.push(`${berkas}: lebih dari ${gerak ? '1,5 MB' : '200 KB'}, kecilkan dulu`)
   }
 
+  const peta: Peta[] = []
+  const topik = new Map<string, { mapel: string; kelas: number }>()
+  const folderPeta = join(akar, 'peta')
+  for (const nama of existsSync(folderPeta) ? readdirSync(folderPeta).sort() : []) {
+    if (nama.startsWith('.')) continue
+    const p = baca(join(folderPeta, nama), SkemaPeta)
+    if (!p) continue
+    if (nama !== `${p.kode.toLowerCase()}-${p.topik[0]!.kelas <= 6 ? 'dasar' : 'menengah'}.json`) salah.push(`${join(folderPeta, nama)}: nama berkas tidak cocok dengan kode dan kelasnya`)
+    for (const t of p.topik) {
+      if (topik.has(t.kode)) salah.push(`${join(folderPeta, nama)}: kode ${t.kode} dipakai dua kali`)
+      topik.set(t.kode, { mapel: p.mapel, kelas: t.kelas })
+    }
+    peta.push(p)
+  }
+
   const modul: Modul[] = []
   const akarModul = join(akar, 'modul')
   for (const id of existsSync(akarModul) ? readdirSync(akarModul).sort() : []) {
@@ -85,6 +102,12 @@ export function bacaIsi(akar: string): Isi {
     const meta = baca(join(folder, 'modul.json'), SkemaMeta)
     if (!meta) continue
     if (meta.id !== id) salah.push(`${folder}: id di modul.json (${meta.id}) berbeda dari nama folder`)
+
+    for (const kode of meta.topik) {
+      const t = topik.get(kode)
+      if (!t) salah.push(`${folder}: topik ${kode} tidak ada di isi/peta`)
+      else if (!id.startsWith(`${t.mapel}-`) || id.split('-')[2] !== String(t.kelas)) salah.push(`${folder}: topik ${kode} untuk ${t.mapel} kelas ${t.kelas}`)
+    }
 
     const versi: Versi[] = []
     const folderVersi = join(folder, 'versi')
@@ -148,5 +171,5 @@ export function bacaIsi(akar: string): Isi {
     speaking.push(s)
   }
   if (salah.length) throw new IsiSalah(salah)
-  return { acuan, modul, ujian, riset, speaking }
+  return { acuan, modul, ujian, riset, speaking, peta }
 }

@@ -2,6 +2,9 @@
   "id": "ipa-d-7-suhu",
   "status": "contoh",
   "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SMP-2026-R1-IPA-K7-04"
+  ],
   "perubahan": [
     {
       "versi": "1.0.0",

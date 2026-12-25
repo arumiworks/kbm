@@ -12,6 +12,7 @@
     "uji": "vitest run",
     "uji:semua": "npm run cek && npm run cek:isi && npm run uji && npm run build",
     "modul:baru": "node skrip/modul-baru.ts",
+    "peta:kosong": "node skrip/peta-kosong.ts",
     "modul:naik": "node skrip/modul-naik.ts",
     "db:siap": "wrangler d1 migrations apply DB --local && node skrip/buat-sql.ts && wrangler d1 execute DB --local --yes --file=.sinkron.sql",
     "pdf": "node skrip/lihat-pdf.ts",

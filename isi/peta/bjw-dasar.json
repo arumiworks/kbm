@@ -1,0 +1,690 @@
+{
+ "kode": "BJW",
+ "nama": "Bahasa Jawa",
+ "mapel": "mulok",
+ "jenis": "mulok",
+ "jenjang": [
+  "sd",
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K1-PAR-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Swara Sekitar",
+   "jp": 12,
+   "tujuan": [
+    "Mengenali suara dan nama hewan yang terdapat di lingkungan sekitar.",
+    "Mengenali nama benda yang terdapat di lingkungan sekitar.",
+    "Mengeja bunyi, suku kata, dan kata yang berkaitan dengan hewan dan benda sekitar.",
+    "Melengkapi suku kata menjadi kata yang tepat.",
+    "Menyebutkan nama hewan dan benda secara lisan berdasarkan gambar atau bunyi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K1-PAR-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Tembang Dolanan",
+   "jp": 12,
+   "tujuan": [
+    "Membedakan dan menirukan bunyi yang terdapat dalam tembang dolanan.",
+    "Mengenali lambang bunyi dan kata berbahasa Jawa ragam ngoko dan krama.",
+    "Memahami pesan sederhana yang disampaikan melalui tembang dolanan.",
+    "Mengeja dan membaca kata-kata sederhana dalam tembang dolanan.",
+    "Melagukan tembang dolanan dengan lafal, volume, dan intonasi yang sesuai.",
+    "Menceritakan kembali informasi sederhana yang diperoleh dari tembang dolanan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K1-PAR-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Dongeng (Fabel)",
+   "jp": 12,
+   "tujuan": [
+    "Memahami isi dongeng fabel yang dibacakan atau dibaca.",
+    "Menjawab pertanyaan berdasarkan isi dongeng fabel.",
+    "Menentukan tokoh, sifat tokoh, dan nilai moral dalam dongeng.",
+    "Menemukan serta mengartikan kosakata yang belum dipahami.",
+    "Melengkapi teks rumpang berdasarkan alur dongeng.",
+    "Menceritakan kembali dongeng secara sederhana dan runtut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K1-PAR-04",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Tembang Dolanan",
+   "jp": 12,
+   "tujuan": [
+    "Memahami tembang dolanan tentang kehidupan sehari-hari yang mengandung nasihat.",
+    "Melafalkan dan menyanyikan tembang Wajibe Dadi Murid, Padhang Bulan, dan Sinten Numpak Sepur.",
+    "Menentukan nasihat atau pesan yang terkandung dalam tembang dolanan.",
+    "Menanggapi isi tembang dolanan dengan bahasa Jawa yang santun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K1-PAR-05",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Legenda Kearifan Lokal Kota Kudus",
+   "jp": 12,
+   "tujuan": [
+    "Memahami isi legenda kearifan lokal Kota Kudus yang didengar atau dibaca.",
+    "Mengeja dan melafalkan kosakata dalam legenda Dumadine Kutha Kudus dan Kudus Kutha Kretek.",
+    "Menjawab pertanyaan tentang tokoh, tempat, peristiwa, dan pesan cerita.",
+    "Menceritakan kembali legenda secara sederhana dengan bahasa yang santun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K1-PAR-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Perangan Awak",
+   "jp": 12,
+   "tujuan": [
+    "Memahami nama bagian-bagian tubuh dalam ragam ngoko dan krama.",
+    "Menirukan pelafalan kosakata bagian tubuh dengan tepat.",
+    "Mencocokkan nama bagian tubuh dengan gambar yang sesuai.",
+    "Menggunakan kosakata bagian tubuh dalam ungkapan atau kalimat sederhana.",
+    "Menyampaikan kembali informasi sederhana tentang bagian tubuh."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K2-PAR-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Fabel",
+   "jp": 9,
+   "tujuan": [
+    "Menyimak fabel yang dibacakan dengan penuh perhatian.",
+    "Membaca dan memahami isi fabel sederhana.",
+    "Menjawab pertanyaan berdasarkan isi cerita.",
+    "Mengidentifikasi tokoh, sifat tokoh, dan pesan cerita.",
+    "Menceritakan kembali fabel dengan urutan yang benar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K2-PAR-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Teks Nonsastra: Kagiyatan Saben Dina",
+   "jp": 9,
+   "tujuan": [
+    "Membaca teks nonsastra tentang kegiatan sehari-hari.",
+    "Menjawab pertanyaan berdasarkan informasi dalam bacaan.",
+    "Memahami kata kerja kegiatan sehari-hari dalam ragam ngoko dan krama.",
+    "Menggunakan kosakata kegiatan sehari-hari dalam kalimat sederhana.",
+    "Menceritakan kembali isi bacaan secara lisan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K2-PAR-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tembang Dolanan",
+   "jp": 9,
+   "tujuan": [
+    "Mengenali tembang Jaranan, Kidang Talun, dan Gundhul-Gundhul Pacul.",
+    "Memahami pesan lisan dan kosakata dalam tembang dolanan.",
+    "Menirukan dan melagukan tembang dengan lafal serta intonasi yang tepat.",
+    "Menjawab pertanyaan tentang isi tembang.",
+    "Menceritakan kembali pesan tembang dengan bahasa sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K2-PAR-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Gamelan",
+   "jp": 9,
+   "tujuan": [
+    "Mengenali gamelan sebagai salah satu kesenian tradisional Jawa.",
+    "Mengidentifikasi nama beberapa ricikan gamelan melalui gambar atau bunyi.",
+    "Memahami informasi sederhana tentang bentuk, bunyi, atau fungsi ricikan gamelan.",
+    "Melafalkan kosakata yang berkaitan dengan gamelan dengan tepat.",
+    "Menyampaikan informasi sederhana tentang gamelan secara lisan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K2-PAR-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Crita Wayang Pandhawa lan Punakawan",
+   "jp": 14,
+   "tujuan": [
+    "Mengidentifikasi cerita wayang Pandhawa dan Punakawan.",
+    "Mencocokkan gambar dengan nama tokoh Pandhawa dan Punakawan.",
+    "Membaca dan memahami cerita wayang sederhana.",
+    "Menjawab pertanyaan tentang tokoh dan isi cerita.",
+    "Menyebutkan serta mendeskripsikan tokoh wayang secara sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K2-PAR-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Pendhidhikan",
+   "jp": 11,
+   "tujuan": [
+    "Memahami isi teks bacaan bertema sekolah atau pendidikan.",
+    "Menemukan informasi penting dari bacaan.",
+    "Memperoleh kosakata kata kerja baru dalam ragam ngoko dan krama.",
+    "Menggunakan kosakata baru dalam percakapan sederhana.",
+    "Menceritakan kembali informasi dari bacaan dengan runtut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K2-PAR-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Gugur Gunung",
+   "jp": 11,
+   "tujuan": [
+    "Membaca dan memahami teks tentang gugur gunung.",
+    "Menjawab pertanyaan berdasarkan isi bacaan.",
+    "Mengartikan kata atau istilah sulit dalam teks.",
+    "Melengkapi kalimat atau teks rumpang dengan kata yang tepat.",
+    "Menyampaikan kembali nilai gotong royong yang terkandung dalam bacaan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K3-PAR-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Crita Wayang Pandhawa",
+   "jp": 9,
+   "tujuan": [
+    "Memahami isi cerita wayang Pandhawa yang dibaca atau didengar.",
+    "Mengartikan kosakata sulit dalam cerita.",
+    "Menjawab dan mengajukan pertanyaan tentang tokoh serta peristiwa.",
+    "Menjelaskan watak tokoh dan nilai kepahlawanan.",
+    "Menuliskan nilai luhur yang diperoleh dari cerita."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K3-PAR-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Cerita Rakyat",
+   "jp": 9,
+   "tujuan": [
+    "Memahami isi cerita rakyat berbahasa Jawa.",
+    "Menemukan tokoh, latar, urutan peristiwa, dan masalah dalam cerita.",
+    "Mengartikan kosakata baru atau sulit.",
+    "Menentukan pesan atau nilai luhur cerita.",
+    "Menceritakan kembali cerita rakyat secara runtut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K3-PAR-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tembang Dolanan",
+   "jp": 9,
+   "tujuan": [
+    "Memahami isi dan pesan tembang dolanan.",
+    "Menemukan kosakata baru dalam teks tembang.",
+    "Membaca atau melagukan tembang dengan lafal dan irama yang tepat.",
+    "Menjelaskan hubungan isi tembang dengan kehidupan sehari-hari.",
+    "Menyampaikan nilai budi pekerti yang terkandung dalam tembang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K3-PAR-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Aksara Jawa Nglagena",
+   "jp": 9,
+   "tujuan": [
+    "Mengenali 20 aksara Jawa legena.",
+    "Membaca aksara, suku kata, dan kata sederhana berhuruf Jawa.",
+    "Mencocokkan aksara Jawa dengan bentuk latinnya.",
+    "Menulis kata sederhana menggunakan aksara Jawa legena.",
+    "Memeriksa ketepatan bentuk dan urutan penulisan aksara."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K3-PAR-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Tembang Macapat Pocung",
+   "jp": 9,
+   "tujuan": [
+    "Mengenali tembang Macapat Pocung dan paugerannya.",
+    "Mengartikan kosakata sulit dalam tembang.",
+    "Memahami isi dan pesan tembang Pocung.",
+    "Membaca atau melagukan tembang dengan lafal serta irama yang tepat.",
+    "Menuliskan ringkasan atau piwulang yang terkandung dalam tembang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K3-PAR-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Kabudayan Jawa",
+   "jp": 9,
+   "tujuan": [
+    "Memahami teks informasi tentang kebudayaan Jawa.",
+    "Menjawab pertanyaan dan menemukan informasi pokok dari bacaan.",
+    "Mengartikan kosakata sulit yang berkaitan dengan budaya.",
+    "Menjelaskan secara sederhana budaya Gamelan, Ruwatan Rambut Gimbal, dan Buka Luwur Sunan Kudus.",
+    "Menyampaikan tanggapan terhadap pelestarian budaya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K3-PAR-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Pengalaman Pribadi lan Unggah-Ungguh Basa",
+   "jp": 9,
+   "tujuan": [
+    "Memahami teks pengalaman pribadi dan peristiwa alam.",
+    "Menceritakan pengalaman menarik menggunakan ragam ngoko atau krama yang sesuai.",
+    "Menggunakan unggah-ungguh basa sesuai lawan bicara.",
+    "Menentukan urutan kejadian dalam pengalaman.",
+    "Menulis cerita pengalaman pribadi secara runtut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K3-PAR-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Aksara Jawa lan Nulis Tegak Bersambung",
+   "jp": 9,
+   "tujuan": [
+    "Membaca aksara Jawa legena ha sampai nga.",
+    "Menulis kata dan kalimat sederhana menggunakan aksara Jawa.",
+    "Mengalihaksarakan kata sederhana dari Latin ke Jawa dan sebaliknya.",
+    "Menulis pengalaman pribadi dengan tulisan tegak bersambung secara rapi.",
+    "Memeriksa ketepatan dan keterbacaan tulisan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K4-PAR-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Geguritan",
+   "jp": 9,
+   "tujuan": [
+    "Memahami pesan yang disampaikan melalui teks geguritan.",
+    "Mengartikan kata-kata sulit dan menemukan pokok isi geguritan.",
+    "Menjawab pertanyaan tentang isi geguritan dalam ragam krama.",
+    "Membaca geguritan dengan lafal, intonasi, dan ekspresi yang tepat.",
+    "Menuliskan isi serta nilai luhur geguritan dalam ragam krama.",
+    "Membuat geguritan sederhana bertema budaya atau lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K4-PAR-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Crita Wayang",
+   "jp": 9,
+   "tujuan": [
+    "Memahami isi cerita wayang yang dibaca atau didengar.",
+    "Menemukan tokoh, watak, latar, dan urutan peristiwa.",
+    "Mengartikan kosakata sulit dalam cerita.",
+    "Menjawab pertanyaan dan menyampaikan tanggapan tentang isi cerita.",
+    "Menceritakan kembali cerita wayang serta nilai luhurnya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K4-PAR-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Tradhisi",
+   "jp": 9,
+   "tujuan": [
+    "Memahami pesan dan pokok isi teks tentang tradisi.",
+    "Mengartikan kosakata sulit dalam teks budaya.",
+    "Menjawab pertanyaan berdasarkan isi teks.",
+    "Menyampaikan kembali isi teks tradisi secara lisan dan tertulis dalam ragam krama.",
+    "Memberikan tanggapan terhadap nilai budaya dalam tradisi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K4-PAR-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Aksara Jawa: Sandhangan Swara",
+   "jp": 9,
+   "tujuan": [
+    "Mengenali bentuk dan fungsi sandhangan swara.",
+    "Membaca kata dan kalimat sederhana yang menggunakan sandhangan swara.",
+    "Mengalihaksarakan kata dari aksara Jawa ke Latin dan sebaliknya.",
+    "Menulis kata serta kalimat sederhana dengan sandhangan swara.",
+    "Memeriksa ketepatan penggunaan sandhangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K4-PAR-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Cerita Rakyat",
+   "jp": 9,
+   "tujuan": [
+    "Memahami isi cerita rakyat dalam ragam ngoko atau krama.",
+    "Menemukan ide pokok, tokoh, latar, masalah, dan penyelesaian.",
+    "Mengartikan kosakata baru dari bacaan.",
+    "Menentukan pesan dan nilai luhur cerita.",
+    "Menceritakan kembali cerita rakyat secara runtut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K4-PAR-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Tembang Macapat Gambuh",
+   "jp": 9,
+   "tujuan": [
+    "Mengenali tembang Macapat Gambuh dan paugerannya.",
+    "Mengartikan kosakata sulit dalam tembang.",
+    "Memahami isi serta pesan tembang Gambuh.",
+    "Membaca atau melagukan tembang dengan lafal dan irama yang tepat.",
+    "Menuliskan piwulang yang diperoleh dari tembang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K4-PAR-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Teks Budaya Cerita Wayang",
+   "jp": 9,
+   "tujuan": [
+    "Memahami pesan yang disampaikan melalui pembacaan teks budaya cerita wayang.",
+    "Menemukan pokok-pokok isi dan informasi penting dalam teks.",
+    "Menjawab pertanyaan tentang isi cerita wayang dan tradisi.",
+    "Menyampaikan isi teks budaya secara lisan.",
+    "Memberikan tanggapan terhadap nilai yang terkandung dalam cerita."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K4-PAR-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Katrampilan Aksara Jawa",
+   "jp": 9,
+   "tujuan": [
+    "Membaca 20 aksara Jawa legena dengan lancar.",
+    "Mengenali dan menggunakan pasangan serta sandhangan yang dipelajari.",
+    "Membaca kata dan kalimat sederhana berhuruf Jawa.",
+    "Mengalihaksarakan teks sederhana dari Latin ke Jawa dan sebaliknya.",
+    "Menulis kata dan kalimat sederhana sesuai kaidah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K5-PAR-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Tembang Macapat Maskumambang",
+   "jp": 9,
+   "tujuan": [
+    "Menentukan jenis tembang Macapat Maskumambang.",
+    "Menyebutkan paugeran tembang Maskumambang.",
+    "Menemukan dan mengartikan kata sulit dalam tembang.",
+    "Menjelaskan isi serta watak tembang.",
+    "Menyampaikan informasi tembang dalam ragam ngoko atau krama yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K5-PAR-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Geguritan",
+   "jp": 9,
+   "tujuan": [
+    "Memahami pengertian, ciri, unsur, dan struktur geguritan.",
+    "Membaca geguritan dengan teknik 4W serta ekspresi yang sesuai.",
+    "Menemukan dan mengartikan kata sulit.",
+    "Menentukan isi, tema, amanat, dan nilai luhur geguritan.",
+    "Membuat parafrase dan menulis geguritan sederhana."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K5-PAR-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Legendha",
+   "jp": 9,
+   "tujuan": [
+    "Memahami isi dan jenis cerita rakyat berupa legenda.",
+    "Mengidentifikasi unsur intrinsik legenda.",
+    "Menemukan kosakata sulit serta menggunakan unggah-ungguh basa yang sesuai.",
+    "Menjawab dan menanggapi pertanyaan dalam percakapan atau diskusi.",
+    "Menceritakan kembali legenda dengan volume, intonasi, dan gestur yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K5-PAR-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Aksara Jawa",
+   "jp": 9,
+   "tujuan": [
+    "Mengenali bentuk dan fungsi pasangan aksara Jawa yang dipelajari.",
+    "Membaca kata dan kalimat sederhana berhuruf Jawa.",
+    "Mengalihaksarakan tulisan Jawa ke Latin dan sebaliknya.",
+    "Menulis kalimat tunggal berhuruf Jawa sesuai kaidah.",
+    "Memeriksa ketepatan pasangan dan sandhangan dalam tulisan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K5-PAR-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Sesorah",
+   "jp": 8,
+   "tujuan": [
+    "Mengartikan kata-kata sulit dalam teks sesorah.",
+    "Menjawab pertanyaan dan menemukan pokok isi sesorah.",
+    "Menceritakan kembali serta menanggapi isi sesorah.",
+    "Membuat dan mengembangkan kerangka sesorah.",
+    "Menyajikan sesorah dengan lafal, intonasi, sikap, dan unggah-ungguh yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K5-PAR-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Crita Wayang lan Unggah-Ungguh Basa",
+   "jp": 10,
+   "tujuan": [
+    "Membaca dan memahami cerita wayang Pandhawa atau Punakawan.",
+    "Menemukan kata sulit dan pokok-pokok isi cerita.",
+    "Menjawab pertanyaan menggunakan ragam ngoko atau krama yang sesuai.",
+    "Menuliskan ringkasan isi cerita dalam ragam krama.",
+    "Menanggapi watak tokoh dan nilai luhur dalam cerita."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K5-PAR-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Teks Dheskriptif lan Karangan",
+   "jp": 8,
+   "tujuan": [
+    "Memahami ciri dan isi teks deskriptif.",
+    "Mengartikan kosakata sulit serta menjawab pertanyaan dalam ragam krama.",
+    "Menentukan objek, ciri, dan informasi rinci dalam teks.",
+    "Menyampaikan isi teks deskriptif secara lisan.",
+    "Menentukan topik, menyusun kerangka, dan menulis karangan deskriptif tentang tempat, benda, atau peristiwa alam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K5-PAR-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Aksara Jawa: Pasangan",
+   "jp": 10,
+   "tujuan": [
+    "Mengidentifikasi bentuk dan penggunaan pasangan aksara Jawa yang dipelajari.",
+    "Membaca kata dan kalimat yang menggunakan pasangan.",
+    "Mengalihaksarakan tulisan Jawa ke Latin.",
+    "Mengalihaksarakan tulisan Latin ke Jawa.",
+    "Menulis kata serta kalimat sesuai kaidah pasangan dan sandhangan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K6-PAR-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Teks Prosedur",
+   "jp": 9,
+   "tujuan": [
+    "Memahami tujuan, ciri, dan struktur teks prosedur.",
+    "Mengidentifikasi urutan langkah serta informasi penting.",
+    "Mengartikan kosakata baru atau sulit.",
+    "Menjelaskan kembali prosedur secara lisan dengan runtut.",
+    "Menulis teks prosedur sederhana menggunakan bahasa Jawa yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K6-PAR-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Crita Wayang",
+   "jp": 9,
+   "tujuan": [
+    "Memahami isi cerita wayang dan hubungan antarperistiwa.",
+    "Mengidentifikasi tokoh, watak, konflik, dan nilai luhur.",
+    "Mengartikan kosakata baru dan ungkapan kiasan.",
+    "Menanggapi isi cerita dalam diskusi.",
+    "Menceritakan kembali cerita dengan bahasa Jawa yang runtut dan santun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K6-PAR-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Prastawa Budaya",
+   "jp": 9,
+   "tujuan": [
+    "Memahami informasi dalam teks tentang peristiwa budaya.",
+    "Menentukan ide pokok, informasi rinci, dan urutan peristiwa.",
+    "Mengartikan kosakata budaya dalam ragam ngoko dan krama.",
+    "Menyampaikan tanggapan terhadap nilai dan pelestarian budaya.",
+    "Menulis atau mempresentasikan laporan sederhana tentang peristiwa budaya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K6-PAR-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Tembang Macapat lan Aksara Jawa",
+   "jp": 9,
+   "tujuan": [
+    "Memahami jenis, paugeran, isi, dan pesan tembang macapat yang dipelajari.",
+    "Membaca atau melagukan tembang dengan teknik yang tepat.",
+    "Mengartikan kosakata sulit dan ungkapan kiasan.",
+    "Membaca tulisan berhuruf Jawa yang berkaitan dengan materi.",
+    "Menulis kata atau kalimat berhuruf Jawa sesuai kaidah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K6-PAR-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Sesorah",
+   "jp": 7,
+   "tujuan": [
+    "Memahami isi dan struktur teks sesorah.",
+    "Menemukan kata sulit, pokok isi, dan pesan sesorah.",
+    "Membuat serta mengembangkan kerangka sesorah.",
+    "Menulis teks sesorah bertema kepahlawanan atau perpisahan.",
+    "Menyajikan sesorah dengan lafal, intonasi, gestur, dan unggah-ungguh yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K6-PAR-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Geguritan",
+   "jp": 7,
+   "tujuan": [
+    "Menganalisis isi karya sastra geguritan berbahasa Jawa ngoko atau krama.",
+    "Mengidentifikasi ciri, unsur, dan struktur geguritan.",
+    "Membaca geguritan dengan indah dan ekspresif.",
+    "Menemukan nilai-nilai yang terkandung dalam geguritan.",
+    "Menulis geguritan secara kreatif dengan pilihan kata yang tepat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K6-PAR-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Pacelathon",
+   "jp": 7,
+   "tujuan": [
+    "Memahami isi pacelathon dalam berbagai situasi sosial.",
+    "Mengidentifikasi ragam ngoko dan krama sesuai hubungan penutur.",
+    "Menjawab dan menanggapi percakapan dengan santun.",
+    "Menyusun teks pacelathon sederhana.",
+    "Memeragakan pacelathon dengan lafal, intonasi, dan gestur yang sesuai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-BJW-K6-PAR-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Aksara Jawa",
+   "jp": 7,
+   "tujuan": [
+    "Membaca kata, kalimat, dan teks sederhana berhuruf Jawa.",
+    "Menggunakan pasangan dan sandhangan sesuai kaidah.",
+    "Mengalihaksarakan teks Jawa ke Latin dan sebaliknya.",
+    "Menulis kalimat sederhana menggunakan aksara Jawa.",
+    "Menyusun satu paragraf berisi 5-7 kalimat dalam aksara Jawa."
+   ]
+  }
+ ]
+}

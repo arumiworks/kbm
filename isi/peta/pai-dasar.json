@@ -1,0 +1,793 @@
+{
+ "kode": "PAI",
+ "nama": "Pendidikan Agama Islam dan Budi Pekerti",
+ "mapel": "agama",
+ "jenis": "wajib",
+ "jenjang": [
+  "sd"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-SD-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Makharijul Huruf dan Huruf Hijaiyah Berharakat",
+   "jp": 15,
+   "tujuan": [
+    "Membaca huruf hijaiyah sesuai makharijul huruf secara bertahap.",
+    "Membedakan bunyi huruf hijaiyah dan tanda harakat fathah, kasrah, serta damah.",
+    "Menunjukkan ketekunan dan keberanian saat berlatih membaca huruf hijaiyah berharakat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Rukun Iman",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan pengertian rukun iman secara sederhana.",
+    "Menyebutkan dan meyakini enam rukun iman dengan urut.",
+    "Menunjukkan perilaku yang mencerminkan keimanan dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Allah Swt. dengan Menyucikan-Nya",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan makna menyucikan Allah Swt. secara sederhana.",
+    "Menerapkan ucapan dan perilaku yang menunjukkan pengagungan kepada Allah Swt.",
+    "Membiasakan sikap bersih, santun, dan tertib sebagai wujud akhlak kepada Allah Swt."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Rukun Islam dan Syahadatain",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan lima rukun Islam dengan bahasa sederhana.",
+    "Melafalkan dua kalimat syahadat dengan benar.",
+    "Menerapkan sikap bangga dan taat sebagai seorang muslim."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-05",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Kisah Keteladanan Nabi Adam a.s.",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan kisah Nabi Adam a.s. secara runtut dan sederhana.",
+    "Menjelaskan nilai keteladanan Nabi Adam a.s.",
+    "Menerapkan sikap mau mengakui kesalahan dan memohon ampun."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Dua Huruf dan Surah Al-Fatihah",
+   "jp": 15,
+   "tujuan": [
+    "Membaca bentuk dua huruf hijaiyah yang bersambung dengan benar.",
+    "Membedakan bentuk huruf hijaiyah tunggal dan bersambung.",
+    "Menghafal dan melafalkan Surah Al-Fatihah dengan tertib."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Iman kepada Allah Swt.",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan makna iman kepada Allah Swt. secara sederhana.",
+    "Meyakini Allah Swt. sebagai pencipta dan pemelihara seluruh makhluk.",
+    "Menunjukkan rasa syukur atas ciptaan dan nikmat Allah Swt."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Allah Swt. dengan Memuji-Nya",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan makna memuji Allah Swt. secara sederhana.",
+    "Menerapkan ucapan pujian kepada Allah Swt. pada situasi yang tepat.",
+    "Membiasakan rasa syukur dan rendah hati dalam kehidupan sehari-hari."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-09",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Tata Cara Bersuci: Wudu, Tayamum, dan Istinja",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan tujuan dan ketentuan dasar bersuci.",
+    "Mempraktikkan urutan wudu, tayamum, dan istinja secara benar.",
+    "Menerapkan kebiasaan menjaga kebersihan diri dan lingkungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K1-10",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Kisah Keteladanan Nabi Idris a.s.",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan kisah Nabi Idris a.s. secara runtut dan sederhana.",
+    "Menjelaskan nilai keteladanan Nabi Idris a.s. dalam belajar dan bekerja.",
+    "Menerapkan sikap rajin, tekun, dan jujur."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Tiga Huruf atau Lebih, Surah An-Nas, dan Surah Al-Falaq",
+   "jp": 15,
+   "tujuan": [
+    "Membaca rangkaian tiga huruf hijaiyah atau lebih dengan benar.",
+    "Membedakan bentuk huruf hijaiyah pada awal, tengah, dan akhir rangkaian.",
+    "Menghafal dan melafalkan Surah An-Nas serta Surah Al-Falaq dengan tertib."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Asmaulhusna Ar-Rahman, Ar-Rahim, As-Salam, dan Al-Mu'min",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan arti Asmaulhusna Ar-Rahman, Ar-Rahim, As-Salam, dan Al-Mu'min.",
+    "Meyakini kasih sayang, keselamatan, dan perlindungan Allah Swt.",
+    "Menunjukkan perilaku penyayang, damai, dan dapat dipercaya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Diri Sendiri: Pola Hidup Bersih dan Sehat",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan pentingnya pola hidup bersih dan sehat.",
+    "Menerapkan kebiasaan menjaga kebersihan tubuh, pakaian, makanan, dan lingkungan.",
+    "Membiasakan perilaku sehat secara mandiri dan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Salat Fardu",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan pengertian dan waktu salat fardu.",
+    "Mempraktikkan gerakan dan bacaan salat fardu secara bertahap.",
+    "Menerapkan kebiasaan melaksanakan salat dengan tertib dan disiplin."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-05",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Kisah Keteladanan Nabi Nuh a.s.",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan kisah dakwah Nabi Nuh a.s. secara runtut.",
+    "Menjelaskan nilai kesabaran dan keteguhan Nabi Nuh a.s.",
+    "Menerapkan sikap sabar, taat, dan tidak mudah menyerah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Dua Kata, Surah Al-Ikhlas, dan Hadis tentang Kebersihan",
+   "jp": 15,
+   "tujuan": [
+    "Membaca rangkaian huruf hijaiyah dalam dua kata dengan benar.",
+    "Menghafal dan melafalkan Surah Al-Ikhlas secara tertib.",
+    "Menjelaskan pesan hadis tentang kebersihan dan menerapkannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Iman kepada Malaikat Allah",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan pengertian iman kepada malaikat Allah.",
+    "Meyakini keberadaan malaikat dan mengenal tugas-tugas utamanya.",
+    "Menunjukkan perilaku disiplin dan berhati-hati sebagai wujud keimanan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Diri Sendiri: Terbiasa Berdoa",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan makna dan manfaat berdoa.",
+    "Menerapkan doa pada kegiatan sehari-hari dengan adab yang benar.",
+    "Membiasakan berdoa dengan sungguh-sungguh dan penuh harap kepada Allah Swt."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-09",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Zikir dan Berdoa setelah Salat",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan makna zikir dan doa setelah salat.",
+    "Mempraktikkan bacaan zikir dan doa sederhana setelah salat.",
+    "Menerapkan kebiasaan berzikir dan berdoa dengan tertib."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K2-10",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Kisah Keteladanan Nabi Ibrahim a.s.",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan kisah Nabi Ibrahim a.s. secara runtut.",
+    "Menjelaskan keteguhan tauhid dan ketaatan Nabi Ibrahim a.s.",
+    "Menerapkan sikap berani membela kebenaran dan taat kepada Allah Swt."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Mad Tabi'i, dan Surah Al-Kausar",
+   "jp": 13,
+   "tujuan": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan mad tabi'i dengan benar.",
+    "Menghafal dan menjelaskan pesan pokok Surah Al-Kausar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Sifat-Sifat Allah Swt.",
+   "jp": 11,
+   "tujuan": [
+    "Menjelaskan sifat-sifat kesempurnaan Allah Swt.",
+    "Meyakini bahwa Allah Swt. memiliki sifat yang sempurna dan berbeda dari makhluk.",
+    "Menunjukkan perilaku taat dan rendah hati sebagai wujud keimanan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Allah Swt. dengan Berbaik Sangka kepada-Nya",
+   "jp": 10,
+   "tujuan": [
+    "Menjelaskan makna berbaik sangka kepada Allah Swt.",
+    "Menerapkan sikap optimis, sabar, dan bersyukur dalam menghadapi keadaan.",
+    "Membiasakan berdoa dan berusaha sebagai wujud husnuzan kepada Allah Swt."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Azan dan Ikamah",
+   "jp": 10,
+   "tujuan": [
+    "Menjelaskan pengertian, fungsi, dan ketentuan azan serta ikamah.",
+    "Mempraktikkan lafal azan dan ikamah dengan urut dan benar.",
+    "Menerapkan sikap tertib ketika mendengar azan dan bersiap melaksanakan salat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-05",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Kelahiran dan Masa Kanak-Kanak Nabi Muhammad saw.",
+   "jp": 10,
+   "tujuan": [
+    "Menceritakan kelahiran dan masa kanak-kanak Nabi Muhammad saw. secara runtut.",
+    "Menjelaskan lingkungan keluarga dan pengalaman penting masa kecil Nabi Muhammad saw.",
+    "Menerapkan nilai jujur, mandiri, dan penyayang dari kisah tersebut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Izhar Halqi, dan Hadis tentang Kewajiban Salat",
+   "jp": 15,
+   "tujuan": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan izhar halqi dengan benar.",
+    "Menjelaskan pesan hadis tentang kewajiban salat dan menerapkannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Iman kepada Kitab-Kitab Allah Swt.",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan pengertian iman kepada kitab-kitab Allah Swt.",
+    "Meyakini kitab-kitab Allah Swt. dan mengenal nabi penerimanya.",
+    "Menunjukkan sikap mencintai Al-Qur'an sebagai kitab suci umat Islam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Orang Tua",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan kedudukan dan jasa orang tua.",
+    "Menerapkan sikap hormat, patuh, santun, dan membantu orang tua.",
+    "Membiasakan mendoakan serta berterima kasih kepada orang tua."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-09",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Ketentuan dan Praktik Salat Jumat",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan pengertian, hukum, syarat, dan ketentuan salat Jumat.",
+    "Mempraktikkan urutan pelaksanaan salat Jumat secara benar.",
+    "Menerapkan adab menuju masjid dan mengikuti khutbah dengan tertib."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K3-10",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Masa Remaja dan Pernikahan Nabi Muhammad saw.",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan masa remaja dan pernikahan Nabi Muhammad saw. secara runtut.",
+    "Menjelaskan sifat Al-Amin serta tanggung jawab Nabi Muhammad saw.",
+    "Menerapkan nilai jujur, amanah, rajin, dan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Idgam Bigunnah dan Bilagunnah, serta Surah An-Nasr",
+   "jp": 15,
+   "tujuan": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan idgam bigunnah dan idgam bilagunnah.",
+    "Menghafal dan menjelaskan pesan pokok Surah An-Nasr."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Asmaulhusna Al-Gaffar, Al-Wahhab, Al-Fattah, dan Al-Latif",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan arti Asmaulhusna Al-Gaffar, Al-Wahhab, Al-Fattah, dan Al-Latif.",
+    "Meyakini ampunan, karunia, pertolongan, dan kelembutan Allah Swt.",
+    "Menunjukkan perilaku pemaaf, dermawan, optimis, dan lemah lembut."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Keluarga",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan hak, kewajiban, dan peran anggota keluarga.",
+    "Menerapkan sikap hormat, peduli, saling membantu, dan bertanggung jawab dalam keluarga.",
+    "Membiasakan komunikasi santun dan penyelesaian masalah secara damai."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Salat Sunah Rawatib, Duha, dan Tahajud",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan pengertian dan ketentuan salat sunah rawatib, Duha, dan Tahajud.",
+    "Mempraktikkan tata cara salat sunah tersebut secara benar.",
+    "Menerapkan kebiasaan beribadah secara disiplin dan ikhlas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-05",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Kerasulan dan Dakwah Nabi Muhammad saw. Periode Makkah",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan peristiwa pengangkatan Nabi Muhammad saw. menjadi rasul.",
+    "Menjelaskan tahapan dan tantangan dakwah Nabi Muhammad saw. pada periode Makkah.",
+    "Menerapkan nilai teguh, sabar, berani, dan santun dalam menyampaikan kebenaran."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Iqlab dan Ikhfa, serta Hadis tentang Menjaga Hubungan Baik",
+   "jp": 15,
+   "tujuan": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan iqlab dan ikhfa dengan benar.",
+    "Menjelaskan pesan hadis tentang menjaga hubungan baik terhadap sesama."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Iman kepada Rasul-Rasul Allah Swt.",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan pengertian iman kepada rasul-rasul Allah Swt.",
+    "Meyakini tugas dan sifat wajib para rasul.",
+    "Menunjukkan perilaku jujur, amanah, menyampaikan kebenaran, dan cerdas."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Guru",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan jasa dan kedudukan guru.",
+    "Menerapkan sikap hormat, santun, patuh, dan bersungguh-sungguh dalam belajar.",
+    "Membiasakan berterima kasih serta mendoakan guru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-09",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Balig dan Tanggung Jawab yang Menyertainya (Taklif)",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan pengertian, tanda, dan ketentuan balig.",
+    "Menjelaskan tanggung jawab keagamaan setelah balig.",
+    "Menerapkan kebiasaan menjaga kebersihan, kehormatan diri, dan disiplin ibadah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K4-10",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Hijrah Nabi Muhammad saw.",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan sebab, proses, dan tujuan hijrah Nabi Muhammad saw.",
+    "Menjelaskan peran para sahabat dan pertolongan Allah Swt. dalam peristiwa hijrah.",
+    "Menerapkan nilai perencanaan, keberanian, persaudaraan, dan tawakal."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Mim Sukun, dan Surah Al-'Asr",
+   "jp": 16,
+   "tujuan": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan hukum bacaan mim sukun dengan benar.",
+    "Membaca dan menjelaskan pesan pokok Surah Al-'Asr."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Asmaulhusna Al-Halim, Asy-Syakur, Al-Hakim, dan Al-Wadud",
+   "jp": 10,
+   "tujuan": [
+    "Menjelaskan arti Asmaulhusna Al-Halim, Asy-Syakur, Al-Hakim, dan Al-Wadud.",
+    "Meyakini kesantunan, penghargaan, kebijaksanaan, dan kasih sayang Allah Swt.",
+    "Menunjukkan perilaku santun, bersyukur, bijaksana, dan penuh kasih."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Allah Swt. dengan Berdoa dan Bertawakal kepada-Nya",
+   "jp": 10,
+   "tujuan": [
+    "Menjelaskan makna berdoa dan bertawakal kepada Allah Swt.",
+    "Menerapkan ikhtiar, doa, dan tawakal secara seimbang.",
+    "Membiasakan sikap optimis, sabar, dan menerima hasil dengan lapang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Puasa Wajib dan Sunah",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan pengertian, hukum, syarat, rukun, dan ketentuan puasa wajib serta sunah.",
+    "Menerapkan tata cara puasa dengan benar dan bertanggung jawab.",
+    "Menunjukkan sikap sabar, disiplin, jujur, dan peduli selama berpuasa."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-05",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Kepemimpinan Nabi Muhammad saw. di Madinah",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan peran Nabi Muhammad saw. sebagai pemimpin di Madinah.",
+    "Menjelaskan upaya membangun masyarakat yang rukun, adil, dan saling melindungi.",
+    "Menerapkan nilai kepemimpinan, musyawarah, persaudaraan, dan tanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Qalqalah, dan Hadis tentang Berbuat Baik kepada Orang Tua dan Guru",
+   "jp": 15,
+   "tujuan": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan qalqalah dengan benar.",
+    "Menjelaskan pesan hadis tentang berbuat baik kepada orang tua dan guru."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Iman kepada Hari Akhir",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan pengertian dan tahapan peristiwa hari akhir.",
+    "Meyakini adanya hari akhir dan pertanggungjawaban amal.",
+    "Menunjukkan perilaku hati-hati, jujur, dan gemar berbuat baik."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Teman",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan hak dan kewajiban dalam pertemanan.",
+    "Menerapkan sikap saling menghormati, menolong, jujur, dan menjaga perasaan teman.",
+    "Membiasakan menyelesaikan perbedaan tanpa kekerasan dan perundungan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-09",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Makanan dan Minuman yang Halal dan Haram",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan pengertian serta dasar penetapan makanan dan minuman halal dan haram.",
+    "Membedakan contoh makanan dan minuman halal, haram, serta syubhat.",
+    "Menerapkan sikap teliti, bersih, sehat, dan bertanggung jawab dalam memilih konsumsi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K5-10",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Perjanjian Hudaibiah, Fathu Makkah, dan Haji Wada",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan Perjanjian Hudaibiah, Fathu Makkah, dan Haji Wada secara kronologis.",
+    "Menjelaskan strategi damai, sikap pemaaf, dan pesan persamaan manusia.",
+    "Menerapkan nilai cinta damai, menepati janji, pemaaf, dan persaudaraan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Gunnah, dan Surah Al-Insyirah",
+   "jp": 15,
+   "tujuan": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan gunnah dengan benar.",
+    "Membaca dan menjelaskan pesan pokok Surah Al-Insyirah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Asmaulhusna Al-Waliy, Al-Hamid, Al-'Adl, dan As-Sabur",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan arti Asmaulhusna Al-Waliy, Al-Hamid, Al-'Adl, dan As-Sabur.",
+    "Meyakini perlindungan, keterpujian, keadilan, dan kesabaran Allah Swt.",
+    "Menunjukkan perilaku saling melindungi, terpuji, adil, dan sabar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Tetangga dan Nonmuslim",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan hak tetangga dan prinsip berakhlak baik kepada nonmuslim.",
+    "Menerapkan sikap menghormati, menolong, adil, dan menjaga kerukunan.",
+    "Membiasakan kerja sama dalam kebaikan tanpa mencampuradukkan akidah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Zakat, Infak, dan Sedekah",
+   "jp": 12,
+   "tujuan": [
+    "Menjelaskan pengertian, hukum, ketentuan, dan perbedaan zakat, infak, serta sedekah.",
+    "Menerapkan cara sederhana menghitung dan menyalurkan zakat sesuai ketentuan.",
+    "Menunjukkan sikap peduli, dermawan, ikhlas, dan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-05",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 5,
+   "judul": "Kisah Keteladanan Abu Bakar As-Siddiq dan Umar bin Khattab",
+   "jp": 9,
+   "tujuan": [
+    "Menceritakan kepemimpinan Abu Bakar As-Siddiq dan Umar bin Khattab.",
+    "Menjelaskan jasa serta nilai keteladanan kedua khalifah.",
+    "Menerapkan sikap jujur, tegas, adil, sederhana, dan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Huruf Hijaiyah Bersambung Tiga Kata atau Lebih, Tafkhim dan Tarqiq, serta Hadis tentang Berbuat Baik terhadap Teman",
+   "jp": 12,
+   "tujuan": [
+    "Membaca dan menulis rangkaian huruf hijaiyah dalam tiga kata atau lebih.",
+    "Membedakan serta mempraktikkan bacaan tafkhim dan tarqiq dengan benar.",
+    "Menjelaskan pesan hadis tentang berbuat baik terhadap teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Iman kepada Qada dan Qadar",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan pengertian qada dan qadar serta keterkaitannya dengan ikhtiar.",
+    "Meyakini ketetapan Allah Swt. dengan tetap berusaha dan berdoa.",
+    "Menunjukkan sikap sabar, optimis, tawakal, dan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Akhlak terhadap Hewan dan Lingkungan",
+   "jp": 6,
+   "tujuan": [
+    "Menjelaskan tanggung jawab manusia terhadap hewan dan lingkungan.",
+    "Menerapkan perilaku menyayangi hewan serta menjaga kebersihan dan kelestarian alam.",
+    "Membiasakan penggunaan sumber daya secara hemat dan bertanggung jawab."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-09",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Wakaf: Pengertian, Dasar Hukum, dan Jenis",
+   "jp": 9,
+   "tujuan": [
+    "Menjelaskan pengertian, dasar hukum, rukun, syarat, dan jenis wakaf.",
+    "Membedakan wakaf dari zakat, infak, dan sedekah.",
+    "Menunjukkan sikap peduli dan memahami manfaat wakaf bagi kemaslahatan umum."
+   ]
+  },
+  {
+   "kode": "SIGRAK-SD-2026-R1-PAI-K6-10",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 5,
+   "judul": "Kisah Keteladanan Utsman bin Affan dan Ali bin Abi Talib",
+   "jp": 6,
+   "tujuan": [
+    "Menceritakan kepemimpinan Utsman bin Affan dan Ali bin Abi Talib.",
+    "Menjelaskan jasa serta nilai keteladanan kedua khalifah.",
+    "Menerapkan sikap dermawan, santun, berilmu, berani, dan adil."
+   ]
+  }
+ ]
+}

@@ -1,0 +1,611 @@
+{
+ "kode": "BAR",
+ "nama": "Bahasa Arab",
+ "mapel": "arab",
+ "jenis": "wajib",
+ "jenjang": [
+  "mi"
+ ],
+ "dikurasi": true,
+ "sumber": "SIGRAK-MI-2026-R1",
+ "topik": [
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K1-01",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Salam dan Perkenalan",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang perkenalan.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang perkenalan dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang perkenalan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K1-02",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Keluargaku",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang keluarga.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang keluarga dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang keluarga."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K1-03",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Rumahku",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang rumah.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang rumah dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K1-04",
+   "kelas": 1,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Madrasahku",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang madrasah.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang madrasah dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K1-05",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Teman Baruku",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang perkenalan dengan teman.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang perkenalan dengan teman dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang perkenalan dengan teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K1-06",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Anggota Keluarga Besar",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang keluarga besar.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang keluarga besar dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang keluarga besar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K1-07",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Ruangan di Rumahku",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang ruangan di rumah.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang ruangan di rumah dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K1-08",
+   "kelas": 1,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Kelasku",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang kelas.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang kelas dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K2-01",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Hobiku",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang hobi.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang hobi dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang hobi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K2-02",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Nama-nama Buah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang nama-nama buah.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang nama-nama buah dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang nama-nama buah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K2-03",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Warna-warna",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang warna.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang warna dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K2-04",
+   "kelas": 2,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Benda dan Warnanya",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang benda dan warnanya.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang benda dan warnanya dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K2-05",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Alat Transportasi",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang alat transportasi.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang alat transportasi dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang alat transportasi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K2-06",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Kendaraan ke Madrasah",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang kendaraan ke madrasah.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang kendaraan ke madrasah dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang kendaraan ke madrasah."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K2-07",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Pemandangan Alam",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang pemandangan alam.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang pemandangan alam dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K2-08",
+   "kelas": 2,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Keindahan Alam di Sekitarku",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang keindahan alam.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang keindahan alam dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K3-01",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Materi Pelajaran",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang materi pelajaran.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang materi pelajaran dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang materi pelajaran."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K3-02",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Nama-nama Binatang",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang nama-nama binatang.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang nama-nama binatang dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang nama-nama binatang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K3-03",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Penyakit",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang penyakit.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang penyakit dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K3-04",
+   "kelas": 3,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Olahraga",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang olahraga.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang olahraga dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K3-05",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Teman-temanku",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang teman.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang teman dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang teman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K3-06",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Taman",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang taman.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang taman dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang taman."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K3-07",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Bermain di Taman",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang kegiatan di taman.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan di taman dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K3-08",
+   "kelas": 3,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Teman dan Kegiatanku",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang teman dan kegiatan.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang teman dan kegiatan dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K4-01",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Alamat",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang alamat.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang alamat dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang alamat."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K4-02",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Profesi",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang profesi.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang profesi dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang profesi."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K4-03",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Cita-citaku",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang cita-cita.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang cita-cita dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K4-04",
+   "kelas": 4,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Di Rumah",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang keadaan rumah.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang keadaan rumah dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K4-05",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Anggota Keluarga dan Pekerjaannya",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang anggota keluarga dan pekerjaannya.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang anggota keluarga dan pekerjaannya dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang anggota keluarga dan pekerjaannya."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K4-06",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Cinta Indonesia",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang Indonesia.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang Indonesia dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang Indonesia."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K4-07",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Keluargaku Tercinta",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang keluarga.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang keluarga dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K4-08",
+   "kelas": 4,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Indonesia Negeriku",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang tanah air.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang tanah air dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K5-01",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Anggota Tubuh",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang anggota tubuh.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang anggota tubuh dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang anggota tubuh."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K5-02",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kebun Binatang",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang kebun binatang.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang kebun binatang dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang kebun binatang."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K5-03",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Panca Indra",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang panca indra.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang panca indra dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K5-04",
+   "kelas": 5,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Berkunjung ke Kebun Binatang",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang kunjungan ke kebun binatang.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang kunjungan ke kebun binatang dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K5-05",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Di Ruang Tamu",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang ruang tamu.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang ruang tamu dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang ruang tamu."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K5-06",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Di Ruang Belajar",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang ruang belajar.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang ruang belajar dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang ruang belajar."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K5-07",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Di Perpustakaan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang perpustakaan.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang perpustakaan dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K5-08",
+   "kelas": 5,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Di Kantin",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang kantin.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang kantin dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K6-01",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 1,
+   "judul": "Jam",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang jam.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang jam dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang jam."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K6-02",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 2,
+   "judul": "Kegiatan Harianku",
+   "jp": 10,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang kegiatan harian.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan harian dalam percakapan.",
+    "Murid mampu membaca dan menulis kosakata tentang kegiatan harian."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K6-03",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 3,
+   "judul": "Aku Suka Bahasa Arab",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang belajar bahasa Arab.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang belajar bahasa Arab dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K6-04",
+   "kelas": 6,
+   "semester": 1,
+   "urutan": 4,
+   "judul": "Belajar Bahasa Arab",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang kegiatan belajar bahasa Arab.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan belajar bahasa Arab dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K6-05",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 1,
+   "judul": "Kegiatan Liburan",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang kegiatan liburan.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang kegiatan liburan dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K6-06",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 2,
+   "judul": "Piknik",
+   "jp": 8,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang piknik.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang piknik dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K6-07",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 3,
+   "judul": "Rencana Liburanku",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang rencana liburan.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang rencana liburan dalam percakapan."
+   ]
+  },
+  {
+   "kode": "SIGRAK-MI-2026-R1-BAR-K6-08",
+   "kelas": 6,
+   "semester": 2,
+   "urutan": 4,
+   "judul": "Bercerita tentang Piknik",
+   "jp": 6,
+   "tujuan": [
+    "Murid mampu mengenali bunyi dan kosakata tentang pengalaman piknik.",
+    "Murid mampu menggunakan pola kalimat sederhana tentang pengalaman piknik dalam percakapan."
+   ]
+  }
+ ]
+}
