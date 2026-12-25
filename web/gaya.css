@@ -43,8 +43,8 @@ main { padding-block: 64px 80px; }
 .keadaan { padding-block: 48px; border-block: 1px solid var(--line); margin-top: 16px; }
 .keadaan p { margin-block: 8px 20px; color: var(--secondary); }
 
-.tab { position: relative; display: flex; gap: 4px; margin-top: 48px; border-bottom: 1px solid var(--line); overflow-x: auto; }
-.tab button { flex: none; min-height: 48px; padding-inline: 16px; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; background: none; color: var(--secondary); font: 500 16px/1.55 var(--huruf); cursor: pointer; }
+.tab { position: relative; display: flex; gap: 4px; margin-top: 48px; box-shadow: inset 0 -1px var(--line); overflow: auto hidden; scrollbar-width: none; }
+.tab button { flex: none; min-height: 48px; padding-inline: 16px; border: 0; border-bottom: 2px solid transparent; background: none; color: var(--secondary); font: 500 16px/1.55 var(--huruf); cursor: pointer; }
 .tab button[aria-selected='true'] { color: var(--primary); border-color: var(--primary); }
 .tab button:focus-visible { outline-offset: -3px; }
 .isi { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 64px; margin-top: 40px; }
