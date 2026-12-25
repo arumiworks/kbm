@@ -1,0 +1,28 @@
+{
+  "id": "gerak-tukar-sepuluh",
+  "judul": "Sepuluh satuan ditukar menjadi satu puluhan",
+  "prioritas": 2,
+  "bentuk": "animasi-svg",
+  "cocokUntuk": "Coding agent such as Codex",
+  "letak": {
+    "modul": "mat-b-4-nilai-tempat",
+    "bahan": "Materi: Setiap angka punya tempat"
+  },
+  "lebar": 800,
+  "tinggi": 480,
+  "gerak": "One loop lasts 14 seconds. 0 to 5 s: ten unit squares appear one by one in the right column, 0.5 s apart, while the counter under that column counts 1 to 10. 5 to 7 s: the ten squares slide together into one vertical stack without gaps. 7 to 9 s: the stack slides left into the tens column and becomes one bar; the units counter changes to 0 and the tens counter to 1. 9 to 13 s: hold. 13 to 14 s: fade back to the empty chart. Use only opacity and straight, eased movement.",
+  "prompt": "Explain regrouping in base ten: ten ones are exchanged for one ten. Draw a two-column place value chart on white. The left column is headed 'Puluhan', the right column 'Satuan', 24 px text, each column 340 px wide with thin grey borders. Unit squares are 28 px, filled #FDBA74 with a 1.5 px black outline, first arranged as 5 rows of 2 in the right column. After sliding together they form a bar exactly 28 px wide and 280 px tall with nine thin lines still visible, so pupils can see it is made of the same ten squares. Under each column show the current digit in 40 px terracotta text. Text allowed: Puluhan, Satuan and the digits 0 to 10.",
+  "hindari": [
+    "Any text other than the exact labels given in the prompt",
+    "Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74",
+    "Flashing, shaking, bouncing or 3D rotation"
+  ],
+  "syarat": [
+    "Exactly ten unit squares are exchanged for one bar",
+    "The bar keeps ten visible sections and the same total area",
+    "The final digits read 1 and 0",
+    "diam.svg shows the final state with 1 and 0",
+    "The loop restarts without a flash"
+  ],
+  "alt": "Sepuluh kotak satuan bergabung menjadi satu batang puluhan. Angkanya berubah dari 10 satuan menjadi 1 puluhan dan 0 satuan."
+}

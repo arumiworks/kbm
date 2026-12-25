@@ -1,0 +1,529 @@
+{
+  "judul": "Cerita dari data kelas kita",
+  "ringkasan": "Murid mengumpulkan data teman sekelas, menyajikannya dalam piktogram dan diagram batang, lalu menarik kesimpulan yang bisa dibuktikan.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-05"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid mengumpulkan data dan menyajikannya dalam piktogram dengan kunci yang jelas."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid membaca informasi dalam piktogram."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyajikan data dalam diagram batang dengan skala satu satuan."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid membandingkan data pada diagram dan menulis kesimpulan yang didukung bilangan."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membaca tabel sederhana.",
+      "Murid bisa mengalikan dan membagi bilangan sampai 100."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan turus sebanyak 8. Minta murid membaca jumlahnya.",
+      "Berikan tabel tiga buah kesukaan. Minta murid mengurutkannya dari yang paling sedikit dipilih."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "komunikasi",
+      "kolaborasi"
+    ],
+    "praktikPedagogis": "Belajar berbasis proyek. Murid memilih pertanyaan, mengumpulkan data, membuat dua diagram, lalu memakai hasilnya untuk memberi usul.",
+    "kemitraan": "Hasil data diberikan kepada pihak yang bisa memakainya, misalnya pengurus perpustakaan atau kantin.",
+    "lingkungan": "Meja kelompok dan dinding untuk pameran diagram.",
+    "teknologi": "Tidak wajib. Papan interaktif boleh dipakai untuk membangun satu diagram bersama.",
+    "alatBahan": [
+      "Kertas berpetak dan penggaris",
+      "Potongan kertas persegi berwarna",
+      "Kertas besar untuk poster",
+      "Pensil warna"
+    ],
+    "karakteristikMateri": "Piktogram memakai kunci, misalnya 1 gambar mewakili 2 anak. Diagram batang di kelas ini memakai skala satu satuan dan dimulai dari 0.",
+    "lintasDisiplin": "Bahasa Indonesia: menulis kesimpulan dari data. IPAS: mengamati kebiasaan dan lingkungan.",
+    "miskonsepsi": [
+      {
+        "keliru": "Setiap gambar di piktogram selalu berarti satu.",
+        "luruskan": "Baca kuncinya dulu. Kalau 1 gambar berarti 4 buku, 3 gambar berarti 12 buku."
+      },
+      {
+        "keliru": "Batang yang lebih lebar menunjukkan data yang lebih banyak.",
+        "luruskan": "Yang dibandingkan adalah tinggi batang. Semua lebar dan jaraknya dibuat sama."
+      },
+      {
+        "keliru": "Data satu kelas berlaku untuk semua anak.",
+        "luruskan": "Sebut siapa yang ditanya. Kesimpulannya hanya untuk kelompok itu."
+      }
+    ]
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-proyek"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Data berasal dari teman sekelas, dan diagramnya bisa dibuat dengan potongan kertas serta kertas berpetak."
+    },
+    "ifp": {
+      "pilihan": "pendukung",
+      "alasan": "Murid bisa menyeret satu kotak untuk setiap jawaban sampai batangnya terbentuk bersama.",
+      "cadangan": "Setiap murid menempelkan satu potong kertas pada diagram di papan tulis."
+    },
+    "riset": [
+      {
+        "id": "survei-penyajian-data-2026",
+        "dipakaiUntuk": "Memilih survei yang dilakukan murid sendiri sebagai proyek."
+      },
+      {
+        "id": "ifp-motivasi-sd-jakarta-2026",
+        "dipakaiUntuk": "Menambahkan pertanyaan terbuka setelah papan dipakai, karena antusias belum berarti mengerti."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Pertanyaan yang bisa dihitung",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak buah bekal yang paling disukai kelas, lalu membahas cara membuktikannya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membandingkan dua pertanyaan: \"Apa bekalmu?\" dan \"Pilih satu: pisang, pepaya, jeruk, atau salak.\" Mereka menentukan pertanyaan yang jawabannya lebih mudah dihitung, lalu belajar mencatat dengan turus.",
+          "dibantu": "Beri tabel yang nama kolomnya sudah ada.",
+          "menantang": "Tambahkan pilihan untuk teman yang jawabannya tidak tersedia.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok memilih satu pertanyaan yang aman dan tidak memalukan, lalu bertanya kepada semua teman yang hadir. Mereka memeriksa apakah jumlah jawaban sama dengan jumlah teman yang ditanya. Jangan memakai data berat badan, nilai, uang saku, atau pekerjaan orang tua.",
+          "dibantu": "Pakai pertanyaan buah kesukaan.",
+          "menantang": "Tulis dugaan sebelum mengumpulkan data.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal yang bisa membuat datanya keliru, misalnya teman yang terhitung dua kali.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelompok menyimpan tabel datanya untuk pertemuan berikutnya."
+        }
+      ]
+    },
+    {
+      "judul": "Gambar yang punya kunci",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menggambar 3 buku dan bertanya berapa buku sebenarnya. Kunci 1 gambar = 4 buku baru diperlihatkan sesudah murid menjawab.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca piktogram bekal buah di materi. Mereka mengubah setiap baris gambar menjadi bilangan dan mencari jumlah semuanya.",
+          "dibantu": "Tulis 2 di bawah setiap gambar, lalu jumlahkan.",
+          "menantang": "Buat piktogram yang sama dengan kunci 1 gambar = 1 anak dan bandingkan panjangnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok memilih kunci untuk datanya, membuat piktogram dari potongan kertas, lalu menulis judul dan kuncinya.",
+          "dibantu": "Pakai 1 gambar = 1 anak atau 2 anak.",
+          "menantang": "Pakai setengah gambar untuk data yang tidak habis dibagi.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan alasan memilih kunci itu.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Membangun batang",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Setiap murid menempelkan satu potong kertas pada kolom cara berangkat ke sekolah. Diagram batang terbentuk dari jawaban kelas.",
+          "prinsip": [
+            "menggembirakan",
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menandai bagian diagram batang: judul, nama kelompok, garis bilangan dari 0, lebar batang, dan jarak. Satu petak ke atas berarti satu anak.",
+          "dibantu": "Tutup sebagian label dan minta murid memasangnya kembali.",
+          "menantang": "Jelaskan yang terjadi kalau tinggi petaknya tidak sama.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1, lalu membuat diagram batang dari data survei kelompoknya.",
+          "dibantu": "Pakai kertas yang garis bilangannya sudah ada.",
+          "menantang": "Urutkan batang dari yang tertinggi dan jelaskan manfaatnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa diagram pasangan dengan daftar: judul, label, mulai dari 0, lebar sama, tinggi benar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid memperbaiki satu bagian diagramnya."
+        }
+      ]
+    },
+    {
+      "judul": "Membaca dengan teliti",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat dua diagram dengan data yang sama. Salah satunya tidak mulai dari 0. Mereka menceritakan kesan pertamanya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca bilangan pada setiap batang, menghitung selisih dan jumlahnya, lalu membandingkan kesan pertama dengan bilangan sebenarnya.",
+          "dibantu": "Bandingkan dua batang dulu.",
+          "menantang": "Gambar ulang diagram yang menyesatkan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2. Untuk setiap kalimat, mereka memutuskan benar, salah, atau tidak bisa diketahui dari data.",
+          "dibantu": "Bacakan kalimat dan tunjuk batangnya.",
+          "menantang": "Tulis satu kalimat yang terdengar benar, tetapi tidak bisa dibuktikan dari data.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih satu kesimpulan dan menunjuk bilangan yang mendukungnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 5."
+        }
+      ]
+    },
+    {
+      "judul": "Pameran data",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok menata tabel, piktogram, dan diagram batang di poster.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid mencocokkan ketiga penyajian. Jumlah di tabel, piktogram, dan diagram batang harus sama.",
+          "dibantu": "Periksa satu kelompok data pada satu waktu.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok menulis dua kesimpulan dan satu usul, lalu mengunjungi poster lain. Setelah itu, murid mengerjakan soal nomor 2, 3, dan 4 secara mandiri.",
+          "dibantu": "Beri kalimat pembuka: \"Yang paling banyak dipilih adalah ..., yaitu ...\".",
+          "menantang": "Tulis pertanyaan baru yang belum bisa dijawab oleh data.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan dugaan awal dengan hasil data.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih satu usul yang akan disampaikan kepada pihak sekolah."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan \"satu gambar berarti berapa?\" sebelum murid membaca piktogram.",
+      "Minta murid menunjuk bilangan yang mendukung setiap kesimpulan."
+    ],
+    "observasi": [
+      "Mencatat setiap jawaban satu kali",
+      "Mencocokkan jumlah data",
+      "Menulis judul, label, dan kunci",
+      "Membedakan data dari pendapat"
+    ],
+    "soal": [
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Pada piktogram, 1 gambar mewakili 4 buku yang dipinjam. Senin ada 3 gambar, Selasa 5 gambar, dan Rabu 2 setengah gambar. Berapa buku yang dipinjam setiap hari?",
+        "kunci": "Senin 3 x 4 = 12 buku. Selasa 5 x 4 = 20 buku. Rabu 2 x 4 + 2 = 10 buku."
+      },
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Data hewan peliharaan: kucing 6, ayam 12, ikan 9, dan kelinci 3. Pilih satu kunci supaya tidak ada gambar yang terpotong dan gambarnya tidak terlalu banyak. Berapa gambar untuk setiap hewan?",
+        "kunci": "Kunci yang cocok 1 gambar = 3 hewan. Kucing 2, ayam 4, ikan 3, dan kelinci 1 gambar. Kunci 1 gambar = 1 hewan juga tidak terpotong, tetapi gambarnya 30."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Buat diagram batang dengan skala satu satuan untuk permainan kesukaan: bola 8, lompat tali 5, petak umpet 7, dan congklak 4.",
+        "kunci": "Ada judul dan label. Garis bilangan mulai dari 0 dan naik satu-satu. Lebar dan jarak batang sama. Tingginya 8, 5, 7, dan 4."
+      },
+      {
+        "tujuan": "T4",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Dari data nomor 3, berapa selisih permainan yang paling banyak dan paling sedikit dipilih? Berapa jumlah murid kalau setiap murid memilih satu? Tulis satu perbandingan lain.",
+        "kunci": "Selisihnya 8 - 4 = 4. Jumlahnya 8 + 5 + 7 + 4 = 24 murid. Contoh lain: pemilih bola dua kali pemilih congklak."
+      },
+      {
+        "tujuan": "T4",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Diagram penjualan toko mulai dari angka 5. Batang susu sampai angka 6 dan batang roti sampai angka 8. Rafi berkata, \"Roti terjual tiga kali susu, karena batangnya tiga kali lebih tinggi.\" Benarkah? Bagaimana memperbaiki diagramnya?",
+        "kunci": "Tidak benar. Susu terjual 6 dan roti 8, jadi selisihnya hanya 2. Batangnya tampak 1 dan 3 petak karena garis bilangan mulai dari 5. Gambar ulang dengan garis bilangan mulai dari 0."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menyajikan piktogram (T1)",
+        "perluBantuan": "Gambar ada, kuncinya belum tertulis",
+        "cukup": "Kunci dan jumlah gambarnya benar",
+        "mahir": "Kuncinya cocok dengan data dan pilihannya dijelaskan"
+      },
+      {
+        "kriteria": "Membaca piktogram (T2)",
+        "perluBantuan": "Menghitung gambar tanpa membaca kunci",
+        "cukup": "Membaca nilai dengan kunci",
+        "mahir": "Membaca nilai, termasuk setengah gambar, dan membandingkannya"
+      },
+      {
+        "kriteria": "Menyajikan diagram batang (T3)",
+        "perluBantuan": "Tinggi atau label masih banyak yang keliru",
+        "cukup": "Tinggi dan labelnya benar",
+        "mahir": "Diagram lengkap, rapi, dan diperiksa dengan tabel"
+      },
+      {
+        "kriteria": "Membandingkan dan menyimpulkan (T4)",
+        "perluBantuan": "Kesimpulan belum memakai bilangan",
+        "cukup": "Kesimpulan memakai bilangan dari data",
+        "mahir": "Kesimpulan tepat, menyebut siapa yang ditanya, dan mengenali diagram yang menyesatkan"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 berlatih dengan kunci 1 gambar = 2.",
+    "remedial": [
+      "Susun batang dari kotak kertas, satu kotak untuk satu jawaban.",
+      "Baca piktogram dengan kunci 1, lalu ganti menjadi 2."
+    ],
+    "pengayaan": [
+      "Buat piktogram yang sama dengan dua kunci berbeda dan bandingkan.",
+      "Kumpulkan data yang sama minggu depan. Bandingkan perubahannya."
+    ],
+    "refleksiGuru": [
+      "Apakah murid menyimpulkan dari data, atau dari kesukaannya sendiri?",
+      "Apakah ada pertanyaan survei yang membuat murid tidak nyaman?"
+    ],
+    "refleksiMurid": [
+      "Apa yang mengejutkan dari data kelasku?",
+      "Bagaimana aku tahu diagramku bisa dipercaya?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Dari tabel ke diagram",
+      "jenis": "materi",
+      "isi": "Data ini adalah contoh, bukan hasil survei sungguhan. Dua puluh delapan anak memilih satu buah untuk bekal.\n\nPada piktogram, kuncinya 1 gambar = 2 anak. Pisang dipilih 8 anak, jadi gambarnya 8 : 2 = 4.\n\nPada diagram batang, satu petak ke atas berarti satu anak. Batang pisang setinggi 8 petak.\n\nDiagram batang yang jelas punya judul, nama setiap batang, garis bilangan mulai dari 0, serta lebar dan jarak yang sama.\n\nContoh kesimpulan: jeruk paling banyak dipilih, yaitu oleh 10 anak. Pemilih jeruk 6 lebih banyak daripada pemilih salak.",
+      "tabel": {
+        "kepala": [
+          "Buah",
+          "Banyak anak",
+          "Banyak gambar"
+        ],
+        "baris": [
+          [
+            "Pisang",
+            "8",
+            "4"
+          ],
+          [
+            "Pepaya",
+            "6",
+            "3"
+          ],
+          [
+            "Jeruk",
+            "10",
+            "5"
+          ],
+          [
+            "Salak",
+            "4",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Berangkat ke sekolah",
+      "jenis": "lkpd",
+      "isi": "Pakai data contoh di tabel.\n1. Berapa anak yang datanya dicatat?\n2. Buat piktogram dengan kunci 1 gambar = 1 anak.\n3. Buat diagram batang dengan skala satu satuan.\n4. Urutkan cara berangkat dari yang paling banyak.\n5. Kalau kuncinya 1 gambar = 2 anak, data mana yang membutuhkan setengah gambar?",
+      "tabel": {
+        "kepala": [
+          "Cara berangkat",
+          "Banyak anak"
+        ],
+        "baris": [
+          [
+            "Jalan kaki",
+            "9"
+          ],
+          [
+            "Sepeda",
+            "5"
+          ],
+          [
+            "Motor",
+            "7"
+          ],
+          [
+            "Angkutan umum",
+            "3"
+          ]
+        ]
+      },
+      "kunci": "1. 24 anak.\n2. Banyak gambarnya 9, 5, 7, dan 3.\n3. Tinggi batangnya 9, 5, 7, dan 3 petak.\n4. Jalan kaki, motor, sepeda, angkutan umum.\n5. Semuanya, karena semua bilangannya ganjil."
+    },
+    {
+      "judul": "LKPD 2: Benar, salah, atau belum tahu",
+      "jenis": "lkpd",
+      "isi": "Lihat data bekal buah di materi. Tulis benar, salah, atau tidak bisa diketahui. Beri alasan.\n1. Pemilih jeruk dua kali pemilih salak.\n2. Pemilih pisang 2 lebih banyak daripada pemilih pepaya.\n3. Setengah dari semua anak memilih pisang atau pepaya.\n4. Semua anak di Indonesia paling suka jeruk.\n5. Salak paling sedikit dipilih karena rasanya sepat.",
+      "kunci": "1. Salah. Dua kali 4 adalah 8, sedangkan pemilih jeruk 10.\n2. Benar. 8 - 6 = 2.\n3. Benar. 8 + 6 = 14, setengah dari 28.\n4. Tidak bisa diketahui, karena yang ditanya hanya 28 anak.\n5. Tidak bisa diketahui, karena alasannya tidak ditanyakan."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "piktogram-bekal-buah.svg",
+      "untuk": {
+        "bahan": "Materi: Dari tabel ke diagram"
+      },
+      "alt": "Piktogram bekal buah dengan kunci 1 gambar = 2 anak: pisang 4 gambar, pepaya 3, jeruk 5, dan salak 2.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "batang-bekal-buah.svg",
+      "untuk": {
+        "bahan": "Materi: Dari tabel ke diagram"
+      },
+      "alt": "Diagram batang bekal buah dengan garis bilangan dari 0 sampai 10: pisang 8, pepaya 6, jeruk 10, dan salak 4 anak.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

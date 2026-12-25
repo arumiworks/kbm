@@ -32,6 +32,10 @@ const ubah = (berkas: string, fn: (d: any) => void, tujuan = berkas) => {
   fn(d)
   writeFileSync(join(akar, tujuan), JSON.stringify(d, null, 2))
 }
+/** Menyisakan satu modul, supaya uji tidak bergantung pada banyaknya isi. */
+const hanyaSatuModul = () => {
+  for (const m of readdirSync(join(akar, 'isi/modul'))) if (m !== 'mat-b-4-pecahan-senilai') rmSync(join(akar, 'isi/modul', m), { recursive: true })
+}
 const baca = () => bacaIsi(join(akar, 'isi'))
 const tambahVersi = (versi: string) =>
   ubah(`${MAT}/modul.json`, (m) => m.perubahan.unshift({ versi, tanggal: '2026-12-26', catatan: 'Uji coba.', penulis: 'Uji', peninjau: null }))
@@ -92,12 +96,13 @@ describe('gambar', () => {
     expect(baca).toThrow(/tidak boleh berisi skrip[\s\S]*bukan webp/)
   })
   it('hanya mengirim gambar yang belum ada di B2', async () => {
+    const lama = readdirSync(join(akar, 'isi/bahan')).filter((n) => !n.startsWith('.')).map((n) => `<Key>${n}</Key>`).join('')
     writeFileSync(join(akar, 'isi/bahan/baru.svg'), '<svg></svg>')
     const minta: string[] = []
     const palsu = (async (r: Request) => {
       minta.push(`${r.method} ${new URL(r.url).pathname}${new URL(r.url).search}`)
       if (r.method === 'PUT') return new Response()
-      return new Response(r.url.includes('continuation') ? '<Key>pecahan-setengah.svg</Key><Key>motif-belah-ketupat.svg</Key><Key>gerak-kode-baris.svg</Key><Key>gerak-kode-baris-gerak.svg</Key>' : '<Key>lain.svg</Key><NextContinuationToken>a=</NextContinuationToken>')
+      return new Response(r.url.includes('continuation') ? lama : '<Key>lain.svg</Key><NextContinuationToken>a=</NextContinuationToken>')
     }) as typeof fetch
     const k = { endpoint: 'https://s3.us-west-004.backblazeb2.com/', bucket: 'uji', keyId: 'a', appKey: 'b' }
     expect(await kirimBahan(join(akar, 'isi/bahan'), k, palsu)).toEqual(['baru.svg'])
@@ -251,7 +256,7 @@ describe('sinkronisasi ke D1', () => {
     rmSync(join(akar, 'isi/peta/bjw-dasar.json'))
     kirim(db)
     expect(db.prepare("SELECT count(*) n FROM peta WHERE kode = 'BJW'").get()).toEqual({ n: 0 })
-    expect(db.prepare('SELECT count(*) n FROM modul_topik').get()).toEqual({ n: 5 })
+    expect(db.prepare('SELECT count(*) n FROM modul_topik').get()).toEqual({ n: baca().modul.reduce((n, m) => n + m.meta.topik.length, 0) })
   })
 
   it('bisa diulang, menahan versi yang belum dipilih, dan membuang yang hilang', () => {
@@ -263,8 +268,9 @@ describe('sinkronisasi ke D1', () => {
     const versi = () => db.prepare('SELECT versi FROM modul_versi WHERE modul_id = ? ORDER BY versi').all('mat-b-4-pecahan-senilai').map((b) => b.versi)
     expect(versi()).toEqual(['1.0.0'])
     ubah(`${MAT}/modul.json`, (m) => (m.versiTerbit = '1.1.0'))
-    rmSync(join(akar, 'isi/modul/ipa-d-7-suhu'), { recursive: true })
-    rmSync(join(akar, 'isi/modul/informatika-d-7-pola-tenun'), { recursive: true })
+    const wudu = join(akar, 'isi/modul/fikih-d-7-wudu')
+    hanyaSatuModul()
+    cpSync('isi/modul/fikih-d-7-wudu', wudu, { recursive: true })
     rmSync(join(akar, 'isi/riset/artikel/etnomatematika-tenun-troso-2026.json'))
     ubah('isi/modul/fikih-d-7-wudu/modul.json', (m) => (m.status = 'draf'))
     kirim(db)
@@ -344,7 +350,7 @@ describe('pdf', () => {
         expect(teks.slice(0, 5)).toBe('%PDF-')
         const halaman = [...teks.matchAll(/\/MediaBox \[0 0 ([\d.]+) ([\d.]+)\]/g)]
         expect(halaman.length, `${kode} ${m.meta.id}`).toBeGreaterThan(0)
-        expect(halaman.length, `${kode} ${m.meta.id}`).toBeLessThanOrEqual(kode === 'rpp' ? 4 : 16)
+        expect(halaman.length, `${kode} ${m.meta.id}`).toBeLessThanOrEqual(kode === 'rpp' ? 3 + Math.ceil(m.versi[0]!.isi.alokasi.pertemuan / 2) : 16)
         expect(Math.round((Number(halaman[0]![2]) / 72) * 25.4)).toBe(KERTAS[kertas].tinggi)
       }
   }, 60_000)

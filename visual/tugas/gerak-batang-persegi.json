@@ -1,0 +1,28 @@
+{
+  "id": "gerak-batang-persegi",
+  "judul": "Persegi berikutnya hanya butuh tiga batang",
+  "prioritas": 2,
+  "bentuk": "animasi-svg",
+  "cocokUntuk": "Coding agent such as Codex",
+  "letak": {
+    "modul": "mat-b-4-pola",
+    "bahan": "Materi: Apa yang berubah?"
+  },
+  "lebar": 800,
+  "tinggi": 360,
+  "gerak": "One loop lasts 14 seconds. 0 to 2 s: four sticks appear one at a time and form the first square, counter reaches 4. 2 to 5 s: the shared side pulses once in terracotta, then three new sticks appear one at a time, counter 7. 5 to 8 s: the same for square three, counter 10. 8 to 11 s: the same for square four, counter 13. 11 to 13 s: hold. Then fade out within 1 s. Only opacity and colour change.",
+  "prompt": "Show why a row of squares made of sticks grows as 4, 7, 10, 13. Draw a horizontal row of four squares, each side 110 px, sticks are lines 9 px thick with round caps and small gaps at the corners. Neighbouring squares share one stick. Existing sticks are dark grey #404040, the sticks being added are terracotta #C2410C and turn dark grey when the next square begins. Under each square, show its running total in 28 px text: 4, 7, 10, 13. Above each added square show '+3' in terracotta. Text allowed: 4, 7, 10, 13 and +3.",
+  "hindari": [
+    "Any text other than the exact labels given in the prompt",
+    "Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74",
+    "Flashing, shaking, bouncing or 3D rotation"
+  ],
+  "syarat": [
+    "Square one has 4 sticks and every next square adds exactly 3",
+    "13 sticks are visible at the end",
+    "Shared sides are drawn once",
+    "diam.svg shows all four squares and the four totals",
+    "The loop restarts without a flash"
+  ],
+  "alt": "Persegi pertama dibuat dari 4 batang. Setiap persegi berikutnya hanya menambah 3 batang, sehingga jumlahnya 4, 7, 10, dan 13."
+}

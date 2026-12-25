@@ -1,0 +1,428 @@
+{
+  "judul": "Kupon bazar kelas",
+  "ringkasan": "Murid menaksir, menjumlahkan, dan mengurangkan bilangan sampai 1.000 untuk mengatur kupon di bazar kelas.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 4,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Murid dapat melakukan dan menyelesaikan masalah operasi bilangan penjumlahan dan pengurangan bilangan cacah sampai 1.000",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menaksir dan menghitung penjumlahan sampai 1.000 dengan sedikitnya dua cara."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menghitung pengurangan sampai 1.000 dan memeriksanya dengan penjumlahan."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyelesaikan masalah penjumlahan dan pengurangan serta menjelaskan pilihan operasinya."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa menentukan nilai tempat bilangan sampai 1.000.",
+      "Murid bisa menjumlahkan dan mengurangkan bilangan dua angka."
+    ],
+    "asesmenAwal": [
+      "Minta murid menghitung 48 + 27 dan 62 - 35. Catat cara yang dipakai, bukan hanya jawabannya.",
+      "Tanyakan apakah 298 + 304 lebih dekat ke 500 atau 600."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kolaborasi",
+      "kemandirian"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah. Murid menaksir dulu, memilih cara, menghitung, lalu memeriksa.",
+    "kemitraan": "Keluarga mengajak murid menaksir jumlah dua benda atau harga saat berbelanja. Hasilnya diceritakan di kelas.",
+    "lingkungan": "Sudut kelas menjadi meja bazar. Barangnya cukup berupa gambar atau benda milik kelas.",
+    "teknologi": "Tidak diperlukan. Kalkulator boleh dipakai di akhir untuk memeriksa.",
+    "alatBahan": [
+      "Kartu nilai 100, 10, dan 1",
+      "Garis bilangan kosong di kertas",
+      "Kupon kertas",
+      "Gambar barang bazar"
+    ],
+    "karakteristikMateri": "Cara bersusun mengumpulkan nilai yang setempat. Garis bilangan memperlihatkan lompatan. Keduanya harus memberi hasil yang sama.",
+    "miskonsepsi": [
+      {
+        "keliru": "356 + 278 = 524 karena setiap kolom dijumlahkan dan simpanannya diabaikan.",
+        "luruskan": "14 satuan adalah 1 puluhan dan 4 satuan. Puluhan itu ikut dihitung, sehingga hasilnya 634."
+      },
+      {
+        "keliru": "502 - 186 dihitung dengan mengurangkan angka kecil dari angka besar di setiap kolom.",
+        "luruskan": "Yang dikurangi tetap 502. Tukar satu ratusan menjadi puluhan, lalu satu puluhan menjadi satuan."
+      },
+      {
+        "keliru": "Kata \"lebih\" selalu berarti dijumlahkan.",
+        "luruskan": "Gambar dulu keadaannya. \"Ani punya 20 lebih banyak daripada Budi\" bisa meminta pengurangan kalau yang dicari milik Budi."
+      }
+    ]
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-masalah",
+      "permainan"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Kartu dan garis bilangan membuat proses menyimpan dan menukar terlihat oleh semua murid."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Kegiatan bazar berlangsung di meja kelompok, jadi papan interaktif tidak menambah kesempatan berhitung."
+    },
+    "riset": [
+      {
+        "id": "papan-nilai-tempat-2026",
+        "dipakaiUntuk": "Media nilai tempat dipakai bersama penjelasan murid, karena medianya sendiri belum terbukti lebih baik."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Taksir dulu",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat tiga tumpuk kupon berisi 190, 310, dan 480. Mereka menebak dua tumpuk yang jumlahnya paling dekat dengan 500.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membulatkan bilangan ke ratusan terdekat untuk menaksir. Mereka lalu menghitung 368 + 247 dengan lompatan pada garis bilangan kosong.",
+          "dibantu": "Mulai dengan 230 + 140.",
+          "menantang": "Cari lompatan yang paling sedikit untuk 398 + 256.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan bermain Dekat dengan 1.000. Mereka membuat dua bilangan tiga angka dari enam kartu angka, menaksir, lalu menghitung jumlahnya. Jumlah yang paling dekat dengan 1.000 dan tidak melewatinya mendapat poin.",
+          "dibantu": "Tetapkan satu bilangan, murid membuat bilangan lainnya.",
+          "menantang": "Jelaskan angka mana yang paling memengaruhi hasil.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan taksiran dan hasil hitung, lalu menulis kapan taksirannya terlalu jauh.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Menjumlahkan dengan menyimpan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa pekerjaan 356 + 278 = 524 dan menaksir apakah hasilnya masuk akal.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok menata 368 dan 247 dengan kartu nilai. Setiap 10 kartu ditukar, lalu langkahnya ditulis dengan cara bersusun.",
+          "dibantu": "Pakai penjumlahan yang hanya sekali menyimpan, misalnya 248 + 135.",
+          "menantang": "Bandingkan cara bersusun dengan cara melompat dan tentukan yang lebih cepat.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1. Setiap jawaban diperiksa pasangannya dengan cara yang berbeda.",
+          "dibantu": "Beri kotak untuk menulis simpanan.",
+          "menantang": "Buat penjumlahan dua bilangan tiga angka yang hasilnya tepat 1.000.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis pesan pendek untuk pembuat jawaban 524: apa yang benar dan apa yang perlu diperbaiki.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menunjukkan simpanan pada satu soal dan menyebut nilainya."
+        }
+      ]
+    },
+    {
+      "judul": "Mengurangkan dengan menukar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menata 502 dengan kartu nilai. Murid mencari cara mengambil 186, padahal tidak ada kartu puluhan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menukar 1 ratusan menjadi 10 puluhan, lalu 1 puluhan menjadi 10 satuan. Mereka juga mencoba menghitung maju dari 186 ke 502.",
+          "dibantu": "Mulai dari 342 - 118.",
+          "menantang": "Jelaskan mengapa 502 - 186 sama dengan 516 - 200.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid memilih tiga dari enam soal pengurangan di LKPD 1, menghitung, lalu memeriksa dengan penjumlahan.",
+          "dibantu": "Sediakan kartu dan kerjakan soal pertama bersama.",
+          "menantang": "Pilih soal yang ada angka 0 di puluhannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih cara yang paling dipercaya dan menulis alasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Bazar kelas",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Setiap kelompok menerima 1.000 kupon dan daftar barang. Murid menyebut hal yang harus diketahui sebelum memilih.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid menggambar satu masalah dua langkah dan menandai yang diketahui, yang dicari, serta operasinya.",
+          "dibantu": "Beri kalimat \"Mula-mula ..., lalu ..., akhirnya ...\".",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok mengerjakan LKPD 2 dan mengadakan bazar. Sesudah itu, murid mengerjakan soal nomor 2, 4, dan 5 secara mandiri.",
+          "dibantu": "Boleh memakai kartu nilai.",
+          "menantang": "Susun pilihan belanja yang sisanya paling sedikit.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa apakah jawabannya masuk akal dengan taksiran, lalu memperbaiki satu jawaban.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelompok menyampaikan satu keputusan belanja dan alasannya."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan taksiran sebelum murid menghitung. Perhatikan apakah mereka kembali membandingkannya dengan hasil.",
+      "Lihat apakah pertukaran pada kartu sama dengan catatan bersusunnya."
+    ],
+    "observasi": [
+      "Menaksir sebelum menghitung",
+      "Menukar dengan nilai yang tepat",
+      "Memeriksa dengan operasi kebalikan",
+      "Menjelaskan pilihan operasi dari ceritanya"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "unistruktural",
+        "skor": 3,
+        "pertanyaan": "Taksir 279 + 415 dengan membulatkan ke ratusan terdekat, lalu hitung hasilnya.",
+        "kunci": "Taksirannya 300 + 400 = 700. Hasilnya 694."
+      },
+      {
+        "tujuan": "T1",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Nisa menulis 356 + 278 = 524. Temukan kesalahannya dan tulis hasil yang benar.",
+        "kunci": "Simpanannya tidak ikut dijumlahkan. 6 + 8 = 14, simpan 1 puluhan. 5 + 7 + 1 = 13 puluhan, simpan 1 ratusan. 3 + 2 + 1 = 6 ratusan. Hasilnya 634."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Hitung 703 - 258. Periksa dengan penjumlahan.",
+        "kunci": "703 - 258 = 445. Pemeriksaannya 445 + 258 = 703."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Perpustakaan punya 640 buku. Hari Senin 175 buku dipinjam, hari Selasa 88 buku kembali. Berapa buku yang ada sekarang?",
+        "kunci": "640 - 175 = 465, lalu 465 + 88 = 553. Ada 553 buku."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Tiga kelompok ingin mengumpulkan 1.000 tutup botol. Kelompok A punya 345 dan kelompok B punya 278. Berapa yang harus dikumpulkan kelompok C? Tunjukkan dua cara.",
+        "kunci": "377 tutup botol. Cara pertama: 345 + 278 = 623, lalu 1.000 - 623 = 377. Cara kedua: 1.000 - 345 = 655, lalu 655 - 278 = 377."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menaksir dan menjumlahkan (T1)",
+        "perluBantuan": "Simpanan sering tertinggal",
+        "cukup": "Hasil benar dengan satu cara",
+        "mahir": "Hasil benar dengan dua cara dan dibandingkan dengan taksiran"
+      },
+      {
+        "kriteria": "Mengurangkan dan memeriksa (T2)",
+        "perluBantuan": "Masih membalik angka saat harus menukar",
+        "cukup": "Menukar dengan benar, belum selalu memeriksa",
+        "mahir": "Menukar dengan benar dan memeriksa dengan penjumlahan"
+      },
+      {
+        "kriteria": "Menyelesaikan masalah (T3)",
+        "perluBantuan": "Memilih operasi dari satu kata saja",
+        "cukup": "Operasi tepat untuk masalah satu langkah",
+        "mahir": "Operasi tepat untuk dua langkah dan alasannya jelas"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 atau 3 mengulang pertukaran dengan kartu.",
+    "remedial": [
+      "Kerjakan penjumlahan dan pengurangan dua angka dengan kartu, lalu tambah ratusan.",
+      "Pakai garis bilangan kosong dengan lompatan 100, 10, dan 1."
+    ],
+    "pengayaan": [
+      "Buat soal cerita dua langkah yang jawabannya 250.",
+      "Isi angka yang hilang: 4_6 + 2_7 = 713. Pasangan angka puluhannya harus berjumlah 10, misalnya 456 + 257."
+    ],
+    "refleksiGuru": [
+      "Cara apa yang paling banyak dipilih murid, dan apakah mereka tahu alasannya?",
+      "Soal cerita mana yang membuat murid salah memilih operasi?"
+    ],
+    "refleksiMurid": [
+      "Apakah taksiranku membantu menemukan kesalahan?",
+      "Cara mana yang paling cocok untukku hari ini?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Dua cara, satu hasil",
+      "jenis": "materi",
+      "isi": "Kita hitung 368 + 247.\n\nTaksir dulu: 400 + 200 = 600. Hasilnya seharusnya di sekitar 600.\n\nCara melompat:\n368 + 200 = 568\n568 + 40 = 608\n608 + 7 = 615\n\nCara bersusun:\nSatuan: 8 + 7 = 15. Tulis 5, simpan 1 puluhan.\nPuluhan: 6 + 4 + 1 = 11. Tulis 1, simpan 1 ratusan.\nRatusan: 3 + 2 + 1 = 6.\nHasilnya 615.\n\nSekarang 502 - 186. Tukar 502 menjadi 4 ratusan, 9 puluhan, dan 12 satuan. Kurangi 1 ratusan, 8 puluhan, dan 6 satuan. Sisanya 316.\n\nPeriksa: 316 + 186 = 502. Cocok."
+    },
+    {
+      "judul": "LKPD 1: Hitung dan periksa",
+      "jenis": "lkpd",
+      "isi": "Tulis taksiran, hasil, dan cara memeriksanya.\nPenjumlahan, kerjakan semua:\n1. 248 + 135\n2. 467 + 385\n3. 609 + 294\nPengurangan, pilih tiga:\n4. 342 - 118\n5. 715 - 268\n6. 600 - 245\n7. 804 - 379\n8. 931 - 456\n9. 1.000 - 625",
+      "kunci": "1. 383.\n2. 852.\n3. 903.\n4. 224.\n5. 447.\n6. 355.\n7. 425.\n8. 475.\n9. 375."
+    },
+    {
+      "judul": "LKPD 2: Belanja di bazar",
+      "jenis": "lkpd",
+      "isi": "Kelompokmu punya 1.000 kupon. Setiap barang hanya boleh dibeli satu.\n1. Berapa kupon untuk buku dan topi? Berapa sisanya?\n2. Bisakah kalian membeli botol, topi, dan pensil? Berapa sisanya?\n3. Bisakah semua barang dibeli? Berapa kupon yang kurang?\n4. Pilihan mana yang sisanya paling sedikit?\n5. Barang mana yang benar-benar kalian butuhkan? Apakah pilihannya sama dengan nomor 4?",
+      "tabel": {
+        "kepala": [
+          "Barang",
+          "Kupon"
+        ],
+        "baris": [
+          [
+            "Buku",
+            "275"
+          ],
+          [
+            "Pensil",
+            "125"
+          ],
+          [
+            "Topi",
+            "480"
+          ],
+          [
+            "Botol minum",
+            "360"
+          ]
+        ]
+      },
+      "kunci": "1. 275 + 480 = 755, sisa 245.\n2. Bisa. 360 + 480 + 125 = 965, sisa 35.\n3. Tidak. Jumlahnya 1.240, kurang 240.\n4. Botol, topi, dan pensil, sisa 35.\n5. Jawaban beragam dengan alasan."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "lompatan-368-247.svg",
+      "untuk": {
+        "bahan": "Materi: Dua cara, satu hasil"
+      },
+      "alt": "Garis bilangan dari 368. Lompatan 200 sampai 568, lompatan 40 sampai 608, dan lompatan 7 sampai 615.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

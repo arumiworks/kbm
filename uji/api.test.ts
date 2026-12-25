@@ -3,6 +3,15 @@ import { createExecutionContext, waitOnExecutionContext } from 'cloudflare:test'
 import { describe, expect, it, vi } from 'vitest'
 import app from '../api/index.ts'
 
+declare global {
+  interface ImportMeta { glob(pola: string, pilihan?: { eager: true; import: string }): Record<string, unknown> }
+}
+// Dihitung dari folder isi, supaya menambah modul tidak merusak uji.
+const berkas = <T,>(b: Record<string, unknown>) => Object.values(b) as T[]
+const meta = berkas<{ id: string; topik: string[] }>(import.meta.glob('../isi/modul/*/modul.json', { eager: true, import: 'default' }))
+const isiModul = berkas<any>(import.meta.glob('../isi/modul/*/versi/1.0.0.json', { eager: true, import: 'default' }))
+const jumlahRiset = Object.keys(import.meta.glob('../isi/riset/artikel/*.json')).length
+
 const ambil = async (jalur: string) => {
   const r = await app.request(`/api/v1${jalur}`, {}, env)
   return { r, isi: (await r.json()) as any }
@@ -12,16 +21,17 @@ describe('katalog', () => {
   it('menampilkan semua modul contoh', async () => {
     const { r, isi } = await ambil('/modul')
     expect(r.status).toBe(200)
-    expect(isi.jumlah).toBe(4)
-    expect(isi.modul.map((m: any) => m.id)).toEqual(['mat-b-4-pecahan-senilai', 'fikih-d-7-wudu', 'informatika-d-7-pola-tenun', 'ipa-d-7-suhu'])
+    expect(isi.jumlah).toBe(meta.length)
+    expect(isi.modul.map((m: any) => m.id).sort()).toEqual(meta.map((m) => m.id).sort())
+    expect(isi.modul.map((m: any) => m.kelas)).toEqual(isiModul.map((m) => m.kelas).sort())
   })
   it('menyaring menurut jenjang, kelas, dan kata', async () => {
-    expect((await ambil('/modul?jenjang=mts')).isi.jumlah).toBe(3)
-    expect((await ambil('/modul?jenjang=smp')).isi.jumlah).toBe(2)
-    expect((await ambil('/modul?kelas=4&mapel=mat&cari=')).isi.jumlah).toBe(1)
+    expect((await ambil('/modul?jenjang=mts')).isi.jumlah).toBe(isiModul.filter((m) => m.jenjang.includes('mts')).length)
+    expect((await ambil('/modul?jenjang=smp')).isi.jumlah).toBe(isiModul.filter((m) => m.jenjang.includes('smp')).length)
+    expect((await ambil('/modul?kelas=4&mapel=mat&cari=')).isi.jumlah).toBe(isiModul.filter((m) => m.kelas === 4 && m.mapel === 'mat').length)
     expect((await ambil('/modul?cari=WUDU')).isi.jumlah).toBe(1)
     expect((await ambil('/modul?cari=jepara')).isi.modul[0].daerah).toBe('Kabupaten Jepara')
-    expect((await ambil('/modul?pendekatan=etnomatematika&mode=unplugged')).isi.jumlah).toBe(1)
+    expect((await ambil('/modul?pendekatan=etnomatematika&mode=unplugged')).isi.jumlah).toBe(isiModul.filter((m) => m.strategi?.pendekatan.includes('etnomatematika') && m.strategi.mode.pilihan === 'unplugged').length)
     expect((await ambil('/modul?mode=plugged')).isi.jumlah).toBe(0)
     expect((await ambil('/modul?cari=%25')).isi.jumlah).toBe(0)
   })
@@ -56,7 +66,7 @@ describe('modul', () => {
 
 it('mendaftar acuan beserta jumlah pemakainya', async () => {
   const { isi } = await ambil('/acuan')
-  expect(isi.acuan.find((a: any) => a.id === 'standar-proses-1-2026').dipakaiModul).toBe(4)
+  expect(isi.acuan.find((a: any) => a.id === 'standar-proses-1-2026').dipakaiModul).toBe(isiModul.filter((m) => m.acuan.includes('standar-proses-1-2026')).length)
 })
 
 it('memberi peta kurikulum beserta modul di setiap topik', async () => {
@@ -64,7 +74,7 @@ it('memberi peta kurikulum beserta modul di setiap topik', async () => {
   expect(isi.peta.reduce((n: number, p: any) => n + p.jumlah, 0)).toBe(1556)
   expect(isi.peta.find((p: any) => p.id === 'inf-7')).toMatchObject({ jumlah: 8, terisi: 2, terbit: 0, dikurasi: false, jenjang: ['smp', 'mts'] })
   const mat = (await ambil('/peta/mtk-4')).isi
-  expect(mat.topik.map((t: any) => t.modul.length)).toEqual([0, 1, 0, 0, 0, 0])
+  expect(mat.topik.map((t: any) => t.modul.length)).toEqual([1, 2, 3, 4, 5, 6].map((n) => meta.filter((m) => m.topik.includes(`SIGRAK-SD-2026-R1-MTK-K4-0${n}`)).length))
   expect(mat.topik[1].modul[0]).toMatchObject({ id: 'mat-b-4-pecahan-senilai', status: 'contoh' })
   expect(mat.isi).toBeUndefined()
   expect(mat).toMatchObject({ jamResmi: 180, naskah: [expect.stringContaining('046/H/KR/2025'), expect.stringContaining('13/2025'), expect.stringContaining('KMA 1503/2025')] })
@@ -77,8 +87,8 @@ it('memberi peta kurikulum beserta modul di setiap topik', async () => {
 it('memberi riset menurut tema beserta modul pemakainya', async () => {
   const { isi } = await ambil('/riset?tema=etnomatematika')
   expect(isi.riset.map((r: any) => r.id)).toEqual(['etnomatematika-tenun-troso-2026'])
-  expect(isi.riset[0].modul).toEqual([{ id: 'informatika-d-7-pola-tenun', judul: 'Kode di balik tenun Troso' }])
-  expect((await ambil('/riset')).isi.riset).toHaveLength(13)
+  expect(isi.riset[0].modul).toContainEqual({ id: 'informatika-d-7-pola-tenun', judul: 'Kode di balik tenun Troso' })
+  expect((await ambil('/riset')).isi.riset).toHaveLength(jumlahRiset)
   expect((await ambil('/riset?tema=constructor')).r.status).toBe(400)
 })
 
@@ -179,7 +189,7 @@ describe('sinkronisasi', () => {
   it('mendaftar semua isi dengan sidik yang bisa diperiksa penerima', async () => {
     const { r, isi } = await ambil('/sinkron')
     expect(r.headers.get('Cache-Control')).toBe('public, max-age=60')
-    expect(isi.isi.map((b: any) => b.jenis)).toEqual(['modul', 'modul', 'modul', 'modul', 'speaking', 'speaking', 'ujian'])
+    expect(isi.isi.map((b: any) => b.jenis)).toEqual([...meta.map(() => 'modul'), 'speaking', 'speaking', 'ujian'])
     for (const b of isi.isi) {
       const { isi: balasan } = await ambil(b.alamat.replace('/api/v1', ''))
       expect(await cerna(b.jenis === 'modul' ? balasan.isi : balasan), b.id).toBe(b.sidik)

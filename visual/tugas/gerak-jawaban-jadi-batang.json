@@ -1,0 +1,28 @@
+{
+  "id": "gerak-jawaban-jadi-batang",
+  "judul": "Setiap jawaban menjadi satu petak",
+  "prioritas": 2,
+  "bentuk": "animasi-svg",
+  "cocokUntuk": "Coding agent such as Codex",
+  "letak": {
+    "modul": "mat-b-4-piktogram-batang",
+    "bahan": "Materi: Dari tabel ke diagram"
+  },
+  "lebar": 800,
+  "tinggi": 500,
+  "gerak": "One loop lasts 18 seconds. 0 to 1 s: empty axes. 1 to 13 s: 28 answer tiles drop one at a time, about 0.43 s apart, each falling 40 px into the next free place of its column; the order is mixed, not column by column. 13 to 14 s: the lines between tiles fade so that each stack becomes one bar, and the value appears above it. 14 to 17 s: hold. 17 to 18 s: fade to empty axes.",
+  "prompt": "Show how single answers become a bar graph with a scale of one. Vertical axis from 0 to 10 with thin grey grid lines, one step is 34 px. Four columns labelled Pisang, Pepaya, Jeruk, Salak, each 80 px wide with 60 px between them. Every tile is 80 by 34 px, #FDBA74 with a 1.5 px black outline. Final heights are 8, 6, 10 and 4 tiles. Axis title at the left, rotated: Banyak anak. Values above the bars in terracotta. Text allowed: the four fruit names, Banyak anak and the numbers 0 to 10.",
+  "hindari": [
+    "Any text other than the exact labels given in the prompt",
+    "Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74",
+    "Flashing, shaking, bouncing or 3D rotation"
+  ],
+  "syarat": [
+    "Final heights are 8, 6, 10 and 4, 28 tiles in total",
+    "The axis starts at 0 and every tile is exactly one step",
+    "All bars have the same width and spacing",
+    "diam.svg shows the finished graph with values",
+    "The loop restarts without a flash"
+  ],
+  "alt": "Dua puluh delapan jawaban jatuh satu per satu dan menumpuk menjadi diagram batang: pisang 8, pepaya 6, jeruk 10, dan salak 4."
+}
