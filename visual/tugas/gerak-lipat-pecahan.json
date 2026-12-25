@@ -1,0 +1,27 @@
+{
+  "id": "gerak-lipat-pecahan",
+  "judul": "Kertas dilipat, luasnya tetap",
+  "prioritas": 2,
+  "bentuk": "animasi-svg",
+  "cocokUntuk": "Coding agent such as Codex",
+  "letak": {
+    "modul": "mat-b-4-pecahan-senilai",
+    "bahan": "LKPD 1: Kertas lipat"
+  },
+  "lebar": 900,
+  "tinggi": 420,
+  "gerak": "One loop lasts 12 seconds. Start with one solid centre line and the fraction 1/2 for 3 seconds. Then draw two new dashed lines from top to bottom over 0.8 seconds, giving 4 equal parts, and cross-fade the fraction to 2/4; hold 3 seconds. Then draw four more dashed lines, giving 8 equal parts, and cross-fade to 4/8; hold 3 seconds. Fade the added lines out over 0.6 seconds and repeat. The shading stays completely still the whole time, so the eye sees that only the number of parts changes.",
+  "prompt": "Show grade 4 pupils why 1/2, 2/4 and 4/8 are the same amount. Draw one horizontal paper strip, 720 px wide and 200 px high, centred, white with a thin black outline. The left half is always shaded warm grey #BDBDBD. Fold lines are dashed vertical lines. Below the strip show the current fraction as real SVG text, 44 px, centred: 1/2, then 2/4, then 4/8, drawn as numerator above a horizontal bar above denominator. The shaded area must never change size.",
+  "hindari": [
+    "Any text other than the three fractions",
+    "Changing the size or position of the shaded area",
+    "3D paper effects"
+  ],
+  "syarat": [
+    "The shaded region is exactly the left 360 px in every moment",
+    "Fold lines divide the strip into 2, then 4, then 8 equal parts",
+    "The fraction always matches the number of parts",
+    "diam.svg shows eight parts with four shaded and the fraction 4/8"
+  ],
+  "alt": "Selembar kertas dibagi menjadi 2, 4, lalu 8 bagian. Bagian yang diarsir tetap setengah, sehingga 1/2, 2/4, dan 4/8 sama besar."
+}

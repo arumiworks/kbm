@@ -449,6 +449,17 @@
       "alt": "Kiri: segitiga dari kotak hitam 1, 3, 5, 7. Tengah: belah ketupat 7 x 7 dari kotak hitam 1, 3, 5, 7, 5, 3, 1. Kanan: belah ketupat yang sama diulang tiga kali ke samping dan dua kali ke bawah.",
       "sumber": "Dibuat untuk repositori ini",
       "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "gerak-kode-baris.svg",
+      "gerak": "gerak-kode-baris-gerak.svg",
+      "alt": "Tujuh kode baris berubah satu per satu menjadi motif belah ketupat 7 x 7. Kotak hitamnya 1, 3, 5, 7, 5, 3, 1.",
+      "sumber": "Dibuat dengan Claude Code untuk Pusat Modul",
+      "lisensi": "CC BY-SA 4.0",
+      "untuk": {
+        "bahan": "Materi: Membaca motif sebagai kode"
+      },
+      "tugas": "gerak-kode-baris"
     }
   ],
   "sumber": [

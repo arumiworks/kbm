@@ -7,6 +7,7 @@ import { SkemaRiset } from '../skema/riset.ts'
 import type { Riset } from '../skema/riset.ts'
 import { SkemaUjian } from '../skema/ujian.ts'
 import type { Ujian } from '../skema/ujian.ts'
+import { svgTidakAman } from './visual.ts'
 import type { Acuan, IsiModul, MetaModul } from '../skema/modul.ts'
 
 export type Versi = { versi: string; isi: IsiModul; sidik: string }
@@ -21,7 +22,8 @@ export class IsiSalah extends Error {
   }
 }
 
-const BATAS_GAMBAR = 200 * 1024
+export const BATAS_GAMBAR = 200 * 1024
+export const BATAS_GERAK = 1536 * 1024
 const BATAS_ISI = 90 * 1024 // satu perintah SQL D1 paling besar 100 KB
 
 /** Membaca dan memeriksa seluruh folder isi. Melempar IsiSalah berisi semua masalah sekaligus. */
@@ -62,9 +64,14 @@ export function bacaIsi(akar: string): Isi {
     const berkas = join(folderBahan, nama)
     const data = readFileSync(berkas)
     if (!/^[a-z0-9-]+\.(webp|svg)$/.test(nama)) salah.push(`${berkas}: pakai .webp atau .svg dengan nama huruf kecil`)
-    else if (nama.endsWith('.webp') ? data.toString('latin1', 8, 12) !== 'WEBP' : !data.includes('<svg')) salah.push(`${berkas}: isinya bukan ${nama.split('.')[1]}`)
-    else if (nama.endsWith('.svg') && /<script|\son\w+\s*=|javascript:|<foreignObject/i.test(data.toString())) salah.push(`${berkas}: SVG tidak boleh berisi skrip`)
-    if (data.length > BATAS_GAMBAR) salah.push(`${berkas}: lebih dari 200 KB, kecilkan dulu`)
+    else if (nama.endsWith('.webp')) {
+      if (data.toString('latin1', 8, 12) !== 'WEBP') salah.push(`${berkas}: isinya bukan webp`)
+    } else {
+      const bahaya = svgTidakAman(data.toString())
+      if (bahaya) salah.push(`${berkas}: ${bahaya}`)
+    }
+    const gerak = /-gerak\.\w+$/.test(nama)
+    if (data.length > (gerak ? BATAS_GERAK : BATAS_GAMBAR)) salah.push(`${berkas}: lebih dari ${gerak ? '1,5 MB' : '200 KB'}, kecilkan dulu`)
   }
 
   const modul: Modul[] = []
@@ -90,8 +97,7 @@ export function bacaIsi(akar: string): Isi {
       for (const a of isi.acuan) if (!petaAcuan.has(a)) salah.push(`${berkas}: acuan ${a} tidak ada di acuan.json`)
       for (const r of isi.strategi?.riset ?? []) if (!riset.some((x) => x.id === r.id)) salah.push(`${berkas}: riset ${r.id} tidak ada di ${folderRiset}`)
       for (const g of isi.gambar) {
-        const gambar = join(folderBahan, g.berkas)
-        if (!existsSync(gambar)) salah.push(`${berkas}: gambar ${g.berkas} tidak ada di ${folderBahan}`)
+        for (const n of [g.berkas, ...(g.gerak ? [g.gerak] : [])]) if (!existsSync(join(folderBahan, n))) salah.push(`${berkas}: gambar ${n} tidak ada di ${folderBahan}`)
       }
       versi.push({ versi: nomor, isi, sidik: createHash('sha256').update(json).digest('hex') })
     }

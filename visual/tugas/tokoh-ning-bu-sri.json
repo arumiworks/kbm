@@ -1,0 +1,28 @@
+{
+  "id": "tokoh-ning-bu-sri",
+  "judul": "Lembar acuan tokoh Ning dan Bu Sri",
+  "prioritas": 1,
+  "bentuk": "gambar",
+  "cocokUntuk": "Image model such as Nano Banana",
+  "letak": null,
+  "lebar": 1600,
+  "tinggi": 900,
+  "tokoh": [
+    "ning",
+    "bu-sri"
+  ],
+  "prompt": "Create a character reference sheet that will be attached to every later comic panel. Left half: Ning shown twice, once full body from the front and once from a three-quarter angle, standing relaxed. Right half: Bu Sri shown twice, once full body from the front and once seated on a low wooden bench in three-quarter view. Under each pair, place a row of three head-and-shoulder expressions: neutral, laughing, puzzled. Keep both characters at correct relative height on the same ground line. Leave clear space between figures so each one can be cropped.",
+  "hindari": [
+    "Any readable or fake text, letters, numbers, captions, speech bubbles, logos or watermarks",
+    "Photorealism, 3D render look, glossy gradients, neon colours",
+    "Extra fingers, extra limbs, duplicated objects",
+    "Real brands, real people, copyrighted characters"
+  ],
+  "syarat": [
+    "Exactly two characters, each recognisable as the same person in all of her poses",
+    "Clothing colours match the character descriptions",
+    "All hands have five fingers",
+    "No text anywhere"
+  ],
+  "alt": "Lembar acuan dua tokoh komik: Ning, murid kelas 7, dan Bu Sri, penenun dari Troso."
+}

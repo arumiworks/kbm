@@ -89,6 +89,9 @@ th { font-weight: 500; }
 figure { margin: 16px 0 0; }
 figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 figcaption { margin-top: 8px; }
+.kecil-tombol { min-height: 44px; margin-top: 12px; padding-inline: 16px; font-size: 14px; }
+.komik figure { margin: 0 0 12px; }
+.komik figure img { border: 0; border-radius: 2px; }
 .kerangka { height: 96px; border-bottom: 1px solid var(--line); background: linear-gradient(var(--surface-muted), var(--surface-muted)) 0 28px / 40% 20px no-repeat, linear-gradient(var(--surface-muted), var(--surface-muted)) 0 58px / 65% 14px no-repeat; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .kaki { border-top: 1px solid var(--line); padding-block: 32px; }

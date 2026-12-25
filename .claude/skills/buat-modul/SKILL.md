@@ -20,7 +20,8 @@ RPP, RPM, dan modul ajar berasal dari satu modul yang sama. Jangan membuat berka
 6. **Isi berkas versinya.** Bentuknya dijelaskan di `docs/format-modul.md`. Contoh lengkap: `isi/modul/informatika-d-7-pola-tenun/versi/1.0.0.json`.
 7. **Jalankan `npm run cek:isi`** sampai lolos.
 8. **Periksa sendiri** dengan skill `tinjau-modul`.
-9. **Ajukan pull request.** Status tetap `draf` sampai guru memeriksanya.
+9. **Minta visualnya** dengan skill `minta-visual` kalau ada bagian yang lebih mudah dipahami lewat gambar.
+10. **Ajukan pull request.** Status tetap `draf` sampai guru memeriksanya.
 
 ## Mutu isi
 

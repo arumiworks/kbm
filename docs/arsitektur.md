@@ -12,7 +12,8 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 | `isi/acuan/` | Capaian dan peraturan |
 | `isi/ujian/` | Paket soal ujian dan kuncinya |
 | `isi/riset/` | Ringkasan artikel, topik pencarian, dan DOI yang ditolak |
-| `isi/bahan/` | Gambar modul |
+| `isi/bahan/` | Gambar dan animasi yang dipakai modul |
+| `visual/` | Tugas untuk agent visual dan hasil aslinya |
 | `skema/` | Bentuk data, dipakai semua bagian |
 | `api/` | API Hono |
 | `web/` | Halaman React |
@@ -25,6 +26,7 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 - **GitHub sebagai sumber isi.** Agent dan guru bekerja lewat pull request, jadi setiap perubahan punya riwayat dan peninjau. D1 bisa dibuat ulang kapan saja dari folder `isi/`, sehingga tidak perlu cadangan sendiri.
 - **D1 untuk pencarian dan API.** Setiap penerbitan menyamakan D1 dengan `isi/`. Draf tidak ikut dikirim.
 - **B2, bukan R2.** R2 harus diaktifkan lewat checkout. Bucket B2 dibuat **privat**, karena bucket publik meminta riwayat pembayaran. Worker menandatangani permintaan ke B2, jadi kuncinya tidak pernah sampai ke browser. Gambar disimpan browser selama setahun, dan juga oleh Cloudflare kalau aplikasinya memakai domain sendiri. Batas gratis B2 10 GB.
+- **Agent visual tidak menyentuh modul.** Hasilnya masuk ke `visual/hasil/`, lalu agent kode memeriksa dan memasangnya. Animasi memakai WebP atau SVG, bukan video, supaya tetap kecil. Animasi baru bergerak setelah ditekan, dan cetakan memakai gambar diamnya.
 - **Gambar tidak pernah diganti.** Versi lama modul masih memakainya, jadi perbaikan selalu memakai nama baru.
 - **Kunci jawaban dan paket ujian tampil** di halaman dan API atas keputusan pemilik repositori. Paket berstatus `draf` tidak dikirim ke D1.
 - **Riset dua tahap.** `skrip/cari-riset.ts` mencari judul di DOAJ dan Crossref setiap Senin tanpa AI dan tanpa kunci. Agent membaca, menilai, dan meringkasnya. Mesin pencari tidak pernah menambah artikel ke aplikasi sendiri.

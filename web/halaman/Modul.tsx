@@ -6,6 +6,7 @@ import type { IsiModul } from '../../skema/modul.ts'
 import { tanggalIndonesia, useApi } from '../data.ts'
 import type { ModulLengkap, Riwayat } from '../data.ts'
 import { DaftarSoal, IsiBahan, Kunci, barisStrategi, namaBahan } from '../komponen/Isi.tsx'
+import { Gambar, gambarUntuk } from '../komponen/Gambar.tsx'
 import { Butir, Keadaan, Memuat, TandaModul } from '../komponen/Dasar.tsx'
 
 const TAB = { perencanaan: 'Perencanaan', pelaksanaan: 'Pelaksanaan', evaluasi: 'Evaluasi', bahan: 'Bahan ajar' } as const
@@ -111,13 +112,11 @@ function Perencanaan({ isi: { perencanaan: p, strategi: s } }: { isi: IsiModul }
 function Bahan({ isi }: { isi: IsiModul }) {
   return (
     <>
-      {isi.bahanAjar.map((b) => <section key={b.judul}><h2>{namaBahan(b)}</h2><IsiBahan b={b} />{b.kunci && <Kunci>{b.kunci}</Kunci>}</section>)}
-      {isi.gambar.length > 0 && (
+      {isi.bahanAjar.map((b) => <section key={b.judul}><h2>{namaBahan(b)}</h2><IsiBahan b={b} isi={isi} />{b.kunci && <Kunci>{b.kunci}</Kunci>}</section>)}
+      {gambarUntuk(isi).length > 0 && (
         <section>
           <h2>Gambar</h2>
-          {isi.gambar.map((g) => (
-            <figure key={g.berkas}><img src={`/bahan/${g.berkas}`} alt={g.alt} loading="lazy" /><figcaption className="kecil">{g.sumber}, {g.lisensi}</figcaption></figure>
-          ))}
+          {gambarUntuk(isi).map((g) => <Gambar key={g.berkas} g={g} />)}
         </section>
       )}
     </>

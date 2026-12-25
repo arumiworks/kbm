@@ -1,0 +1,37 @@
+{
+  "id": "komik-tenun-panel-4",
+  "judul": "Komik tenun, panel 4: Ning menulis kode yang benar",
+  "prioritas": 1,
+  "bentuk": "gambar",
+  "cocokUntuk": "Image model such as Nano Banana",
+  "letak": {
+    "modul": "informatika-d-7-pola-tenun",
+    "bahan": "Benang yang tertukar",
+    "panel": 4
+  },
+  "lebar": 1200,
+  "tinggi": 900,
+  "tokoh": [
+    "ning",
+    "bu-sri"
+  ],
+  "referensi": [
+    "tokoh-ning-bu-sri"
+  ],
+  "prompt": "Panel 4 of 4, resolution. Ning sits at a small wooden table beside the loom and writes on squared paper with a pencil, focused and proud. On the paper one single row of seven squares is clearly visible: two white, three black, two white. Do not draw letters or digits; show only the squares. Bu Sri stands behind her, leaning in and nodding, one hand on the back of the chair. On the loom in the background a correct, symmetric stepped diamond is now visible. Warm, satisfied mood. Leave the dialogue out completely; the app shows it as real text under the panel.",
+  "hindari": [
+    "Any readable or fake text, letters, numbers, captions, speech bubbles, logos or watermarks",
+    "Photorealism, 3D render look, glossy gradients, neon colours",
+    "Extra fingers, extra limbs, duplicated objects",
+    "Real brands, real people, copyrighted characters",
+    "Copying an actual protected Troso pattern; use only the simple diamond described here",
+    "A backstrap loom, a European tapestry frame or an industrial machine loom"
+  ],
+  "syarat": [
+    "Ning and Bu Sri match the attached reference sheet",
+    "The loom is a wooden ATBM floor loom with visible warp threads",
+    "The diamond is built from square steps, not smooth diagonals",
+    "No text, digits or speech bubbles"
+  ],
+  "alt": "Ning menulis pola satu baris di kertas berpetak: dua putih, tiga hitam, dua putih. Bu Sri mengangguk di belakangnya."
+}

@@ -1,0 +1,37 @@
+{
+  "id": "komik-tenun-panel-1",
+  "judul": "Komik tenun, panel 1: Ning duduk di samping Bu Sri",
+  "prioritas": 1,
+  "bentuk": "gambar",
+  "cocokUntuk": "Image model such as Nano Banana",
+  "letak": {
+    "modul": "informatika-d-7-pola-tenun",
+    "bahan": "Benang yang tertukar",
+    "panel": 1
+  },
+  "lebar": 1200,
+  "tinggi": 900,
+  "tokoh": [
+    "ning",
+    "bu-sri"
+  ],
+  "referensi": [
+    "tokoh-ning-bu-sri"
+  ],
+  "prompt": "Panel 1 of 4, opening shot. Interior of a small home weaving workshop in Troso village, daytime, light from a window on the left. Bu Sri sits at a wooden non-machine floor loom (Indonesian ATBM: sturdy timber frame, foot treadles, horizontal warp threads, a hand-thrown shuttle). A half-finished cloth on the loom shows a simple stepped diamond motif made of square cells, dark indigo on off-white. Ning sits beside her on a low stool, leaning forward with interest, holding a sheet of squared paper on her lap. Medium-wide shot from slightly above eye level: Bu Sri on the right two thirds, Ning on the left third. Keep the upper 15 percent of the image quiet. Leave the dialogue out completely; the app shows it as real text under the panel.",
+  "hindari": [
+    "Any readable or fake text, letters, numbers, captions, speech bubbles, logos or watermarks",
+    "Photorealism, 3D render look, glossy gradients, neon colours",
+    "Extra fingers, extra limbs, duplicated objects",
+    "Real brands, real people, copyrighted characters",
+    "Copying an actual protected Troso pattern; use only the simple diamond described here",
+    "A backstrap loom, a European tapestry frame or an industrial machine loom"
+  ],
+  "syarat": [
+    "Ning and Bu Sri match the attached reference sheet",
+    "The loom is a wooden ATBM floor loom with visible warp threads",
+    "The diamond is built from square steps, not smooth diagonals",
+    "No text, digits or speech bubbles"
+  ],
+  "alt": "Ning duduk di samping Bu Sri yang sedang menenun. Kain di alat tenun masih setengah jadi."
+}

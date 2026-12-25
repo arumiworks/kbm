@@ -1,0 +1,31 @@
+{
+  "id": "wudu-hemat-air",
+  "judul": "Berwudu dengan air secukupnya",
+  "prioritas": 3,
+  "bentuk": "gambar",
+  "cocokUntuk": "Image model such as Nano Banana",
+  "letak": {
+    "modul": "fikih-d-7-wudu",
+    "bahan": "Daftar periksa wudu"
+  },
+  "lebar": 1200,
+  "tinggi": 800,
+  "prompt": "Respectful instructional scene at an Indonesian madrasah washing area (tempat wudu): a clean tiled wall with a low row of simple metal taps and a non-slip floor. A 13-year-old boy in a white long-sleeved shirt with sleeves rolled above the elbows, dark trousers rolled to mid-calf and a plain black peci washes his right forearm up to and including the elbow. The tap is opened only slightly, giving a thin steady stream. On the ledge beside him stands one plain transparent 600 ml bottle filled with water, to suggest how little is needed. A classmate of the same age stands one step away with a clipboard, observing kindly. Medium shot, eye level, focus on the arm and the thin stream.",
+  "hindari": [
+    "Any readable or fake text, letters, numbers, captions, speech bubbles, logos or watermarks",
+    "Photorealism, 3D render look, glossy gradients, neon colours",
+    "Extra fingers, extra limbs, duplicated objects",
+    "Real brands, real people, copyrighted characters",
+    "Water splashing or a fully opened tap",
+    "Girls and boys washing in the same area",
+    "Verses, calligraphy or religious symbols",
+    "Bare feet on a wet, slippery-looking floor"
+  ],
+  "syarat": [
+    "Water visibly reaches the elbow",
+    "The stream is thin",
+    "The mood is calm and respectful",
+    "A teacher of Fikih would accept the posture as correct"
+  ],
+  "alt": "Seorang murid membasuh tangan sampai siku dengan air keran yang kecil. Di sampingnya ada botol air 600 mililiter dan teman yang mengamati."
+}

@@ -1,0 +1,26 @@
+{
+  "id": "gerak-ulang-motif",
+  "judul": "Satu motif diulang menjadi kain",
+  "prioritas": 2,
+  "bentuk": "animasi-svg",
+  "cocokUntuk": "Coding agent such as Codex",
+  "letak": {
+    "modul": "informatika-d-7-pola-tenun",
+    "bahan": "LKPD 2: Motif dari daerahku"
+  },
+  "lebar": 960,
+  "tinggi": 560,
+  "gerak": "One loop lasts 14 seconds. The first motif is visible from the start for 2 seconds. Then a copy appears to its right every 1.2 seconds until the first row has four motifs, then the second row fills from left to right in the same rhythm. Every new motif fades in within 0.3 seconds with a terracotta outline that disappears when the next one starts. Hold the finished cloth for 3 seconds, then fade back to the single first motif and repeat.",
+  "prompt": "Show how one motif repeats across a cloth using two nested loops. Draw a cloth outline that holds 4 motifs across and 2 motifs down. Each motif is a 7 by 7 grid of 26 px cells containing a stepped diamond with 1, 3, 5, 7, 5, 3, 1 black cells per row, centred. The whole cloth is 28 by 14 cells, centred horizontally, with 60 px of white space above it. In that space show a real SVG text counter in 24 px: Motif 1 dari 8, counting up to Motif 8 dari 8. Use Indonesian text exactly as written.",
+  "hindari": [
+    "Any other text",
+    "Gaps between neighbouring motifs",
+    "Easing that overshoots or bounces"
+  ],
+  "syarat": [
+    "Eight motifs in a 4 by 2 arrangement, no gaps, no overlap",
+    "The counter always matches the number of visible motifs",
+    "diam.svg shows all eight motifs and the text Motif 8 dari 8"
+  ],
+  "alt": "Satu motif belah ketupat diulang empat kali ke samping dan dua kali ke bawah sampai menjadi kain 28 x 14 kotak."
+}

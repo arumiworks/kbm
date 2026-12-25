@@ -28,6 +28,10 @@ Hasilnya berupa pull request yang diperiksa guru sebelum terbit.
 
 Setiap Senin GitHub mencari artikel dua tahun terakhir di DOAJ dan Crossref, lalu menaruh calonnya di satu issue. Agent membaca dan memilihnya dengan skill `riset-jurnal`. Hasilnya tampil di halaman Riset dan bisa dirujuk modul.
 
+## Gambar dan animasi
+
+Tugas untuk agent visual ada di [visual/DAFTAR.md](visual/DAFTAR.md), lengkap dengan prompt Inggris. Alurnya ada di [visual/README.md](visual/README.md).
+
 ## Dokumen
 
 - [Format modul](docs/format-modul.md)

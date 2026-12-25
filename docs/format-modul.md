@@ -27,7 +27,7 @@ Sumber kebenarannya `skema/modul.ts`. `npm run cek:isi` menyebut setiap bagian y
 | `pelaksanaan` | Satu butir per pertemuan. Jumlah menit langkahnya harus sama dengan alokasi |
 | `evaluasi` | Asesmen formatif, soal dan kunci, rubrik, remedial, pengayaan, dan refleksi |
 | `bahanAjar` | `jenis`: `materi`, `bacaan`, `lkpd`, `lkpd-digital`, `komik`, atau `media`. `\n` untuk baris baru. Boleh punya `tabel` dan `kunci`. Komik wajib punya `panel` |
-| `gambar` | Nama berkas di `isi/bahan/`, teks pengganti, sumber, dan lisensi |
+| `gambar` | `berkas` dan `gerak` di `isi/bahan/`, teks pengganti, sumber, dan lisensi. `untuk` menaruhnya di satu bahan atau panel komik. Biasanya diisi oleh `npm run visual:pasang` |
 
 Tahap langkah: `pembuka`, `memahami`, `mengaplikasi`, `merefleksi`, `penutup`. Tiga yang di tengah wajib ada.
 

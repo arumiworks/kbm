@@ -1,0 +1,26 @@
+{
+  "id": "gerak-tiga-termometer",
+  "judul": "Tiga skala untuk satu suhu",
+  "prioritas": 2,
+  "bentuk": "animasi-svg",
+  "cocokUntuk": "Coding agent such as Codex",
+  "letak": {
+    "modul": "ipa-d-7-suhu",
+    "bahan": "Bacaan: Tiga skala suhu"
+  },
+  "lebar": 900,
+  "tinggi": 560,
+  "gerak": "One loop lasts 14 seconds with three stops. Stop 1, 3 seconds: liquid at the freezing mark, readings 0, 32, 273. Over 1.5 seconds the liquid rises in all three tubes together to one quarter of the way to boiling, readings change to 25, 77, 298; hold 3 seconds. Over 2 seconds it rises to the boiling mark, readings 100, 212, 373; hold 3 seconds. Then it falls back to freezing within 1.5 seconds. Readings switch only at the stops; while the liquid moves, show an empty reading instead of false intermediate numbers.",
+  "prompt": "Compare three temperature scales side by side. Draw three identical vertical thermometers, evenly spaced, each with a bulb at the bottom and a 360 px high tube. All three always show the same physical temperature, so the terracotta liquid is at the same height in each. Label them with real SVG text at the top: Celsius, Fahrenheit, Kelvin. Every tube has two marked levels at the same heights: water freezes (0, 32, 273) and water boils (100, 212, 373). A thin dashed line across all three connects each pair of levels, with the labels air membeku and air mendidih on the far left. Under each bulb show the current reading in 28 px text. Use Indonesian text exactly as written.",
+  "hindari": [
+    "Different liquid heights between thermometers",
+    "Decorative icons",
+    "Any other numbers than the ones listed in the task and motion"
+  ],
+  "syarat": [
+    "Readings always satisfy F = C x 9/5 + 32 and K = C + 273",
+    "Freezing and boiling marks sit at identical heights in all three tubes",
+    "diam.svg shows 100, 212 and 373 at the boiling mark"
+  ],
+  "alt": "Tiga termometer menunjukkan suhu yang sama. Air membeku pada 0 Celsius, 32 Fahrenheit, 273 Kelvin, dan mendidih pada 100, 212, dan 373."
+}

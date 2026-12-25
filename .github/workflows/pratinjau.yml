@@ -33,6 +33,9 @@ jobs:
           NOMOR: ${{ github.event.pull_request.number }}
         run: |
           set -o pipefail
+          # Gambar baru belum ada di B2, jadi pratinjau menyajikannya langsung dari pull request.
+          cp -r isi/bahan dist/bahan
+          sed -i 's#, "/bahan/\*"##' wrangler.jsonc
           node skrip/buat-sql.ts
           node skrip/siapkan-d1.ts
           npx wrangler d1 migrations apply DB --remote

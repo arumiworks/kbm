@@ -1,18 +1,23 @@
 import { execFileSync } from 'node:child_process'
-import { cpSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
+import { cpSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
+import sharp from 'sharp'
 import { afterEach, beforeEach, describe, expect, it } from 'vitest'
 import { cariRiset, tulisCalon } from '../skrip/cari-riset.ts'
 import { bacaIsi } from '../skrip/isi.ts'
 import { kirimBahan } from '../skrip/kirim-bahan.ts'
 import { buatSql } from '../skrip/sql.ts'
+import { susunDaftar } from '../skrip/visual-daftar.ts'
+import { pasangVisual } from '../skrip/visual-pasang.ts'
+import { bacaVisual, svgTidakAman } from '../skrip/visual.ts'
 
 let akar: string
 beforeEach(() => {
   akar = mkdtempSync(join(tmpdir(), 'isi-'))
   cpSync('isi', join(akar, 'isi'), { recursive: true })
+  cpSync('visual', join(akar, 'visual'), { recursive: true })
 })
 afterEach(() => rmSync(akar, { recursive: true, force: true }))
 
@@ -64,7 +69,7 @@ describe('gambar', () => {
     const palsu = (async (r: Request) => {
       minta.push(`${r.method} ${new URL(r.url).pathname}${new URL(r.url).search}`)
       if (r.method === 'PUT') return new Response()
-      return new Response(r.url.includes('continuation') ? '<Key>pecahan-setengah.svg</Key><Key>motif-belah-ketupat.svg</Key>' : '<Key>lain.svg</Key><NextContinuationToken>a=</NextContinuationToken>')
+      return new Response(r.url.includes('continuation') ? '<Key>pecahan-setengah.svg</Key><Key>motif-belah-ketupat.svg</Key><Key>gerak-kode-baris.svg</Key><Key>gerak-kode-baris-gerak.svg</Key>' : '<Key>lain.svg</Key><NextContinuationToken>a=</NextContinuationToken>')
     }) as typeof fetch
     const k = { endpoint: 'https://s3.us-west-004.backblazeb2.com/', bucket: 'uji', keyId: 'a', appKey: 'b' }
     expect(await kirimBahan(join(akar, 'isi/bahan'), k, palsu)).toEqual(['baru.svg'])
@@ -137,6 +142,69 @@ describe('pencarian riset', () => {
   it('melaporkan sumber yang gagal dan berhenti kalau semuanya gagal', async () => {
     const mati = (async () => new Response('', { status: 500 })) as typeof fetch
     await expect(cariRiset([{ tema: 'stem', kueri: 'x', wajib: ['stem'] }], new Set(), '2026-12-25', mati, 0)).rejects.toThrow(/Semua sumber gagal/)
+  })
+})
+
+describe('agent visual', () => {
+  const TIGA = 'gerak-tangan-tiga-wadah'
+  const bacaV = () => bacaVisual(join(akar, 'visual'), baca().modul)
+  const kirim = async (id: string, nama: string, lebar = 1200, tinggi = 800, warna = '#c2410c') => {
+    mkdirSync(join(akar, 'visual/hasil', id), { recursive: true })
+    writeFileSync(join(akar, 'visual/hasil', id, nama), await sharp({ create: { width: lebar, height: tinggi, channels: 3, background: warna } }).png().toBuffer())
+  }
+  const status = (id: string) => bacaV().tugas.find((t) => t.tugas.id === id)!.status
+
+  it('menyusun frame menjadi animasi dan memasangnya di bahan yang dituju', async () => {
+    for (const [i, w] of ['#ff0000', '#00ff00', '#0000ff', '#ffffff'].entries()) await kirim(TIGA, `frame-0${i + 1}.png`, 1200, 800, w)
+    expect(status(TIGA)).toBe('terkirim')
+    expect(await pasangVisual(akar, TIGA)).toEqual([`${TIGA}.webp`, `${TIGA}-gerak.webp`])
+    const m = await sharp(readFileSync(join(akar, 'isi/bahan', `${TIGA}-gerak.webp`)), { animated: true }).metadata()
+    expect([m.pages, m.width, m.pageHeight, m.delay]).toEqual([4, 800, 533, [1200, 1200, 1200, 2500]])
+    const g = baca().modul.find((x) => x.meta.id === 'ipa-d-7-suhu')!.versi[0]!.isi.gambar
+    expect(g).toHaveLength(1)
+    expect(g[0]).toMatchObject({ untuk: { bahan: 'LKPD 1: Rasa dan angka' }, tugas: TIGA, gerak: `${TIGA}-gerak.webp` })
+    expect(status(TIGA)).toBe('terpasang')
+    // Hasil yang diganti mendapat nama baru, dan tidak menggandakan gambar di modul.
+    await kirim(TIGA, 'frame-04.png', 1200, 800, '#000000')
+    expect(await pasangVisual(akar, TIGA)).toEqual([`${TIGA}-2.webp`, `${TIGA}-2-gerak.webp`])
+    expect(baca().modul.find((x) => x.meta.id === 'ipa-d-7-suhu')!.versi[0]!.isi.gambar).toHaveLength(1)
+  }, 20_000)
+  it('menahan komik sampai lembar acuannya ada, lalu memasang ke panelnya', async () => {
+    expect(status('komik-tenun-panel-2')).toBe('menunggu')
+    await kirim('tokoh-ning-bu-sri', 'unduhan (3).png', 1600, 900)
+    expect(status('komik-tenun-panel-2')).toBe('siap')
+    await expect(pasangVisual(akar, 'tokoh-ning-bu-sri')).rejects.toThrow(/hanya gambar acuan/)
+    await kirim('komik-tenun-panel-2', 'gambar.png', 1200, 900)
+    await pasangVisual(akar, 'komik-tenun-panel-2')
+    expect(baca().modul.find((x) => x.meta.id === 'informatika-d-7-pola-tenun')!.versi[0]!.isi.gambar.at(-1)!.untuk).toEqual({ bahan: 'Benang yang tertukar', panel: 2 })
+  })
+  it('menolak rasio salah, frame kurang, folder asing, dan modul yang sudah terbit', async () => {
+    await kirim('wudu-hemat-air', 'gambar.png', 800, 800)
+    await expect(pasangVisual(akar, 'wudu-hemat-air')).rejects.toThrow(/berbanding/)
+    await kirim('wudu-hemat-air', 'gambar.png')
+    ubah('isi/modul/fikih-d-7-wudu/modul.json', (m) => ((m.status = 'terbit'), (m.perubahan[0].peninjau = 'Guru Uji')))
+    await expect(pasangVisual(akar, 'wudu-hemat-air')).rejects.toThrow(/modul:naik/)
+    await kirim(TIGA, 'frame-01.png')
+    await kirim('tugas-hantu', 'gambar.png')
+    writeFileSync(join(akar, 'visual/hasil/wudu-hemat-air/gambar.png'), 'bukan gambar')
+    const salah = bacaV().salah.join('\n')
+    expect(salah).toMatch(/kirim 4 frame/)
+    expect(salah).toMatch(/tidak ada tugas dengan id ini/)
+    expect(salah).toMatch(/pakai PNG/)
+  })
+  it('menolak SVG yang memuat skrip atau berkas luar', () => {
+    for (const buruk of ['<script>', '<a href="https://x.y">', "<image href='data:x'/>", '<style>@import "x"</style>', '<rect fill="url(http://x)"/>', '<g onclick="x"/>'])
+      expect(svgTidakAman(`<svg>${buruk}</svg>`), buruk).toBeTruthy()
+    for (const baik of ['<use href="#a"/>', '<rect fill="url(#a)"/>', '<rect fill="url(\'#a\')"/>', '<style>@keyframes a{}</style>'])
+      expect(svgTidakAman(`<svg>${baik}</svg>`), baik).toBeUndefined()
+  })
+  it('menulis prompt yang lengkap untuk setiap tugas', () => {
+    const { gaya, tugas, salah } = bacaV()
+    expect(salah).toEqual([])
+    const teks = susunDaftar(tugas.map((t) => t.tugas), gaya)
+    expect(teks.match(/^TASK$/gm)).toHaveLength(tugas.length)
+    expect(teks).toContain('Attach as reference image')
+    expect(teks).toContain('Ning: Indonesian girl')
   })
 })
 

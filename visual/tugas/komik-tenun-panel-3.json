@@ -1,0 +1,37 @@
+{
+  "id": "komik-tenun-panel-3",
+  "judul": "Komik tenun, panel 3: Belah ketupat yang miring",
+  "prioritas": 1,
+  "bentuk": "gambar",
+  "cocokUntuk": "Image model such as Nano Banana",
+  "letak": {
+    "modul": "informatika-d-7-pola-tenun",
+    "bahan": "Benang yang tertukar",
+    "panel": 3
+  },
+  "lebar": 1200,
+  "tinggi": 900,
+  "tokoh": [
+    "ning",
+    "bu-sri"
+  ],
+  "referensi": [
+    "tokoh-ning-bu-sri"
+  ],
+  "prompt": "Panel 3 of 4, the joke. Close view of the cloth on the loom in the lower half: the stepped diamond has gone wrong, its middle rows are shifted sideways by two squares, so the shape looks as if it is sliding off to the right. Above the cloth, Ning and Bu Sri both laugh warmly, Ning covering her mouth with one hand, Bu Sri holding the shuttle. The mistake must be obvious at first glance but the rest of the cloth is neat. Nobody looks ashamed or angry. Leave the dialogue out completely; the app shows it as real text under the panel.",
+  "hindari": [
+    "Any readable or fake text, letters, numbers, captions, speech bubbles, logos or watermarks",
+    "Photorealism, 3D render look, glossy gradients, neon colours",
+    "Extra fingers, extra limbs, duplicated objects",
+    "Real brands, real people, copyrighted characters",
+    "Copying an actual protected Troso pattern; use only the simple diamond described here",
+    "A backstrap loom, a European tapestry frame or an industrial machine loom"
+  ],
+  "syarat": [
+    "Ning and Bu Sri match the attached reference sheet",
+    "The loom is a wooden ATBM floor loom with visible warp threads",
+    "The diamond is built from square steps, not smooth diagonals",
+    "No text, digits or speech bubbles"
+  ],
+  "alt": "Bentuk belah ketupat di kain bergeser dan tampak miring. Ning dan Bu Sri tertawa bersama."
+}

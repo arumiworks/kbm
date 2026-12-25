@@ -1,0 +1,27 @@
+{
+  "id": "gerak-kode-baris",
+  "judul": "Kode baris berubah menjadi motif",
+  "prioritas": 1,
+  "bentuk": "animasi-svg",
+  "cocokUntuk": "Coding agent such as Codex",
+  "letak": {
+    "modul": "informatika-d-7-pola-tenun",
+    "bahan": "Materi: Membaca motif sebagai kode"
+  },
+  "lebar": 800,
+  "tinggi": 480,
+  "gerak": "One loop lasts 16 seconds. Rows appear from top to bottom, about 1.6 seconds each. For each row: first the code text turns from light grey to black and a terracotta outline marks the current grid row, then its black cells fill from left to right, one cell at a time, and the outline moves on. After row seven, hold the finished diamond for 3 seconds without any outline, then fade the black cells back to white within 0.6 seconds and repeat. Movement is calm: only opacity and colour change, nothing slides or bounces.",
+  "prompt": "Explain visually how seven lines of row code become a diamond motif. Left side: a 7 by 7 grid of 48 px cells with thin grey lines (#BDBDBD), top-left corner at x=60, y=72. Right side, aligned with each grid row: the code of that row in 24 px text. The codes from top to bottom are 3P 1H 3P, 2P 3H 2P, 1P 5H 1P, 7H, 1P 5H 1P, 2P 3H 2P, 3P 1H 3P. P means white cell, H means black cell. A small legend at the bottom right shows one white square labelled P = putih and one black square labelled H = hitam. Text in this file is allowed because it is real SVG text, in Indonesian exactly as written here.",
+  "hindari": [
+    "Any text other than the codes and the two legend labels",
+    "Colours outside black, white, grey and terracotta #C2410C",
+    "Flashing, shaking or bouncing"
+  ],
+  "syarat": [
+    "Filled cells per row are 1, 3, 5, 7, 5, 3, 1, always centred, 25 in total",
+    "Each code lines up with its own row",
+    "diam.svg shows the finished diamond with all seven codes",
+    "The loop restarts without a flash"
+  ],
+  "alt": "Tujuh kode baris berubah satu per satu menjadi motif belah ketupat 7 x 7. Kotak hitamnya 1, 3, 5, 7, 5, 3, 1."
+}
