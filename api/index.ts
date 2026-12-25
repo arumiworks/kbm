@@ -1,6 +1,7 @@
 import { Hono } from 'hono'
 import { ambilBahan } from './bahan.ts'
 import { dengar } from './dengar.ts'
+import { sinkron, skema } from './sinkron.ts'
 import type { IkatanSpeaking } from './dengar.ts'
 import type { RahasiaB2 } from './bahan.ts'
 import { HTTPException } from 'hono/http-exception'
@@ -36,7 +37,7 @@ v1.use(async (c, next) => {
   await next()
   if (c.req.method !== 'GET') return
   c.header('Access-Control-Allow-Origin', '*')
-  if (c.res.ok) c.header('Cache-Control', 'public, max-age=300')
+  if (c.res.ok && !c.res.headers.has('Cache-Control')) c.header('Cache-Control', 'public, max-age=300')
 })
 
 v1.get('/modul', async (c) => {
@@ -143,6 +144,9 @@ v1.get('/speaking/:id', async (c) => {
   if (!b) throw new HTTPException(404, { message: 'Latihan ini tidak ada.' })
   return c.json(JSON.parse(b.isi) as Speaking)
 })
+
+v1.get('/sinkron', sinkron)
+v1.get('/skema/:jenis', skema)
 
 v1.post('/speaking/dengar', dengar)
 
