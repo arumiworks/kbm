@@ -5,14 +5,17 @@ import type { z } from 'zod'
 import { SkemaAcuan, SkemaIsi, SkemaMeta, urutVersi } from '../skema/modul.ts'
 import { SkemaRiset } from '../skema/riset.ts'
 import type { Riset } from '../skema/riset.ts'
+import { SkemaSpeaking } from '../skema/speaking.ts'
+import type { Speaking } from '../skema/speaking.ts'
 import { SkemaUjian } from '../skema/ujian.ts'
 import type { Ujian } from '../skema/ujian.ts'
+import { kataTerpakai } from '../skema/ucapan.ts'
 import { svgTidakAman } from './visual.ts'
 import type { Acuan, IsiModul, MetaModul } from '../skema/modul.ts'
 
 export type Versi = { versi: string; isi: IsiModul; sidik: string }
 export type Modul = { meta: MetaModul; versi: Versi[] }
-export type Isi = { acuan: Acuan[]; modul: Modul[]; ujian: Ujian[]; riset: Riset[] }
+export type Isi = { acuan: Acuan[]; modul: Modul[]; ujian: Ujian[]; riset: Riset[]; speaking: Speaking[] }
 
 export class IsiSalah extends Error {
   readonly daftar: string[]
@@ -129,6 +132,21 @@ export function bacaIsi(akar: string): Isi {
     for (const id of u.modul) if (!modul.some((m) => m.meta.id === id)) salah.push(`${berkas}: modul ${id} tidak ada`)
     ujian.push(u)
   }
+  const speaking: Speaking[] = []
+  const folderSpeaking = join(akar, 'speaking')
+  for (const nama of existsSync(folderSpeaking) ? readdirSync(folderSpeaking).sort() : []) {
+    if (nama.startsWith('.')) continue
+    const berkas = join(folderSpeaking, nama)
+    const s = baca(berkas, SkemaSpeaking)
+    if (!s) continue
+    if (nama !== `${s.id}.json`) salah.push(`${berkas}: nama berkas berbeda dari id ${s.id}`)
+    for (const id of s.riset) if (!riset.some((x) => x.id === id)) salah.push(`${berkas}: riset ${id} tidak ada`)
+    // Contoh jawaban harus memakai kata bantunya sendiri.
+    s.jawab.forEach((j, i) => {
+      if (kataTerpakai(j.petunjuk, j.contoh).length < j.petunjuk.length) salah.push(`${berkas}: jawab.${i}.contoh: belum memakai semua kata bantu`)
+    })
+    speaking.push(s)
+  }
   if (salah.length) throw new IsiSalah(salah)
-  return { acuan, modul, ujian, riset }
+  return { acuan, modul, ujian, riset, speaking }
 }

@@ -1,5 +1,7 @@
 import { Hono } from 'hono'
 import { ambilBahan } from './bahan.ts'
+import { dengar } from './dengar.ts'
+import type { IkatanSpeaking } from './dengar.ts'
 import type { RahasiaB2 } from './bahan.ts'
 import { HTTPException } from 'hono/http-exception'
 import { z } from 'zod'
@@ -7,9 +9,10 @@ import { JENJANG, MAPEL, MODE, PENDEKATAN, TEMA } from '../skema/daftar.ts'
 import { POLA_VERSI } from '../skema/modul.ts'
 import type { IsiModul } from '../skema/modul.ts'
 import type { Riset } from '../skema/riset.ts'
+import type { Speaking } from '../skema/speaking.ts'
 import type { Ujian } from '../skema/ujian.ts'
 
-type Ikatan = { Bindings: { DB: D1Database } & RahasiaB2 }
+type Ikatan = { Bindings: { DB: D1Database } & RahasiaB2 & IkatanSpeaking }
 
 const PER_HALAMAN = 24
 const kosongJadiHilang = (v: unknown) => (v === '' ? undefined : v)
@@ -31,6 +34,7 @@ const v1 = new Hono<Ikatan>()
 
 v1.use(async (c, next) => {
   await next()
+  if (c.req.method !== 'GET') return
   c.header('Access-Control-Allow-Origin', '*')
   if (c.res.ok) c.header('Cache-Control', 'public, max-age=300')
 })
@@ -128,6 +132,19 @@ v1.get('/ujian/:id', async (c) => {
   if (!b) throw new HTTPException(404, { message: 'Paket ujian ini tidak ada.' })
   return c.json(JSON.parse(b.isi) as Ujian)
 })
+
+v1.get('/speaking', async (c) => {
+  const { results } = await c.env.DB.prepare('SELECT isi FROM speaking ORDER BY kelas, id').all<{ isi: string }>()
+  return c.json({ speaking: results.map((b) => { const { id, judul, ringkasan, jenjang, kelas, status, baca, jawab } = JSON.parse(b.isi) as Speaking; return { id, judul, ringkasan, jenjang, kelas, status, jumlahBaca: baca.length, jumlahJawab: jawab.length } }) })
+})
+
+v1.get('/speaking/:id', async (c) => {
+  const b = await c.env.DB.prepare('SELECT isi FROM speaking WHERE id = ?').bind(c.req.param('id')).first<{ isi: string }>()
+  if (!b) throw new HTTPException(404, { message: 'Latihan ini tidak ada.' })
+  return c.json(JSON.parse(b.isi) as Speaking)
+})
+
+v1.post('/speaking/dengar', dengar)
 
 const app = new Hono<Ikatan>()
 app.route('/api/v1', v1)

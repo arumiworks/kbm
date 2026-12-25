@@ -43,4 +43,10 @@ jobs:
           npx wrangler versions upload --preview-alias "pr-$NOMOR" --message "Pratinjau pull request $NOMOR" | tee hasil.txt
           ALAMAT=$(grep -oE 'https://pr-[^ ]+\.workers\.dev' hasil.txt | head -1)
           echo "Pratinjau: ${ALAMAT:-alamat tidak ditemukan, lihat catatan di atas}" >> "$GITHUB_STEP_SUMMARY"
+          # Mencoba AI sungguhan dengan rekaman contoh. Jatah gratis yang habis tidak menggagalkan pratinjau.
+          for f in uji/suara/*; do
+            KODE=$(curl -sS -m 40 --retry 3 --retry-all-errors -o jawab.json -w '%{http_code}' -H "Origin: $ALAMAT" -H "Content-Type: audio/${f##*.}" --data-binary "@$f" "$ALAMAT/api/v1/speaking/dengar")
+            echo "Speaking $(basename "$f"): $KODE $(head -c 300 jawab.json)" | tee -a "$GITHUB_STEP_SUMMARY"
+            if [ "$KODE" = 200 ]; then grep -qi 'village' jawab.json; else [ "$KODE" = 503 ]; fi
+          done
           echo "::notice title=Pratinjau::${ALAMAT:-alamat tidak ditemukan}"

@@ -39,5 +39,5 @@ Tujuan pembelajaran datang lebih dulu. Budaya, papan interaktif, dan AI dipakai 
 
 - Isi `ai` hanya kalau dipakai murid atau guru di kegiatan itu, lengkap dengan `tanpaAi`.
 - Speaking Bahasa Inggris: AI untuk latihan dan keberanian. Nilai tetap diberikan guru, karena umpan balik pengucapannya belum bisa diandalkan.
-- Murid SD dan SMP memakai alat AI lewat guru. Jangan meminta mereka membuat akun, mengirim nama, wajah, atau rekaman suara ke layanan luar tanpa izin orang tua dan sekolah.
+- Murid SD dan SMP memakai alat AI lewat guru. Jangan meminta mereka membuat akun, mengirim nama, wajah, atau rekaman suara ke layanan luar tanpa izin. Izin orang tua diurus tiap guru, jadi aplikasi tidak memintanya lagi. Latihan speaking di aplikasi ini tidak menyimpan rekaman.
 - Alat gratis berubah. Buka halaman resminya sebelum menyebut batas atau syarat umurnya.

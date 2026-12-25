@@ -1,1 +1,1 @@
-{ "extends": "./tsconfig.json", "compilerOptions": { "lib": ["ES2023"], "types": ["./worker-configuration.d.ts", "@cloudflare/vitest-plugin/types"] }, "references": [], "include": ["api", "skema", "uji/api.test.ts", "uji/siapkan.ts"] }
+{ "extends": "./tsconfig.json", "compilerOptions": { "lib": ["ES2026"], "types": ["./worker-configuration.d.ts", "@cloudflare/vitest-plugin/types"] }, "references": [], "include": ["api", "skema", "uji/api.test.ts", "uji/siapkan.ts"] }

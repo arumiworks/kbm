@@ -23,6 +23,7 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 | Mencari dan meringkas jurnal | `.claude/skills/riset-jurnal/SKILL.md` |
 | Meminta gambar atau animasi | `.claude/skills/minta-visual/SKILL.md` |
 | Memasang hasil agent visual | `.claude/skills/pasang-visual/SKILL.md` |
+| Membuat latihan speaking | `.claude/skills/buat-speaking/SKILL.md` |
 | Membuat soal ujian | `.claude/skills/buat-ujian/SKILL.md` |
 | Memeriksa modul sebelum diajukan | `.claude/skills/tinjau-modul/SKILL.md` |
 | Peraturan atau capaian berubah | `.claude/skills/perbarui-acuan/SKILL.md` |
