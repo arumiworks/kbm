@@ -1,6 +1,6 @@
 ---
 name: riset-jurnal
-description: Mencari, memilih, dan meringkas artikel jurnal dua tahun terakhir tentang inovasi pembelajaran, media, LKPD, komik, etnomatematika, etnosains, budaya lokal, STEM, IFP, unplugged, AI, dan speaking ke isi/riset. Pakai saat diminta riset, mencari jurnal, atau mengolah issue "Calon artikel riset".
+description: Mencari, memilih, dan meringkas artikel jurnal dua tahun terakhir tentang inovasi pembelajaran, media, LKPD, komik, etnomatematika, etnosains, budaya lokal, STEM, IFP, unplugged, AI, dan speaking, media belajar, proyek, dan miskonsepsi ke isi/riset. Pakai saat diminta riset, mencari jurnal, atau mengolah issue "Calon artikel riset".
 ---
 
 # Riset jurnal

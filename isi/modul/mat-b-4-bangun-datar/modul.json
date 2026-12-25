@@ -1,0 +1,17 @@
+{
+  "id": "mat-b-4-bangun-datar",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-MTK-K4-05"
+  ],
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-25",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}

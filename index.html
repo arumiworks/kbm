@@ -7,6 +7,33 @@
     <meta name="color-scheme" content="light dark" />
     <link rel="icon" href="/ikon.svg" type="image/svg+xml" />
     <title>Pusat Modul</title>
+    <script>
+      // Sesaat setelah terbit, berkas baru bisa belum tersedia di semua server Cloudflare.
+      // Halaman dimuat ulang dengan jeda, paling banyak delapan kali.
+      ;(function () {
+        var gagal = false
+        var tulis = function (kata) {
+          var akar = document.getElementById('akar')
+          if (akar) akar.textContent = kata
+        }
+        addEventListener('error', function (e) {
+          var t = e.target
+          if (gagal || !t || !/\/assets\//.test(t.src || t.href || '')) return
+          gagal = true
+          var ke = 9
+          try {
+            ke = Number(sessionStorage.getItem('muat-ulang') || 0) + 1
+            sessionStorage.setItem('muat-ulang', String(ke))
+          } catch (_) {}
+          if (ke > 8) return setTimeout(function () { tulis('Halaman belum bisa dimuat. Muat ulang beberapa menit lagi.') }, 0)
+          setTimeout(function () { tulis('Aplikasi baru diperbarui. Halaman sedang dimuat lagi.') }, 0)
+          setTimeout(function () { location.reload() }, ke * 2000)
+        }, true)
+        addEventListener('load', function () {
+          if (!gagal) try { sessionStorage.removeItem('muat-ulang') } catch (_) {}
+        })
+      })()
+    </script>
   </head>
   <body>
     <div id="akar"></div>

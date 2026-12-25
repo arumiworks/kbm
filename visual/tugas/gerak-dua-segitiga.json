@@ -1,0 +1,28 @@
+{
+  "id": "gerak-dua-segitiga",
+  "judul": "Dua segitiga menjadi tiga bentuk",
+  "prioritas": 2,
+  "bentuk": "animasi-svg",
+  "cocokUntuk": "Coding agent such as Codex",
+  "letak": {
+    "modul": "mat-b-4-bangun-datar",
+    "bahan": "Materi: Ciri dan potongan"
+  },
+  "lebar": 800,
+  "tinggi": 420,
+  "gerak": "One loop lasts 15 seconds, 5 seconds per shape. In each part the two triangles start 80 px apart, slide and turn slowly within their own plane for 2 s until the matching sides touch, hold for 2.5 s with the shape name visible, then separate in 0.5 s. Order: square, large triangle, parallelogram.",
+  "prompt": "Show that the same two congruent right isosceles triangles can form three different shapes. Each triangle has two sides of 180 px that meet at a right angle. One triangle is #FDBA74, the other #E5E5E5, both with 2 px black outlines and a small right-angle mark. Shape 1: longest sides joined, making a square. Shape 2: one short side joined as a mirror image, making a larger right isosceles triangle. Shape 3: one short side joined after a half turn, making a parallelogram. Show the name of the finished shape below in 28 px text: Persegi, Segitiga, Jajar genjang. Text allowed: only these three names.",
+  "hindari": [
+    "Any text other than the exact labels given in the prompt",
+    "Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74",
+    "Flashing, shaking, bouncing or 3D rotation"
+  ],
+  "syarat": [
+    "Both triangles keep the same size in all three shapes",
+    "Joined sides match along their full length with no gap or overlap",
+    "The three shapes are a true square, right isosceles triangle and parallelogram",
+    "diam.svg shows the three finished shapes side by side with their names",
+    "The loop restarts without a flash"
+  ],
+  "alt": "Dua segitiga siku-siku yang sama bergerak dan membentuk persegi, segitiga yang lebih besar, lalu jajar genjang."
+}

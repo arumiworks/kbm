@@ -1,0 +1,484 @@
+{
+  "judul": "Kebun yang berbaris rapi",
+  "ringkasan": "Murid memakai susunan baris untuk mengalikan, membagi, dan menemukan faktor serta kelipatan sampai 100. Modul 3 dari 3 untuk topik ini.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "melakukan dan menyelesaikan masalah operasi perkalian dan pembagian bilangan cacah sampai 100 dengan bantuan benda konkret, gambar dan simbol; mengenal kelipatan dan faktor.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menghitung perkalian yang hasilnya sampai 100 dengan susunan baris dan memecah bilangan."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menyelesaikan pembagian sampai 100 dan menafsirkan sisanya sesuai cerita."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menemukan semua faktor suatu bilangan dengan menyusun persegi panjang."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menentukan kelipatan dan memakainya untuk menyelesaikan masalah."
+      }
+    ],
+    "prasyarat": [
+      "Murid tahu perkalian sebagai penjumlahan berulang.",
+      "Murid mengenal perkalian dasar 2, 3, 5, dan 10."
+    ],
+    "asesmenAwal": [
+      "Minta murid menggambar 3 x 4 dan menceritakan arti 3 dan 4.",
+      "Berikan 14 kancing. Minta murid membaginya kepada 4 orang dan menjelaskan sisanya."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kreativitas",
+      "kolaborasi"
+    ],
+    "praktikPedagogis": "Penemuan terbimbing. Murid menyusun benda, menggambar susunannya, lalu menulis lambangnya.",
+    "kemitraan": "Murid mencari susunan baris di rumah, misalnya telur, ubin, atau pot tanaman, lalu menggambar satu contoh.",
+    "lingkungan": "Lantai atau meja yang cukup luas untuk menyusun 48 tutup botol.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Tutup botol, kancing, atau biji kering, 48 buah untuk tiap kelompok",
+      "Kertas berpetak",
+      "Pensil warna",
+      "Dua dadu untuk tiap pasangan"
+    ],
+    "karakteristikMateri": "Satu susunan baris memuat perkalian, pembagian, dan faktor sekaligus. Persegi panjang 4 baris berisi 6 menunjukkan 4 x 6 = 24, 24 : 4 = 6, serta faktor 4 dan 6.",
+    "miskonsepsi": [
+      {
+        "keliru": "Kelipatan 6 adalah 1, 2, 3, dan 6.",
+        "luruskan": "Itu faktor 6. Kelipatan 6 didapat dari mengalikan 6, yaitu 6, 12, 18, dan seterusnya."
+      },
+      {
+        "keliru": "Sisa pembagian selalu dibuang.",
+        "luruskan": "Kembali ke ceritanya. Kalau 75 bibit harus masuk kotak isi 8, sisa 3 bibit tetap membutuhkan satu kotak lagi."
+      },
+      {
+        "keliru": "Bilangan yang lebih besar pasti punya faktor lebih banyak.",
+        "luruskan": "Bandingkan 12 yang punya enam faktor dan 13 yang hanya punya dua faktor."
+      }
+    ]
+  },
+  "strategi": {
+    "pendekatan": [
+      "permainan",
+      "berbasis-masalah"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Capaian resminya meminta bantuan benda konkret, gambar, dan simbol. Tutup botol sudah memenuhi ketiganya saat disusun, digambar, dan ditulis."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Murid perlu menyusun sendiri, dan jumlah tutup botolnya cukup untuk semua kelompok."
+    }
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Baris dan isi",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat 24 tutup botol berserakan, lalu susunan 4 baris berisi 6. Mereka membandingkan mana yang lebih mudah dihitung.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok menyusun beberapa perkalian, menggambarnya di kertas berpetak, dan menulis kalimatnya. Mereka memutar susunan untuk melihat 4 x 6 dan 6 x 4.",
+          "dibantu": "Mulai dari 2 x 5 dan 3 x 5.",
+          "menantang": "Cari perkalian lain yang hasilnya 24.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Kebun Dua Dadu. Murid melempar dua dadu, menggambar persegi panjang sesuai kedua mata dadunya, lalu menulis hasil kalinya. Kebun terbesar setelah lima putaran menang.",
+          "dibantu": "Hitung petak dengan melompat per baris.",
+          "menantang": "Perkirakan jumlah semua kebun sebelum menghitungnya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis arti setiap bilangan pada salah satu gambarnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menunjukkan gambar untuk 5 x 7."
+        }
+      ]
+    },
+    {
+      "judul": "Memecah perkalian sulit",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mencari cara menghitung 7 x 8 kalau hanya ingat perkalian 5 dan 2.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membelah susunan 7 baris menjadi 5 baris dan 2 baris, lalu menghitung 5 x 8 + 2 x 8. Mereka memakai cara yang sama untuk 4 x 23.",
+          "dibantu": "Garis pemisahnya sudah digambar.",
+          "menantang": "Cari dua cara lain untuk memecah 7 x 8.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1. Setelah itu, pasangan membandingkan pilihan memecahnya.",
+          "dibantu": "Pakai kertas berpetak yang bisa digunting.",
+          "menantang": "Tunjukkan mengapa 6 x 14 sama dengan 12 x 7.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih cara memecah yang paling hemat langkah dan menjelaskannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Membagi dan membaca sisa",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru bercerita: 26 murid naik mobil yang masing-masing memuat 6 penumpang. Murid memperagakan dan menentukan jumlah mobil.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membedakan membagi rata dan mengelompokkan. Mereka menyusun 24 : 4 dengan dua cerita, lalu menghubungkannya dengan 4 x 6.",
+          "dibantu": "Bagikan benda satu per satu ke piring kertas.",
+          "menantang": "Buat cerita yang sisanya justru menjadi jawaban.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyelesaikan tiga cerita di LKPD 2 bagian A. Mereka menentukan apakah sisanya dibiarkan, membutuhkan wadah tambahan, atau menjadi jawaban.",
+          "dibantu": "Bacakan cerita dan peragakan dengan benda.",
+          "menantang": "Ubah cerita sehingga arti sisanya berganti.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis mengapa jawaban 75 : 8 bisa berbeda untuk cerita yang berbeda.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Mencari semua persegi panjang",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Setiap kelompok mendapat 12 tutup botol. Tantangannya: temukan semua persegi panjang yang bisa dibuat.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid mencatat panjang sisi setiap persegi panjang 12 dan menamai bilangan itu faktor. Mereka memeriksa dari 1, 2, 3, dan seterusnya supaya tidak ada yang terlewat.",
+          "dibantu": "Beri tabel dua kolom untuk pasangan faktor.",
+          "menantang": "Jelaskan kapan pencarian boleh berhenti.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 2 bagian B untuk 13, 16, dan 24. Hasilnya ditempel dan dibandingkan.",
+          "dibantu": "Kerjakan 13 dan 16 saja.",
+          "menantang": "Cari bilangan di bawah 50 yang punya tepat tiga faktor.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis hal yang mengejutkan dari 13 dan 16.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Kelipatan yang bertemu",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Permainan Tepuk Lompat. Murid menghitung sampai 40: tepuk pada kelipatan 4, lompat kecil pada kelipatan 6. Mereka mencatat saat keduanya terjadi. Murid boleh mengangkat tangan sebagai pengganti lompat.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid melingkari kelipatan 4 dan 6 pada tabel 1 sampai 50 dengan dua warna, lalu mencari bilangan yang mendapat dua lingkaran.",
+          "dibantu": "Kerjakan sampai 24 dulu.",
+          "menantang": "Tebak pertemuan berikutnya tanpa tabel.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid menyelesaikan soal nomor 4 dan 5 secara mandiri, lalu menjelaskan salah satu jawabannya kepada pasangan.",
+          "dibantu": "Beri garis waktu yang sudah bernomor.",
+          "menantang": "Buat masalah pertemuan dua jadwal.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membuat tabel kecil: faktor, kelipatan, dan satu contoh masing-masing.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menyebut satu faktor dan satu kelipatan dari bilangan umurnya."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid menunjuk baris dan isi pada gambarnya. Kalau tertukar, minta mereka membacakan ceritanya.",
+      "Saat murid mencari faktor, lihat apakah pencariannya berurutan."
+    ],
+    "observasi": [
+      "Menghubungkan gambar dengan kalimat perkalian",
+      "Memecah perkalian menjadi bagian yang dikenal",
+      "Memutuskan arti sisa dari cerita",
+      "Memeriksa pasangan faktor secara berurutan"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Hitung 6 x 14 dengan memecah 14. Tunjukkan langkahnya.",
+        "kunci": "6 x 10 = 60 dan 6 x 4 = 24. Jumlahnya 84. Cara memecah lain benar kalau hasilnya 84."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Ada 75 bibit. Setiap kotak memuat 8 bibit. Berapa kotak yang penuh, dan berapa kotak yang dibutuhkan supaya semua bibit terbawa?",
+        "kunci": "75 : 8 = 9 sisa 3. Ada 9 kotak penuh. Yang dibutuhkan 10 kotak."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis semua faktor 36. Berapa persegi panjang berbeda yang bisa dibuat dari 36 petak? Bentuk yang hanya diputar dihitung sama.",
+        "kunci": "Faktornya 1, 2, 3, 4, 6, 9, 12, 18, dan 36. Ada 5 persegi panjang: 1 x 36, 2 x 18, 3 x 12, 4 x 9, dan 6 x 6. Persegi 6 x 6 ikut dihitung."
+      },
+      {
+        "tujuan": "T4",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Lampu merah berkedip setiap 6 detik dan lampu biru setiap 8 detik. Keduanya baru saja berkedip bersama. Pada detik ke berapa saja mereka berkedip bersama lagi sebelum detik ke-60?",
+        "kunci": "Kelipatan 6: 6, 12, 18, 24, 30, 36, 42, 48, 54. Kelipatan 8: 8, 16, 24, 32, 40, 48, 56. Mereka bertemu pada detik ke-24 dan ke-48."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Sebanyak 48 murid akan berbaris. Isi setiap baris harus sama, lebih dari 5 murid dan kurang dari 15 murid. Tulis semua susunan yang mungkin dan pilih satu dengan alasanmu.",
+        "kunci": "Setiap baris bisa berisi 6, 8, atau 12 murid. Banyak barisnya 8, 6, atau 4. Pilihan bebas asalkan alasannya sesuai, misalnya lebar lapangan."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Mengalikan (T1)",
+        "perluBantuan": "Masih menghitung satu per satu",
+        "cukup": "Hasil benar dengan susunan baris",
+        "mahir": "Memilih cara memecah yang tepat dan menjelaskannya"
+      },
+      {
+        "kriteria": "Membagi dan membaca sisa (T2)",
+        "perluBantuan": "Sisa belum ditemukan atau diabaikan",
+        "cukup": "Sisa benar, artinya kadang keliru",
+        "mahir": "Sisa benar dan keputusannya sesuai cerita"
+      },
+      {
+        "kriteria": "Menemukan faktor (T3)",
+        "perluBantuan": "Menemukan sebagian faktor secara acak",
+        "cukup": "Semua faktor ditemukan dengan bantuan tabel",
+        "mahir": "Semua faktor ditemukan berurutan dan dipakai dalam masalah"
+      },
+      {
+        "kriteria": "Memakai kelipatan (T4)",
+        "perluBantuan": "Faktor dan kelipatan masih tertukar",
+        "cukup": "Daftar kelipatannya benar",
+        "mahir": "Menemukan pertemuan kelipatan dan menjelaskan artinya"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 kembali ke susunan benda sebelum mencari faktor.",
+    "remedial": [
+      "Susun perkalian 2, 5, dan 10, lalu turunkan perkalian lainnya. Contohnya 6 x 7 = 5 x 7 + 1 x 7.",
+      "Cari faktor 6, 8, dan 10 dengan benda."
+    ],
+    "pengayaan": [
+      "Cari semua bilangan sampai 50 yang punya tepat dua faktor.",
+      "Cari bilangan yang banyak faktornya ganjil. Jelaskan hubungannya dengan bentuk persegi."
+    ],
+    "refleksiGuru": [
+      "Apakah murid bisa kembali ke gambar saat lupa hasil perkalian?",
+      "Cerita sisa mana yang paling membingungkan?"
+    ],
+    "refleksiMurid": [
+      "Perkalian mana yang sekarang bisa kucari tanpa menghafal?",
+      "Apa bedanya faktor dan kelipatan menurutku?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Satu susunan, banyak cerita",
+      "jenis": "materi",
+      "isi": "Untuk menghitung 7 x 8, belah susunannya menjadi 5 baris dan 2 baris.\n\n7 x 8 = 5 x 8 + 2 x 8 = 40 + 16 = 56\n\nSusunan yang sama menunjukkan 56 : 7 = 8 dan 56 : 8 = 7.\n\nFaktor adalah bilangan yang membagi habis bilangan lain. Karena 7 x 8 = 56, maka 7 dan 8 adalah faktor 56.\n\nKelipatan didapat dengan mengalikan. Kelipatan 8 adalah 8, 16, 24, 32, dan seterusnya. Kelipatan tidak ada habisnya, sedangkan faktor ada habisnya.\n\nKalau 75 dibagi 8, ada 9 kelompok dan sisa 3. Artinya tergantung cerita: berapa kotak penuh, berapa kotak yang dibutuhkan, atau berapa yang tersisa."
+    },
+    {
+      "judul": "LKPD 1: Belah kebunnya",
+      "jenis": "lkpd",
+      "isi": "Gambar kebun di kertas berpetak. Belah menjadi dua bagian yang mudah, lalu hitung.\n1. 6 x 7\n2. 8 x 9\n3. 7 x 12\n4. 4 x 23\n5. Pilih satu soal. Belah dengan cara lain. Apakah hasilnya sama?",
+      "kunci": "1. 42, misalnya 5 x 7 + 1 x 7.\n2. 72, misalnya 8 x 10 - 8.\n3. 84, misalnya 7 x 10 + 7 x 2.\n4. 92, misalnya 4 x 20 + 4 x 3.\n5. Hasilnya tetap sama."
+    },
+    {
+      "judul": "LKPD 2: Sisa dan persegi panjang",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Tulis pembagiannya, lalu putuskan arti sisanya.\n1. Ada 50 kue. Setiap kotak berisi 6 kue. Berapa kotak yang penuh?\n2. Ada 50 anak. Setiap perahu memuat 6 anak. Berapa perahu yang dibutuhkan?\n3. Ada 50 pensil untuk 6 kelompok, dibagi sama banyak. Berapa pensil yang tersisa?\n\nBagian B. Susun persegi panjang dari setiap jumlah benda. Isi tabelnya. Bentuk yang hanya diputar dihitung sama.\n4. Bilangan mana yang hanya punya satu persegi panjang?\n5. Bilangan mana yang bisa menjadi persegi?",
+      "tabel": {
+        "kepala": [
+          "Banyak benda",
+          "Persegi panjang yang ditemukan",
+          "Semua faktor"
+        ],
+        "baris": [
+          [
+            "12",
+            "1 x 12, 2 x 6, 3 x 4",
+            "1, 2, 3, 4, 6, 12"
+          ],
+          [
+            "13",
+            "",
+            ""
+          ],
+          [
+            "16",
+            "",
+            ""
+          ],
+          [
+            "24",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "A. 50 : 6 = 8 sisa 2.\n1. 8 kotak penuh.\n2. 9 perahu.\n3. Tersisa 2 pensil.\nB. 13: 1 x 13, faktornya 1 dan 13. 16: 1 x 16, 2 x 8, 4 x 4, faktornya 1, 2, 4, 8, 16. 24: 1 x 24, 2 x 12, 3 x 8, 4 x 6, faktornya 1, 2, 3, 4, 6, 8, 12, 24.\n4. 13.\n5. 16."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "susunan-7-kali-8.svg",
+      "untuk": {
+        "bahan": "Materi: Satu susunan, banyak cerita"
+      },
+      "alt": "Susunan 7 baris berisi 8 petak. Lima baris pertama berjumlah 40 dan dua baris terakhir berjumlah 16, jadi semuanya 56.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

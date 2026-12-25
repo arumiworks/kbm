@@ -12,11 +12,16 @@ Every block below is a complete prompt. Copy it as it is.
 | 4 | [komik-tenun-panel-2](#komik-tenun-panel-2) | gambar | Image model such as Nano Banana |
 | 5 | [komik-tenun-panel-3](#komik-tenun-panel-3) | gambar | Image model such as Nano Banana |
 | 6 | [komik-tenun-panel-4](#komik-tenun-panel-4) | gambar | Image model such as Nano Banana |
-| 7 | [gerak-lipat-pecahan](#gerak-lipat-pecahan) | animasi-svg | Coding agent such as Codex |
-| 8 | [gerak-tangan-tiga-wadah](#gerak-tangan-tiga-wadah) | animasi-frame | Image model such as Nano Banana |
-| 9 | [gerak-tiga-termometer](#gerak-tiga-termometer) | animasi-svg | Coding agent such as Codex |
-| 10 | [gerak-ulang-motif](#gerak-ulang-motif) | animasi-svg | Coding agent such as Codex |
-| 11 | [wudu-hemat-air](#wudu-hemat-air) | gambar | Image model such as Nano Banana |
+| 7 | [gerak-batang-persegi](#gerak-batang-persegi) | animasi-svg | Coding agent such as Codex |
+| 8 | [gerak-dua-segitiga](#gerak-dua-segitiga) | animasi-svg | Coding agent such as Codex |
+| 9 | [gerak-jawaban-jadi-batang](#gerak-jawaban-jadi-batang) | animasi-svg | Coding agent such as Codex |
+| 10 | [gerak-lapis-kubus](#gerak-lapis-kubus) | animasi-svg | Coding agent such as Codex |
+| 11 | [gerak-lipat-pecahan](#gerak-lipat-pecahan) | animasi-svg | Coding agent such as Codex |
+| 12 | [gerak-tangan-tiga-wadah](#gerak-tangan-tiga-wadah) | animasi-frame | Image model such as Nano Banana |
+| 13 | [gerak-tiga-termometer](#gerak-tiga-termometer) | animasi-svg | Coding agent such as Codex |
+| 14 | [gerak-tukar-sepuluh](#gerak-tukar-sepuluh) | animasi-svg | Coding agent such as Codex |
+| 15 | [gerak-ulang-motif](#gerak-ulang-motif) | animasi-svg | Coding agent such as Codex |
+| 16 | [wudu-hemat-air](#wudu-hemat-air) | gambar | Image model such as Nano Banana |
 
 ## gerak-kode-baris
 
@@ -232,6 +237,138 @@ ACCEPTANCE CHECK (verify before delivering)
 - No text, digits or speech bubbles
 ````
 
+## gerak-batang-persegi
+
+Persegi berikutnya hanya butuh tiga batang. Animasi SVG, prioritas 2.
+
+- **Deliver to:** `visual/hasil/gerak-batang-persegi/animasi.svg` and `visual/hasil/gerak-batang-persegi/diam.svg`
+- **Used in:** `mat-b-4-pola`, "Materi: Apa yang berubah?"
+
+````text
+TASK
+Show why a row of squares made of sticks grows as 4, 7, 10, 13. Draw a horizontal row of four squares, each side 110 px, sticks are lines 9 px thick with round caps and small gaps at the corners. Neighbouring squares share one stick. Existing sticks are dark grey #404040, the sticks being added are terracotta #C2410C and turn dark grey when the next square begins. Under each square, show its running total in 28 px text: 4, 7, 10, 13. Above each added square show '+3' in terracotta. Text allowed: 4, 7, 10, 13 and +3.
+
+MOTION
+One loop lasts 14 seconds. 0 to 2 s: four sticks appear one at a time and form the first square, counter reaches 4. 2 to 5 s: the shared side pulses once in terracotta, then three new sticks appear one at a time, counter 7. 5 to 8 s: the same for square three, counter 10. 8 to 11 s: the same for square four, counter 13. 11 to 13 s: hold. Then fade out within 1 s. Only opacity and colour change.
+
+STYLE
+Flat editorial illustration for Indonesian school material. Clean dark outlines (#0A0A0A) of even weight, simple shapes, calm composition, generous white space. Background plain white (#FFFFFF) unless the task says otherwise. Limited palette: black #0A0A0A, white #FFFFFF, warm grey #E5E5E5 and #8A8A8A, terracotta #C2410C as the single accent, deep indigo #312E81 for cloth and water shadows, natural brown skin tones. Even, soft light. It must stay readable when printed in black and white on a cheap printer and when shown 400 px wide on a phone. Friendly and respectful, never caricature.
+
+AVOID
+- Any text other than the exact labels given in the prompt
+- Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74
+- Flashing, shaking, bouncing or 3D rotation
+
+OUTPUT
+Two hand-written SVG files, both with viewBox="0 0 800 360": animasi.svg (looping, animated only with CSS @keyframes or SMIL inside the file) and diam.svg (the same scene, still, showing the completed state). No JavaScript, no event attributes, no external fonts, images or links, no <foreignObject>. Use font-family="ui-sans-serif, system-ui, sans-serif". Paint a solid white background. Each file under 200 KB.
+
+ACCEPTANCE CHECK (verify before delivering)
+- Square one has 4 sticks and every next square adds exactly 3
+- 13 sticks are visible at the end
+- Shared sides are drawn once
+- diam.svg shows all four squares and the four totals
+- The loop restarts without a flash
+````
+
+## gerak-dua-segitiga
+
+Dua segitiga menjadi tiga bentuk. Animasi SVG, prioritas 2.
+
+- **Deliver to:** `visual/hasil/gerak-dua-segitiga/animasi.svg` and `visual/hasil/gerak-dua-segitiga/diam.svg`
+- **Used in:** `mat-b-4-bangun-datar`, "Materi: Ciri dan potongan"
+
+````text
+TASK
+Show that the same two congruent right isosceles triangles can form three different shapes. Each triangle has two sides of 180 px that meet at a right angle. One triangle is #FDBA74, the other #E5E5E5, both with 2 px black outlines and a small right-angle mark. Shape 1: longest sides joined, making a square. Shape 2: one short side joined as a mirror image, making a larger right isosceles triangle. Shape 3: one short side joined after a half turn, making a parallelogram. Show the name of the finished shape below in 28 px text: Persegi, Segitiga, Jajar genjang. Text allowed: only these three names.
+
+MOTION
+One loop lasts 15 seconds, 5 seconds per shape. In each part the two triangles start 80 px apart, slide and turn slowly within their own plane for 2 s until the matching sides touch, hold for 2.5 s with the shape name visible, then separate in 0.5 s. Order: square, large triangle, parallelogram.
+
+STYLE
+Flat editorial illustration for Indonesian school material. Clean dark outlines (#0A0A0A) of even weight, simple shapes, calm composition, generous white space. Background plain white (#FFFFFF) unless the task says otherwise. Limited palette: black #0A0A0A, white #FFFFFF, warm grey #E5E5E5 and #8A8A8A, terracotta #C2410C as the single accent, deep indigo #312E81 for cloth and water shadows, natural brown skin tones. Even, soft light. It must stay readable when printed in black and white on a cheap printer and when shown 400 px wide on a phone. Friendly and respectful, never caricature.
+
+AVOID
+- Any text other than the exact labels given in the prompt
+- Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74
+- Flashing, shaking, bouncing or 3D rotation
+
+OUTPUT
+Two hand-written SVG files, both with viewBox="0 0 800 420": animasi.svg (looping, animated only with CSS @keyframes or SMIL inside the file) and diam.svg (the same scene, still, showing the completed state). No JavaScript, no event attributes, no external fonts, images or links, no <foreignObject>. Use font-family="ui-sans-serif, system-ui, sans-serif". Paint a solid white background. Each file under 200 KB.
+
+ACCEPTANCE CHECK (verify before delivering)
+- Both triangles keep the same size in all three shapes
+- Joined sides match along their full length with no gap or overlap
+- The three shapes are a true square, right isosceles triangle and parallelogram
+- diam.svg shows the three finished shapes side by side with their names
+- The loop restarts without a flash
+````
+
+## gerak-jawaban-jadi-batang
+
+Setiap jawaban menjadi satu petak. Animasi SVG, prioritas 2.
+
+- **Deliver to:** `visual/hasil/gerak-jawaban-jadi-batang/animasi.svg` and `visual/hasil/gerak-jawaban-jadi-batang/diam.svg`
+- **Used in:** `mat-b-4-piktogram-batang`, "Materi: Dari tabel ke diagram"
+
+````text
+TASK
+Show how single answers become a bar graph with a scale of one. Vertical axis from 0 to 10 with thin grey grid lines, one step is 34 px. Four columns labelled Pisang, Pepaya, Jeruk, Salak, each 80 px wide with 60 px between them. Every tile is 80 by 34 px, #FDBA74 with a 1.5 px black outline. Final heights are 8, 6, 10 and 4 tiles. Axis title at the left, rotated: Banyak anak. Values above the bars in terracotta. Text allowed: the four fruit names, Banyak anak and the numbers 0 to 10.
+
+MOTION
+One loop lasts 18 seconds. 0 to 1 s: empty axes. 1 to 13 s: 28 answer tiles drop one at a time, about 0.43 s apart, each falling 40 px into the next free place of its column; the order is mixed, not column by column. 13 to 14 s: the lines between tiles fade so that each stack becomes one bar, and the value appears above it. 14 to 17 s: hold. 17 to 18 s: fade to empty axes.
+
+STYLE
+Flat editorial illustration for Indonesian school material. Clean dark outlines (#0A0A0A) of even weight, simple shapes, calm composition, generous white space. Background plain white (#FFFFFF) unless the task says otherwise. Limited palette: black #0A0A0A, white #FFFFFF, warm grey #E5E5E5 and #8A8A8A, terracotta #C2410C as the single accent, deep indigo #312E81 for cloth and water shadows, natural brown skin tones. Even, soft light. It must stay readable when printed in black and white on a cheap printer and when shown 400 px wide on a phone. Friendly and respectful, never caricature.
+
+AVOID
+- Any text other than the exact labels given in the prompt
+- Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74
+- Flashing, shaking, bouncing or 3D rotation
+
+OUTPUT
+Two hand-written SVG files, both with viewBox="0 0 800 500": animasi.svg (looping, animated only with CSS @keyframes or SMIL inside the file) and diam.svg (the same scene, still, showing the completed state). No JavaScript, no event attributes, no external fonts, images or links, no <foreignObject>. Use font-family="ui-sans-serif, system-ui, sans-serif". Paint a solid white background. Each file under 200 KB.
+
+ACCEPTANCE CHECK (verify before delivering)
+- Final heights are 8, 6, 10 and 4, 28 tiles in total
+- The axis starts at 0 and every tile is exactly one step
+- All bars have the same width and spacing
+- diam.svg shows the finished graph with values
+- The loop restarts without a flash
+````
+
+## gerak-lapis-kubus
+
+Volume dihitung lapis demi lapis. Animasi SVG, prioritas 2.
+
+- **Deliver to:** `visual/hasil/gerak-lapis-kubus/animasi.svg` and `visual/hasil/gerak-lapis-kubus/diam.svg`
+- **Used in:** `mat-b-4-luas-volume`, "Materi: Petak dan kubus"
+
+````text
+TASK
+Show that volume counts every cube, including hidden ones. Isometric view of a box made from unit cubes: 4 long, 3 wide, 2 layers high, cube edge 60 px. Bottom layer in three greys (#F5F5F5 top, #D4D4D4 front, #A3A3A3 side). Top layer in three tints (#FED7AA top, #FDBA74 front, #FB923C side). Every cube has a 1.5 px black outline. Draw cubes back to front so that they overlap correctly. Place the current label under the box in 30 px text. Text allowed: 4, 4 x 3 = 12 and 2 x 12 = 24.
+
+MOTION
+One loop lasts 16 seconds. 0 to 3 s: the first row of 4 cubes appears one by one, label 4. 3 to 6 s: rows two and three appear as whole rows, label 4 x 3 = 12. 6 to 9 s: the second layer lowers gently 60 px onto the first layer, label 2 x 12 = 24. 9 to 14 s: hold. 14 to 15 s: the top layer lifts 60 px to reveal that the hidden cubes are really there, then lowers. 15 to 16 s: fade out.
+
+STYLE
+Flat editorial illustration for Indonesian school material. Clean dark outlines (#0A0A0A) of even weight, simple shapes, calm composition, generous white space. Background plain white (#FFFFFF) unless the task says otherwise. Limited palette: black #0A0A0A, white #FFFFFF, warm grey #E5E5E5 and #8A8A8A, terracotta #C2410C as the single accent, deep indigo #312E81 for cloth and water shadows, natural brown skin tones. Even, soft light. It must stay readable when printed in black and white on a cheap printer and when shown 400 px wide on a phone. Friendly and respectful, never caricature.
+
+AVOID
+- Any text other than the exact labels given in the prompt
+- Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74
+- Flashing, shaking, bouncing or 3D rotation
+
+OUTPUT
+Two hand-written SVG files, both with viewBox="0 0 800 520": animasi.svg (looping, animated only with CSS @keyframes or SMIL inside the file) and diam.svg (the same scene, still, showing the completed state). No JavaScript, no event attributes, no external fonts, images or links, no <foreignObject>. Use font-family="ui-sans-serif, system-ui, sans-serif". Paint a solid white background. Each file under 200 KB.
+
+ACCEPTANCE CHECK (verify before delivering)
+- Each layer has exactly 12 cubes
+- The finished box has 24 cubes and correct overlap
+- The lifted layer shows that the bottom layer is complete
+- diam.svg shows the finished box with 2 x 12 = 24
+- The loop restarts without a flash
+````
+
 ## gerak-lipat-pecahan
 
 Kertas dilipat, luasnya tetap. Animasi SVG, prioritas 2.
@@ -328,6 +465,39 @@ ACCEPTANCE CHECK (verify before delivering)
 - Readings always satisfy F = C x 9/5 + 32 and K = C + 273
 - Freezing and boiling marks sit at identical heights in all three tubes
 - diam.svg shows 100, 212 and 373 at the boiling mark
+````
+
+## gerak-tukar-sepuluh
+
+Sepuluh satuan ditukar menjadi satu puluhan. Animasi SVG, prioritas 2.
+
+- **Deliver to:** `visual/hasil/gerak-tukar-sepuluh/animasi.svg` and `visual/hasil/gerak-tukar-sepuluh/diam.svg`
+- **Used in:** `mat-b-4-nilai-tempat`, "Materi: Setiap angka punya tempat"
+
+````text
+TASK
+Explain regrouping in base ten: ten ones are exchanged for one ten. Draw a two-column place value chart on white. The left column is headed 'Puluhan', the right column 'Satuan', 24 px text, each column 340 px wide with thin grey borders. Unit squares are 28 px, filled #FDBA74 with a 1.5 px black outline, first arranged as 5 rows of 2 in the right column. After sliding together they form a bar exactly 28 px wide and 280 px tall with nine thin lines still visible, so pupils can see it is made of the same ten squares. Under each column show the current digit in 40 px terracotta text. Text allowed: Puluhan, Satuan and the digits 0 to 10.
+
+MOTION
+One loop lasts 14 seconds. 0 to 5 s: ten unit squares appear one by one in the right column, 0.5 s apart, while the counter under that column counts 1 to 10. 5 to 7 s: the ten squares slide together into one vertical stack without gaps. 7 to 9 s: the stack slides left into the tens column and becomes one bar; the units counter changes to 0 and the tens counter to 1. 9 to 13 s: hold. 13 to 14 s: fade back to the empty chart. Use only opacity and straight, eased movement.
+
+STYLE
+Flat editorial illustration for Indonesian school material. Clean dark outlines (#0A0A0A) of even weight, simple shapes, calm composition, generous white space. Background plain white (#FFFFFF) unless the task says otherwise. Limited palette: black #0A0A0A, white #FFFFFF, warm grey #E5E5E5 and #8A8A8A, terracotta #C2410C as the single accent, deep indigo #312E81 for cloth and water shadows, natural brown skin tones. Even, soft light. It must stay readable when printed in black and white on a cheap printer and when shown 400 px wide on a phone. Friendly and respectful, never caricature.
+
+AVOID
+- Any text other than the exact labels given in the prompt
+- Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74
+- Flashing, shaking, bouncing or 3D rotation
+
+OUTPUT
+Two hand-written SVG files, both with viewBox="0 0 800 480": animasi.svg (looping, animated only with CSS @keyframes or SMIL inside the file) and diam.svg (the same scene, still, showing the completed state). No JavaScript, no event attributes, no external fonts, images or links, no <foreignObject>. Use font-family="ui-sans-serif, system-ui, sans-serif". Paint a solid white background. Each file under 200 KB.
+
+ACCEPTANCE CHECK (verify before delivering)
+- Exactly ten unit squares are exchanged for one bar
+- The bar keeps ten visible sections and the same total area
+- The final digits read 1 and 0
+- diam.svg shows the final state with 1 and 0
+- The loop restarts without a flash
 ````
 
 ## gerak-ulang-motif

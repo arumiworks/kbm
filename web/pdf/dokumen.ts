@@ -162,7 +162,13 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
   const mulai = [2, 3].map((n) => badan.findLastIndex((x) => typeof x === 'object' && 'headlineLevel' in x && x.headlineLevel! <= n))
     .find((i) => i > 0 && badan.slice(i).every((x) => typeof x === 'object' && !('table' in x)))
   const ekor = mulai ? badan.splice(mulai) : []
-  const ttd: Content = { unbreakable: true, stack: [...ekor.map((x) => ({ ...(x as object), headlineLevel: undefined }) as Content), { margin: [0, 24, 0, 0], columns: [pengesah('Mengetahui,', kepala, d.kepala, d.nipKepala), pengesah(d.tempat ?? '', 'Guru mata pelajaran', d.guru, d.nipGuru)], columnGap: 24 }] }
+  // Tanpa lampiran, sumber ikut tanda tangan supaya tidak sendirian di halaman terakhir.
+  const adaLampiran = lampiran.length + lepas.length + kunci.length > 0
+  const sumber: Content = { unbreakable: true, margin: [0, 18, 0, 0], style: 'kecil', stack: [
+    { canvas: [{ type: 'line', x1: 0, y1: 0, x2: ruang, y2: 0, lineWidth: 0.5, lineColor: GARIS }], margin: [0, 0, 0, 5] },
+    `Acuan: ${m.acuan.map((a) => a.judul).join('; ')}.`, `Sumber: ${isi.sumber.map((x) => x.replace(/\.+$/, '')).join('; ')}.`, `Pusat Modul, ${m.id}, versi ${m.versi}. Lisensi ${isi.lisensi}.`,
+  ] }
+  const ttd: Content = { unbreakable: true, stack: [...ekor.map((x) => ({ ...(x as object), headlineLevel: undefined }) as Content), { margin: [0, 24, 0, 0], columns: [pengesah('Mengetahui,', kepala, d.kepala, d.nipKepala), pengesah(d.tempat ?? '', 'Guru mata pelajaran', d.guru, d.nipGuru)], columnGap: 24 }, ...(adaLampiran ? [] : [sumber])] }
   const titik = '.'.repeat(24)
   const jati = (a: string, b: string): TableCell[] => [{ text: a, color: ABU }, { text: b, font: 'GeistTebal' }]
   const kelas = `Kelas ${isi.kelas}, Fase ${isi.fase}`
@@ -197,10 +203,7 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
       ...badan,
       ttd,
       ...lampiran, ...lepas, ...kunci,
-      { unbreakable: true, margin: [0, 18, 0, 0], style: 'kecil', stack: [
-        { canvas: [{ type: 'line', x1: 0, y1: 0, x2: ruang, y2: 0, lineWidth: 0.5, lineColor: GARIS }], margin: [0, 0, 0, 5] },
-        `Acuan: ${m.acuan.map((a) => a.judul).join('; ')}.`, `Sumber: ${isi.sumber.map((x) => x.replace(/\.+$/, '')).join('; ')}.`, `Pusat Modul, ${m.id}, versi ${m.versi}. Lisensi ${isi.lisensi}.`,
-      ] },
+      ...(adaLampiran ? [sumber] : []),
     ],
   }
 }

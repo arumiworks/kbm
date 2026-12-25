@@ -1,4 +1,5 @@
 // @vitest-environment jsdom
+import { readFileSync } from 'node:fs'
 import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react'
 import { MemoryRouter, Route, Routes } from 'react-router'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
@@ -219,5 +220,46 @@ describe('speaking', () => {
     fireEvent.click(await screen.findByRole('link', { name: /My school day/ }))
     fireEvent.click(await screen.findByRole('button', { name: /^Rekam: I walk/ }))
     await screen.findByText(/Mikrofon belum diizinkan/)
+  })
+})
+
+describe('berkas belum tersedia sesaat setelah terbit', () => {
+  const skrip = readFileSync('index.html', 'utf8').match(/<script>([^]*?)<\/script>/)![1]!
+  const jalankan = (ke: string | null) => {
+    const simpan = new Map(ke ? [['muat-ulang', ke]] : [])
+    const pendengar: Record<string, (e: unknown) => void> = {}
+    const muat = vi.fn()
+    const akar = { textContent: '' }
+    const jeda: number[] = []
+    new Function('addEventListener', 'sessionStorage', 'location', 'setTimeout', 'document', skrip)(
+      (n: string, f: (e: unknown) => void) => { pendengar[n] = f },
+      { getItem: (k: string) => simpan.get(k) ?? null, setItem: (k: string, v: string) => simpan.set(k, v), removeItem: (k: string) => simpan.delete(k) },
+      { reload: muat },
+      (f: () => void, ms: number) => { jeda.push(ms); f() },
+      { getElementById: () => akar },
+    )
+    return { simpan, pendengar, muat, akar, jeda }
+  }
+  it('memuat ulang sekali per halaman dengan jeda yang makin panjang', () => {
+    const h = jalankan('2')
+    h.pendengar.error!({ target: { src: 'https://contoh/assets/index-a.js' } })
+    h.pendengar.error!({ target: { href: 'https://contoh/assets/index-a.css' } })
+    h.pendengar.load!({})
+    expect(h.muat).toHaveBeenCalledTimes(1)
+    expect(h.jeda).toContain(6000)
+    expect(h.simpan.get('muat-ulang')).toBe('3')
+  })
+  it('berhenti setelah delapan kali dan mengabaikan gambar yang gagal', () => {
+    const h = jalankan('8')
+    h.pendengar.error!({ target: { src: 'https://contoh/bahan/satu.svg' } })
+    expect(h.akar.textContent).toBe('')
+    h.pendengar.error!({ target: { src: 'https://contoh/assets/index-a.js' } })
+    expect(h.muat).not.toHaveBeenCalled()
+    expect(h.akar.textContent).toMatch(/belum bisa dimuat/)
+  })
+  it('menghapus hitungan saat halaman berhasil dimuat', () => {
+    const h = jalankan('4')
+    h.pendengar.load!({})
+    expect(h.simpan.size).toBe(0)
   })
 })

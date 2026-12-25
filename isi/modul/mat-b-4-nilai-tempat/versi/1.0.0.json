@@ -1,0 +1,480 @@
+{
+  "judul": "Rumah untuk setiap angka",
+  "ringkasan": "Murid membaca, mengurai, dan membandingkan bilangan sampai 10.000 dengan ikatan lidi dan kartu nilai tempat. Modul 1 dari 3 untuk topik ini.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memiliki pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000; membaca, menulis, membandingkan, dan mengurutkan bilangan; menentukan dan menggunakan nilai tempat; melakukan komposisi dan dekomposisi bilangan cacah sampai 10.000.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid membaca dan menulis bilangan cacah sampai 10.000 serta menentukan nilai setiap angkanya."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menyusun dan mengurai bilangan cacah sampai 10.000 dengan lebih dari satu cara."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid membandingkan dan mengurutkan bilangan cacah sampai 10.000, lalu menjelaskan alasannya."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membaca dan menulis bilangan sampai 1.000.",
+      "Murid tahu 10 satuan sama dengan 1 puluhan, dan 10 puluhan sama dengan 1 ratusan."
+    ],
+    "asesmenAwal": [
+      "Minta murid menulis bilangan \"tiga ratus tujuh\". Perhatikan apakah ada yang menulis 3007.",
+      "Tanyakan mana yang lebih banyak, 98 atau 102, dan mintalah alasannya."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "komunikasi",
+      "kolaborasi"
+    ],
+    "praktikPedagogis": "Belajar dari benda ke gambar, lalu ke lambang. Murid mengikat, menukar, dan menata kartu sebelum menulis bilangan.",
+    "kemitraan": "Murid meminta keluarga membantu mencari tiga bilangan empat angka di rumah, misalnya di kemasan atau struk belanja. Nomor telepon dan alamat tidak perlu dibawa.",
+    "lingkungan": "Meja untuk empat murid, dengan ruang kosong di tengah untuk papan nilai tempat dari kertas.",
+    "teknologi": "Tidak diperlukan. Semua kegiatan memakai lidi dan kartu kertas.",
+    "alatBahan": [
+      "Lidi atau sedotan, sekitar 120 batang untuk tiap kelompok",
+      "Karet gelang",
+      "Kartu angka 0 sampai 9, satu set untuk tiap pasangan",
+      "Kartu nilai 1.000, 100, 10, dan 1 dari kertas bekas",
+      "Papan nilai tempat dari kertas dengan empat kolom"
+    ],
+    "karakteristikMateri": "Nilai sebuah angka bergantung pada tempatnya. Setiap pindah satu tempat ke kiri, nilainya menjadi sepuluh kali. Angka 0 menjaga tempat yang kosong.",
+    "miskonsepsi": [
+      {
+        "keliru": "Empat ribu tujuh puluh lima ditulis 400075.",
+        "luruskan": "Letakkan kartu 4.000, 70, dan 5 bertumpuk. Setiap tempat hanya diisi satu angka, jadi bilangannya 4.075."
+      },
+      {
+        "keliru": "987 lebih besar daripada 1.002 karena angka depannya 9.",
+        "luruskan": "Bandingkan nilainya. 1.002 punya satu ribuan, sedangkan 987 belum sampai seribu."
+      },
+      {
+        "keliru": "Angka 0 boleh dibuang karena tidak ada isinya.",
+        "luruskan": "Tanpa 0, 4.075 berubah menjadi 475. Angka 0 menunjukkan tempat ratusan yang kosong."
+      }
+    ]
+  },
+  "strategi": {
+    "pendekatan": [
+      "permainan"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Murid perlu memegang dan menukar benda untuk melihat sepuluh satuan menjadi satu puluhan."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Setiap murid bisa menata kartunya sendiri di meja. Papan besar hanya memberi giliran kepada satu atau dua murid."
+    },
+    "riset": [
+      {
+        "id": "papan-nilai-tempat-2026",
+        "dipakaiUntuk": "Pengingat bahwa papan nilai tempat saja belum tentu lebih baik. Karena itu, murid diminta menukar benda dan menjelaskan alasannya, bukan hanya mengisi kolom."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Sepuluh menjadi satu",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak jumlah lidi dalam satu genggam, lalu mengusulkan cara menghitung yang cepat dan mudah diperiksa.",
+          "prinsip": [
+            "berkesadaran",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok mengikat setiap 10 lidi, lalu menyatukan 10 ikatan menjadi seratus. Mereka menunjuk lidi yang disebut satuan, puluhan, dan ratusan.",
+          "dibantu": "Mulai dengan 34 lidi.",
+          "menantang": "Perkirakan berapa ikat besar yang dibutuhkan untuk 1.000 lidi.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Karena lidinya tidak cukup sampai ribuan, murid menggantinya dengan kartu nilai. Mereka bermain Tukar Sepuluh: setiap mengumpulkan 10 kartu yang sama, tukar dengan 1 kartu yang nilainya sepuluh kali lebih besar.",
+          "dibantu": "Main hanya dengan kartu 1, 10, dan 100.",
+          "menantang": "Tentukan kartu paling sedikit untuk membuat 1.230.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid melengkapi kalimat: \"Sepuluh ... sama dengan satu ... karena ...\".",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menunjukkan 1.000 dengan kartu sebanyak satu, lalu sebanyak sepuluh kartu."
+        }
+      ]
+    },
+    {
+      "judul": "Membaca dan menulis bilangan empat angka",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid membacakan bilangan yang ditemukan di rumah. Teman mendengarkan dan menulisnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca materi, menata kartu untuk 1.324, lalu menuliskannya di papan nilai tempat. Mereka mengulang untuk 4.075 dan membahas arti angka 0.",
+          "dibantu": "Beri papan yang judul kolomnya sudah tertulis.",
+          "menantang": "Bandingkan nilai kedua angka 3 pada 6.363.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Dikte Berantai. Satu murid mengambil empat kartu angka dan membacakan bilangannya, murid kedua menulis, murid ketiga menata kartu nilai, dan murid keempat memeriksa. Peran bergeser setiap putaran.",
+          "dibantu": "Pakai bilangan tiga angka pada dua putaran pertama.",
+          "menantang": "Susun bilangan yang tempat ratusan atau puluhannya kosong.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih satu bilangan yang sempat keliru dan menulis penyebabnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Satu bilangan, banyak cara",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menulis 1.200. Murid mencari sebanyak mungkin cara menyebutnya, misalnya 12 ratusan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Dengan kartu nilai, pasangan membuat 2.450 dalam tiga susunan berbeda, lalu menulis setiap susunan sebagai penjumlahan.",
+          "dibantu": "Mulai dari 240 dengan ratusan dan puluhan.",
+          "menantang": "Buat 2.450 hanya dengan kartu puluhan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1, lalu menukar jawabannya dengan pasangan lain. Pemeriksa menata kartu untuk membuktikan jumlahnya tetap sama.",
+          "dibantu": "Sediakan kartu untuk disusun sebelum menulis.",
+          "menantang": "Cari semua cara membuat 1.300 dengan ribuan dan ratusan saja.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan mengapa bilangan tidak berubah saat susunannya berubah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Mana yang lebih besar?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dua murid memegang bilangan 987 dan 1.002. Kelas memilih yang lebih besar dan memberi alasan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membandingkan bilangan dari tempat paling kiri. Mereka mencari tempat pertama yang angkanya berbeda, lalu memakai tanda lebih dari atau kurang dari.",
+          "dibantu": "Tulis kedua bilangan bersusun di papan nilai tempat.",
+          "menantang": "Jelaskan cara membandingkan bilangan yang banyak angkanya berbeda.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Bilangan Terbesar. Murid mengambil kartu angka satu per satu dan langsung meletakkannya di salah satu dari empat tempat. Setelah penuh, mereka membandingkan bilangan dan mengurutkan bilangan satu kelompok.",
+          "dibantu": "Boleh memindahkan satu kartu di akhir putaran.",
+          "menantang": "Ubah tujuannya menjadi bilangan yang paling dekat dengan 5.000.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis strategi yang akan diubah kalau bermain lagi.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid mengurutkan empat bilangan pada soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Garis bilangan sampai 10.000",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Seutas tali dibentangkan dengan 0 dan 10.000 di ujungnya. Murid memperkirakan tempat 5.000.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid menjepit kartu 2.500, 7.500, 4.900, dan 9.100 pada tali dan menjelaskan jaraknya dari kartu lain.",
+          "dibantu": "Pasang dulu kartu 1.000, 2.000, sampai 9.000.",
+          "menantang": "Tempatkan 9.999 dan ceritakan bilangan sesudahnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid mengerjakan LKPD 2, kemudian soal nomor 2 dan 5 secara mandiri.",
+          "dibantu": "Bacakan soal dan sediakan kartu angka.",
+          "menantang": "Buat teka-teki bilangan dengan tiga petunjuk.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa jawabannya dengan rubrik dan menandai satu bagian yang ingin diperbaiki.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Beberapa murid membacakan teka-teki bilangan untuk ditebak kelas."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Dengarkan apakah murid menyebut nilai angka, bukan hanya nama angkanya. Contohnya \"tujuh puluh\", bukan \"tujuh\".",
+      "Saat murid membandingkan, minta mereka menunjuk tempat pertama yang berbeda."
+    ],
+    "observasi": [
+      "Menukar tepat 10 kartu dengan 1 kartu",
+      "Menulis 0 pada tempat yang kosong",
+      "Memeriksa jumlah setelah susunan diubah",
+      "Memberi alasan saat membandingkan"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "unistruktural",
+        "skor": 2,
+        "pertanyaan": "Tulis bilangan \"empat ribu tujuh puluh lima\" dengan angka. Angka berapa yang menempati ratusan?",
+        "kunci": "4.075. Tempat ratusannya berisi angka 0."
+      },
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Pada bilangan 6.363, tulis nilai setiap angka. Berapa kali nilai angka 3 di kiri dibandingkan angka 3 di kanan?",
+        "kunci": "Nilainya 6.000, 300, 60, dan 3. Angka 3 di kiri bernilai 300, yaitu 100 kali 3."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Urai 2.450 dengan tiga cara. Salah satunya hanya memakai ratusan dan puluhan.",
+        "kunci": "Contoh: 2.000 + 400 + 50; 24 ratusan + 5 puluhan; 245 puluhan. Cara lain benar kalau jumlahnya 2.450."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Urutkan dari yang terkecil: 3.809, 3.890, 3.098, 3.980. Jelaskan cara membandingkan 3.809 dan 3.890.",
+        "kunci": "3.098, 3.809, 3.890, 3.980. Ribuan dan ratusan 3.809 dan 3.890 sama, jadi bandingkan puluhannya: 0 puluhan kurang dari 9 puluhan."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 6,
+        "pertanyaan": "Pakai angka 2, 0, 7, dan 5 masing-masing sekali. Buat bilangan empat angka yang terbesar, yang terkecil, dan yang paling dekat dengan 5.000. Jelaskan pilihanmu.",
+        "kunci": "Terbesar 7.520. Terkecil 2.057, karena bilangan empat angka tidak dimulai dengan 0. Paling dekat dengan 5.000 adalah 5.027, selisihnya 27."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Membaca, menulis, dan menentukan nilai angka (T1)",
+        "perluBantuan": "Tempat yang kosong sering hilang atau berlebih",
+        "cukup": "Bilangan benar, nilai angkanya kadang masih disebut sebagai angka saja",
+        "mahir": "Bilangan dan nilai setiap angkanya tepat, termasuk yang memuat 0"
+      },
+      {
+        "kriteria": "Menyusun dan mengurai (T2)",
+        "perluBantuan": "Baru bisa satu cara dengan bantuan kartu",
+        "cukup": "Bisa dua cara dan jumlahnya tetap",
+        "mahir": "Bisa tiga cara atau lebih dan menjelaskan pertukarannya"
+      },
+      {
+        "kriteria": "Membandingkan dan mengurutkan (T3)",
+        "perluBantuan": "Hanya melihat angka depan",
+        "cukup": "Urutannya benar, alasannya belum lengkap",
+        "mahir": "Urutannya benar dan alasannya menyebut tempat yang berbeda"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 kembali memakai kartu nilai.",
+    "remedial": [
+      "Main Tukar Sepuluh dengan satuan, puluhan, dan ratusan. Setelah lancar, tambahkan ribuan.",
+      "Tulis bilangan pada papan empat kolom. Isi 0 dulu di semua tempat, lalu ganti yang ada nilainya."
+    ],
+    "pengayaan": [
+      "Buat tiga petunjuk untuk satu bilangan rahasia dan pastikan jawabannya hanya satu.",
+      "Cari berapa bilangan empat angka yang bisa dibuat dari 2, 0, 7, dan 5 tanpa mengulang. Jawabannya 18."
+    ],
+    "refleksiGuru": [
+      "Siapa yang masih menghitung satu per satu saat menukar kartu?",
+      "Apakah alasan murid menyebut nilai tempat, atau hanya hafalan aturan?"
+    ],
+    "refleksiMurid": [
+      "Bagian mana yang membuatku yakin bilanganku benar?",
+      "Kapan angka 0 paling penting?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Setiap angka punya tempat",
+      "jenis": "materi",
+      "isi": "Bilangan 1.324 punya empat angka. Tempat setiap angka menentukan nilainya.\n\nBacaannya: seribu tiga ratus dua puluh empat.\n\nCara panjangnya: 1.324 = 1.000 + 300 + 20 + 4.\n\nBilangan yang sama bisa disusun dengan cara lain, misalnya 13 ratusan + 2 puluhan + 4 satuan.\n\nUntuk membandingkan dua bilangan empat angka, mulai dari ribuan. Kalau sama, lihat ratusan, lalu puluhan, lalu satuan. Berhenti di tempat pertama yang berbeda.\n\nSesudah 9.999 ada 10.000, yaitu sepuluh ribuan.",
+      "tabel": {
+        "kepala": [
+          "Tempat",
+          "Angka",
+          "Nilai"
+        ],
+        "baris": [
+          [
+            "Ribuan",
+            "1",
+            "1.000"
+          ],
+          [
+            "Ratusan",
+            "3",
+            "300"
+          ],
+          [
+            "Puluhan",
+            "2",
+            "20"
+          ],
+          [
+            "Satuan",
+            "4",
+            "4"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Tiga susunan",
+      "jenis": "lkpd",
+      "isi": "Kerjakan berpasangan dengan kartu nilai.\n1. Susun 3.160 memakai kartu sesedikit mungkin. Tulis susunannya.\n2. Tukar satu ribuan menjadi ratusan. Tulis susunan barunya.\n3. Tukar satu ratusan menjadi puluhan. Tulis susunan barunya.\n4. Isi yang kosong: 3.160 = ... ratusan + ... puluhan.\n5. Apakah bilangannya berubah? Jelaskan.",
+      "kunci": "1. 3 ribuan, 1 ratusan, 6 puluhan.\n2. 2 ribuan, 11 ratusan, 6 puluhan.\n3. 2 ribuan, 10 ratusan, 16 puluhan.\n4. Contoh: 31 ratusan + 6 puluhan.\n5. Tidak berubah, karena setiap pertukaran nilainya sama."
+    },
+    {
+      "judul": "LKPD 2: Detektif bilangan",
+      "jenis": "lkpd",
+      "isi": "Temukan bilangan rahasianya.\n1. Aku punya 5 ribuan, 0 ratusan, 8 puluhan, dan 2 satuan. Siapa aku?\n2. Aku 10 lebih banyak daripada 6.995. Siapa aku?\n3. Aku di antara 7.200 dan 7.300. Angka puluhanku 4, angka satuanku setengahnya. Siapa aku?\n4. Urutkan ketiga bilangan itu dari yang terbesar.\n5. Buat satu teka-teki untuk temanmu.",
+      "kunci": "1. 5.082.\n2. 7.005.\n3. 7.242.\n4. 7.242, 7.005, 5.082.\n5. Jawaban beragam. Minta teman memeriksa apakah jawabannya hanya satu."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "nilai-tempat-1324.svg",
+      "untuk": {
+        "bahan": "Materi: Setiap angka punya tempat"
+      },
+      "alt": "Bilangan 1.324 digambar sebagai 1 kotak ribuan, 3 lembar ratusan, 2 batang puluhan, dan 4 kotak satuan.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

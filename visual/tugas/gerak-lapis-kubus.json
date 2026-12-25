@@ -1,0 +1,28 @@
+{
+  "id": "gerak-lapis-kubus",
+  "judul": "Volume dihitung lapis demi lapis",
+  "prioritas": 2,
+  "bentuk": "animasi-svg",
+  "cocokUntuk": "Coding agent such as Codex",
+  "letak": {
+    "modul": "mat-b-4-luas-volume",
+    "bahan": "Materi: Petak dan kubus"
+  },
+  "lebar": 800,
+  "tinggi": 520,
+  "gerak": "One loop lasts 16 seconds. 0 to 3 s: the first row of 4 cubes appears one by one, label 4. 3 to 6 s: rows two and three appear as whole rows, label 4 x 3 = 12. 6 to 9 s: the second layer lowers gently 60 px onto the first layer, label 2 x 12 = 24. 9 to 14 s: hold. 14 to 15 s: the top layer lifts 60 px to reveal that the hidden cubes are really there, then lowers. 15 to 16 s: fade out.",
+  "prompt": "Show that volume counts every cube, including hidden ones. Isometric view of a box made from unit cubes: 4 long, 3 wide, 2 layers high, cube edge 60 px. Bottom layer in three greys (#F5F5F5 top, #D4D4D4 front, #A3A3A3 side). Top layer in three tints (#FED7AA top, #FDBA74 front, #FB923C side). Every cube has a 1.5 px black outline. Draw cubes back to front so that they overlap correctly. Place the current label under the box in 30 px text. Text allowed: 4, 4 x 3 = 12 and 2 x 12 = 24.",
+  "hindari": [
+    "Any text other than the exact labels given in the prompt",
+    "Colours outside black, white, grey, terracotta #C2410C and its light tint #FDBA74",
+    "Flashing, shaking, bouncing or 3D rotation"
+  ],
+  "syarat": [
+    "Each layer has exactly 12 cubes",
+    "The finished box has 24 cubes and correct overlap",
+    "The lifted layer shows that the bottom layer is complete",
+    "diam.svg shows the finished box with 2 x 12 = 24",
+    "The loop restarts without a flash"
+  ],
+  "alt": "Satu baris berisi 4 kubus, satu lapis berisi 12 kubus, lalu lapis kedua melengkapi balok menjadi 24 kubus."
+}
