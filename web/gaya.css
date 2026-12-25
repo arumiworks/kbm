@@ -85,7 +85,7 @@ th { font-weight: 500; }
 .kartu dl { display: grid; gap: 14px; margin: 16px 0 0; }
 .kartu dt { font-size: 14px; color: var(--tertiary); }
 .kartu dd { margin: 0; }
-.bebas { white-space: pre-line; }
+.bebas { white-space: pre-wrap; }
 figure { margin: 16px 0 0; }
 figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 figcaption { margin-top: 8px; }
