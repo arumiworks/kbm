@@ -1,5 +1,5 @@
 import { z } from 'zod'
-import { DIMENSI, JENJANG, MAPEL, MAPEL_MADRASAH, STATUS, TAHAP, faseDariKelas } from './daftar.ts'
+import { BAHAN, DIMENSI, IFP, JENJANG, LEVEL, MAPEL, MAPEL_MADRASAH, MODE, PENDEKATAN, PRINSIP, STATUS, TAHAP, faseDariKelas } from './daftar.ts'
 
 const kunci = <T extends Record<string, unknown>>(o: T) => Object.keys(o) as [keyof T & string, ...(keyof T & string)[]]
 const teks = z.string().trim().min(3)
@@ -7,6 +7,24 @@ const daftar = z.array(teks).min(1)
 
 export const POLA_VERSI = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/
 const tanggal = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Tulis tanggal sebagai 2026-12-25')
+
+/** Cara mengajar yang dipilih dan alasannya. Boleh kosong hanya di modul lama. */
+const SkemaStrategi = z.strictObject({
+  pendekatan: z.array(z.enum(kunci(PENDEKATAN))).min(1),
+  mode: z.strictObject({ pilihan: z.enum(kunci(MODE)), alasan: teks }),
+  /** cadangan: yang dipakai saat papan mati, rusak, atau tidak ada. */
+  ifp: z.strictObject({ pilihan: z.enum(kunci(IFP)), alasan: teks, cadangan: teks.optional() }),
+  konteksLokal: z.strictObject({
+    provinsi: teks,
+    kabupaten: teks.optional(),
+    budaya: teks,
+    kaitan: teks,
+    /** Cara guru di daerah lain mengganti konteksnya. */
+    padanan: teks,
+  }).optional(),
+  ai: z.strictObject({ alat: teks, kegunaan: teks, batas: teks, tanpaAi: teks }).optional(),
+  riset: z.array(z.strictObject({ id: z.string(), dipakaiUntuk: teks })).default([]),
+})
 
 /** Isi satu versi modul: isi/modul/<id>/versi/<versi>.json */
 export const SkemaIsi = z
@@ -31,7 +49,11 @@ export const SkemaIsi = z
       teknologi: teks,
       alatBahan: daftar,
       topikKbc: teks.optional(),
+      karakteristikMateri: teks.optional(),
+      lintasDisiplin: teks.optional(),
+      miskonsepsi: z.array(z.strictObject({ keliru: teks, luruskan: teks })).min(1).optional(),
     }),
+    strategi: SkemaStrategi.optional(),
     pelaksanaan: z.array(
       z.strictObject({
         judul: teks,
@@ -42,20 +64,31 @@ export const SkemaIsi = z
             kegiatan: teks,
             dibantu: teks.optional(),
             menantang: teks.optional(),
+            prinsip: z.array(z.enum(kunci(PRINSIP))).min(1).optional(),
           }),
         ).min(3),
       }),
     ).min(1),
     evaluasi: z.strictObject({
       formatif: daftar,
-      soal: z.array(z.strictObject({ tujuan: z.string(), pertanyaan: teks, kunci: teks })).min(1),
+      soal: z.array(z.strictObject({ tujuan: z.string(), pertanyaan: teks, kunci: teks, level: z.enum(kunci(LEVEL)).optional(), skor: z.number().int().positive().optional() })).min(1),
       rubrik: z.array(z.strictObject({ kriteria: teks, perluBantuan: teks, cukup: teks, mahir: teks })).min(1),
+      ketuntasan: teks.optional(),
+      observasi: daftar.optional(),
       remedial: daftar,
       pengayaan: daftar,
       refleksiGuru: daftar,
       refleksiMurid: daftar,
     }),
-    bahanAjar: z.array(z.strictObject({ judul: teks, jenis: z.enum(['bacaan', 'lkpd', 'media']), isi: teks })).min(1),
+    bahanAjar: z.array(z.strictObject({
+      judul: teks,
+      jenis: z.enum(kunci(BAHAN)),
+      isi: teks,
+      tabel: z.strictObject({ kepala: z.array(z.string()).min(1), baris: z.array(z.array(z.string())).min(1) }).optional(),
+      /** Khusus komik. */
+      panel: z.array(z.strictObject({ adegan: teks, dialog: z.array(z.strictObject({ siapa: z.string().min(1), kata: z.string().min(1) })) })).min(2).optional(),
+      kunci: teks.optional(),
+    })).min(1),
     gambar: z.array(z.strictObject({
       berkas: z.string().regex(/^[a-z0-9-]+\.(webp|svg)$/, 'Pakai .webp atau .svg dengan nama huruf kecil'),
       alt: teks, sumber: teks, lisensi: teks,
@@ -79,6 +112,13 @@ export const SkemaIsi = z
       if (jumlah !== m.alokasi.menitPerPertemuan)
         salah(['pelaksanaan', i], `Jumlah menit ${jumlah}, seharusnya ${m.alokasi.menitPerPertemuan}`)
     })
+    m.bahanAjar.forEach((b, i) => {
+      if ((b.jenis === 'komik') !== !!b.panel) salah(['bahanAjar', i, 'panel'], 'Panel wajib untuk komik, dan hanya untuk komik')
+      if (b.tabel?.baris.some((r) => r.length !== b.tabel!.kepala.length)) salah(['bahanAjar', i, 'tabel'], 'Jumlah kolom tidak sama dengan kepala tabel')
+    })
+    const s = m.strategi
+    if (s && s.ifp.pilihan !== 'tidak-perlu' && !s.ifp.cadangan) salah(['strategi', 'ifp', 'cadangan'], 'Tulis cadangan kalau papan interaktif dipakai')
+    if (s?.pendekatan.some((p) => p.startsWith('etno') || p === 'budaya-lokal') && !s.konteksLokal) salah(['strategi', 'konteksLokal'], 'Pendekatan budaya butuh konteks lokal')
     const semuaTahap = new Set(m.pelaksanaan.flatMap((p) => p.langkah.map((l) => l.tahap)))
     for (const t of ['memahami', 'mengaplikasi', 'merefleksi'] as const)
       if (!semuaTahap.has(t)) salah(['pelaksanaan'], `Belum ada langkah ${t}`)
@@ -133,9 +173,3 @@ export function urutVersi(a: string, b: string): number {
   for (let i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i]! - y[i]!
   return 0
 }
-
-/** Kunci jawaban tidak pernah keluar lewat API umum. */
-export function tanpaKunci(isi: IsiModul) {
-  return { ...isi, evaluasi: { ...isi.evaluasi, soal: isi.evaluasi.soal.map(({ kunci: _, ...s }) => s) } }
-}
-export type IsiUmum = ReturnType<typeof tanpaKunci>

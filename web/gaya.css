@@ -22,7 +22,7 @@ a { color: inherit; text-underline-offset: 3px; }
 .kepala nav a[aria-current='page'] { background: var(--primary); color: var(--on-primary); }
 main { padding-block: 64px 80px; }
 
-.saring { display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; gap: 16px; margin-top: 48px; }
+.saring { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 48px; }
 .saring label { display: grid; gap: 6px; font-size: 14px; font-weight: 500; }
 .saring :is(input, select) { width: 100%; height: 48px; padding-inline: 14px; border: 1px solid var(--line-strong); border-radius: 4px; background: var(--surface); color: var(--primary); font: inherit; font-size: 16px; font-weight: 400; }
 .hasil { margin-top: 32px; }
@@ -57,6 +57,25 @@ main { padding-block: 64px 80px; }
 .langkah { margin-top: 16px; border-top: 1px solid var(--line); }
 .langkah > div { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 4px 16px; padding-block: 18px; border-bottom: 1px solid var(--line); }
 .langkah p + p { margin-top: 8px; }
+.kunci { margin-top: 6px; padding: 10px 14px; border-left: 2px solid var(--line-strong); background: var(--surface-muted); white-space: pre-line; }
+.kunci b, .kata b { font-weight: 500; }
+.soal > li + li { margin-top: 20px; }
+.soal.ujian { margin-top: 40px; padding-left: 20px; }
+.opsi { list-style: none; padding-left: 0; margin-top: 6px; }
+.komik { list-style: none; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; margin-top: 16px; }
+.komik > li { margin: 0 !important; padding: 16px; border: 1.5px solid var(--primary); border-radius: 4px; }
+.komik .adegan { font-size: 14px; color: var(--secondary); }
+.komik .kata { margin-top: 10px; padding: 8px 12px; border-radius: 8px; background: var(--surface-muted); }
+.komik .kata b { display: block; font-size: 12px; }
+.saring.satu { grid-template-columns: minmax(0, 320px); }
+.artikel { padding-block: 32px; }
+.artikel h2 { max-width: 34em; }
+.artikel h2 + p { margin-top: 8px; max-width: none; }
+.artikel dl { display: grid; gap: 10px; margin: 20px 0 16px; }
+.artikel dl > div { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 2px 16px; }
+.artikel dt { color: var(--tertiary); }
+.artikel dd { margin: 0; max-width: 64ch; }
+.sempit { min-width: 0; max-width: 480px; }
 .gulir { overflow-x: auto; margin-top: 12px; }
 table { width: 100%; border-collapse: collapse; min-width: 560px; }
 th, td { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
@@ -66,7 +85,7 @@ th { font-weight: 500; }
 .kartu dl { display: grid; gap: 14px; margin: 16px 0 0; }
 .kartu dt { font-size: 14px; color: var(--tertiary); }
 .kartu dd { margin: 0; }
-.bebas { white-space: pre-line; }
+.bebas { white-space: pre-wrap; }
 figure { margin: 16px 0 0; }
 figure img { display: block; max-width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
 figcaption { margin-top: 8px; }
@@ -78,8 +97,9 @@ figcaption { margin-top: 8px; }
 @media (max-width: 600px) {
   main { padding-block: 40px 64px; }
   .saring > :first-child { grid-column: 1 / -1; }
-  .saring > :last-child { grid-column: 1 / -1; }
-  .baris { grid-template-columns: minmax(0, 1fr); }
+  .baris, .artikel dl > div { grid-template-columns: minmax(0, 1fr); }
+  .kepala .wadah { flex-wrap: wrap; gap: 0 16px; padding-block: 8px; }
+  .kepala nav { width: 100%; margin-inline: -12px; gap: 0; }
   .langkah > div { grid-template-columns: minmax(0, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition-duration: 1ms !important; } }

@@ -3,9 +3,11 @@ import { ambilBahan } from './bahan.ts'
 import type { RahasiaB2 } from './bahan.ts'
 import { HTTPException } from 'hono/http-exception'
 import { z } from 'zod'
-import { JENJANG, MAPEL } from '../skema/daftar.ts'
-import { POLA_VERSI, tanpaKunci } from '../skema/modul.ts'
+import { JENJANG, MAPEL, MODE, PENDEKATAN, TEMA } from '../skema/daftar.ts'
+import { POLA_VERSI } from '../skema/modul.ts'
 import type { IsiModul } from '../skema/modul.ts'
+import type { Riset } from '../skema/riset.ts'
+import type { Ujian } from '../skema/ujian.ts'
 
 type Ikatan = { Bindings: { DB: D1Database } & RahasiaB2 }
 
@@ -16,12 +18,14 @@ const Saring = z.object({
   mapel: z.preprocess(kosongJadiHilang, z.enum(Object.keys(MAPEL) as [string, ...string[]]).optional()),
   kelas: z.preprocess(kosongJadiHilang, z.coerce.number().int().min(1).max(9).optional()),
   cari: z.preprocess(kosongJadiHilang, z.string().trim().max(80).optional()),
+  mode: z.preprocess(kosongJadiHilang, z.enum(Object.keys(MODE) as [string, ...string[]]).optional()),
+  pendekatan: z.preprocess(kosongJadiHilang, z.enum(Object.keys(PENDEKATAN) as [string, ...string[]]).optional()),
   halaman: z.preprocess(kosongJadiHilang, z.coerce.number().int().min(1).max(1000).default(1)),
 })
 
-const KOLOM_MODUL = 'id, judul, ringkasan, mapel, kelas, fase, jenjang, pertemuan, status, versi, diperbarui'
-type BarisModul = Record<'id' | 'judul' | 'ringkasan' | 'mapel' | 'fase' | 'jenjang' | 'status' | 'versi' | 'diperbarui', string> & { kelas: number; pertemuan: number }
-const rapikan = (m: BarisModul) => ({ ...m, jenjang: JSON.parse(m.jenjang) as string[] })
+const KOLOM_MODUL = 'id, judul, ringkasan, mapel, kelas, fase, jenjang, pertemuan, status, versi, diperbarui, mode, pendekatan, daerah'
+type BarisModul = Record<'id' | 'judul' | 'ringkasan' | 'mapel' | 'fase' | 'jenjang' | 'status' | 'versi' | 'diperbarui' | 'pendekatan', string> & { mode: string | null; daerah: string | null; kelas: number; pertemuan: number }
+const rapikan = (m: BarisModul) => ({ ...m, jenjang: JSON.parse(m.jenjang) as string[], pendekatan: JSON.parse(m.pendekatan) as string[] })
 
 const v1 = new Hono<Ikatan>()
 
@@ -40,11 +44,13 @@ v1.get('/modul', async (c) => {
   const isi: (string | number)[] = []
   if (s.kelas) syarat.push('kelas = ?'), isi.push(s.kelas)
   if (s.mapel) syarat.push('mapel = ?'), isi.push(s.mapel)
+  if (s.mode) syarat.push('mode = ?'), isi.push(s.mode)
+  if (s.pendekatan) syarat.push('EXISTS (SELECT 1 FROM json_each(modul.pendekatan) WHERE value = ?)'), isi.push(s.pendekatan)
   if (s.jenjang) syarat.push('EXISTS (SELECT 1 FROM json_each(modul.jenjang) WHERE value = ?)'), isi.push(s.jenjang)
   if (s.cari) {
     const pola = `%${s.cari.replace(/[\\%_]/g, '\\$&')}%`
-    syarat.push("(judul LIKE ? ESCAPE '\\' OR ringkasan LIKE ? ESCAPE '\\')")
-    isi.push(pola, pola)
+    syarat.push("(judul LIKE ? ESCAPE '\\' OR ringkasan LIKE ? ESCAPE '\\' OR daerah LIKE ? ESCAPE '\\')")
+    isi.push(pola, pola, pola)
   }
   const di = syarat.join(' AND ')
   const [daftar, jumlah] = await c.env.DB.batch([
@@ -69,7 +75,7 @@ const ambil = async (db: D1Database, id: string, versi?: string) => {
   const baris = v!.results[0] as { isi: string; versi: string } | undefined
   if (!baris) throw new HTTPException(404, { message: `Versi ${versi} tidak ada.` })
   const { isi, ...rincian } = baris
-  return { ...rapikan(m), versiTerbaru: m.versi, ...rincian, acuan: a!.results, isi: tanpaKunci(JSON.parse(isi) as IsiModul) }
+  return { ...rapikan(m), versiTerbaru: m.versi, ...rincian, acuan: a!.results, isi: JSON.parse(isi) as IsiModul }
 }
 
 v1.get('/modul/:id', async (c) => c.json(await ambil(c.env.DB, c.req.param('id'))))
@@ -93,6 +99,34 @@ v1.get('/acuan', async (c) => {
     'SELECT id, judul, jenis, tahun, digantikan_oleh AS digantikanOleh, catatan, (SELECT count(*) FROM modul_acuan WHERE acuan_id = acuan.id) AS dipakaiModul FROM acuan ORDER BY tahun DESC, id',
   ).all()
   return c.json({ acuan: results })
+})
+
+v1.get('/riset', async (c) => {
+  const tema = c.req.query('tema') || undefined
+  if (tema && !Object.hasOwn(TEMA, tema)) throw new HTTPException(400, { message: 'Tema ini tidak dikenal.' })
+  const syarat = tema ? 'WHERE EXISTS (SELECT 1 FROM json_each(riset.tema) WHERE value = ?)' : ''
+  const [r, m] = await c.env.DB.batch([
+    c.env.DB.prepare(`SELECT isi FROM riset ${syarat} ORDER BY terbit DESC, id`).bind(...(tema ? [tema] : [])),
+    c.env.DB.prepare("SELECT mr.riset_id AS riset, m.id, m.judul FROM modul_riset mr JOIN modul m ON m.id = mr.modul_id WHERE m.status <> 'arsip' ORDER BY m.judul"),
+  ])
+  const pemakai = m!.results as { riset: string; id: string; judul: string }[]
+  return c.json({
+    riset: (r!.results as { isi: string }[]).map((b) => {
+      const isi = JSON.parse(b.isi) as Riset
+      return { ...isi, modul: pemakai.filter((p) => p.riset === isi.id).map(({ id, judul }) => ({ id, judul })) }
+    }),
+  })
+})
+
+v1.get('/ujian', async (c) => {
+  const { results } = await c.env.DB.prepare('SELECT isi FROM ujian ORDER BY kelas, mapel, id').all<{ isi: string }>()
+  return c.json({ ujian: results.map((b) => { const { soal, ...u } = JSON.parse(b.isi) as Ujian; return { ...u, jumlahSoal: soal.length } }) })
+})
+
+v1.get('/ujian/:id', async (c) => {
+  const b = await c.env.DB.prepare('SELECT isi FROM ujian WHERE id = ?').bind(c.req.param('id')).first<{ isi: string }>()
+  if (!b) throw new HTTPException(404, { message: 'Paket ujian ini tidak ada.' })
+  return c.json(JSON.parse(b.isi) as Ujian)
 })
 
 const app = new Hono<Ikatan>()

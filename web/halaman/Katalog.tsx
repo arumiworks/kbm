@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
-import { JENJANG, MAPEL } from '../../skema/daftar.ts'
+import { JENJANG, MAPEL, MODE, PENDEKATAN } from '../../skema/daftar.ts'
 import { useApi } from '../data.ts'
 import type { DaftarModul } from '../data.ts'
 import { Keadaan, Memuat, TandaModul } from '../komponen/Dasar.tsx'
@@ -42,10 +42,12 @@ export function Katalog() {
     <>
       <h1>Modul ajar siap dipakai. <span className="dua">Dari persiapan sampai tindak lanjut.</span></h1>
       <form className="saring" role="search" onSubmit={(e) => e.preventDefault()}>
-        <label>Cari modul<input type="search" value={kata} placeholder="Contoh: pecahan" maxLength={80} onChange={(e) => setKata(e.target.value)} /></label>
+        <label>Cari modul atau daerah<input type="search" value={kata} placeholder="Contoh: pecahan atau Jepara" maxLength={80} onChange={(e) => setKata(e.target.value)} /></label>
         {pilih('jenjang', 'Jenjang', 'Semua jenjang', Object.entries(JENJANG))}
         {pilih('kelas', 'Kelas', 'Semua kelas', Array.from({ length: 9 }, (_, i) => [String(i + 1), `Kelas ${i + 1}`]))}
         {pilih('mapel', 'Mata pelajaran', 'Semua mata pelajaran', Object.entries(MAPEL))}
+        {pilih('pendekatan', 'Pendekatan', 'Semua pendekatan', Object.entries(PENDEKATAN))}
+        {pilih('mode', 'Perangkat murid', 'Semua pilihan', Object.entries(MODE))}
       </form>
       <div className="hasil">
         {galat ? (
@@ -65,7 +67,7 @@ export function Katalog() {
                       <h2>{m.judul}. <span className="dua">{m.ringkasan}</span></h2>
                       <TandaModul jenjang={m.jenjang} status={m.status} />
                     </div>
-                    <p className="kecil angka">{MAPEL[m.mapel]}, kelas {m.kelas}<br />Versi {m.versi}</p>
+                    <p className="kecil angka">{MAPEL[m.mapel]}, kelas {m.kelas}<br />Versi {m.versi}{m.daerah && <><br />{m.daerah}</>}</p>
                   </Link>
                 </li>
               ))}

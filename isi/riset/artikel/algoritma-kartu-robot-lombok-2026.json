@@ -1,0 +1,34 @@
+{
+  "id": "algoritma-kartu-robot-lombok-2026",
+  "judul": "Pengembangan bahan ajar Informatika terpadu berbasis aktivitas algoritma untuk kelas VIII SMP Unggulan Hamzanwadi",
+  "penulis": [
+    "Ainul Lutfi",
+    "Nunung Ariandani",
+    "Mita Aryani",
+    "Rasyid Hardi Wirasasmita",
+    "Farihatun Aini"
+  ],
+  "jurnal": "Jurnal Teknologi Informasi dan Komunikasi dalam Pendidikan, 13(2), 110-119",
+  "jenis": "jurnal",
+  "terbit": "2026-12",
+  "doi": "10.24114/jtikp.v13i2.78038",
+  "alamat": "https://jurnal.unimed.ac.id/2012/index.php/teknologi/article/view/78038/131429",
+  "tema": [
+    "unplugged"
+  ],
+  "mapel": [
+    "informatika",
+    "kka"
+  ],
+  "daerah": "Kabupaten Lombok Timur, Nusa Tenggara Barat",
+  "metode": "Penelitian pengembangan, model ADDIE",
+  "subjek": "16 murid dalam 4 kelompok dan satu guru Informatika",
+  "temuan": "Urutannya kartu perintah dan papan 5 x 5 tanpa komputer, lalu pseudocode, lalu program blok.",
+  "batasan": "Validitas, kepraktisan, dan pengaruhnya belum diuji. Judul di sini diringkas.",
+  "pemakaian": "Tiru urutannya: kertas dulu, tulisan langkah, baru komputer.",
+  "kekuatan": "awal",
+  "dicek": {
+    "tanggal": "2026-12-25",
+    "lewat": "naskah lengkap"
+  }
+}

@@ -6,6 +6,8 @@ import './cetak.css'
 import { Acuan } from './halaman/Acuan.tsx'
 import { Cetak } from './halaman/Cetak.tsx'
 import { Katalog } from './halaman/Katalog.tsx'
+import { DaftarUjian, Ujian } from './halaman/Ujian.tsx'
+import { Riset } from './halaman/Riset.tsx'
 import { Modul } from './halaman/Modul.tsx'
 
 /** key membuat tab dan isi mulai lagi saat modul atau versinya berganti. */
@@ -20,13 +22,16 @@ createRoot(document.getElementById('akar')!).render(
       <header className="kepala">
         <div className="wadah">
           <Link className="logo" to="/">Pusat Modul</Link>
-          <nav aria-label="Menu utama"><NavLink to="/" end>Katalog</NavLink><NavLink to="/acuan">Acuan</NavLink></nav>
+          <nav aria-label="Menu utama"><NavLink to="/" end>Katalog</NavLink><NavLink to="/ujian">Ujian</NavLink><NavLink to="/riset">Riset</NavLink><NavLink to="/acuan">Acuan</NavLink></nav>
         </div>
       </header>
       <main className="wadah">
         <Routes>
           <Route path="/" element={<Katalog />} />
           <Route path="/acuan" element={<Acuan />} />
+          <Route path="/ujian" element={<DaftarUjian />} />
+          <Route path="/ujian/:id" element={<Ujian />} />
+          <Route path="/riset" element={<Riset />} />
           <Route path="/modul/:id" element={<ModulBaru />} />
           <Route path="/modul/:id/versi/:versi" element={<ModulBaru />} />
           <Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} />

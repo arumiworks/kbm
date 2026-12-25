@@ -289,6 +289,9 @@ Istilah yang dipakai di antarmuka:
 | modul | Satu paket rencana, bahan, dan evaluasi | modul ajar digital, konten, materi |
 | versi | Isi modul pada satu waktu, misalnya 1.0.0 | revisi, rilis |
 | acuan | Capaian atau peraturan yang dipakai modul | regulasi, referensi |
+| riset | Ringkasan artikel jurnal dan cara memakainya | literatur, paper |
+| tanpa perangkat | Kegiatan unplugged | unplugged, plugged |
+| papan interaktif (IFP) | Papan digital di kelas | smartboard, panel |
 | murid | Orang yang belajar | siswa, peserta didik |
 | penulis, peninjau | Pembuat modul, guru yang memeriksanya | author, reviewer, editor |
 

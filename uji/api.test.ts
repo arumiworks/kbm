@@ -9,17 +9,20 @@ const ambil = async (jalur: string) => {
 }
 
 describe('katalog', () => {
-  it('menampilkan ketiga modul contoh', async () => {
+  it('menampilkan semua modul contoh', async () => {
     const { r, isi } = await ambil('/modul')
     expect(r.status).toBe(200)
-    expect(isi.jumlah).toBe(3)
-    expect(isi.modul.map((m: any) => m.id)).toEqual(['mat-b-4-pecahan-senilai', 'fikih-d-7-wudu', 'ipa-d-7-suhu'])
+    expect(isi.jumlah).toBe(4)
+    expect(isi.modul.map((m: any) => m.id)).toEqual(['mat-b-4-pecahan-senilai', 'fikih-d-7-wudu', 'informatika-d-7-pola-tenun', 'ipa-d-7-suhu'])
   })
   it('menyaring menurut jenjang, kelas, dan kata', async () => {
-    expect((await ambil('/modul?jenjang=mts')).isi.jumlah).toBe(2)
-    expect((await ambil('/modul?jenjang=smp')).isi.jumlah).toBe(1)
+    expect((await ambil('/modul?jenjang=mts')).isi.jumlah).toBe(3)
+    expect((await ambil('/modul?jenjang=smp')).isi.jumlah).toBe(2)
     expect((await ambil('/modul?kelas=4&mapel=mat&cari=')).isi.jumlah).toBe(1)
     expect((await ambil('/modul?cari=WUDU')).isi.jumlah).toBe(1)
+    expect((await ambil('/modul?cari=jepara')).isi.modul[0].daerah).toBe('Kabupaten Jepara')
+    expect((await ambil('/modul?pendekatan=etnomatematika&mode=unplugged')).isi.jumlah).toBe(1)
+    expect((await ambil('/modul?mode=plugged')).isi.jumlah).toBe(0)
     expect((await ambil('/modul?cari=%25')).isi.jumlah).toBe(0)
   })
   it('menolak saringan yang salah', async () => {
@@ -37,13 +40,9 @@ describe('modul', () => {
     expect(isi.acuan).toHaveLength(3)
     expect(isi.isi.pelaksanaan).toHaveLength(2)
   })
-  it('tidak pernah mengirim kunci jawaban', async () => {
-    for (const id of ['mat-b-4-pecahan-senilai', 'ipa-d-7-suhu', 'fikih-d-7-wudu'])
-      for (const jalur of [`/modul/${id}`, `/modul/${id}/versi/1.0.0`]) {
-        const { isi } = await ambil(jalur)
-        expect(isi.isi.evaluasi.soal.length).toBeGreaterThan(0)
-        for (const s of isi.isi.evaluasi.soal) expect(Object.keys(s).sort()).toEqual(['pertanyaan', 'tujuan'])
-      }
+  it('menyertakan kunci jawaban', async () => {
+    const { isi } = await ambil('/modul/mat-b-4-pecahan-senilai')
+    for (const s of isi.isi.evaluasi.soal) expect(s.kunci.length).toBeGreaterThan(0)
   })
   it('memberi riwayat dan pesan yang jelas saat tidak ada', async () => {
     expect((await ambil('/modul/ipa-d-7-suhu/versi')).isi.versi).toHaveLength(1)
@@ -57,7 +56,23 @@ describe('modul', () => {
 
 it('mendaftar acuan beserta jumlah pemakainya', async () => {
   const { isi } = await ambil('/acuan')
-  expect(isi.acuan.find((a: any) => a.id === 'standar-proses-1-2026').dipakaiModul).toBe(3)
+  expect(isi.acuan.find((a: any) => a.id === 'standar-proses-1-2026').dipakaiModul).toBe(4)
+})
+
+it('memberi riset menurut tema beserta modul pemakainya', async () => {
+  const { isi } = await ambil('/riset?tema=etnomatematika')
+  expect(isi.riset.map((r: any) => r.id)).toEqual(['etnomatematika-tenun-troso-2026'])
+  expect(isi.riset[0].modul).toEqual([{ id: 'informatika-d-7-pola-tenun', judul: 'Kode di balik tenun Troso' }])
+  expect((await ambil('/riset')).isi.riset).toHaveLength(13)
+  expect((await ambil('/riset?tema=constructor')).r.status).toBe(400)
+})
+
+it('memberi paket ujian lengkap dengan kunci', async () => {
+  const { isi } = await ambil('/ujian')
+  expect(isi.ujian[0]).toMatchObject({ id: 'mat-b-4-ulangan-pecahan', jumlahSoal: 5 })
+  expect(isi.ujian[0].soal).toBeUndefined()
+  expect((await ambil('/ujian/mat-b-4-ulangan-pecahan')).isi.soal[0].kunci).toBe('B')
+  expect((await ambil('/ujian/tidak-ada')).r.status).toBe(404)
 })
 
 describe('gambar dari B2', () => {

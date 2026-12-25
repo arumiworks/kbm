@@ -5,17 +5,22 @@ const teks = z.string().trim().min(3)
 const kunci = <T extends object>(o: T) => Object.keys(o) as [keyof T & string, ...(keyof T & string)[]]
 const dasar = { tujuan: teks, pertanyaan: teks, skor: z.number().positive() }
 
-/** Satu paket soal ujian: isi/ujian/<id>.json. Tidak dikirim ke D1, API, atau halaman. */
+export const STATUS_UJIAN = { draf: 'Draf', contoh: 'Contoh, belum ditinjau guru', siap: 'Siap dipakai' } as const
+export const JENIS_UJIAN = {
+  harian: 'Ulangan harian', 'tengah-semester': 'Tengah semester', 'akhir-semester': 'Akhir semester', 'akhir-jenjang': 'Akhir jenjang',
+} as const
+
+/** Satu paket soal ujian: isi/ujian/<id>.json. Draf hanya ada di repositori. */
 export const SkemaUjian = z
   .strictObject({
     id: z.string().regex(/^[a-z]+-[a-d]-[1-9]-[a-z0-9]+(-[a-z0-9]+)*$/, 'Pola id: mapel-fase-kelas-nama'),
     judul: teks,
-    jenis: z.enum(['harian', 'tengah-semester', 'akhir-semester', 'akhir-jenjang']),
+    jenis: z.enum(kunci(JENIS_UJIAN)),
     mapel: z.enum(kunci(MAPEL)),
     jenjang: z.array(z.enum(kunci(JENJANG))).min(1),
     kelas: z.number().int().min(1).max(9),
     menit: z.number().int().min(10).max(240),
-    status: z.enum(['draf', 'siap']),
+    status: z.enum(kunci(STATUS_UJIAN)),
     penulis: teks,
     peninjau: teks.nullable(),
     modul: z.array(z.string()).default([]),

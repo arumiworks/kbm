@@ -1,17 +1,18 @@
 import { useEffect, useState } from 'react'
 import type { Status } from '../skema/daftar.ts'
-import type { IsiUmum } from '../skema/modul.ts'
+import type { IsiModul } from '../skema/modul.ts'
 
 export type RingkasModul = {
   id: string; judul: string; ringkasan: string; mapel: keyof typeof import('../skema/daftar.ts').MAPEL
   kelas: number; fase: string; jenjang: (keyof typeof import('../skema/daftar.ts').JENJANG)[]
   pertemuan: number; status: Status; versi: string; diperbarui: string
+  mode: keyof typeof import('../skema/daftar.ts').MODE | null; pendekatan: (keyof typeof import('../skema/daftar.ts').PENDEKATAN)[]; daerah: string | null
 }
 export type DaftarModul = { modul: RingkasModul[]; jumlah: number; halaman: number; perHalaman: number }
 export type AcuanRingkas = { id: string; judul: string; tahun: number; digantikanOleh: string | null }
 export type ModulLengkap = RingkasModul & {
   versiTerbaru: string; tanggal: string; catatan: string; penulis: string; peninjau: string | null
-  acuan: AcuanRingkas[]; isi: IsiUmum
+  acuan: AcuanRingkas[]; isi: IsiModul
 }
 export type Riwayat = { versi: { versi: string; tanggal: string; catatan: string; penulis: string; peninjau: string | null }[] }
 

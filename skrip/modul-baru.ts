@@ -29,6 +29,10 @@ const isi = {
     capaian: '', tujuan: [{ id: 'T1', teks: '' }], prasyarat: [''], asesmenAwal: [''], dimensi: [],
     praktikPedagogis: '', kemitraan: '', lingkungan: '', teknologi: '', alatBahan: [''],
   },
+  strategi: {
+    pendekatan: [], mode: { pilihan: 'unplugged', alasan: '' }, ifp: { pilihan: 'tidak-perlu', alasan: '' },
+    konteksLokal: { provinsi: '', kabupaten: '', budaya: '', kaitan: '', padanan: '' }, riset: [],
+  },
   pelaksanaan: [{ judul: '', langkah: ['pembuka', 'memahami', 'mengaplikasi', 'merefleksi', 'penutup'].map(langkah) }],
   evaluasi: {
     formatif: [''], soal: [{ tujuan: 'T1', pertanyaan: '', kunci: '' }],

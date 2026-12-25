@@ -1,7 +1,7 @@
 /** Susunan dokumen cetak. Menambah format atau mengubah urutannya cukup di sini. */
 export type Bagian =
   | 'capaian' | 'tujuan' | 'kesiapan' | 'dimensi' | 'kbc' | 'kerangka' | 'alat'
-  | 'langkah' | 'langkah-lengkap' | 'penilaian' | 'rubrik' | 'tindak-lanjut' | 'refleksi' | 'bahan'
+  | 'langkah' | 'langkah-lengkap' | 'penilaian' | 'rubrik' | 'tindak-lanjut' | 'refleksi' | 'bahan' | 'strategi' | 'materi' | 'kunci'
 
 type Format = { nama: string; panjang: string; keterangan: string; bagian: Bagian[] }
 
@@ -15,14 +15,14 @@ export const FORMAT = {
   rpm: {
     nama: 'RPM',
     panjang: 'Rencana Pembelajaran Mendalam',
-    keterangan: 'Ditambah dimensi profil lulusan, kerangka pembelajaran, rubrik, dan lampiran bahan ajar.',
-    bagian: ['kesiapan', 'dimensi', 'kbc', 'capaian', 'tujuan', 'kerangka', 'langkah-lengkap', 'penilaian', 'rubrik', 'tindak-lanjut', 'bahan'],
+    keterangan: 'Ditambah dimensi profil lulusan, kerangka pembelajaran, strategi, rubrik, lampiran bahan ajar, dan kunci.',
+    bagian: ['kesiapan', 'materi', 'dimensi', 'kbc', 'capaian', 'tujuan', 'kerangka', 'strategi', 'langkah-lengkap', 'penilaian', 'rubrik', 'tindak-lanjut', 'bahan', 'kunci'],
   },
   'modul-ajar': {
     nama: 'Modul ajar',
     panjang: 'Modul Ajar',
     keterangan: 'Paling lengkap, ditambah daftar alat dan lembar refleksi.',
-    bagian: ['capaian', 'tujuan', 'dimensi', 'kbc', 'kesiapan', 'alat', 'kerangka', 'langkah-lengkap', 'penilaian', 'rubrik', 'tindak-lanjut', 'refleksi', 'bahan'],
+    bagian: ['capaian', 'tujuan', 'dimensi', 'kbc', 'kesiapan', 'materi', 'alat', 'kerangka', 'strategi', 'langkah-lengkap', 'penilaian', 'rubrik', 'tindak-lanjut', 'refleksi', 'bahan', 'kunci'],
   },
 } as const satisfies Record<string, Format>
 export type KodeFormat = keyof typeof FORMAT
