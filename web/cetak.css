@@ -22,7 +22,8 @@
 .lihat-pdf { width: 100%; height: min(85vh, 1100px); border: 1px solid var(--line); border-radius: 8px; background: var(--surface-muted); }
 .alat-cetak details > :is(section, .gulir, label, button) { margin-block: 0 24px; }
 .alat-cetak details .gulir { overflow-x: auto; }
-.atur-topik { list-style: none; padding: 0; margin-top: 8px; border-top: 1px solid var(--line); }
+.alat-cetak details + details { margin-top: -25px; }
+.atur-topik { max-width: 760px; list-style: none; padding: 0; margin-top: 8px; border-top: 1px solid var(--line); }
 .atur-topik li { display: grid; grid-template-columns: minmax(0, 1fr) auto auto auto; align-items: center; gap: 8px; max-width: 760px; padding-block: 10px; border-bottom: 1px solid var(--line); }
 .atur-topik .tombol { min-height: 44px; padding-inline: 14px; font-size: 14px; }
 .atur-topik .tombol:disabled { opacity: 0.4; cursor: default; }
