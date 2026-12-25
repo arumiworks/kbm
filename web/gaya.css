@@ -83,6 +83,9 @@ main { padding-block: 64px 80px; }
 .peta { min-width: 0; margin-top: 16px; }
 .peta :is(th, td):not(:first-child) { width: 104px; }
 .peta td a { display: block; min-height: 44px; margin-block: -10px; padding-block: 10px; font-variant-numeric: tabular-nums; }
+.peta td.rencana { width: auto; white-space: nowrap; }
+.peta td.rencana a { display: inline-block; padding-inline: 8px; }
+.peta td.rencana a:first-child { margin-left: -8px; }
 .peta .ada { font-weight: 600; }
 .dasar { max-width: 760px; }
 .dasar p { margin-top: 12px; }

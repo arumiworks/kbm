@@ -1,16 +1,17 @@
 import type { Content, TableCell, TDocumentDefinitions } from 'pdfmake/interfaces'
 import { JENJANG, faseDariKelas } from '../../skema/daftar.ts'
-import type { Jenjang } from '../../skema/daftar.ts'
+import type { Jenjang, KodeMapel } from '../../skema/daftar.ts'
 import type { Capaian } from '../../skema/capaian.ts'
 import { KERTAS } from '../../skema/format.ts'
 import type { KodeKertas } from '../../skema/format.ts'
 import { BULAN, MINGGU_SEBULAN, RENCANA, bagiMinggu, jumlahMinggu, totalJp } from '../../skema/rencana.ts'
 import type { BarisRencana, Kalender, KodeRencana, Semester } from '../../skema/rencana.ts'
+import { sebutanGuru } from '../../skema/pengajar.ts'
 import { ABU, GARIS, GAYA, LATAR, MM, PINGGIR, TITIK, alinea, kotak, tabel, tabelIdentitas, tandaTangan, tebal } from './dokumen.ts'
 import type { Identitas } from './dokumen.ts'
 
 export type BahanRencana = {
-  id: string; nama: string; kelas: number; jenjang: Jenjang[]; cabang?: string
+  id: string; nama: string; mapel: KodeMapel; kelas: number; jenjang: Jenjang[]; cabang?: string
   capaian: Capaian['capaian']; naskah: string[]
   baris: BarisRencana[]
   /** Semua kelas dalam satu fase, untuk ATP. */
@@ -138,7 +139,7 @@ export function susunRencanaPdf(r: BahanRencana, kode: KodeRencana, semester: Se
             [['Penyusun', d.guru || TITIK], ['Jenjang', r.jenjang.map((j) => JENJANG[j]).join('/')]],
           ]),
       ...badan.isi,
-      { unbreakable: true, stack: [...badan.ekor, tandaTangan(d, r.jenjang, kode === 'atp' ? 52 : 40), sumber] },
+      { unbreakable: true, stack: [...badan.ekor, tandaTangan(d, r.jenjang, sebutanGuru(r.mapel, r.kelas, d), kode === 'atp' ? 52 : 40), sumber] },
     ],
   }
 }

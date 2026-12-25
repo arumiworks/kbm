@@ -35,6 +35,14 @@ describe('katalog', () => {
     expect((await ambil('/modul?mode=plugged')).isi.jumlah).toBe(0)
     expect((await ambil('/modul?cari=%25')).isi.jumlah).toBe(0)
   })
+  it('membedakan guru kelas, guru mapel SD, dan guru mapel SMP', async () => {
+    const jumlah = async (p: string) => (await ambil(`/modul?pengajar=${p}`)).isi
+    const [kelas, dasar, menengah] = [await jumlah('guru-kelas'), await jumlah('guru-mapel-dasar'), await jumlah('guru-mapel-menengah')]
+    expect(kelas.jumlah + dasar.jumlah + menengah.jumlah).toBe(meta.length)
+    expect(kelas.modul.every((m: any) => m.kelas <= 6 && m.mapel === 'mat')).toBe(true)
+    expect(menengah.jumlah).toBe(isiModul.filter((m) => m.kelas > 6).length)
+    expect((await ambil('/modul?pengajar=siapa')).r.status).toBe(400)
+  })
   it('menolak saringan yang salah', async () => {
     expect((await ambil('/modul?kelas=12')).r.status).toBe(400)
     expect((await ambil('/modul?jenjang=sma')).r.status).toBe(400)

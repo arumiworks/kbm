@@ -1,17 +1,18 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
 import { JENJANG, STATUS, faseDariKelas } from '../../skema/daftar.ts'
-import type { Jenjang, Status } from '../../skema/daftar.ts'
+import type { Jenjang, KodeMapel, Status } from '../../skema/daftar.ts'
 import { JENIS_CATATAN } from '../../skema/capaian.ts'
 import type { Capaian } from '../../skema/capaian.ts'
 import { JENIS_MAPEL } from '../../skema/peta.ts'
 import type { Topik } from '../../skema/peta.ts'
+import { INGGRIS_GURU_KELAS, pengajarUntuk, sebutanGuru, tahunPelajaran } from '../../skema/pengajar.ts'
 import { RENCANA } from '../../skema/rencana.ts'
 import { useApi } from '../data.ts'
 import { Keadaan, Memuat } from '../komponen/Dasar.tsx'
 import { Pilih } from '../komponen/Pilih.tsx'
 
-type Baris = { id: string; kode: string; nama: string; jenis: keyof typeof JENIS_MAPEL; kelas: number; jenjang: Jenjang[]; dikurasi: boolean; jumlah: number }
+type Baris = { id: string; kode: string; nama: string; mapel: KodeMapel; jenis: keyof typeof JENIS_MAPEL; kelas: number; jenjang: Jenjang[]; dikurasi: boolean; jumlah: number }
 type Isian = Baris & { terisi: number; terbit: number }
 export type RinciPeta = Rinci
 type Butir = Capaian['capaian'][number]
@@ -19,27 +20,43 @@ type Rinci = Baris & { jamResmi: number | null; naskah: string[]; capaian: Butir
 
 const PILIHAN = Object.fromEntries(Object.entries(JENJANG).map(([k, nama]) => [k, { nama }])) as Record<Jenjang, { nama: string }>
 
+const SEBAGAI = { semua: { nama: 'Semua' }, kelas: { nama: 'Guru kelas' }, mapel: { nama: 'Guru mapel' } } as const
+const KELAS_DASAR = Object.fromEntries([1, 2, 3, 4, 5, 6].map((k) => [`k${k}`, { nama: String(k) }])) as Record<string, { nama: string }>
+
 export function DaftarPeta() {
   const [saring, setSaring] = useSearchParams()
   const diminta = saring.get('jenjang') ?? ''
   const jenjang = (Object.hasOwn(JENJANG, diminta) ? diminta : 'sd') as Jenjang
   const { data, galat, lama, cobaLagi } = useApi<{ peta: Isian[] }>('/peta')
   useEffect(() => { document.title = 'Peta kurikulum | Pusat Modul' }, [])
-  const baris = data?.peta.filter((p) => p.jenjang.includes(jenjang)) ?? []
+  const dasar = jenjang === 'sd' || jenjang === 'mi'
+  const peran = saring.get('sebagai') ?? ''
+  const sebagai = (dasar && Object.hasOwn(SEBAGAI, peran) ? peran : 'semua') as keyof typeof SEBAGAI
+  const kelasku = Math.min(6, Math.max(1, Math.trunc(Number(saring.get('kelas'))) || 1))
+  const tahun = tahunPelajaran()
+  const cocok = (p: Isian) => sebagai === 'semua' || (pengajarUntuk(p.mapel, p.kelas, tahun) === 'guru-kelas' ? sebagai === 'kelas' && p.kelas === kelasku : sebagai === 'mapel')
+  const ubah = (isi: Record<string, string>) => setSaring((s) => { const baru = new URLSearchParams(s); for (const [k, v] of Object.entries(isi)) baru.set(k, v); return baru }, { replace: true })
+  const baris = data?.peta.filter((p) => p.jenjang.includes(jenjang) && cocok(p)) ?? []
   const kelas = [...new Set(baris.map((b) => b.kelas))].sort()
   const mapel = [...new Map(baris.map((b) => [b.kode, b])).values()]
   const jumlah = baris.reduce((n, b) => n + b.jumlah, 0), terisi = baris.reduce((n, b) => n + b.terisi, 0)
   return (
     <>
       <h1>Peta kurikulum. <span className="dua">Topik yang sudah dan belum punya modul.</span></h1>
-      <div style={{ marginTop: 32 }}><Pilih judul="Jenjang" nama="jenjang" nilai={jenjang} isi={PILIHAN} ubah={(j) => setSaring({ jenjang: j }, { replace: true })} /></div>
+      <div className="pilihan" style={{ marginTop: 32 }}>
+        <Pilih judul="Jenjang" nama="jenjang" nilai={jenjang} isi={PILIHAN} ubah={(j) => ubah({ jenjang: j })} />
+        {dasar && <Pilih judul="Mengajar sebagai" nama="sebagai" nilai={sebagai} isi={SEBAGAI} ubah={(s) => ubah({ sebagai: s })} />}
+        {sebagai === 'kelas' && <Pilih judul="Kelas" nama="kelas" nilai={`k${kelasku}`} isi={KELAS_DASAR} ubah={(k) => ubah({ kelas: k.slice(1) })} />}
+      </div>
+      {sebagai === 'kelas' && <p style={{ marginTop: 16 }}>Semua mata pelajaran yang biasanya kamu ajarkan di kelas {kelasku}, beserta rencana setahunnya.</p>}
+      {sebagai === 'mapel' && <p style={{ marginTop: 16 }}>PJOK dan agama diajarkan guru mapel di semua kelas.{tahun < INGGRIS_GURU_KELAS && ` Bahasa Inggris juga, sampai tahun pelajaran ${INGGRIS_GURU_KELAS - 1}/${INGGRIS_GURU_KELAS} selesai. Sesudah itu guru kelas yang mengajarkannya.`}</p>}
       <div className="hasil">
         {galat ? <Keadaan judul="Peta belum bisa dimuat" tindakan={{ label: 'Coba lagi', jalankan: cobaLagi }}>{galat.pesan}</Keadaan> : !data ? <Memuat tampil={lama} /> : baris.length === 0 ? <Keadaan judul="Belum ada topik">Peta untuk jenjang ini belum diisi.</Keadaan> : (
           <>
-            <p role="status"><strong>{terisi} dari {jumlah} topik {JENJANG[jenjang]}</strong> sudah punya modul.</p>
+            <p role="status"><strong>{terisi} dari {jumlah} topik {JENJANG[jenjang]}{sebagai === 'kelas' && ` kelas ${kelasku}`}</strong> sudah punya modul.</p>
             <div className="gulir" role="region" aria-label={`Peta ${JENJANG[jenjang]}`} tabIndex={0}>
               <table className="peta">
-                <thead><tr><th scope="col">Mata pelajaran</th>{kelas.map((k) => <th scope="col" key={k}>Kelas {k}</th>)}</tr></thead>
+                <thead><tr><th scope="col">Mata pelajaran</th>{kelas.map((k) => <th scope="col" key={k}>Kelas {k}</th>)}{sebagai === 'kelas' && <th scope="col">Cetak rencana</th>}</tr></thead>
                 <tbody>
                   {mapel.map((m) => (
                     <tr key={m.kode}>
@@ -48,6 +65,7 @@ export function DaftarPeta() {
                         const b = baris.find((x) => x.kode === m.kode && x.kelas === k)
                         return <td key={k}>{b && <Link className={b.terisi ? 'ada' : undefined} to={`/peta/${b.id}`} aria-label={`${m.nama} kelas ${k}: ${b.terisi} dari ${b.jumlah} topik punya modul`}>{b.terisi} / {b.jumlah}</Link>}</td>
                       })}
+                      {sebagai === 'kelas' && <td className="rencana">{Object.entries(RENCANA).map(([k, x]) => <Link key={k} to={`/peta/${m.id}/rencana/${k}`} aria-label={`${x.nama} ${m.nama} kelas ${kelasku}`}>{x.nama}</Link>)}</td>}
                     </tr>
                   ))}
                 </tbody>
@@ -81,6 +99,7 @@ export function Peta() {
     <>
       <p className="kecil" style={{ marginBottom: 16 }}><Link to={`/peta?jenjang=${p.jenjang[0]}`}>Peta kurikulum</Link>, {p.jenjang.map((j) => JENJANG[j]).join(' dan ')}</p>
       <h1>{p.nama} kelas {p.kelas}. <span className="dua">{p.topik.filter((t) => t.modul.length).length} dari {p.jumlah} topik punya modul.</span></h1>
+      <p className="kecil" style={{ marginTop: 16 }}>Diajarkan oleh {sebutanGuru(p.mapel, p.kelas).toLowerCase()}.</p>
       {!p.dikurasi && <p style={{ marginTop: 24 }}>Daftar topik ini masih ditinjau, jadi urutan dan jamnya bisa berubah.</p>}
       <section className="bagian" style={{ marginTop: 32 }}>
         <h2>Rencana setahun</h2>

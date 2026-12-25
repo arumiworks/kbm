@@ -3,10 +3,12 @@ import { DIMENSI, JENJANG, LEVEL, MAPEL, PRINSIP, TAHAP } from '../../skema/daft
 import type { Jenjang } from '../../skema/daftar.ts'
 import { FORMAT, KERTAS } from '../../skema/format.ts'
 import type { Bagian, KodeFormat, KodeKertas } from '../../skema/format.ts'
+import { sebutanGuru } from '../../skema/pengajar.ts'
+import type { Peran } from '../../skema/pengajar.ts'
 import type { IsiModul } from '../../skema/modul.ts'
 import { barisStrategi, gambarUntuk, namaBahan } from '../../skema/susun.ts'
 
-export type Identitas = Partial<Record<'sekolah' | 'tahun' | 'semester' | 'guru' | 'nipGuru' | 'kepala' | 'nipKepala' | 'tempat', string>>
+export type Identitas = Partial<Record<'sekolah' | 'tahun' | 'semester' | 'guru' | 'nipGuru' | 'kepala' | 'nipKepala' | 'tempat', string>> & { peran?: Peran }
 export type BahanPdf = { id: string; versi: string; status: string; isi: IsiModul; acuan: { judul: string }[]; /** Memuat perubahan guru. */ disesuaikan?: boolean }
 /** Gambar yang sudah diubah menjadi data URL PNG atau JPEG, menurut nama berkasnya. */
 export type GambarPdf = Record<string, string>
@@ -79,10 +81,10 @@ export const tabelIdentitas = (baris: Butir[][], widths: (string | number)[] = [
 const pengesah = (ruang: number, atas: string, peran: string, nama?: string, nip?: string): Content => ({ stack: [
   atas || ' ', peran, { text: nama || '.'.repeat(36), font: nama ? 'GeistTebal' : 'Geist', margin: [0, ruang, 0, 0] }, ...(nip ? [`NIP ${nip}`] : []),
 ] })
-export function tandaTangan(d: Identitas, jenjang: Jenjang[], ruang = 52): Content {
+export function tandaTangan(d: Identitas, jenjang: Jenjang[], guru: string, ruang = 52): Content {
   const madrasah = jenjang.some((j) => j === 'mi' || j === 'mts'), sekolah = jenjang.some((j) => j === 'sd' || j === 'smp')
   const kepala = madrasah && sekolah ? 'Kepala sekolah/madrasah' : madrasah ? 'Kepala madrasah' : 'Kepala sekolah'
-  return { margin: [0, 24, 0, 0], columns: [pengesah(ruang, 'Mengetahui,', kepala, d.kepala, d.nipKepala), pengesah(ruang, d.tempat ?? '', 'Guru mata pelajaran', d.guru, d.nipGuru)], columnGap: 24 }
+  return { margin: [0, 24, 0, 0], columns: [pengesah(ruang, 'Mengetahui,', kepala, d.kepala, d.nipKepala), pengesah(ruang, d.tempat ?? '', guru, d.guru, d.nipGuru)], columnGap: 24 }
 }
 
 export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: KodeKertas, gambar: GambarPdf): TDocumentDefinitions {
@@ -193,7 +195,7 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
     { canvas: [{ type: 'line', x1: 0, y1: 0, x2: ruang, y2: 0, lineWidth: 0.5, lineColor: GARIS }], margin: [0, 0, 0, 5] },
     `Acuan: ${m.acuan.map((a) => a.judul).join('; ')}.`, `Sumber: ${isi.sumber.map((x) => x.replace(/\.+$/, '')).join('; ')}.`, `Pusat Modul, ${m.id}, versi ${m.versi}${m.disesuaikan ? ', disesuaikan oleh guru' : ''}. Lisensi ${isi.lisensi}.`,
   ] }
-  const ttd: Content = { unbreakable: true, stack: [...ekor.map((x) => ({ ...(x as object), headlineLevel: undefined }) as Content), tandaTangan(d, isi.jenjang), ...(adaLampiran ? [] : [sumber])] }
+  const ttd: Content = { unbreakable: true, stack: [...ekor.map((x) => ({ ...(x as object), headlineLevel: undefined }) as Content), tandaTangan(d, isi.jenjang, sebutanGuru(isi.mapel, isi.kelas, d)), ...(adaLampiran ? [] : [sumber])] }
   const kelas = `Kelas ${isi.kelas}, Fase ${isi.fase}`
 
   return {

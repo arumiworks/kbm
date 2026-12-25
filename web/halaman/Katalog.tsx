@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router'
 import { JENJANG, MAPEL, MODE, PENDEKATAN } from '../../skema/daftar.ts'
+import { PENGAJAR } from '../../skema/pengajar.ts'
 import { useApi } from '../data.ts'
 import type { DaftarModul } from '../data.ts'
 import { Keadaan, Memuat, TandaModul } from '../komponen/Dasar.tsx'
@@ -43,6 +44,7 @@ export function Katalog() {
       <h1>Modul ajar siap dipakai. <span className="dua">Dari persiapan sampai tindak lanjut.</span></h1>
       <form className="saring" role="search" onSubmit={(e) => e.preventDefault()}>
         <label>Cari modul atau daerah<input type="search" value={kata} placeholder="Contoh: pecahan atau Jepara" maxLength={80} onChange={(e) => setKata(e.target.value)} /></label>
+        {pilih('pengajar', 'Diajarkan oleh', 'Semua guru', Object.entries(PENGAJAR))}
         {pilih('jenjang', 'Jenjang', 'Semua jenjang', Object.entries(JENJANG))}
         {pilih('kelas', 'Kelas', 'Semua kelas', Array.from({ length: 9 }, (_, i) => [String(i + 1), `Kelas ${i + 1}`]))}
         {pilih('mapel', 'Mata pelajaran', 'Semua mata pelajaran', Object.entries(MAPEL))}
