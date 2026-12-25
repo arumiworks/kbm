@@ -280,6 +280,8 @@ Bagian ini menang kalau berbeda dari bagian lain di dokumen ini.
 - **Berkas rujukan** `@mockup/` dan `@referensi-react/` tidak ikut di repositori ini. Jangan mencarinya.
 - **Paket gerak dan ikon** (`motion`, `gsap`, `lucide-react`) belum dipasang. Pasang hanya saat ada layar yang membutuhkannya.
 
+- **Dokumen cetak** selalu di atas kertas putih, juga di mode gelap. Susunan bagiannya ada di `skema/format.ts`, gayanya di `web/cetak.css`. Warna kertas di sana adalah satu-satunya pengecualian dari aturan token.
+
 Istilah yang dipakai di antarmuka:
 
 | Istilah | Artinya | Jangan ditulis |

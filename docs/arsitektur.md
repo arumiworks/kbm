@@ -27,10 +27,12 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 - **Gambar tidak pernah diganti.** Versi lama modul masih memakainya, jadi perbaikan selalu memakai nama baru.
 - **Kunci jawaban** disimpan di berkas modul dan dibuang oleh API. Soal ujian di `isi/ujian/` tidak dikirim ke D1 sama sekali. Selama repositori ini publik, keduanya tetap bisa dibaca di GitHub.
 
+- **Satu isi, tiga format cetak.** RPP, RPM, dan modul ajar disusun dari modul yang sama oleh `skema/format.ts`. PDF dibuat browser lewat jendela cetak. Identitas sekolah dan guru hanya disimpan di perangkat pengguna.
+
 ## Batas paket gratis Cloudflare
 
 Dicek 25 Desember 2026: 100.000 permintaan API dan 5 juta baris D1 dibaca per hari, 10 milidetik kerja prosesor per permintaan, 500 MB per database.
 
 ## Belum dibuat
 
-Cetak RPP dan RPM, API perubahan untuk ekosistem sekolah beserta kunci aksesnya, masuk dengan Google, bantuan kecil Gemini, dan mode mengajar.
+API perubahan untuk ekosistem sekolah beserta kunci aksesnya, masuk dengan Google, bantuan kecil Gemini, dan mode mengajar.
