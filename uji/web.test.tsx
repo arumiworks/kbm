@@ -9,6 +9,7 @@ import { Katalog } from '../web/halaman/Katalog.tsx'
 import { Modul } from '../web/halaman/Modul.tsx'
 import { DaftarPeta, Peta } from '../web/halaman/Peta.tsx'
 import { DaftarSpeaking, Speaking } from '../web/halaman/Speaking.tsx'
+import { Rencana } from '../web/halaman/Rencana.tsx'
 import { Riset } from '../web/halaman/Riset.tsx'
 import { DaftarUjian, Ujian } from '../web/halaman/Ujian.tsx'
 import { buatPdf } from '../web/pdf/buat.ts'
@@ -27,6 +28,7 @@ let balas: (url: string) => Response
 beforeEach(() => {
   balas = (url) => {
     if (url.endsWith('/peta')) return Response.json({ peta: [{ ...mat4, jumlah: 6, terisi: 1, terbit: 0 }] })
+    if (url.endsWith('/fase')) return Response.json({ fase: 'B', kelas: [3, 4].map((k) => ({ id: `mtk-${k}`, kelas: k, topik: mtk.topik.filter((t) => t.kelas === k) })) })
     if (url.includes('/peta/')) return Response.json({ ...mat4, jumlah: 6, jamResmi: 180, naskah: ['Naskah uji'], capaian: capaian.find((c) => c.kode === 'MTK')!.capaian.filter((c) => c.fase === 'B'), topik: mat4.topik.map((t, i) => ({ ...t, modul: i === 1 ? [{ id: 'mat-b-4-pecahan-senilai', judul: 'Pecahan senilai', status: 'contoh' }] : [] })) })
     if (url.includes('/riset')) return Response.json({ riset: riset.map((r) => ({ ...r, modul: [] })) })
     if (url.endsWith('/ujian')) return Response.json({ ujian: ujian.map(({ soal, ...u }) => ({ ...u, jumlahSoal: soal.length })) })
@@ -46,7 +48,7 @@ beforeEach(() => {
 afterEach(() => (cleanup(), vi.unstubAllGlobals()))
 
 const buka = (alamat: string) =>
-  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/riset" element={<Riset />} /><Route path="/peta" element={<DaftarPeta />} /><Route path="/peta/:id" element={<Peta />} /><Route path="/speaking" element={<DaftarSpeaking />} /><Route path="/speaking/:id" element={<Speaking />} /><Route path="/ujian" element={<DaftarUjian />} /><Route path="/ujian/:id" element={<Ujian />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
+  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/riset" element={<Riset />} /><Route path="/peta" element={<DaftarPeta />} /><Route path="/peta/:id" element={<Peta />} /><Route path="/peta/:id/rencana/:jenis" element={<Rencana />} /><Route path="/speaking" element={<DaftarSpeaking />} /><Route path="/speaking/:id" element={<Speaking />} /><Route path="/ujian" element={<DaftarUjian />} /><Route path="/ujian/:id" element={<Ujian />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
 
 it('menampilkan katalog dengan tautan ke modul', async () => {
   buka('/')
@@ -216,6 +218,52 @@ describe('cetak', () => {
   })
   it('menolak format yang tidak dikenal', async () => {
     buka(alamat('ipa-d-7-suhu', 'constructor'))
+    await screen.findByText(/Dokumen tidak ditemukan/)
+  })
+})
+
+describe('rencana setahun', () => {
+  const terakhir = () => JSON.stringify(vi.mocked(buatPdf).mock.lastCall?.[0])
+  beforeEach(() => {
+    URL.createObjectURL = () => 'blob:pdf'
+    URL.revokeObjectURL = () => {}
+    vi.mocked(buatPdf).mockReset().mockResolvedValue(new Blob(['%PDF']))
+  })
+  const [satu, dua] = mat4.topik
+  it('menyusun ATP satu fase, lalu Prota dan Promes', async () => {
+    buka('/peta/mtk-4/rencana/atp')
+    await waitFor(() => expect(terakhir()).toContain('Kelas 3, semester 1'))
+    expect(terakhir()).toContain('Kelas 4, semester 2')
+    expect(screen.queryByText('Atur minggu efektif')).toBeNull()
+    fireEvent.click(screen.getByRole('radio', { name: 'Promes' }))
+    await waitFor(() => expect(terakhir()).toContain('18 minggu efektif, 5 jam pelajaran (JP) seminggu'))
+    expect(screen.getByRole('link', { name: 'Unduh PDF' }).getAttribute('download')).toBe('Promes Matematika kelas 4 semester 1.pdf')
+  })
+  it('menyimpan urutan dan jam pilihan guru, lalu mengembalikannya', async () => {
+    buka('/peta/mtk-4/rencana/prota')
+    fireEvent.click(await screen.findByLabelText(`Turunkan ${satu!.judul}`))
+    fireEvent.change(screen.getByLabelText(`Jam pelajaran ${dua!.judul}`), { target: { value: '20' } })
+    screen.getByText(/tambah 5 JP supaya sama/)
+    await waitFor(() => expect(terakhir()).toContain('disesuaikan oleh guru'))
+    expect(terakhir().indexOf(dua!.judul)).toBeLessThan(terakhir().indexOf(satu!.judul))
+    cleanup()
+    buka('/peta/mtk-4/rencana/prota')
+    await screen.findByText(`1. ${dua!.judul}`)
+    fireEvent.click(screen.getByRole('button', { name: 'Kembalikan susunan awal' }))
+    screen.getByText(`1. ${satu!.judul}`)
+    screen.getByText(/180 JP setahun, sama dengan peta/)
+    expect(localStorage.length).toBe(0)
+  })
+  it('mengingatkan saat minggu efektif tidak cukup, dan memakai minggunya di kelas lain', async () => {
+    buka('/peta/mtk-4/rencana/promes')
+    fireEvent.click(await screen.findByLabelText('Agustus minggu ke-1'))
+    expect(screen.getByRole('alert').textContent).toContain('5 JP di semester 1 belum mendapat minggu')
+    expect(Object.keys(localStorage)).toEqual(['kalender:biasa'])
+    fireEvent.click(screen.getByLabelText('November minggu ke-4'))
+    expect(screen.queryByRole('alert')).toBeNull()
+  })
+  it('menolak dokumen yang tidak dikenal', async () => {
+    buka('/peta/mtk-4/rencana/constructor')
     await screen.findByText(/Dokumen tidak ditemukan/)
   })
 })

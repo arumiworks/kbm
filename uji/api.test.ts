@@ -69,6 +69,15 @@ it('mendaftar acuan beserta jumlah pemakainya', async () => {
   expect(isi.acuan.find((a: any) => a.id === 'standar-proses-1-2026').dipakaiModul).toBe(isiModul.filter((m) => m.acuan.includes('standar-proses-1-2026')).length)
 })
 
+it('memberi topik semua kelas dalam satu fase', async () => {
+  for (const [id, kelas] of [['mtk-4', [3, 4]], ['mtk-9', [7, 8, 9]], ['kka-6', [5, 6]], ['ktb-3', [3, 4]]] as const) {
+    const { isi } = await ambil(`/peta/${id}/fase`)
+    expect(isi.kelas.map((k: any) => k.kelas)).toEqual(kelas)
+    expect(isi.kelas.every((k: any) => k.topik.every((t: any) => t.kelas === k.kelas))).toBe(true)
+  }
+  expect((await ambil('/peta/tidak-ada/fase')).r.status).toBe(404)
+})
+
 it('memberi peta kurikulum beserta modul di setiap topik', async () => {
   const { isi } = await ambil('/peta')
   expect(isi.peta.reduce((n: number, p: any) => n + p.jumlah, 0)).toBe(1556)

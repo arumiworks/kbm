@@ -1,5 +1,6 @@
 import type { Context } from 'hono'
 import { HTTPException } from 'hono/http-exception'
+import { faseDariKelas } from '../skema/daftar.ts'
 import type { Jenjang } from '../skema/daftar.ts'
 import type { Capaian } from '../skema/capaian.ts'
 import type { Topik } from '../skema/peta.ts'
@@ -30,4 +31,14 @@ export async function satuPeta(c: C) {
   const { isi, capaian, naskah, jamResmi, ...rincian } = b
   const modul = m!.results as { topik: string; id: string; judul: string; status: string; varian: string | null }[]
   return c.json({ ...rapikan(rincian), jamResmi, naskah: JSON.parse(naskah) as string[], capaian: JSON.parse(capaian) as Capaian['capaian'], topik: (JSON.parse(isi) as Topik[]).map((t) => ({ ...t, modul: modul.filter((x) => x.topik === t.kode).map(({ topik: _, ...x }) => x) })) })
+}
+
+/** Topik semua kelas dalam satu fase, karena alur tujuan pembelajaran harus tuntas satu fase. */
+export async function petaSefase(c: C) {
+  const id = c.req.param('id')
+  const ini = await c.env.DB.prepare('SELECT kode, kelas FROM peta WHERE id = ?').bind(id).first<{ kode: string; kelas: number }>()
+  if (!ini) throw new HTTPException(404, { message: 'Peta ini tidak ada.' })
+  const { results } = await c.env.DB.prepare('SELECT id, kelas, isi FROM peta WHERE kode = ? ORDER BY kelas').bind(ini.kode).all<{ id: string; kelas: number; isi: string }>()
+  const fase = faseDariKelas(ini.kelas)
+  return c.json({ fase, kelas: results.filter((b) => faseDariKelas(b.kelas) === fase).map((b) => ({ id: b.id, kelas: b.kelas, topik: JSON.parse(b.isi) as Topik[] })) })
 }
