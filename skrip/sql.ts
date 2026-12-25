@@ -4,7 +4,7 @@ import { urutVersi } from '../skema/modul.ts'
 const q = (v: string | number | null | undefined) => (v == null ? 'NULL' : typeof v === 'number' ? String(v) : `'${v.replaceAll("'", "''")}'`)
 const nilai = (...v: Parameters<typeof q>[0][]) => `(${v.map(q).join(', ')})`
 
-/** Perintah SQL yang membuat D1 sama persis dengan folder isi. Draf tidak ikut. */
+/** Perintah SQL yang membuat D1 sama persis dengan folder isi. Draf dan soal ujian tidak ikut. */
 export function buatSql({ acuan, modul }: Isi): string[] {
   const tampil = modul.filter((m) => m.meta.status !== 'draf')
   const sql: string[] = []

@@ -72,6 +72,26 @@ describe('gambar', () => {
   })
 })
 
+describe('soal ujian', () => {
+  const paket = {
+    id: 'mat-b-4-pecahan', judul: 'Ulangan pecahan', jenis: 'harian', mapel: 'mat', jenjang: ['sd', 'mi'], kelas: 4, menit: 40,
+    status: 'draf', penulis: 'Uji', peninjau: null, modul: ['mat-b-4-pecahan-senilai'],
+    soal: [{ bentuk: 'pilihan-ganda', tujuan: 'Menentukan pecahan senilai', pertanyaan: 'RAHASIA-UJIAN 1/2 senilai dengan', skor: 1, pilihan: { A: '2/4', B: '2/3', C: '3/5' }, kunci: 'A' }],
+  }
+  const tulis = (u: object) => writeFileSync(join(akar, 'isi/ujian/mat-b-4-pecahan.json'), JSON.stringify(u))
+
+  it('diperiksa, tetapi tidak pernah dikirim ke D1', () => {
+    tulis(paket)
+    expect(baca().ujian).toHaveLength(1)
+    expect(buatSql(baca()).join()).not.toContain('RAHASIA-UJIAN')
+  })
+  it('menolak kunci di luar pilihan dan paket siap tanpa peninjau', () => {
+    tulis({ ...paket, status: 'siap', soal: [{ ...paket.soal[0], kunci: 'E' }] })
+    expect(baca).toThrow(/Kunci E tidak ada/)
+    expect(baca).toThrow(/peninjau/)
+  })
+})
+
 describe('sinkronisasi ke D1', () => {
   const siapkan = () => {
     const db = new DatabaseSync(':memory:')

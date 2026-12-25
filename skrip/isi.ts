@@ -3,11 +3,13 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { join } from 'node:path'
 import type { z } from 'zod'
 import { SkemaAcuan, SkemaIsi, SkemaMeta, urutVersi } from '../skema/modul.ts'
+import { SkemaUjian } from '../skema/ujian.ts'
+import type { Ujian } from '../skema/ujian.ts'
 import type { Acuan, IsiModul, MetaModul } from '../skema/modul.ts'
 
 export type Versi = { versi: string; isi: IsiModul; sidik: string }
 export type Modul = { meta: MetaModul; versi: Versi[] }
-export type Isi = { acuan: Acuan[]; modul: Modul[] }
+export type Isi = { acuan: Acuan[]; modul: Modul[]; ujian: Ujian[] }
 
 export class IsiSalah extends Error {
   readonly daftar: string[]
@@ -96,6 +98,17 @@ export function bacaIsi(akar: string): Isi {
         if (petaAcuan.get(a)?.digantikanOleh) salah.push(`${folder}: acuan ${a} sudah diganti, ubah status menjadi perlu_ditinjau`)
     modul.push({ meta, versi })
   }
+  const ujian: Ujian[] = []
+  const folderUjian = join(akar, 'ujian')
+  for (const nama of existsSync(folderUjian) ? readdirSync(folderUjian).sort() : []) {
+    if (nama.startsWith('.')) continue
+    const berkas = join(folderUjian, nama)
+    const u = baca(berkas, SkemaUjian)
+    if (!u) continue
+    if (nama !== `${u.id}.json`) salah.push(`${berkas}: nama berkas berbeda dari id ${u.id}`)
+    for (const id of u.modul) if (!modul.some((m) => m.meta.id === id)) salah.push(`${berkas}: modul ${id} tidak ada`)
+    ujian.push(u)
+  }
   if (salah.length) throw new IsiSalah(salah)
-  return { acuan, modul }
+  return { acuan, modul, ujian }
 }

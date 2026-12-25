@@ -7,7 +7,7 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 - **Folder `isi/` adalah sumbernya.** D1 hanya salinan yang ditulis ulang setiap penerbitan. Jangan mengubah data langsung di D1.
 - **Versi yang sudah terbit tidak boleh diubah.** Buat versi baru dengan `npm run modul:naik`.
 - **Agent menulis, guru menyetujui.** Jangan mengisi `peninjau` atau mengubah status menjadi `terbit`, kecuali pemilik repositori menyebut nama guru yang sudah memeriksa.
-- **Kunci jawaban tidak pernah keluar lewat API umum.** Uji otomatis menjaganya. Jangan melemahkan uji itu. Soal ujian tidak ditulis di sini, karena berkas di GitHub bisa dibaca orang lain.
+- **Kunci jawaban tidak pernah keluar lewat API umum.** Uji otomatis menjaganya. Jangan melemahkan uji itu. Soal ujian disimpan di `isi/ujian/` dan tidak pernah tampil di API atau halaman.
 - **Tidak ada data murid** di repositori ini, termasuk di contoh.
 
 ## Pilih skill sesuai pekerjaan
@@ -16,6 +16,7 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 |---|---|
 | Membuat modul baru | `.claude/skills/buat-modul/SKILL.md` |
 | Memperbarui modul yang sudah ada | `.claude/skills/perbarui-modul/SKILL.md` |
+| Membuat soal ujian | `.claude/skills/buat-ujian/SKILL.md` |
 | Memeriksa modul sebelum diajukan | `.claude/skills/tinjau-modul/SKILL.md` |
 | Peraturan atau capaian berubah | `.claude/skills/perbarui-acuan/SKILL.md` |
 | Mengubah kode aplikasi | `docs/arsitektur.md` |

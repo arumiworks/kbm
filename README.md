@@ -33,9 +33,9 @@ Hasilnya berupa pull request yang diperiksa guru sebelum terbit.
 - [Penerbitan ke Cloudflare](docs/penerbitan.md)
 - [Panduan desain](DESIGN.md)
 
-## Kunci jawaban
+## Kunci jawaban dan soal ujian
 
-Kunci jawaban ada di berkas modul dan tidak dikirim lewat API umum. Selama repositori ini publik, siapa pun bisa membacanya di GitHub. Jangan menaruh soal ujian di sini.
+Kunci jawaban ada di berkas modul dan tidak dikirim lewat API umum. Soal ujian ada di `isi/ujian/` dan tidak tampil di aplikasi. Selama repositori ini publik, siapa pun bisa membaca keduanya di GitHub.
 
 ## Catatan
 

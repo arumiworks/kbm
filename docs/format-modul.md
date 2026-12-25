@@ -29,3 +29,14 @@ Sumber kebenarannya `skema/modul.ts`. `npm run cek:isi` menyebut setiap bagian y
 | `gambar` | Nama berkas di `isi/bahan/`, teks pengganti, sumber, dan lisensi |
 
 Tahap langkah: `pembuka`, `memahami`, `mengaplikasi`, `merefleksi`, `penutup`. Tiga yang di tengah wajib ada.
+
+## Soal ujian
+
+Satu paket satu berkas: `isi/ujian/<id>.json`. Sumber kebenarannya `skema/ujian.ts`.
+
+| Bagian | Isinya |
+|---|---|
+| `jenis` | `harian`, `tengah-semester`, `akhir-semester`, atau `akhir-jenjang` |
+| `status` | `draf` atau `siap`. Status `siap` butuh nama `peninjau` |
+| `modul` | Id modul yang diujikan |
+| `soal` | `bentuk` berisi `pilihan-ganda`, `isian`, atau `uraian`. Uraian wajib punya `pedomanSkor` |
