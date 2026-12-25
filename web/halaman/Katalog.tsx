@@ -62,7 +62,7 @@ export function Katalog() {
                 <li key={m.id}>
                   <Link className="baris" to={`/modul/${m.id}`}>
                     <div>
-                      <h2>{m.judul} <span className="dua">{m.ringkasan}</span></h2>
+                      <h2>{m.judul}. <span className="dua">{m.ringkasan}</span></h2>
                       <TandaModul jenjang={m.jenjang} status={m.status} />
                     </div>
                     <p className="kecil angka">{MAPEL[m.mapel]}, kelas {m.kelas}<br />Versi {m.versi}</p>

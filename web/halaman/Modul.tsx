@@ -33,6 +33,10 @@ export function Modul() {
     setTab(baru)
     tombol.current[baru]?.focus()
   }
+  const pilih = (t: NamaTab) => {
+    setTab(t)
+    tombol.current[t]?.scrollIntoView?.({ block: 'nearest', inline: 'nearest' })
+  }
   const { isi } = m
   return (
     <>
@@ -43,7 +47,7 @@ export function Modul() {
 
       <div className="tab" role="tablist" aria-label="Bagian modul" onKeyDown={tekan}>
         {urutan.map((t) => (
-          <button key={t} ref={(el) => { tombol.current[t] = el }} role="tab" id={`tab-${t}`} aria-selected={t === tab} aria-controls="panel" tabIndex={t === tab ? 0 : -1} onClick={() => setTab(t)}>{TAB[t]}</button>
+          <button key={t} ref={(el) => { tombol.current[t] = el }} role="tab" id={`tab-${t}`} aria-selected={t === tab} aria-controls="panel" tabIndex={t === tab ? 0 : -1} onClick={() => pilih(t)}>{TAB[t]}</button>
         ))}
       </div>
       <div className="isi">

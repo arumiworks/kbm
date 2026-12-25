@@ -1,6 +1,7 @@
 import { AwsClient } from 'aws4fetch'
+import { alamatB2 } from '../skema/b2.ts'
 
-export type RahasiaB2 = { B2_ENDPOINT?: string; B2_BUCKET?: string; B2_KEY_ID?: string; B2_APP_KEY?: string }
+export type RahasiaB2 = { BACKBLAZE_ENDPOINT?: string; BACKBLAZE_BUCKETNAME?: string; BACKBLAZE_KEYID?: string; BACKBLAZE_APPLICATIONKEY?: string }
 
 const JENIS: Record<string, string> = { webp: 'image/webp', svg: 'image/svg+xml' }
 
@@ -8,11 +9,12 @@ const JENIS: Record<string, string> = { webp: 'image/webp', svg: 'image/svg+xml'
 export async function ambilBahan(berkas: string, b2: RahasiaB2): Promise<Response> {
   const jenis = JENIS[berkas.match(/^[a-z0-9-]+\.(webp|svg)$/)?.[1] ?? '']
   if (!jenis) return Response.json({ pesan: 'Gambar ini tidak ada.' }, { status: 404 })
-  if (!b2.B2_ENDPOINT || !b2.B2_BUCKET || !b2.B2_KEY_ID || !b2.B2_APP_KEY)
+  if (!b2.BACKBLAZE_ENDPOINT || !b2.BACKBLAZE_BUCKETNAME || !b2.BACKBLAZE_KEYID || !b2.BACKBLAZE_APPLICATIONKEY)
     return Response.json({ pesan: 'Penyimpanan gambar belum disiapkan.' }, { status: 503 })
 
-  const aws = new AwsClient({ accessKeyId: b2.B2_KEY_ID, secretAccessKey: b2.B2_APP_KEY, service: 's3', region: b2.B2_ENDPOINT.split('.')[1] })
-  const r = await fetch(await aws.sign(`https://${b2.B2_ENDPOINT}/${b2.B2_BUCKET}/${berkas}`))
+  const { host, wilayah } = alamatB2(b2.BACKBLAZE_ENDPOINT)
+  const aws = new AwsClient({ accessKeyId: b2.BACKBLAZE_KEYID.trim(), secretAccessKey: b2.BACKBLAZE_APPLICATIONKEY.trim(), service: 's3', region: wilayah })
+  const r = await fetch(await aws.sign(`https://${host}/${b2.BACKBLAZE_BUCKETNAME.trim()}/${berkas}`))
   if (!r.ok) {
     if (r.status === 404) return Response.json({ pesan: 'Gambar ini tidak ada.' }, { status: 404 })
     console.error(`B2 menjawab ${r.status} untuk ${berkas}`)

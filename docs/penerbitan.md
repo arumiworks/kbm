@@ -12,7 +12,7 @@ Setiap perubahan di `main` diuji, lalu diterbitkan ke Cloudflare oleh GitHub Act
    1. Buat akun Backblaze B2 dan sebuah bucket. Pilih **Private**, karena bucket publik meminta riwayat pembayaran.
    2. Salin **Endpoint** di rincian bucket, misalnya `s3.us-west-004.backblazeb2.com`.
    3. Buka **Application Keys**, buat kunci baru yang hanya berlaku untuk bucket itu, dengan akses **Read and Write**. Kuncinya hanya tampil sekali.
-   4. Tambahkan empat rahasia di GitHub: `B2_ENDPOINT`, `B2_BUCKET`, `B2_KEY_ID`, dan `B2_APP_KEY`.
+   4. Tambahkan empat rahasia di GitHub: `BACKBLAZE_ENDPOINT`, `BACKBLAZE_BUCKETNAME`, `BACKBLAZE_KEYID`, dan `BACKBLAZE_APPLICATIONKEY`.
 6. Buka **Actions**, pilih **Terbitkan**, lalu **Run workflow**.
 
 Database D1 dibuat otomatis pada penerbitan pertama. Selama rahasia Cloudflare belum diisi, uji tetap berjalan dan penerbitan dilewati dengan peringatan. Selama rahasia B2 belum diisi, aplikasi tetap terbit tanpa gambar.

@@ -61,7 +61,7 @@ it('mendaftar acuan beserta jumlah pemakainya', async () => {
 })
 
 describe('gambar dari B2', () => {
-  const b2 = { B2_ENDPOINT: 's3.us-west-004.backblazeb2.com', B2_BUCKET: 'uji', B2_KEY_ID: 'id-uji', B2_APP_KEY: 'kunci-uji' }
+  const b2 = { BACKBLAZE_ENDPOINT: 'https://s3.us-west-004.backblazeb2.com/', BACKBLAZE_BUCKETNAME: 'uji', BACKBLAZE_KEYID: 'id-uji', BACKBLAZE_APPLICATIONKEY: 'kunci-uji' }
   const minta = async (jalur: string, tambahan: object, balas = () => new Response('<svg/>')) => {
     const dikirim: Request[] = []
     vi.stubGlobal('fetch', async (r: Request) => (dikirim.push(r), balas()))
