@@ -1,8 +1,11 @@
+import { createHash } from 'node:crypto'
 import type { Isi } from './isi.ts'
 import { urutVersi } from '../skema/modul.ts'
 
 const q = (v: string | number | null | undefined) => (v == null ? 'NULL' : typeof v === 'number' ? String(v) : `'${v.replaceAll("'", "''")}'`)
 const nilai = (...v: Parameters<typeof q>[0][]) => `(${v.map(q).join(', ')})`
+
+const sidik = (isi: unknown) => createHash('sha256').update(JSON.stringify(isi)).digest('hex')
 
 /** Perintah SQL yang membuat D1 sama persis dengan folder isi. Draf tidak ikut. */
 export function buatSql({ acuan, modul, ujian, riset, speaking }: Isi): string[] {
@@ -21,12 +24,12 @@ export function buatSql({ acuan, modul, ujian, riset, speaking }: Isi): string[]
   const paket = ujian.filter((u) => u.status !== 'draf')
   for (const u of paket)
     sql.push(
-      `INSERT INTO ujian (id, mapel, kelas, isi) VALUES ${nilai(u.id, u.mapel, u.kelas, JSON.stringify(u))} ` +
-        'ON CONFLICT (id) DO UPDATE SET mapel=excluded.mapel, kelas=excluded.kelas, isi=excluded.isi',
+      `INSERT INTO ujian (id, mapel, kelas, isi, sidik) VALUES ${nilai(u.id, u.mapel, u.kelas, JSON.stringify(u), sidik(u))} ` +
+        'ON CONFLICT (id) DO UPDATE SET mapel=excluded.mapel, kelas=excluded.kelas, isi=excluded.isi, sidik=excluded.sidik',
     )
   const latihan = speaking.filter((s) => s.status !== 'draf')
   for (const s of latihan)
-    sql.push(`INSERT INTO speaking (id, kelas, isi) VALUES ${nilai(s.id, s.kelas, JSON.stringify(s))} ON CONFLICT (id) DO UPDATE SET kelas=excluded.kelas, isi=excluded.isi`)
+    sql.push(`INSERT INTO speaking (id, kelas, isi, sidik) VALUES ${nilai(s.id, s.kelas, JSON.stringify(s), sidik(s))} ON CONFLICT (id) DO UPDATE SET kelas=excluded.kelas, isi=excluded.isi, sidik=excluded.sidik`)
   for (const { meta, versi } of tampil) {
     const keluar = versi.filter((v) => urutVersi(v.versi, meta.versiTerbit) <= 0)
     const kini = keluar.find((v) => v.versi === meta.versiTerbit)!
