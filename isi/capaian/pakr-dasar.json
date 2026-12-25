@@ -1,0 +1,203 @@
+{
+ "kode": "PAKR",
+ "nama": "Pendidikan Agama Kristen dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-A-01",
+   "fase": "A",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pencipta",
+   "teks": "Murid memahami Allah menciptakan dirinya sebagai pribadi yang istimewa dan membangun interaksi dengan lingkungan terdekat."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-A-02",
+   "fase": "A",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pemelihara",
+   "teks": "Murid memahami pemeliharaan Allah pada dirinya melalui kehadiran keluarga."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-A-03",
+   "fase": "A",
+   "elemen": "Manusia dan Nilai-nilai Kristiani",
+   "subelemen": "Hakikat Manusia",
+   "teks": "Murid memahami diri sebagai pribadi yang bertumbuh dan berkembang."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-A-04",
+   "fase": "A",
+   "elemen": "Manusia dan Nilai-nilai Kristiani",
+   "subelemen": "Nilai-nilai Kristiani",
+   "teks": "Murid memahami makna kebaikan, ramah dan sopan di rumah dan di sekolah."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-A-05",
+   "fase": "A",
+   "elemen": "Gereja dan Masyarakat Majemuk",
+   "subelemen": "Tugas Panggilan Gereja",
+   "teks": "Murid memahami keberadaan gereja sebagai wadah berkumpul dan beribadah serta kewajiban berdoa dan memuji Tuhan."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-A-06",
+   "fase": "A",
+   "elemen": "Gereja dan Masyarakat Majemuk",
+   "subelemen": "Masyarakat Majemuk",
+   "teks": "Murid memahami keragaman suku bangsa sebagai anugerah Allah."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-A-07",
+   "fase": "A",
+   "elemen": "Alam dan Lingkungan Hidup",
+   "subelemen": "Alam Ciptaan Allah",
+   "teks": "Murid memahami alam dan lingkungan hidup sebagai ciptaan Allah."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-A-08",
+   "fase": "A",
+   "elemen": "Alam dan Lingkungan Hidup",
+   "subelemen": "Tanggung Jawab Manusia terhadap Alam",
+   "teks": "Murid memahami tugas memelihara alam dan lingkungan hidup di rumah dan di sekolah."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-01",
+   "fase": "B",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pencipta",
+   "teks": "Murid memahami Allah menciptakan flora dan fauna, serta manusia (perempuan dan laki-laki)."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-02",
+   "fase": "B",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pemelihara",
+   "teks": "Murid memahami pemeliharaan Allah pada dirinya dan melalui kehadiran orang-orang di sekitarnya."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-03",
+   "fase": "B",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Penyelamat",
+   "teks": "Murid memahami Allah sebagai penyelamat."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-04",
+   "fase": "B",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pembaru",
+   "teks": "Murid mengenal Allah pembaru."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-05",
+   "fase": "B",
+   "elemen": "Manusia dan Nilai-nilai Kristiani",
+   "subelemen": "Hakikat Manusia",
+   "teks": "Murid memahami diri sebagai makhluk individu dan sosial yang dapat bergaul dan bekerja sama dengan teman, saudara, dan orang tua."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-06",
+   "fase": "B",
+   "elemen": "Manusia dan Nilai-nilai Kristiani",
+   "subelemen": "Nilai-nilai Kristiani",
+   "teks": "Murid memahami sikap disiplin di rumah dan di sekolah."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-07",
+   "fase": "B",
+   "elemen": "Gereja dan Masyarakat Majemuk",
+   "subelemen": "Tugas Panggilan Gereja",
+   "teks": "Murid memahami tugas panggilan gereja untuk bersekutu, bersaksi, dan melayani."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-08",
+   "fase": "B",
+   "elemen": "Gereja dan Masyarakat Majemuk",
+   "subelemen": "Masyarakat Majemuk",
+   "teks": "Murid memahami keragaman budaya dan agama sebagai anugerah Allah."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-09",
+   "fase": "B",
+   "elemen": "Alam dan Lingkungan Hidup",
+   "subelemen": "Alam Ciptaan Allah",
+   "teks": "Murid memahami Allah hadir dalam berbagai fenomena alam."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-B-10",
+   "fase": "B",
+   "elemen": "Alam dan Lingkungan Hidup",
+   "subelemen": "Tanggung Jawab Manusia terhadap Alam",
+   "teks": "Murid memahami upaya memelihara alam dan lingkungan sekitarnya."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-01",
+   "fase": "C",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pencipta",
+   "teks": "Murid memahami Allah Pencipta berkarya melalui keluarga, sekolah, dan masyarakat."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-02",
+   "fase": "C",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pemelihara",
+   "teks": "Murid memahami Allah memelihara seluruh umat manusia termasuk mereka yang berkebutuhan khusus."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-03",
+   "fase": "C",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Penyelamat",
+   "teks": "Murid memahami Allah menyelamatkan manusia melalui Yesus Kristus."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-04",
+   "fase": "C",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pembaru",
+   "teks": "Murid memahami Allah membarui hidup Manusia."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-05",
+   "fase": "C",
+   "elemen": "Manusia dan Nilai-nilai Kristiani",
+   "subelemen": "Hakikat Manusia",
+   "teks": "Murid memahami bahwa manusia adalah makhluk terbatas."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-06",
+   "fase": "C",
+   "elemen": "Manusia dan Nilai-nilai Kristiani",
+   "subelemen": "Nilai-nilai Kristiani",
+   "teks": "Murid memahami buah Roh dalam interaksi antar sesama."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-07",
+   "fase": "C",
+   "elemen": "Gereja dan Masyarakat Majemuk",
+   "subelemen": "Tugas Panggilan Gereja",
+   "teks": "Murid memahami pelayanan terhadap sesama sebagai tanggung jawab orang beriman dalam kehidupan."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-08",
+   "fase": "C",
+   "elemen": "Gereja dan Masyarakat Majemuk",
+   "subelemen": "Masyarakat Majemuk",
+   "teks": "Murid memahami hidup rukun dan toleransi dalam masyarakat majemuk."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-09",
+   "fase": "C",
+   "elemen": "Alam dan Lingkungan Hidup",
+   "subelemen": "Alam Ciptaan Allah",
+   "teks": "Murid memahami Allah hadir melalui alam ciptaan."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAKR-C-10",
+   "fase": "C",
+   "elemen": "Alam dan Lingkungan Hidup",
+   "subelemen": "Tanggung Jawab Manusia terhadap Alam",
+   "teks": "Murid memahami tanggung jawab orang beriman dalam memelihara alam dan lingkungan hidup."
+  }
+ ]
+}

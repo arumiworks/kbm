@@ -1,0 +1,196 @@
+{
+ "kode": "QH",
+ "nama": "Al-Qur'an Hadis",
+ "acuan": "cp-madrasah-9941-2025",
+ "capaian": [
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-01",
+   "fase": "A",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Tajwid",
+   "teks": "Mengenal dan menulis huruf hijaiyah secara terpisah dan bersambung beserta tanda bacanya; menerapkan hukum Gunnah; Alif Lam Qamariyah dan Alif Lam Syamsiyah sebagai bekal dalam mempraktikan bacaan Al-Qur’an dengan baik dan benar."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-02",
+   "fase": "A",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Al-Qur'an",
+   "teks": "Menghafal dan menjelaskan surah-surah pendek pilihan serta menerapkannya dalam kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-03",
+   "fase": "A",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Hadis",
+   "teks": "Menghafal dan menjelaskan hadis tentang kebersihan; keutamaan belajar; dan berbakti pada kedua orang tua, serta menerapkan isi kandungannya dalam kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-04",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Murid mengamati fenomena, fakta dan peristiwa secara sederhana kemudian mencatat hasil pengamatannya."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-05",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mempertanyakan dan memprediksi",
+   "teks": "Dengan bantuan guru, murid membuat pertanyaan-pertanyaan ilmiah terkait konten yang diamati."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-06",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Merencanakan dan melakukan penyelidikan",
+   "teks": "Murid merencanakan langkah-langkah operasional terhadap pertanyaan yang diajukan dan melakukan penyelidikan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-07",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Memproses serta menganalisis data dan informasi",
+   "teks": "Dengan bantuan guru, murid mengolah data dan informasi yang diperoleh."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-08",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengevaluasi dan refleksi",
+   "teks": "Murid melakukan evaluasi dan merefleksi terhadap proses penyelidikan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-A-09",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan hasil",
+   "teks": "Murid mengomunikasikan hasil penyelidikan baik secara lisan maupun tulisan dalam berbagai media."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-01",
+   "fase": "B",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Tajwid",
+   "teks": "Menerapkan hukum bacaan kalkalah, mad tabi’i, izhar halqi, ikhfa’ hakiki, idgam bigunnah, idgam bilagunnah, dan iqlab sebagai bekal dalam praktik membaca Al-Qur’an dengan baik dan benar."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-02",
+   "fase": "B",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Al-Qur'an",
+   "teks": "Menghafal dan menulis surah-surah pendek/pilihan; menjelaskan arti dan isi kandungannya agar dapat menerapkan dalam kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-03",
+   "fase": "B",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Hadis",
+   "teks": "Menghafal dan menulis hadis tentang salat berjemaah, persaudaraan, takwa, niat, dan silaturahmi, menjelaskan arti serta isi kandungannya, agar dapat menerapkan dalam kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-04",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Murid mengamati dan mengidentifikasi fenomena, fakta dan peristiwa secara sederhana kemudian mencatat hasil pengamatannya."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-05",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mempertanyakan dan memprediksi",
+   "teks": "Dengan bantuan guru, murid membuat pertanyaan terkait hal-hal yang ingin diketahuinya serta membuat prediksi berdasarkan pengetahuan yang dimiliki."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-06",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Merencanakan dan melakukan penyelidikan",
+   "teks": "Murid merencanakan langkah-langkah operasional terhadap pertanyaan yang diajukan dan melakukan observasi."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-07",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Memproses serta menganalisis data dan informasi",
+   "teks": "Dengan bantuan guru, murid mengolah data dan informasi yang diperoleh dalam bentuk gambar atau diagram, kemudian membandingkan antara hasil dan prediksi dengan penjelasan yang memadai."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-08",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengevaluasi dan merefleksi",
+   "teks": "Murid melakukan evaluasi terhadap proses-proses yang telah dilalui maupun hasil yang didapatkan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-B-09",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan hasil",
+   "teks": "Murid menyajikan hasil baik secara lisan maupun tulisan melalui berbagai media."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-01",
+   "fase": "C",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Tajwid",
+   "teks": "Menerapkan hukum bacaan mim sukun, waqaf wasal, dan hukum ra’ tafkhim dan tarqiq, jawazul wajhain dalam praktik membaca Al-Qur’an dengan baik dan benar."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-02",
+   "fase": "C",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Al-Qur'an",
+   "teks": "Menghafal dan menulis ayat/surah dalam Al-Qur’an tentang ciri-ciri orang munafik, menyayangi anak yatim, keutamaan memberi, amal saleh; menjelaskan arti dan isi kandungannya agar dapat menerapkan dalam kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-03",
+   "fase": "C",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Hadis",
+   "teks": "Menghafal dan menulis hadis tentang ciri-ciri orang munafik, menyayangi anak yatim, keutamaan memberi, dan amal saleh; menjelaskan arti dan isi kandungannya agar dapat menerapkan dalam kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-04",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Murid mengamati fenomena, fakta dan peristiwa secara sederhana yang relevan dengan Al-Qur’an dan Hadis; mengidentifikasi dan mengklasifikasikan, kemudian mencatat hasil pengamatan dan mencari sisi persamaan atau perbedaan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-05",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mempertanyakan dan memprediksi",
+   "teks": "Dengan bantuan guru, murid membuat pertanyaan ilmiah yang mengarah pada konten yang disajikan serta memprediksi jawaban."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-06",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Merencanakan dan melakukan penyelidikan",
+   "teks": "Dengan bantuan guru, murid melakukan langkah-langkah kongkrit dalam menemukan jawaban yang diajukan melalui observasi dan penyelidikan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-07",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Memproses serta menganalisis data dan informasi",
+   "teks": "Dengan bantuan guru, murid mengolah data dan informasi yang diperoleh dalam bentuk gambar atau diagram, kemudian membandingkan antara hasil dan prediksi dengan penjelasan yang memadai."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-08",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengevaluasi dan merefleksi",
+   "teks": "Murid melakukan evaluasi terhadap proses-proses yang telah dilalui maupun hasil yang didapatkan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-QH-C-09",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan hasil",
+   "teks": "Murid menyajikan hasil baik secara lisan maupun tulisan melalui berbagai media."
+  }
+ ]
+}

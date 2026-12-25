@@ -1,0 +1,31 @@
+{
+ "kode": "BIN",
+ "nama": "Bahasa Indonesia",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-BIN-D-01",
+   "fase": "D",
+   "elemen": "Menyimak",
+   "teks": "Menganalisis gagasan, pandangan, arahan, dan/atau pesan dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan); dan menganalisis unsur intrinsik teks sastra berbentuk teks aural."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-BIN-D-02",
+   "fase": "D",
+   "elemen": "Membaca dan Memirsa",
+   "teks": "Menganalisis informasi berupa gagasan, pandangan, arahan, dan/atau pesan dari berbagai tipe teks berwujud teks visual dan/atau audiovisual untuk menemukan makna yang tersurat dan tersirat; menginterpretasi informasi untuk mengungkapkan kepedulian dan/atau pendapat pro/kontra dari berbagai tipe teks berwujud teks visual dan/atau audiovisual; dan mengevaluasi kualitas dan/atau kredibilitas dari berbagai tipe teks berwujud teks visual dan/atau audiovisual menggunakan sumber informasi lain."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-BIN-D-03",
+   "fase": "D",
+   "elemen": "Berbicara dan Mempresentasikan",
+   "teks": "Mempresentasikan gagasan, pandangan, arahan, dan/atau pesan untuk tujuan pengajuan usul dan pemberian solusi dalam bentuk monolog, dialog logis, dan/atau berbagai tipe teks secara kritis dan kreatif; dan menyajikan ungkapan kepedulian dari berbagai tipe teks dan/atau teks multimodal."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-BIN-D-04",
+   "fase": "D",
+   "elemen": "Menulis",
+   "teks": "Menulis gagasan, pandangan, arahan, pesan, pengalaman, dan/atau imajinasi dalam berbagai tipe teks secara logis, kritis, kreatif, menarik, dan/atau indah; menulis ungkapan kepedulian dan/atau pendapat pro/kontra dalam berbagai tipe teks berbentuk teks multimodal; dan menggunakan kosakata baru yang memiliki makna denotatif, konotatif, dan kiasan untuk menulis."
+  }
+ ]
+}

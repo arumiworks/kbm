@@ -1,0 +1,79 @@
+{
+ "kode": "BIN",
+ "nama": "Bahasa Indonesia",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-A-01",
+   "fase": "A",
+   "elemen": "Menyimak",
+   "teks": "Memahami informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan) berupa percakapan yang berkaitan dengan diri, keluarga, dan/atau lingkungan sekitar; dan memahami pesan teks sastra berbentuk teks aural."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-A-02",
+   "fase": "A",
+   "elemen": "Membaca dan Memirsa",
+   "teks": "Membaca kata-kata sederhana dengan fasih dari bacaan dan/atau tayangan yang dipirsa tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar; dan memahami isi bacaan dan/atau tayangan yang dipirsa tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-A-03",
+   "fase": "A",
+   "elemen": "Berbicara dan Mempresentasikan",
+   "teks": "Merespons dengan bertanya tentang sesuatu, menjawab, dan menanggapi komentar orang lain (teman, pendidik, dan/atau orang dewasa) dengan baik dan santun dalam suatu percakapan tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar; mengungkapkan perasaan dan gagasan secara lisan dengan atau tanpa bantuan gambar; dan menceritakan kembali isi berbagai tipe teks yang dibaca, dipirsa, atau didengar tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-A-04",
+   "fase": "A",
+   "elemen": "Menulis",
+   "teks": "Menulis permulaan dengan benar di atas kertas dan/atau melalui media digital; mengembangkan tulisan tangan yang semakin baik; dan menulis berbagai tipe teks sederhana tentang diri, keluarga, dan/atau lingkungan sekitar dengan beberapa kalimat sederhana."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+   "fase": "B",
+   "elemen": "Menyimak",
+   "teks": "Memahami ide pokok suatu informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan); dan memahami isi teks sastra berbentuk teks aural."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+   "fase": "B",
+   "elemen": "Membaca dan Memirsa",
+   "teks": "Membaca kata-kata baru dengan fasih dari bacaan dan/atau tayangan yang dipirsa; dan memahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+   "fase": "B",
+   "elemen": "Berbicara dan Mempresentasikan",
+   "teks": "Menyajikan pendapat dengan pilihan kata dan sikap tubuh/gestur yang sesuai, menggunakan volume dan intonasi yang tepat sesuai konteks; menanggapi diskusi sesuai tata cara; dan menceritakan kembali isi dan/atau informasi dari berbagai tipe teks yang dibaca, dipirsa, atau didengar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04",
+   "fase": "B",
+   "elemen": "Menulis",
+   "teks": "Menulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam; dan menggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-C-01",
+   "fase": "C",
+   "elemen": "Menyimak",
+   "teks": "Menganalisis informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan; dan menganalisis isi teks sastra berbentuk teks aural."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-C-02",
+   "fase": "C",
+   "elemen": "Membaca dan Memirsa",
+   "teks": "Membaca kata-kata dengan berbagai pola kombinasi huruf dengan fasih dari bacaan dan/atau tayangan yang dipirsa; dan menganalisis informasi serta nilai-nilai dalam teks sastra dan nonsastra berwujud teks visual dan/atau audiovisual."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-C-03",
+   "fase": "C",
+   "elemen": "Berbicara dan Mempresentasikan",
+   "teks": "Mempresentasikan gagasan dari berbagai tipe teks dengan efektif dan santun; dan menyampaikan perasaan berdasarkan fakta, imajinasi (dari diri sendiri dan orang lain) secara indah dan menarik dalam bentuk teks sastra dengan penggunaan kosakata secara kreatif."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-BIN-C-04",
+   "fase": "C",
+   "elemen": "Menulis",
+   "teks": "Menulis berbagai tipe teks sederhana berdasarkan gagasan, hasil pengamatan, pengalaman, dan/atau imajinasi dengan rangkaian kalimat kompleks secara kreatif, menarik, dan/atau indah; dan menggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif dan konotatif."
+  }
+ ]
+}

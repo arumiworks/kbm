@@ -1,0 +1,79 @@
+{
+ "kode": "PP",
+ "nama": "Pendidikan Pancasila",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-A-01",
+   "fase": "A",
+   "elemen": "Pancasila",
+   "teks": "Mengenal bendera negara, lagu kebangsaan, simbol dan sila-sila Pancasila dalam lambang negara Garuda Pancasila dan simbol Pancasila beserta sila-sila Pancasila; menerapkan nilai-nilai Pancasila di lingkungan keluarga."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-A-02",
+   "fase": "A",
+   "elemen": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+   "teks": "Mengenal aturan di lingkungan keluarga; menunjukkan dan menceritakan sikap mematuhi aturan di lingkungan keluarga."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-A-03",
+   "fase": "A",
+   "elemen": "Bhinneka Tunggal Ika",
+   "teks": "Mengenal semboyan Bhinneka Tunggal Ika; mengidentifikasi dan menghargai identitas dirinya sesuai dengan jenis kelamin, hobi, bahasa, serta agama dan kepercayaan di lingkungan sekitar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-A-04",
+   "fase": "A",
+   "elemen": "Negara Kesatuan Republik Indonesia",
+   "teks": "Mengenal karakteristik lingkungan tempat tinggal dan sekolah, sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia; menceritakan dan mempraktikkan bekerja sama menjaga lingkungan sekitar dalam keberagaman."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-B-01",
+   "fase": "B",
+   "elemen": "Pancasila",
+   "teks": "Mengidentifikasi makna sila-sila Pancasila, dan penerapannya dalam kehidupan sehari-hari; mengenal karakter para perumus Pancasila; menunjukkan sikap bangga menjadi anak Indonesia yang memiliki bahasa Indonesia sebagai bahasa persatuan di lingkungan sekitar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-B-02",
+   "fase": "B",
+   "elemen": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+   "teks": "Mengidentifikasi dan melaksanakan aturan di sekolah dan lingkungan tempat tinggal; mengidentifikasi dan menerapkan hak yang didapat dan kewajiban sebagai anggota keluarga dan sebagai warga sekolah."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-B-03",
+   "fase": "B",
+   "elemen": "Bhinneka Tunggal Ika",
+   "teks": "Membedakan dan menghargai identitas, keluarga, dan teman-temannya sesuai budaya, suku bangsa, bahasa, agama dan kepercayaannya di lingkungan sekitar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-B-04",
+   "fase": "B",
+   "elemen": "Negara Kesatuan Republik Indonesia",
+   "teks": "Mengidentifikasi lingkungan tempat tinggal (RT, RW, desa atau kelurahan, dan kecamatan) sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia; menunjukkan perilaku bekerja sama dalam berbagai bentuk keberagaman suku bangsa, sosial, dan budaya di Indonesia yang terikat persatuan dan kesatuan di lingkungan sekitar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-C-01",
+   "fase": "C",
+   "elemen": "Pancasila",
+   "teks": "Memahami kronologi sejarah kelahiran Pancasila; meneladani sikap para perumus Pancasila dan menerapkan di lingkungan masyarakat; menghubungkan sila-sila dalam Pancasila sebagai suatu kesatuan yang utuh; menguraikan makna nilai-nilai Pancasila sebagai dasar negara, dan pandangan hidup bangsa."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-C-02",
+   "fase": "C",
+   "elemen": "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+   "teks": "Mengimplementasikan bentuk-bentuk norma, hak, dan kewajiban dalam kedudukannya sebagai warga negara; mengenal Pembukaan Undang-Undang Dasar Negara Republik Indonesia tahun 1945; mempraktikkan musyawarah untuk membuat kesepakatan dan aturan bersama, serta menerapkannya dalam lingkungan keluarga dan sekolah."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-C-03",
+   "fase": "C",
+   "elemen": "Bhinneka Tunggal Ika",
+   "teks": "Menyajikan hasil identifikasi sikap menghormati, menjaga, dan melestarikan keberagaman budaya sesuai semboyan dalam bingkai Bhinneka Tunggal Ika di lingkungan sekitar."
+  },
+  {
+   "kode": "CP-UMUM-SD-BSKAP-046-2025-PP-C-04",
+   "fase": "C",
+   "elemen": "Negara Kesatuan Republik Indonesia",
+   "teks": "Mengenal wilayahnya dalam konteks kabupaten/kota, dan provinsi sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia; menunjukkan perilaku gotong royong untuk menjaga persatuan di lingkungan sekolah dan sekitar sebagai wujud bela negara."
+  }
+ ]
+}

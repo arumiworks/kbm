@@ -1,0 +1,31 @@
+{
+ "kode": "PJOK",
+ "nama": "Pendidikan Jasmani, Olahraga, dan Kesehatan",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PJOK-D-01",
+   "fase": "D",
+   "elemen": "Terampil Bergerak",
+   "teks": "Menerapkan keterampilan gerak serta mentransfernya ke dalam berbagai situasi gerak; memperagakan strategi gerak yang dapat dimanfaatkan untuk meningkatkan capaian keterampilan gerak."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PJOK-D-02",
+   "fase": "D",
+   "elemen": "Belajar Melalui Gerak",
+   "teks": "Membuktikan strategi gerak yang paling efektif dalam situasi gerak yang berbeda; menginvestigasi modifikasi peraturan yang mendukung fair play dan partisipasi inklusif; menerapkan kepemimpinan, kolaborasi, dan pengambilan keputusan kelompok ketika berpartisipasi di dalam berbagai aktivitas jasmani."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PJOK-D-03",
+   "fase": "D",
+   "elemen": "Bergaya Hidup Aktif",
+   "teks": "Berpartisipasi dalam aktivitas jasmani dan menjelaskan reaksi tubuh terhadap berbagai tingkat intensitas yang berbeda; menjelaskan strategi peningkatan aktivitas jasmani dan pencegahan perilaku sedenter."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-PJOK-D-04",
+   "fase": "D",
+   "elemen": "Memilih Hidup yang Menyehatkan",
+   "teks": "Menganalisis risiko kesehatan akibat gaya hidup dan merancang tindakan pencegahan melalui aktivitas jasmani berdasarkan rekomendasi otoritas kesehatan; merancang pola makan sehat berdasarkan analisis kandungan gizi sesuai kebutuhan aktivitas jasmani; serta mempraktikkan prosedur untuk menangani cedera yang berisiko terhadap kesehatan dan keselamatan berdasarkan prinsip pertolongan pertama."
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "kode": "FIK",
+ "nama": "Fikih",
+ "acuan": "cp-madrasah-9941-2025",
+ "capaian": [
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-01",
+   "fase": "A",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Ibadah",
+   "teks": "Menyebutkan rukun Islam; meniru dan melafalkan kalimah syahadatain; meniru praktik taharah, salat fardu, salat berjemaah; meniru dan melafalkan azan dan ikamah serta bacaan zikir sesudah salat."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-02",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Melakukan pengamatan ibadah sebagai pengamalan rukun Islam serta mencatat hasil pengamatan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-03",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Menanya",
+   "teks": "Mengidentifikasi dan menyusun daftar pertanyaan yang akan digunakan untuk menggali data terhadap permasalahan fikih ibadah yang diangkat sebagai masalah penelitian."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-04",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengumpulkan data",
+   "teks": "Mencari informasi dari beberapa sumber primer maupun sekunder melalui wawancara, observasi dan lain sebagainya untuk menjawab pertanyaan yang disajikan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-05",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Menganalisis data",
+   "teks": "Menganalisis data dengan melakukan komparasi antara ketentuan ibadah sesuai syariat dengan realitas yang dilakukan seseorang."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-06",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Menyimpulkan dan merefleksikan",
+   "teks": "Menarasikan temuan hasil investigasi berupa kritik sosial dari sebuah fenomena sosial keagamaan yang terjadi di masyarakat, kemudian merefleksikan hasil temuannya kepada diri mereka sendiri agar menjadi muslim yang semakin baik."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-A-07",
+   "fase": "A",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan hasil",
+   "teks": "Menyajikan informasi secara lisan, tulisan, dan/atau media lain dalam bentuk digital maupun nondigital."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-01",
+   "fase": "B",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Ibadah",
+   "teks": "Menyebutkan tata cara pelaksanaan puasa Ramadan; meniru tata cara salat Jumat dan beberapa salat sunah; menyebutkan rukhsah pada salat; menyebutkan tata cara khitan, tanda-tanda balig beserta cara bersuci dari hadas besar."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-02",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Melakukan pengamatan ibadah sebagai pengamalan rukun Islam serta mencatat hasil pengamatan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-03",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Menanya",
+   "teks": "Mengidentifikasi dan menyusun daftar pertanyaan yang akan digunakan untuk menggali data terhadap permasalahan fikih ibadah yang diangkat sebagai masalah penelitian."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-04",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengumpulkan data",
+   "teks": "Mencari informasi dari beberapa sumber primer maupun sekunder melalui wawancara, observasi dan lain sebagainya untuk menjawab pertanyaan yang disajikan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-05",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Menganalisis data",
+   "teks": "Menganalisis data dengan melakukan komparasi antara ketentuan ibadah sesuai syariat dengan realitas yang dilakukan seseorang."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-06",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Menyimpulkan dan merefleksikan",
+   "teks": "Menarasikan temuan hasil investigasi berupa kritik sosial berupa kritik sosial dari sebuah fenomena sosial keagamaan yang terjadi di masyarakat, kemudian merefleksikan hasil temuannya kepada diri mereka sendiri agar menjadi muslim yang semakin baik."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-B-07",
+   "fase": "B",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan hasil",
+   "teks": "Menyajikan informasi secara lisan, tulisan, dan/atau media lain dalam bentuk digital maupun nondigital."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-01",
+   "fase": "C",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Ibadah",
+   "teks": "Membedakan zakat fitrah, infak dan sedekah; mengklasifikasikan jenis-jenis hewan kurban; menyebutkan hikmah dari pelaksanaan kurban; mengurutkan pelaksanaan tata cara haji dan umrah; menjelaskan ketentuan halal dan haram."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-02",
+   "fase": "C",
+   "elemen": "Pemahaman Konsep",
+   "subelemen": "Muamalah",
+   "teks": "Menceritakan pengalaman praktik jual beli; mengilustrasikan ketentuan pinjam meminjam; menjelaskan pentingnya menghindari perbuatan gasab, ketentuan barang temuan/luqathah."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-03",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengamati",
+   "teks": "Melakukan pengamatan ibadah sebagai pengamalan rukun Islam dan kegiatan muamalah yang terjadi di masyarakat serta mencatat hasil pengamatan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-04",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Menanya",
+   "teks": "Mengidentifikasi dan menyusun daftar pertanyaan yang akan digunakan untuk menggali data terhadap permasalahan fikih ibadah dan muamalah yang diangkat sebagai masalah penelitian."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-05",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengumpulkan data",
+   "teks": "Mencari informasi dari beberapa sumber primer maupun sekunder melalui wawancara, observasi dan lain sebagainya untuk menjawab pertanyaan yang disajikan."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-06",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Menganalisis data",
+   "teks": "Menganalisis data dengan melakukan komparasi antara ketentuan ibadah dan muamalah yang sesuai syariat dengan realitas yang dilakukan seseorang."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-07",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Menyimpulkan dan merefleksikan",
+   "teks": "Menarasikan temuan hasil investigasi berupa kritik sosial berupa kritik sosial dari sebuah fenomena sosial keagamaan yang terjadi di masyarakat, kemudian merefleksikan hasil temuannya kepada diri mereka sendiri agar menjadi muslim yang semakin baik."
+  },
+  {
+   "kode": "CP-PAI-BA-MADRASAH-9941-2025-FIK-C-08",
+   "fase": "C",
+   "elemen": "Keterampilan Proses",
+   "subelemen": "Mengomunikasikan hasil",
+   "teks": "Menyajikan informasi secara lisan, tulisan, dan/atau media lain dalam bentuk digital maupun nondigital."
+  }
+ ]
+}

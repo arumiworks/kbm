@@ -1,0 +1,25 @@
+{
+ "kode": "BIG",
+ "nama": "Bahasa Inggris",
+ "acuan": "cp-046-2025",
+ "capaian": [
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-BIG-D-01",
+   "fase": "D",
+   "elemen": "Menyimak - Berbicara",
+   "teks": "Memahami alur informasi secara keseluruhan, gagasan utama dan informasi rinci dari teks lisan tentang topik sehari-hari atau yang sesuai dengan minat; menggunakan bahasa Inggris untuk mengungkapkan gagasan dan pengalaman dalam berbagai jenis teks secara lisan tentang topik yang dibahas dengan menggunakan kalimat sederhana dan majemuk baik formal maupun informal sesuai konteks."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-BIG-D-02",
+   "fase": "D",
+   "elemen": "Membaca - Memirsa",
+   "teks": "Memahami alur informasi, informasi tersurat dan tersirat dari berbagai jenis teks tertulis atau teks multimodal tentang topik sehari-hari atau yang sesuai dengan minat dan meresponnya sesuai konteks."
+  },
+  {
+   "kode": "CP-UMUM-SMP-BSKAP-046-2025-BIG-D-03",
+   "fase": "D",
+   "elemen": "Menulis - Mempresentasikan",
+   "teks": "Mengomunikasikan gagasan dan pengalaman mereka dalam berbagai jenis teks secara tertulis atau teks multimodal tentang topik sehari-hari atau yang sesuai dengan minat dengan mulai menggunakan kalimat sederhana dan majemuk dengan struktur teks dan unsur kebahasaan yang tepat; mengungkapkan pendapat dan mempertahankan argumen tentang suatu isu terkait topik sehari-hari atau yang sesuai dengan minat."
+  }
+ ]
+}

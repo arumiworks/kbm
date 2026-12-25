@@ -8,6 +8,7 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 - **Versi yang sudah terbit tidak boleh diubah.** Buat versi baru dengan `npm run modul:naik`.
 - **Agent menulis, guru menyetujui.** Jangan mengisi `peninjau` atau mengubah status menjadi `terbit`, kecuali pemilik repositori menyebut nama guru yang sudah memeriksa.
 - **Soal dan kunci jawaban tampil di halaman dan API.** Ini keputusan pemilik repositori. Jangan mengirim paket untuk ujian yang belum berlangsung.
+- **CP dikutip persis dari `isi/capaian/`**, tidak pernah dari ingatan. TP dan ATP boleh disusun sendiri selama CP tercapai.
 - **Peta kurikulum di `isi/peta/`** ditulis oleh `skrip/impor-peta.ts`, jangan disunting dengan tangan.
 - **Klaim tentang cara mengajar yang ampuh harus merujuk `isi/riset/`**, beserta batas buktinya.
 - **Tidak ada data murid** di repositori ini, termasuk di contoh.

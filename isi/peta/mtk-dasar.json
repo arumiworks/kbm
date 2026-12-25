@@ -22,6 +22,9 @@
     "Membandingkan dua kelompok benda dengan konsep sama banyak, lebih banyak, dan lebih sedikit.",
     "Menghitung maju dan mundur sampai 10.",
     "Menyusun dan mengurai bilangan menggunakan model konkret."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01"
    ]
   },
   {
@@ -35,6 +38,10 @@
     "Menunjukkan konsep penjumlahan sampai 10 dengan benda konkret, gambar, dan cerita.",
     "Menggunakan strategi menghitung maju dan pasangan bilangan.",
     "Menyelesaikan masalah penjumlahan satu langkah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-02"
    ]
   },
   {
@@ -49,6 +56,10 @@
     "Menggunakan strategi menghitung mundur serta pasangan bilangan.",
     "Menjelaskan hubungan penjumlahan dan pengurangan.",
     "Menyelesaikan masalah pengurangan satu langkah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-02"
    ]
   },
   {
@@ -62,6 +73,9 @@
     "Mendeskripsikan dan memberi nama bentuk dasar.",
     "Mengelompokkan benda berdasarkan bentuk, warna, dan ukuran.",
     "Menyusun serta mengurai bentuk bangun datar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-04"
    ]
   },
   {
@@ -76,6 +90,9 @@
     "Menghitung maju dan mundur sampai 20.",
     "Menunjukkan nilai tempat satuan dan puluhan.",
     "Membandingkan serta mengurutkan bilangan sampai 20."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01"
    ]
   },
   {
@@ -90,6 +107,10 @@
     "Menggunakan strategi penjumlahan yang hasilnya sampai 20.",
     "Menggunakan strategi pengurangan pada bilangan sampai 20.",
     "Menuliskan operasi hitung untuk memecahkan masalah sederhana."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-02"
    ]
   },
   {
@@ -103,6 +124,9 @@
     "Membandingkan dan mengurutkan benda berdasarkan panjang.",
     "Mengestimasi panjang benda.",
     "Mengukur panjang menggunakan satuan tidak baku."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-03"
    ]
   },
   {
@@ -116,6 +140,9 @@
     "Menyortir dan mengelompokkan objek.",
     "Membaca daftar dan tabel paling banyak empat kategori.",
     "Membaca serta menginterpretasikan diagram gambar sederhana."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-05"
    ]
   },
   {
@@ -131,6 +158,9 @@
     "Menyusun dan mengurai bilangan menggunakan model konkret.",
     "Menentukan nilai tempat puluhan dan satuan.",
     "Membandingkan serta mengurutkan bilangan sampai 50."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01"
    ]
   },
   {
@@ -144,6 +174,10 @@
     "Menggunakan strategi menghitung maju, bersusun, dan pasangan bilangan untuk penjumlahan kurang dari 20.",
     "Menggunakan strategi menghitung mundur, bersusun, dan pasangan bilangan untuk pengurangan kurang dari 20.",
     "Menyelesaikan masalah penjumlahan dan pengurangan dengan dua langkah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-02"
    ]
   },
   {
@@ -159,6 +193,9 @@
     "Mengurai dan menyusun bangun datar.",
     "Mengenal serta menamai balok, kubus, kerucut, dan bola.",
     "Mendeskripsikan perbedaan bangun datar dan bangun ruang."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-04"
    ]
   },
   {
@@ -172,6 +209,10 @@
     "Mendeskripsikan posisi benda menggunakan kanan, kiri, depan, belakang, atas, dan bawah.",
     "Mengidentifikasi pola gambar, warna, dan suara.",
     "Melanjutkan serta membuat pola sederhana."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-04"
    ]
   },
   {
@@ -185,6 +226,9 @@
     "Menunjukkan dan menamai pecahan setengah dari benda utuh.",
     "Menunjukkan dan menamai pecahan setengah dari kumpulan benda.",
     "Menunjukkan dan menamai pecahan seperempat dari benda utuh."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01"
    ]
   },
   {
@@ -200,7 +244,14 @@
     "Mengukur berat benda menggunakan satuan tidak baku.",
     "Membaca waktu tepat pada jam analog dan digital.",
     "Membandingkan durasi kegiatan."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-03"
+   ],
+   "catatan": {
+    "jenis": "di-luar",
+    "teks": "Membaca jam analog dan digital tidak disebut di CP Fase A. CP-nya meminta membandingkan durasi waktu."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-MTK-K2-07",
@@ -215,6 +266,9 @@
     "Menyusun dan mengurai bilangan sampai 100.",
     "Menentukan nilai tempat puluhan dan satuan.",
     "Membandingkan serta mengurutkan bilangan sampai 100."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-01"
    ]
   },
   {
@@ -229,6 +283,9 @@
     "Menyajikan data menggunakan turus.",
     "Membaca dan menginterpretasikan diagram gambar paling banyak empat kategori.",
     "Menyajikan data menggunakan diagram gambar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-A-05"
    ]
   },
   {
@@ -244,6 +301,9 @@
     "Membandingkan dan mengurutkan bilangan cacah sampai 1.000.",
     "Menentukan hasil penjumlahan dan pengurangan bilangan cacah sampai 100.",
     "Menentukan hasil perkalian dan pembagian bilangan cacah sampai 100."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
    ]
   },
   {
@@ -256,6 +316,9 @@
    "tujuan": [
     "Menjelaskan langkah dan mengisi nilai yang belum diketahui dalam kalimat matematika penjumlahan sampai 100.",
     "Menjelaskan langkah dan mengisi nilai yang belum diketahui dalam kalimat matematika pengurangan sampai 100."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-02"
    ]
   },
   {
@@ -270,6 +333,9 @@
     "Menentukan hubungan antarsatuan baku panjang.",
     "Mengukur berat benda menggunakan satuan baku.",
     "Menentukan hubungan antarsatuan baku berat."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-03"
    ]
   },
   {
@@ -283,6 +349,9 @@
     "Mendeskripsikan garis, sinar garis, ruas garis, dan kurva.",
     "Mendeskripsikan sudut, pengukuran sudut tidak baku, dan jenis sudut.",
     "Mendeskripsikan hubungan garis tegak lurus dan garis sejajar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-04"
    ]
   },
   {
@@ -297,6 +366,9 @@
     "Membandingkan data.",
     "Menyajikan data dalam bentuk tabel.",
     "Menentukan data paling banyak dan paling sedikit dalam tabel."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-05"
    ]
   },
   {
@@ -311,6 +383,9 @@
     "Membandingkan, mengurutkan, menyusun, dan mengurai bilangan cacah sampai 10.000.",
     "Menentukan hasil penjumlahan dan pengurangan bilangan cacah sampai 1.000.",
     "Menentukan hasil perkalian dan pembagian bilangan cacah sampai 100 serta menyelesaikan masalah faktor dan kelipatan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
    ]
   },
   {
@@ -325,6 +400,9 @@
     "Membandingkan dan mengurutkan pecahan dengan penyebut sama.",
     "Mengenali pecahan senilai menggunakan gambar dan simbol matematika.",
     "Menyatakan pecahan desimal persepuluhan dan perseratusan serta menghubungkannya dengan persen."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
    ]
   },
   {
@@ -339,6 +417,9 @@
     "Mengembangkan pola gambar membesar dan mengecil.",
     "Mengidentifikasi pola bilangan membesar dan mengecil.",
     "Mengembangkan pola bilangan berdasarkan aturan penjumlahan atau pengurangan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-02"
    ]
   },
   {
@@ -353,6 +434,9 @@
     "Menentukan hubungan antarsatuan luas sederhana.",
     "Mengukur dan mengestimasi volume menggunakan satuan tidak baku dan satuan baku.",
     "Menyelesaikan masalah kontekstual yang berkaitan dengan luas dan volume."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-03"
    ]
   },
   {
@@ -367,6 +451,9 @@
     "Mengelompokkan bangun datar berdasarkan sifatnya.",
     "Menyusun berbagai bangun datar menjadi bentuk baru dengan lebih dari satu cara.",
     "Mengurai bangun datar menjadi beberapa bangun sederhana dengan lebih dari satu cara."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-04"
    ]
   },
   {
@@ -381,6 +468,9 @@
     "Menginterpretasikan informasi dalam piktogram.",
     "Menyajikan data dalam bentuk diagram batang.",
     "Menginterpretasikan dan membandingkan data pada diagram batang."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-05"
    ]
   },
   {
@@ -395,6 +485,9 @@
     "Membandingkan dan mengurutkan bilangan cacah sampai 100.000.",
     "Menentukan komposisi dan dekomposisi bilangan cacah sampai 100.000.",
     "Melakukan penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah sampai 100.000."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-01"
    ]
   },
   {
@@ -409,6 +502,9 @@
     "Menentukan faktor, faktor persekutuan, dan FPB.",
     "Memahami bilangan prima dan faktorisasi prima.",
     "Menyelesaikan masalah yang berkaitan dengan KPK dan FPB."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-01"
    ]
   },
   {
@@ -423,6 +519,9 @@
     "Mengurutkan berbagai bilangan pecahan.",
     "Menjumlahkan pecahan berpenyebut sama dan berbeda.",
     "Mengurangkan pecahan berpenyebut sama dan berbeda."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-01"
    ]
   },
   {
@@ -437,6 +536,9 @@
     "Menemukan konsep keliling sebagai jumlah panjang sisi.",
     "Menentukan keliling berbagai segitiga dan segi empat.",
     "Menentukan keliling segi banyak beraturan dan bangun gabungan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-03"
    ]
   },
   {
@@ -451,6 +553,9 @@
     "Menentukan luas persegi panjang, persegi, segitiga, jajargenjang, belah ketupat, layang-layang, dan trapesium.",
     "Menentukan luas bangun datar gabungan.",
     "Mengenali hubungan keliling dan luas daerah bangun datar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-03"
    ]
   },
   {
@@ -465,6 +570,9 @@
     "Mengidentifikasi serta mengelompokkan jenis sudut.",
     "Mengukur dan membandingkan besar sudut menggunakan busur derajat.",
     "Melukis sudut dan menyelesaikan masalah yang berkaitan dengan sudut."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-03"
    ]
   },
   {
@@ -479,6 +587,9 @@
     "Membandingkan segitiga berdasarkan sudut dan panjang sisi.",
     "Menemukan jumlah sudut dalam segitiga.",
     "Membandingkan karakteristik berbagai segi empat."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-04"
    ]
   },
   {
@@ -493,6 +604,9 @@
     "Membuat, membaca, dan menganalisis piktogram.",
     "Membuat diagram batang vertikal, horizontal, dan ganda.",
     "Membaca dan menganalisis informasi dari diagram batang."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-05"
    ]
   },
   {
@@ -506,6 +620,9 @@
     "Membaca, menulis, dan menentukan nilai tempat bilangan cacah sampai 1.000.000.",
     "Membandingkan dan mengurutkan bilangan cacah sampai 1.000.000.",
     "Menentukan komposisi dan dekomposisi bilangan cacah sampai 1.000.000."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-01"
    ]
   },
   {
@@ -519,6 +636,9 @@
     "Memahami perkalian pecahan dengan bilangan asli dan menghitung hasilnya.",
     "Memahami pembagian pecahan dengan bilangan asli dan menghitung hasilnya.",
     "Mengubah pecahan menjadi desimal serta membandingkan dan mengurutkan bilangan desimal satu angka di belakang koma."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-01"
    ]
   },
   {
@@ -533,6 +653,9 @@
     "Menentukan kesamaan rasio dengan bantuan tabel rasio.",
     "Menentukan rasio satuan.",
     "Menentukan rasio bagian terhadap bagian dan bagian terhadap keseluruhan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-02"
    ]
   },
   {
@@ -546,7 +669,14 @@
     "Mengonstruksi dan mengurai kubus, balok, serta gabungannya.",
     "Mengonstruksi bangun ruang dari representasi dua dimensi dan sebaliknya.",
     "Menggunakan sistem berpetak untuk menyatakan lokasi, mendeskripsikan jalur, dan menentukan jarak horizontal serta vertikal."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-04"
+   ],
+   "catatan": {
+    "jenis": "di-luar",
+    "teks": "Menentukan jarak pada sistem berpetak tidak disebut di CP Fase C. CP-nya hanya meminta menentukan lokasi."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-MTK-K6-04",
@@ -560,7 +690,14 @@
     "Merepresentasikan semua hasil kejadian sederhana melalui daftar, tabel, atau diagram pohon.",
     "Memahami peluang sebagai bilangan antara 0 dan 1.",
     "Mengenali kejadian dengan peluang setara dan tidak setara."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-C-05"
+   ],
+   "catatan": {
+    "jenis": "fase-lain",
+    "teks": "Peluang sebagai bilangan ada di CP Fase D. CP Fase C hanya meminta menentukan kejadian yang lebih mungkin atau kurang mungkin."
+   }
   }
  ]
 }

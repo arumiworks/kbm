@@ -1,0 +1,37 @@
+{
+ "kode": "PAH",
+ "nama": "Pendidikan Agama Hindu dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAH-D-01",
+   "fase": "D",
+   "elemen": "Kitab Suci Weda",
+   "teks": "Menerapkan ajaran Kitab Upaweda, Kitab Wedāngga, dan Nibandha."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAH-D-02",
+   "fase": "D",
+   "elemen": "Śraddhā dan Bhākti",
+   "teks": "Memahami Atman, Asta Aiswarya, dan Catur Marga."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAH-D-03",
+   "fase": "D",
+   "elemen": "Susila",
+   "teks": "Menerapkan nilai-nilai ajaran Tri Hita Karana, Catur Purusa Artha, serta Pañca Yama Brata dan Pañca Niyama Brata."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAH-D-04",
+   "fase": "D",
+   "elemen": "Acara",
+   "teks": "Mempraktikkan Upakara, Dharma Gita, serta Pañca Yajña."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAH-D-05",
+   "fase": "D",
+   "elemen": "Sejarah Agama Hindu",
+   "teks": "Merefleksikan Sejarah Perkembangan Agama Hindu di Asia."
+  }
+ ]
+}

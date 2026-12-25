@@ -23,7 +23,7 @@ Sumber kebenarannya `skema/modul.ts`. `npm run cek:isi` menyebut setiap bagian y
 | `mapel`, `jenjang`, `kelas`, `fase` | Kelas 1 sampai 6 untuk SD dan MI, 7 sampai 9 untuk SMP dan MTs |
 | `alokasi` | Jumlah pertemuan dan menit per pertemuan |
 | `acuan` | Id dari `isi/acuan/acuan.json` |
-| `perencanaan` | Capaian, tujuan, prasyarat, asesmen awal, dimensi, kerangka pembelajaran, dan alat |
+| `perencanaan` | Capaian, tujuan, prasyarat, asesmen awal, dimensi, kerangka pembelajaran, dan alat. `kodeCapaian` berisi kode CP dari `isi/capaian/`, dan `capaian` mengutip teksnya persis. Wajib sebelum modul berstatus `terbit` |
 | `strategi` | Pendekatan, perangkat murid, IFP beserta cadangannya, konteks lokal, bantuan AI, dan riset yang dipakai. Wajib untuk modul baru |
 | `pelaksanaan` | Satu butir per pertemuan. Jumlah menit langkahnya harus sama dengan alokasi |
 | `evaluasi` | Asesmen formatif, soal dan kunci, rubrik, remedial, pengayaan, dan refleksi |

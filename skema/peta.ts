@@ -1,5 +1,6 @@
 import { z } from 'zod'
 import { JENJANG, MAPEL } from './daftar.ts'
+import { JENIS_CATATAN } from './capaian.ts'
 
 const teks = z.string().trim().min(3)
 const kunci = <T extends object>(o: T) => Object.keys(o) as [keyof T & string, ...(keyof T & string)[]]
@@ -27,6 +28,10 @@ export const SkemaPeta = z
       cabang: teks.optional(),
       jp: z.number().int().nonnegative().optional(),
       tujuan: z.array(teks).min(1),
+      /** Kode capaian resmi di isi/capaian yang menjadi dasar topik ini. */
+      cp: z.array(z.string()).optional(),
+      /** Bagian topik yang tidak cocok dengan CP di fasenya. */
+      catatan: z.strictObject({ jenis: z.enum(kunci(JENIS_CATATAN)), teks }).optional(),
     })).min(1),
   })
   .superRefine((p, ctx) => {

@@ -1,0 +1,97 @@
+{
+ "kode": "PAH",
+ "nama": "Pendidikan Agama Hindu dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-A-01",
+   "fase": "A",
+   "elemen": "Kitab Suci Weda",
+   "teks": "Mengenali Kitab Rāmāyaṇa dan Kitab Mahābhārata."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-A-02",
+   "fase": "A",
+   "elemen": "Śraddhā dan Bhākti",
+   "teks": "Memahami Hyang Widhi Wasa sebagai pencipta dan sumber hidup."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-A-03",
+   "fase": "A",
+   "elemen": "Susila",
+   "teks": "Mengenali Subha Karma dan Asubha Karma, serta Tri Kaya Parisudha."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-A-04",
+   "fase": "A",
+   "elemen": "Acara",
+   "teks": "Mengenali Dainika Upasana dan sarana persembahyangan."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-A-05",
+   "fase": "A",
+   "elemen": "Sejarah Agama Hindu",
+   "teks": "Mengenali Kerajaan-kerajaan Hindu di Indonesia."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-B-01",
+   "fase": "B",
+   "elemen": "Kitab Suci Weda",
+   "teks": "Mengenali Kitab Purāṇa"
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-B-02",
+   "fase": "B",
+   "elemen": "Śraddhā dan Bhākti",
+   "teks": "Memahami Hyang Widhi Wasa sebagai Tri Murti dan Cadu Sakti."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-B-03",
+   "fase": "B",
+   "elemen": "Susila",
+   "teks": "Menerapkan Ajaran Tri Parartha dan Catur Paramitha."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-B-04",
+   "fase": "B",
+   "elemen": "Acara",
+   "teks": "Mengenali Hari Suci dan Tempat Suci Agama Hindu sesuai kearifan lokal."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-B-05",
+   "fase": "B",
+   "elemen": "Sejarah Agama Hindu",
+   "teks": "Mengenali Tokoh Penyebar Agama Hindu di Indonesia."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-C-01",
+   "fase": "C",
+   "elemen": "Kitab Suci Weda",
+   "teks": "Memahami Kitab Weda Śruti dan Kitab Weda Smṛti."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-C-02",
+   "fase": "C",
+   "elemen": "Śraddhā dan Bhākti",
+   "teks": "Memahami Bhuana Agung dan Bhuana Alit."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-C-03",
+   "fase": "C",
+   "elemen": "Susila",
+   "teks": "Menerapkan ajaran Catur Guru dan Catur Asrama."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-C-04",
+   "fase": "C",
+   "elemen": "Acara",
+   "teks": "Menjelaskan Pañca Yajña dan Manggalaning Yajña."
+  },
+  {
+   "kode": "CP-PABP-BKPDM-020-2026-PAH-C-05",
+   "fase": "C",
+   "elemen": "Sejarah Agama Hindu",
+   "teks": "Menceritakan Sejarah Perkembangan Agama Hindu di Indonesia."
+  }
+ ]
+}

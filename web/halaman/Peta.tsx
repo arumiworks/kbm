@@ -1,7 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams, useSearchParams } from 'react-router'
-import { JENJANG, STATUS } from '../../skema/daftar.ts'
+import { JENJANG, STATUS, faseDariKelas } from '../../skema/daftar.ts'
 import type { Jenjang, Status } from '../../skema/daftar.ts'
+import { JENIS_CATATAN } from '../../skema/capaian.ts'
+import type { Capaian } from '../../skema/capaian.ts'
 import { JENIS_MAPEL } from '../../skema/peta.ts'
 import type { Topik } from '../../skema/peta.ts'
 import { useApi } from '../data.ts'
@@ -10,7 +12,8 @@ import { Pilih } from '../komponen/Pilih.tsx'
 
 type Baris = { id: string; kode: string; nama: string; jenis: keyof typeof JENIS_MAPEL; kelas: number; jenjang: Jenjang[]; dikurasi: boolean; jumlah: number }
 type Isian = Baris & { terisi: number; terbit: number }
-type Rinci = Baris & { topik: (Topik & { modul: { id: string; judul: string; status: Status }[] })[] }
+type Butir = Capaian['capaian'][number]
+type Rinci = Baris & { jamResmi: number | null; naskah: string[]; capaian: Butir[]; topik: (Topik & { modul: { id: string; judul: string; status: Status }[] })[] }
 
 const PILIHAN = Object.fromEntries(Object.entries(JENJANG).map(([k, nama]) => [k, { nama }])) as Record<Jenjang, { nama: string }>
 
@@ -66,12 +69,36 @@ export function Peta() {
   const salin = (t: Topik) =>
     navigator.clipboard.writeText(`Buat modul ajar untuk topik ${t.kode}, "${t.judul}", ${p.nama} kelas ${p.kelas}. Pakai skill buat-modul di repositori arumiworks/kbm.`)
       .then(() => setDisalin(t.kode), () => setDisalin(undefined))
+  const fase = faseDariKelas(p.kelas)
+  const total = (c?: string) => p.topik.filter((t) => c === undefined || t.cabang === c).reduce((n, t) => n + (t.jp ?? 0), 0)
+  const perCabang = p.jamResmi !== null && total() !== p.jamResmi
+  const namaCp = (b: Butir) => [b.cabang, b.elemen, b.subelemen].filter(Boolean).join(', ')
+  const dasar = (t: Topik) => [...new Set(p.capaian.filter((b) => t.cp?.includes(b.kode)).map((b) => [b.elemen, b.subelemen].filter(Boolean).join(', ')))].join('; ')
   const bagian = [...new Set(p.topik.map((t) => `${t.cabang ?? ''}|${t.semester}`))]
   return (
     <>
       <p className="kecil" style={{ marginBottom: 16 }}><Link to={`/peta?jenjang=${p.jenjang[0]}`}>Peta kurikulum</Link>, {p.jenjang.map((j) => JENJANG[j]).join(' dan ')}</p>
       <h1>{p.nama} kelas {p.kelas}. <span className="dua">{p.topik.filter((t) => t.modul.length).length} dari {p.jumlah} topik punya modul.</span></h1>
       {!p.dikurasi && <p style={{ marginTop: 24 }}>Daftar topik ini masih ditinjau, jadi urutan dan jamnya bisa berubah.</p>}
+      <section className="bagian">
+        <h2>Dasar resminya</h2>
+        <div className="bacaan">
+          {p.capaian.length > 0
+            ? <p>Wajib dicapai: Capaian Pembelajaran (CP) Fase {fase}, yang tercapai di akhir kelas {{ A: 2, B: 4, C: 6, D: 9 }[fase]}. Tujuan dan urutan topik di bawah adalah susunan SIGRAK. Guru boleh mengubahnya selama CP tercapai.</p>
+            : p.jenis === 'mulok'
+              ? <p>Muatan lokal tidak punya CP nasional. Isinya ditetapkan pemerintah daerah, jadi cocokkan dengan aturan daerahmu.</p>
+              : <p>Belum ada CP Fase {fase} untuk mata pelajaran ini.</p>}
+          {p.jamResmi !== null && <p>Jumlahnya {perCabang ? p.jamResmi : total()} jam pelajaran setahun{perCabang && ' untuk setiap cabang'}, sama dengan struktur kurikulum resmi.</p>}
+          {p.jamResmi === null && p.jenis !== 'mulok' && <p>Mata pelajaran ini tidak ada di struktur kurikulum kelas {p.kelas}.</p>}
+          {p.naskah.length > 0 && <p className="kecil">Naskah: {p.naskah.join('; ')}.</p>}
+        </div>
+        {p.capaian.length > 0 && (
+          <details className="cp">
+            <summary>Baca teks CP Fase {fase}</summary>
+            <dl>{p.capaian.map((b) => <div key={b.kode}><dt>{namaCp(b)}</dt><dd>{b.teks}</dd></div>)}</dl>
+          </details>
+        )}
+      </section>
       {bagian.map((b) => {
         const [cabang, semester] = b.split('|')
         return (
@@ -82,6 +109,8 @@ export function Peta() {
                 <li key={t.kode}>
                   <h3>{t.judul}</h3>
                   {t.jp != null && <p className="kecil angka">{t.jp} jam pelajaran</p>}
+                  {t.cp && <p className="kecil">CP: {dasar(t)}</p>}
+                  {t.catatan && <p><span className="tanda">{JENIS_CATATAN[t.catatan.jenis]}</span> {t.catatan.teks}</p>}
                   <ul>{t.tujuan.map((x) => <li key={x}>{x}</li>)}</ul>
                   {t.modul.map((m) => <p key={m.id}><Link to={`/modul/${m.id}`}>{m.judul}</Link> <span className="tanda">{STATUS[m.status]}</span></p>)}
                   {t.modul.length === 0 && <button className="tombol kecil-tombol" onClick={() => salin(t)} aria-label={`Salin perintah untuk agent: ${t.judul}`}>{disalin === t.kode ? 'Perintah disalin' : 'Salin perintah untuk agent'}</button>}
@@ -91,7 +120,7 @@ export function Peta() {
           </section>
         )
       })}
-      <p className="kecil" style={{ marginTop: 32 }}>Topik dan tujuannya dari kurikulum SIGRAK.</p>
+      <p className="kecil" style={{ marginTop: 32 }}>Topik, tujuan, dan urutannya dari kurikulum SIGRAK.</p>
     </>
   )
 }

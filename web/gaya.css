@@ -84,6 +84,10 @@ main { padding-block: 64px 80px; }
 .peta :is(th, td):not(:first-child) { width: 104px; }
 .peta td a { display: block; min-height: 44px; margin-block: -10px; padding-block: 10px; font-variant-numeric: tabular-nums; }
 .peta .ada { font-weight: 600; }
+.cp { max-width: 760px; margin-top: 16px; }
+.cp summary { min-height: 44px; align-content: center; cursor: pointer; font-weight: 500; }
+.cp dt { margin-top: 16px; font-weight: 600; }
+.cp dd { margin: 4px 0 0; white-space: pre-line; }
 .topik { list-style: none; padding: 0; margin-top: 12px; border-top: 1px solid var(--line); }
 .topik > li { max-width: 760px; padding-block: 20px; border-bottom: 1px solid var(--line); }
 .topik h3 { font-size: 18px; letter-spacing: -0.01em; }

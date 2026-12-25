@@ -1,0 +1,37 @@
+{
+ "kode": "PAI",
+ "nama": "Pendidikan Agama Islam dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAI-D-01",
+   "fase": "D",
+   "elemen": "Al-Qur'an Hadis",
+   "teks": "Membaca, menghafal, menulis, dan menjelaskan ayat Al-Qur'an tentang pentingnya iman, takwa, toleransi, cinta tanah air, semangat keilmuan, dan sabar dalam menghadapi musibah dan ujian beserta hadis terkait."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAI-D-02",
+   "fase": "D",
+   "elemen": "Akidah",
+   "teks": "Meyakini dan merefleksikan rukun iman dan hal-hal yang dapat meneguhkan iman."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAI-D-03",
+   "fase": "D",
+   "elemen": "Akhlak",
+   "teks": "Menerapkan makna ikhlas, bersyukur kepada Allah Swt., cinta rasul, cinta ilmu, cinta lingkungan, cinta diri sendiri dan sesama."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAI-D-04",
+   "fase": "D",
+   "elemen": "Fikih",
+   "teks": "Menerapkan ketentuan sujud di luar rukun salat, rukhsah dalam ibadah, kewajiban terhadap jenazah, haji dan umrah, penyembelihan hewan, kurban, akikah, dan wakaf."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAI-D-05",
+   "fase": "D",
+   "elemen": "Sejarah Peradaban Islam",
+   "teks": "Merefleksikan sejarah dan peran Kekhalifahan Islam pasca Khulafaur Rasyidin dan sejarah masuknya Islam di Indonesia."
+  }
+ ]
+}

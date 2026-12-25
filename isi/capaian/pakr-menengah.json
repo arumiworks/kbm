@@ -1,0 +1,77 @@
+{
+ "kode": "PAKR",
+ "nama": "Pendidikan Agama Kristen dan Budi Pekerti",
+ "acuan": "cp-agama-020-2026",
+ "capaian": [
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-01",
+   "fase": "D",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pencipta",
+   "teks": "Murid memahami karya Allah dalam hidup manusia yang mengubah masa depan manusia dan dunia, karya Allah melalui berbagai perubahan yang dihadirkan gereja, perkembangan IPTEK, dan memanfaatkan IPTEK secara bertanggung jawab."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-02",
+   "fase": "D",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pemelihara",
+   "teks": "Murid memahami Allah memelihara seluruh ciptaan-Nya dan kehidupan manusia yang dinamis ada dalam pemeliharaan-Nya, dan pemeliharaan Allah memberi inspirasi dalam kehidupan."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-03",
+   "fase": "D",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Penyelamat",
+   "teks": "Murid memahami teladan Yesus Kristus dalam hidup beriman."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-04",
+   "fase": "D",
+   "elemen": "Allah Berkarya",
+   "subelemen": "Allah Pembaru",
+   "teks": "Murid memahami karya Roh Kudus memimpin hidup orang beriman dalam menghadapi berbagai tantangan."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-05",
+   "fase": "D",
+   "elemen": "Manusia dan Nilai-nilai Kristiani",
+   "subelemen": "Hakikat Manusia",
+   "teks": "Murid memahami pergaulan remaja masa kini dan menjalaninya dengan meneladani hidup Yesus Kristus."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-06",
+   "fase": "D",
+   "elemen": "Manusia dan Nilai-nilai Kristiani",
+   "subelemen": "Nilai-nilai Kristiani",
+   "teks": "Murid memahami prinsip rendah hati, penguasaan diri, dan peduli terhadap sesama, makna persahabatan dalam kehidupan sehari-hari."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-07",
+   "fase": "D",
+   "elemen": "Gereja dan Masyarakat Majemuk",
+   "subelemen": "Tugas Panggilan Gereja",
+   "teks": "Murid memahami makna kehadiran gereja dalam pelayanan yang membawa pembaruan bagi dunia secara keseluruhan."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-08",
+   "fase": "D",
+   "elemen": "Gereja dan Masyarakat Majemuk",
+   "subelemen": "Masyarakat Majemuk",
+   "teks": "Murid memahami model dialog dan kerja sama antarumat beragama dalam rangka penguatan moderasi beragama."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-09",
+   "fase": "D",
+   "elemen": "Alam dan Lingkungan Hidup",
+   "subelemen": "Alam Ciptaan Allah",
+   "teks": "Murid memahami bahwa pemeliharaan Allah terus berlangsung terhadap alam dan manusia di segala situasi."
+  },
+  {
+   "kode": "CP-PABP-SMP-BKPDM-020-2026-PAKR-D-10",
+   "fase": "D",
+   "elemen": "Alam dan Lingkungan Hidup",
+   "subelemen": "Tanggung Jawab Manusia terhadap Alam",
+   "teks": "Murid memahami bahwa manusia diberi tugas oleh Allah untuk mengolah serta memelihara alam dan lingkungan hidup."
+  }
+ ]
+}

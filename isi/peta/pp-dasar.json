@@ -21,6 +21,10 @@
     "Mengenal dan menerima identitas diri.",
     "Mengidentifikasi perbedaan identitas diri sesuai jenis kelamin.",
     "Mengenal dan menerapkan aturan di lingkungan bermain."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-03"
    ]
   },
   {
@@ -34,6 +38,10 @@
     "Mengenal aturan di lingkungan keluarga.",
     "Menceritakan pengalaman serta menunjukkan sikap mematuhi aturan di lingkungan keluarga.",
     "Menunjukkan sikap peduli terhadap lingkungan tempat tinggal."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-04"
    ]
   },
   {
@@ -47,6 +55,10 @@
     "Mengenali bendera negara Indonesia.",
     "Mengenali lagu kebangsaan Indonesia Raya.",
     "Menyebutkan simbol-simbol dalam lambang negara Garuda Pancasila."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-04"
    ]
   },
   {
@@ -61,6 +73,10 @@
     "Menerapkan nilai gotong royong di lingkungan keluarga.",
     "Mengenali lingkungan sekolah.",
     "Menunjukkan hidup bersih, sehat, dan bertanggung jawab terhadap kebersihan sekolah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-04"
    ]
   },
   {
@@ -74,6 +90,9 @@
     "Menunjukkan perilaku mematuhi aturan di lingkungan keluarga.",
     "Mengidentifikasi berbagai aturan di lingkungan keluarga.",
     "Menceritakan contoh sikap mematuhi aturan di lingkungan keluarga."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-02"
    ]
   },
   {
@@ -88,6 +107,9 @@
     "Mengurutkan simbol dan bunyi sila Pancasila sesuai urutannya.",
     "Mengenal para perumus Pancasila dan meneladani sikap baiknya.",
     "Menunjukkan perilaku yang sesuai dengan nilai-nilai Pancasila di rumah dan sekolah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-01"
    ]
   },
   {
@@ -102,6 +124,9 @@
     "Menerima perbedaan diri dan orang lain berdasarkan ciri fisik, hobi, agama, dan kepercayaan.",
     "Mengenal simbol keberagaman agama dan kepercayaan.",
     "Menghargai perbedaan dalam pertemanan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-03"
    ]
   },
   {
@@ -115,6 +140,9 @@
     "Menunjukkan sikap peduli terhadap lingkungan sekolah dan tempat tinggal.",
     "Mengidentifikasi serta mempraktikkan perilaku menjaga lingkungan sekitar.",
     "Mengidentifikasi bentuk kerja sama di lingkungan tempat tinggal dan sekolah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-A-04"
    ]
   },
   {
@@ -127,6 +155,10 @@
    "tujuan": [
     "Mengidentifikasi dan menghargai identitas diri, teman, dan keluarga berdasarkan budaya, suku bangsa, bahasa, agama, dan kepercayaan.",
     "Mengidentifikasi alamat serta lingkungan tempat tinggal sebagai bagian yang tidak terpisahkan dari wilayah Negara Kesatuan Republik Indonesia."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-04"
    ]
   },
   {
@@ -139,6 +171,9 @@
    "tujuan": [
     "Mengidentifikasi dan melaksanakan aturan di sekolah serta lingkungan tempat tinggal.",
     "Mengidentifikasi dan melaksanakan hak dan kewajiban sebagai anggota keluarga dan warga sekolah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-02"
    ]
   },
   {
@@ -151,6 +186,9 @@
    "tujuan": [
     "Mengidentifikasi dan membedakan identitas diri, keluarga, dan teman berdasarkan budaya, suku bangsa, serta bahasa.",
     "Menunjukkan sikap menghargai keberagaman dan menggunakan bahasa Indonesia sebagai bahasa persatuan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-03"
    ]
   },
   {
@@ -163,7 +201,14 @@
    "tujuan": [
     "Mempraktikkan makna sila-sila Pancasila dalam kehidupan sehari-hari di lingkungan keluarga dan sekolah.",
     "Mengidentifikasi dan meneladani karakter para perumus Pancasila."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-01"
+   ],
+   "catatan": {
+    "jenis": "fase-lain",
+    "teks": "Meneladani perumus Pancasila ada di CP Fase C. CP Fase B meminta murid mengenal karakternya."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-PP-K4-01",
@@ -177,6 +222,10 @@
     "Menunjukkan serta mempraktikkan sikap menghargai perbedaan identitas masyarakat.",
     "Mengidentifikasi perangkat desa dan kelurahan beserta fungsi dasarnya.",
     "Mengenali dan menceritakan lingkungan desa/kelurahan serta kecamatan sebagai bagian wilayah NKRI."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-04"
    ]
   },
   {
@@ -191,6 +240,9 @@
     "Mengidentifikasi penerapan aturan dan merancang aturan sederhana yang disepakati bersama.",
     "Mengidentifikasi hak dan kewajiban sebagai warga sekolah dan masyarakat.",
     "Melaksanakan hak, kewajiban, dan aturan secara disiplin dalam kehidupan sehari-hari."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-02"
    ]
   },
   {
@@ -205,6 +257,9 @@
     "Menunjukkan tugas dan peran yang mencerminkan sikap gotong royong.",
     "Mempraktikkan sikap kompak, saling membantu, dan bersatu dalam keberagaman.",
     "Menunjukkan kebanggaan menggunakan bahasa Indonesia sebagai bahasa persatuan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-03"
    ]
   },
   {
@@ -219,7 +274,14 @@
     "Menunjukkan dan mempraktikkan perilaku yang sesuai dengan nilai-nilai Pancasila.",
     "Menjelaskan sejarah perumusan Pancasila dan peran para tokohnya.",
     "Mengidentifikasi serta meneladani karakter para perumus Pancasila."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-B-01"
+   ],
+   "catatan": {
+    "jenis": "fase-lain",
+    "teks": "Meneladani perumus Pancasila ada di CP Fase C. CP Fase B meminta murid mengenal karakternya."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-PP-K5-01",
@@ -232,6 +294,9 @@
     "Memahami kronologi sejarah kelahiran Pancasila.",
     "Meneladani sikap para perumus Pancasila.",
     "Menerapkan nilai-nilai Pancasila di lingkungan masyarakat."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-01"
    ]
   },
   {
@@ -246,6 +311,9 @@
     "Menyajikan hasil identifikasi norma, hak, dan kewajiban.",
     "Mempraktikkan norma, hak, dan kewajiban sebagai anggota keluarga dan warga sekolah.",
     "Mempraktikkan musyawarah dalam kehidupan keluarga dan sekolah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-02"
    ]
   },
   {
@@ -260,6 +328,9 @@
     "Mengidentifikasi sikap menghormati dan menjaga perbedaan budaya dan agama.",
     "Menyajikan kegiatan pelestarian budaya daerah.",
     "Mempraktikkan perilaku toleransi dalam kehidupan sehari-hari."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-03"
    ]
   },
   {
@@ -273,6 +344,9 @@
     "Mengidentifikasi kabupaten/kota dan provinsi sebagai bagian wilayah Negara Kesatuan Republik Indonesia.",
     "Menyajikan contoh praktik gotong royong di lingkungan sekitar.",
     "Mempraktikkan gotong royong sebagai wujud bela negara di sekolah dan lingkungan sekitar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-04"
    ]
   },
   {
@@ -284,6 +358,9 @@
    "jp": 16,
    "tujuan": [
     "Menjelaskan makna yang terkandung dalam sila-sila Pancasila serta keterhubungan antarsila sebagai satu kesatuan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-01"
    ]
   },
   {
@@ -295,7 +372,14 @@
    "jp": 21,
    "tujuan": [
     "Menguraikan makna Pancasila sebagai dasar negara, pandangan hidup, dan ideologi bangsa dan negara."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-01"
+   ],
+   "catatan": {
+    "jenis": "fase-lain",
+    "teks": "Pancasila sebagai ideologi ada di CP Fase D. CP Fase C menyebut dasar negara dan pandangan hidup bangsa."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-PP-K6-03",
@@ -307,6 +391,9 @@
    "tujuan": [
     "Mengidentifikasi bentuk norma, hak, dan kewajiban warga negara beserta contoh penerapannya.",
     "Menyajikan hasil identifikasi norma, hak, dan kewajiban dalam kedudukan sebagai warga negara."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-02"
    ]
   },
   {
@@ -318,6 +405,9 @@
    "jp": 16,
    "tujuan": [
     "Mensimulasikan kegiatan musyawarah yang ada di lingkungan masyarakat untuk mencapai mufakat."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-02"
    ]
   },
   {
@@ -330,6 +420,9 @@
    "tujuan": [
     "Mengidentifikasi sikap menghormati dan menjaga perbedaan budaya dan agama di keluarga, sekolah, dan masyarakat.",
     "Mempraktikkan perilaku toleransi budaya dan agama dalam kehidupan sehari-hari."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-03"
    ]
   },
   {
@@ -341,6 +434,9 @@
    "jp": 18,
    "tujuan": [
     "Mengidentifikasi karakteristik wilayah provinsi tempat tinggal sebagai bagian dari Negara Kesatuan Republik Indonesia."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-04"
    ]
   },
   {
@@ -354,6 +450,9 @@
     "Memahami makna gotong royong untuk menjaga persatuan dan kesatuan.",
     "Menyajikan contoh praktik gotong royong di lingkungan sekitar.",
     "Mempraktikkan gotong royong sebagai wujud bela negara di lingkungan sekitar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-PP-C-04"
    ]
   }
  ]

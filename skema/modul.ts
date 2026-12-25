@@ -39,6 +39,8 @@ export const SkemaIsi = z
     acuan: z.array(z.string()).min(1),
     perencanaan: z.strictObject({
       capaian: teks,
+      /** Kode CP di isi/capaian. Kalau diisi, `capaian` harus kutipan persis dari naskahnya. */
+      kodeCapaian: z.array(z.string()).min(1).optional(),
       tujuan: z.array(z.strictObject({ id: z.string().regex(/^T\d+$/), teks })).min(1),
       prasyarat: daftar,
       asesmenAwal: daftar,
@@ -168,7 +170,7 @@ export type MetaModul = z.infer<typeof SkemaMeta>
 export const SkemaAcuan = z.array(z.strictObject({
   id: z.string().regex(/^[a-z0-9-]+$/),
   judul: teks,
-  jenis: z.enum(['capaian', 'standar', 'kurikulum']),
+  jenis: z.enum(['capaian', 'standar', 'kurikulum', 'panduan']),
   /** Mata pelajaran yang diatur. Kosong berarti semua. */
   mapel: z.array(z.enum(kunci(MAPEL))).default([]),
   tahun: z.number().int(),

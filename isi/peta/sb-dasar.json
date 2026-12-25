@@ -20,6 +20,9 @@
    "jp": 12,
    "tujuan": [
     "Mengidentifikasi lagu nasional dan lagu daerah melalui kegiatan bernyanyi bersama."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01"
    ]
   },
   {
@@ -33,7 +36,15 @@
    "tujuan": [
     "Mengidentifikasi unsur tempo dan ketukan.",
     "Mengimitasi pulsa, ketukan, tempo, dan pola irama sederhana."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03"
+   ],
+   "catatan": {
+    "jenis": "fase-lain",
+    "teks": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-MUS-K1-03",
@@ -46,6 +57,10 @@
    "tujuan": [
     "Mengidentifikasi warna bunyi dan nada.",
     "Mengimitasi bunyi bernada serta susunan nada sederhana."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03"
    ]
   },
   {
@@ -61,7 +76,17 @@
     "Merespons permainan imitasi bunyi dan bernyanyi bersama.",
     "Mengekspresikan nyanyian menggunakan anggota tubuh.",
     "Mempraktikkan lagu dolanan, lagu daerah, dan lagu nasional yang berdampak positif."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-05"
+   ],
+   "catatan": {
+    "jenis": "fase-lain",
+    "teks": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-SR-K1-01",
@@ -73,6 +98,10 @@
    "jp": 18,
    "tujuan": [
     "Menggunakan variasi alat dan bahan yang tersedia di lingkungan sekitar untuk berkarya secara tepat dan aman."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04"
    ]
   },
   {
@@ -85,6 +114,10 @@
    "jp": 9,
    "tujuan": [
     "Menceritakan hasil pengamatan bentuk, garis, dan warna di lingkungan sekitar menggunakan bahasa sehari-hari."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02"
    ]
   },
   {
@@ -97,6 +130,9 @@
    "jp": 9,
    "tujuan": [
     "Menyimpulkan persamaan, perbedaan, dan karakteristik alat serta bahan yang digunakan dalam berkarya."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"
    ]
   },
   {
@@ -109,6 +145,12 @@
    "jp": 18,
    "tujuan": [
     "Menyimpulkan hasil temuan tentang garis, bentuk, dan warna di lingkungan sekitar serta menerapkannya dalam karya."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-05"
    ]
   },
   {
@@ -124,7 +166,16 @@
     "Mengenal lagu nasional, lagu daerah, dan lagu populer anak.",
     "Membedakan alat musik melodis, ritmis, dan bunyi tubuh.",
     "Merespons unsur musik melalui gerak, nyanyian, dan komentar sederhana."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03"
+   ],
+   "catatan": {
+    "jenis": "fase-lain",
+    "teks": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-SM-K2-02",
@@ -138,6 +189,10 @@
     "Mengimitasi melodi dan ritme sederhana.",
     "Bernyanyi serta bermain musik menggunakan alat melodis, ritmis, dan tubuh.",
     "Memberikan respons musikal dan verbal terhadap praktik bermusik."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-02"
    ]
   },
   {
@@ -152,6 +207,11 @@
     "Mengenali jenis alat musik, cara memainkan, dan cara merawatnya.",
     "Mengimitasi pola irama menggunakan alat musik sederhana.",
     "Membedakan bunyi ritmis dan melodis serta mengenali timbre alat musik."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04"
    ]
   },
   {
@@ -167,6 +227,10 @@
     "Mengeksplorasi bunyi melodis dan ritmis.",
     "Mengembangkan pola bunyi sederhana untuk mengiringi lagu anak.",
     "Menjaga kesehatan pendengaran saat bereksplorasi bunyi."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04"
    ]
   },
   {
@@ -182,7 +246,16 @@
     "Memainkan alat musik sederhana dalam ensambel.",
     "Menjaga tempo, peran, dan keseimbangan bunyi dalam kelompok.",
     "Menunjukkan kerja sama, disiplin, dan apresiasi dalam pertunjukan."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-04",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-A-05"
+   ],
+   "catatan": {
+    "jenis": "fase-lain",
+    "teks": "Tempo baru disebut di CP Fase C, dan birama tidak disebut. CP Fase A menyebut nada dan irama."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-SR-K2-01",
@@ -196,6 +269,10 @@
     "Mengelompokkan dan menggunakan garis, bidang, serta warna dalam karya.",
     "Mengenali warna hangat dan sejuk.",
     "Membuat komposisi dua dimensi berdasarkan pengamatan lingkungan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04"
    ]
   },
   {
@@ -210,6 +287,9 @@
     "Mengamati unsur garis, bidang, dan warna pada karya seni.",
     "Menyampaikan pendapat tentang karya secara santun dan sederhana.",
     "Mendengarkan serta menghargai tanggapan orang lain."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02"
    ]
   },
   {
@@ -224,6 +304,9 @@
     "Menemukan ide karya dari pengalaman dan lingkungan sekitar.",
     "Mengembangkan beberapa alternatif gagasan melalui sketsa atau cerita visual.",
     "Memilih gagasan yang akan diwujudkan menjadi karya."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"
    ]
   },
   {
@@ -238,6 +321,10 @@
     "Mengenali fungsi dan cara aman menggunakan alat serta bahan seni.",
     "Mengeksplorasi teknik menggambar, mewarnai, menggunting, menempel, dan membentuk.",
     "Memilih teknik, alat, dan bahan sesuai gagasan karya."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"
    ]
   },
   {
@@ -252,6 +339,9 @@
     "Membedakan karya dua dimensi dan tiga dimensi.",
     "Memilih serta mengurutkan langkah berkarya.",
     "Menyiapkan alat dan bahan berdasarkan rencana karya."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-03"
    ]
   },
   {
@@ -266,6 +356,9 @@
     "Membuat karya dua dimensi menggunakan teknik yang dipilih.",
     "Membuat karya tiga dimensi menggunakan teknik yang dipilih.",
     "Menyelesaikan karya secara mandiri atau bekerja sama dengan memperhatikan kerapian."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-04"
    ]
   },
   {
@@ -280,6 +373,9 @@
     "Menceritakan pengalaman selama proses berkarya.",
     "Mengungkapkan perasaan melalui kata, gambar, atau gestur.",
     "Mengidentifikasi bagian proses yang menyenangkan, menantang, dan perlu diperbaiki."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02"
    ]
   },
   {
@@ -295,6 +391,10 @@
     "Menemukan pesan atau hal baik dalam karya.",
     "Memberikan apresiasi dan saran sederhana secara santun.",
     "Menunjukkan kepedulian terhadap lingkungan dan orang lain melalui karya."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-A-05"
    ]
   },
   {
@@ -310,6 +410,11 @@
     "Mengenali, menirukan, menata, dan mengembangkan pola ritme sederhana.",
     "Membuat alat musik perkusi dari bahan sekitar dengan memperhatikan pelestarian lingkungan.",
     "Memainkan alat musik perkusi sederhana dengan percaya diri."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04"
    ]
   },
   {
@@ -324,6 +429,11 @@
     "Mengenali dan menirukan tangga nada diatonik mayor, minor, dan tangga nada Nusantara.",
     "Menata serta mengembangkan melodi sederhana melalui nyanyian dan alat musik melodis.",
     "Mendemonstrasikan kemampuan bermusik dengan penghayatan dan ekspresi yang sesuai."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05"
    ]
   },
   {
@@ -338,6 +448,11 @@
     "Mengidentifikasi unsur dan peran dalam pertunjukan musik.",
     "Memilih peran sesuai minat serta kemampuan dan bekerja sama menyelesaikan masalah selama latihan.",
     "Membiasakan latihan musik secara mandiri atau berkelompok untuk menyiapkan pertunjukan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03"
    ]
   },
   {
@@ -352,6 +467,11 @@
     "Mengidentifikasi dan menghargai keberagaman bentuk seni pertunjukan Indonesia.",
     "Merancang pertunjukan seni dengan menentukan tema, penampil, tata artistik, serta pembagian peran.",
     "Mengolaborasikan musik dengan tari, teater, puisi, atau bentuk seni lain dalam pertunjukan sederhana."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05"
    ]
   },
   {
@@ -366,6 +486,11 @@
     "Mengidentifikasi titik, garis, bidang, bentuk, dan warna pada benda di sekitar.",
     "Menyampaikan pendapat mengenai kelebihan karya diri sendiri.",
     "Mengenali karakteristik alat tulis, alat potong, alat tempel, dan pewarna kering."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
    ]
   },
   {
@@ -380,6 +505,10 @@
     "Mengidentifikasi unsur rupa dalam karya diri dan karya orang lain.",
     "Menggunakan kosakata seni rupa sederhana untuk menjelaskan karya.",
     "Memberikan tanggapan dan apresiasi terhadap karya secara positif."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02"
    ]
   },
   {
@@ -394,6 +523,10 @@
     "Mengenali karakteristik warna serta alat dan bahan pewarna.",
     "Menerapkan prosedur penggunaan alat dan bahan berkarya dua dimensi secara tepat dan aman.",
     "Mengekspresikan pengalaman serta lingkungan sekitar melalui eksplorasi warna."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
    ]
   },
   {
@@ -408,6 +541,10 @@
     "Mengenali karakteristik alat potong, alat tempel, dan bahan kolase.",
     "Menerapkan prosedur menggunting dan menempel secara tepat serta aman.",
     "Membuat karya kolase yang merespons pengalaman atau lingkungan sekitar."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
    ]
   },
   {
@@ -422,6 +559,11 @@
     "Mengidentifikasi bentuk dan ciri khas hewan Indonesia melalui pengamatan.",
     "Membuat karya tiga dimensi berdasarkan pengalaman pribadi dan pengamatan lingkungan melalui tahapan mengamati, menirukan, dan memodifikasi.",
     "Mengapresiasi karya teman serta menunjukkan kerja sama dan kepedulian terhadap pemanfaatan bahan bekas."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05"
    ]
   },
   {
@@ -437,6 +579,11 @@
     "Mengimitasi tempo menggunakan alat musik ritmis atau melodis.",
     "Mengimitasi pola irama dan pola bunyi menggunakan anggota tubuh atau alat musik.",
     "Memainkan pola irama sederhana secara individu dan kelompok."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04"
    ]
   },
   {
@@ -452,6 +599,11 @@
     "Mengidentifikasi serta mempraktikkan birama 2/4, 3/4, dan 4/4.",
     "Menggunakan dinamika dan gerakan dirigen dalam lagu.",
     "Memainkan dasar-dasar alat musik melodis serta memberikan umpan balik dengan istilah musik."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03"
    ]
   },
   {
@@ -467,6 +619,11 @@
     "Membaca serta menyanyikan pola melodi dalam lagu anak.",
     "Mempraktikkan harmoni dasar menggunakan akor primer.",
     "Memainkan harmonisasi lagu dalam format ansambel serta merawat instrumen."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04"
    ]
   },
   {
@@ -482,6 +639,10 @@
     "Mengembangkan pola irama menggunakan alat musik melodis yang tersedia.",
     "Menyusun dan menampilkan kreasi musik sederhana secara berkelompok.",
     "Menjalankan praktik bermusik yang memberikan dampak positif bagi diri dan lingkungan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-04",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-B-05"
    ]
   },
   {
@@ -497,6 +658,9 @@
     "Menggambar bentuk dengan proporsi yang sesuai.",
     "Menerapkan komposisi yang seimbang dalam sketsa.",
     "Menambahkan keterangan pendukung pada rancangan sketsa."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03"
    ]
   },
   {
@@ -512,6 +676,9 @@
     "Membedakan bahan lunak dan bahan keras untuk karya dua atau tiga dimensi.",
     "Membedakan pewarna kering dan pewarna basah.",
     "Memilih alat menggambar, membentuk, memotong, dan mengukur secara aman."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-03"
    ]
   },
   {
@@ -527,6 +694,9 @@
     "Menerapkan prinsip keseimbangan dalam komposisi karya.",
     "Memilih teknik, alat, dan bahan sesuai gagasan karya.",
     "Mempresentasikan proses dan hasil karya secara santun."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
    ]
   },
   {
@@ -542,6 +712,9 @@
     "Mengidentifikasi bentuk geometris serta prinsip kekokohan konstruksi.",
     "Menggunakan alat dan bahan secara tepat, aman, dan hemat.",
     "Membuat miniatur bangunan sederhana melalui proses komposisi bentuk."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04"
    ]
   },
   {
@@ -557,6 +730,10 @@
     "Menjelaskan perasaan atau tanggapan yang muncul setelah melihat karya.",
     "Menemukan nilai positif karya bagi diri sendiri dan lingkungan terdekat.",
     "Memberikan umpan balik terhadap karya secara santun melalui jurnal visual."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05"
    ]
   },
   {
@@ -572,6 +749,10 @@
     "Membuat karya dua atau tiga dimensi yang merespons lingkungan sekitar.",
     "Menjelaskan muatan positif dan dampak yang diharapkan dari karya.",
     "Mempresentasikan karya pribadi atau kelompok secara bertanggung jawab."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-04",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-B-05"
    ]
   },
   {
@@ -587,6 +768,10 @@
     "Mengidentifikasi ciri dan bunyi alat musik melodis.",
     "Memadukan alat musik ritmis dan melodis.",
     "Menggunakan unsur nada, irama, dan melodi dalam kegiatan bermusik."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"
    ]
   },
   {
@@ -602,7 +787,14 @@
     "Menjelaskan nilai not dan tanda birama.",
     "Menjelaskan interval dan tangga nada.",
     "Mengeksplorasi pola irama, tempo, dan melodi."
-   ]
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01"
+   ],
+   "catatan": {
+    "jenis": "di-luar",
+    "teks": "Nilai not, tanda birama, interval, dan tangga nada tidak dirinci di CP Fase C. CP-nya menyebut nada, irama, melodi, dan notasi musik."
+   }
   },
   {
    "kode": "SIGRAK-SD-2026-R1-SMU-K5-03",
@@ -617,6 +809,9 @@
     "Mengidentifikasi unsur dan alat musik dalam pertunjukan.",
     "Menceritakan pengalaman bermusik melalui lisan, tulisan, atau gambar.",
     "Memberikan apresiasi dan penilaian yang santun terhadap penampilan musik."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02"
    ]
   },
   {
@@ -632,6 +827,9 @@
     "Menggunakan benda sekitar sebagai alat musik ritmis.",
     "Menggunakan anggota tubuh sebagai sumber bunyi.",
     "Memainkan pola irama sederhana secara individu dan kelompok."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"
    ]
   },
   {
@@ -647,6 +845,10 @@
     "Menerapkan postur, pernapasan, artikulasi, dan intonasi.",
     "Menyanyikan lagu populer bertema anak dan lagu daerah.",
     "Menyanyikan lagu daerah dalam paduan suara."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-05"
    ]
   },
   {
@@ -662,6 +864,10 @@
     "Menguji dan memperbaiki bunyi alat musik buatan.",
     "Menyusun kreasi musik sederhana berbasis lagu daerah.",
     "Memainkan dan menampilkan kreasi musik secara kelompok."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-04"
    ]
   },
   {
@@ -677,6 +883,10 @@
     "Menemukan unsur seni rupa pada benda di lingkungan sekitar.",
     "Mengidentifikasi prinsip ritme pada objek.",
     "Menggambar objek sekitar dengan menerapkan prinsip ritme."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03"
    ]
   },
   {
@@ -692,6 +902,10 @@
     "Membandingkan ritme berdasarkan unsur visual.",
     "Menguraikan pola pengulangan pada karya.",
     "Menggambar bentuk atau objek dengan menerapkan ritme."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
    ]
   },
   {
@@ -707,6 +921,10 @@
     "Membandingkan karya berdasarkan proporsi dan komposisi.",
     "Menyimpulkan penerapan proporsi dan komposisi.",
     "Menggambar objek dengan proporsi dan komposisi yang sesuai."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
    ]
   },
   {
@@ -722,6 +940,10 @@
     "Menganalisis jenis dan teknik simpul makrame.",
     "Memilih bahan yang sesuai.",
     "Merancang dan menciptakan karya makrame."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
    ]
   },
   {
@@ -737,6 +959,10 @@
     "Menguraikan bahan dan memilih alat menganyam.",
     "Menjelaskan tahapan pembuatan karya anyaman.",
     "Membuat cendera mata anyaman secara kreatif."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
    ]
   },
   {
@@ -752,6 +978,10 @@
     "Menyeleksi limbah yang aman sebagai bahan karya.",
     "Menjelaskan tahapan pembuatan karya dari limbah.",
     "Merancang dan menciptakan karya seni dari limbah."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-05"
    ]
   },
   {
@@ -767,6 +997,11 @@
     "Menerapkan teknik vokal secara bertahap dan rutin.",
     "Memahami simbol not angka atau not balok yang dibutuhkan untuk latihan mandiri.",
     "Mengamati dan merekam pengalaman bernyanyi lagu daerah dan modern."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"
    ]
   },
   {
@@ -782,6 +1017,10 @@
     "Mengalami proses memainkan alat musik tradisional dan modern.",
     "Mempraktikkan alat musik secara bertahap dengan teknik yang benar.",
     "Merekam pengalaman bermain alat musik secara individu atau kelompok."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03"
    ]
   },
   {
@@ -797,6 +1036,10 @@
     "Memahami dasar notasi musik untuk latihan mandiri.",
     "Membuat karya musik sederhana secara bertahap.",
     "Mendokumentasikan karya musik sederhana individu atau kelompok."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-04"
    ]
   },
   {
@@ -812,6 +1055,11 @@
     "Memahami proses persiapan dan pelaksanaan pementasan musik.",
     "Menampilkan karya musik secara bertahap dan bertanggung jawab.",
     "Merekam pengalaman menampilkan karya musik."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-MUS-C-05"
    ]
   },
   {
@@ -825,6 +1073,10 @@
    "tujuan": [
     "Menganalisis hubungan unsur seni rupa dan prinsip desain dalam komposisi visual.",
     "Menggunakan kosakata seni rupa yang sesuai dalam menyampaikan pendapat atau ulasan."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-01",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02"
    ]
   },
   {
@@ -838,6 +1090,10 @@
    "tujuan": [
     "Menyampaikan apresiasi terhadap karya diri dan teman dengan sikap terbuka dan kosakata seni rupa yang tepat.",
     "Mengekspresikan gagasan dan perasaan dalam karya dua dimensi dengan teknik, alat, dan bahan yang sesuai."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
    ]
   },
   {
@@ -851,6 +1107,10 @@
    "tujuan": [
     "Mengekspresikan gagasan dan perasaan dalam karya tiga dimensi secara kreatif dan orisinal dengan bahan sekitar.",
     "Merefleksikan proses berkarya untuk memahami perkembangan diri dan meningkatkan kualitas karya."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
    ]
   },
   {
@@ -864,6 +1124,10 @@
    "tujuan": [
     "Menemukan ide dari pengalaman, hobi, atau hal yang disukai sebagai dasar karya yang mewakili perasaan dan harapan.",
     "Merancang sketsa kreatif tiga dimensi dengan teknik, alat, dan bahan yang sesuai."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-03",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-04"
    ]
   },
   {
@@ -877,6 +1141,10 @@
    "tujuan": [
     "Memamerkan karya seni rupa yang mencerminkan minat, perasaan, dan harapan secara kreatif.",
     "Menyampaikan apresiasi lisan atau tulisan terhadap karya diri dan teman dengan kosakata seni rupa yang sesuai."
+   ],
+   "cp": [
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-02",
+    "CP-UMUM-SD-BSKAP-046-2025-SB-RUPA-C-05"
    ]
   }
  ]
