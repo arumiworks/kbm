@@ -134,13 +134,13 @@ function Perencanaan({ isi: { perencanaan: p, strategi: s } }: { isi: IsiModul }
       <section><h2>Tujuan pembelajaran <Tetap /></h2><ol>{p.tujuan.map((t) => <li key={t.id}>{t.teks}</li>)}</ol><h3>Capaian</h3><p>{p.capaian}</p>{p.karakteristikMateri && <><h3>Karakteristik materi <Tetap /></h3><p>{p.karakteristikMateri}</p></>}{p.lintasDisiplin && <><h3>Lintas disiplin</h3><p>{p.lintasDisiplin}</p></>}</section>
       {s && <section><h2>Strategi dan konteks</h2>{barisStrategi(s).map(([a, b]) => <Fragment key={a}><h3>{a}</h3><p>{b}</p>{a === 'Konteks lokal' && <UbahKonteks />}</Fragment>)}{s.riset.length > 0 && <><h3>Riset yang dipakai</h3><ul>{s.riset.map((r) => <li key={r.id}>{r.dipakaiUntuk}</li>)}</ul><p><Link to="/riset">Buka artikelnya di halaman Riset</Link></p></>}</section>}
       {p.miskonsepsi && <section><h2>Kekeliruan yang sering muncul <Tetap /></h2>{p.miskonsepsi.map((m) => <Fragment key={m.keliru}><h3>{m.keliru}</h3><p>{m.luruskan}</p></Fragment>)}</section>}
-      <section><h2>Sebelum mulai</h2><h3>Yang sudah dikuasai murid</h3><Butir isi={p.prasyarat} /><h3>Asesmen awal</h3><Ubah k="perencanaan.asesmenAwal" label="Asesmen awal" bantuan="Satu butir per baris."><Butir isi={p.asesmenAwal} /></Ubah><h3>Alat dan bahan</h3><Ubah k="perencanaan.alatBahan" label="Alat dan bahan" bantuan="Satu butir per baris."><Butir isi={p.alatBahan} /></Ubah></section>
+      <section><h2>Sebelum mulai</h2><h3>Yang sudah dikuasai murid</h3><Butir isi={p.prasyarat} /><h3>Asesmen awal</h3><Ubah berjudul k="perencanaan.asesmenAwal" label="Asesmen awal" bantuan="Satu butir per baris."><Butir isi={p.asesmenAwal} /></Ubah><h3>Alat dan bahan</h3><Ubah berjudul k="perencanaan.alatBahan" label="Alat dan bahan" bantuan="Satu butir per baris."><Butir isi={p.alatBahan} /></Ubah></section>
       <section>
         <h2>Kerangka pembelajaran</h2>
-        <h3>Praktik pedagogis</h3><Ubah k="perencanaan.praktikPedagogis" label="Praktik pedagogis"><p>{p.praktikPedagogis}</p></Ubah>
-        <h3>Kemitraan</h3><Ubah k="perencanaan.kemitraan" label="Kemitraan"><p>{p.kemitraan}</p></Ubah>
-        <h3>Lingkungan belajar</h3><Ubah k="perencanaan.lingkungan" label="Lingkungan belajar"><p>{p.lingkungan}</p></Ubah>
-        <h3>Teknologi</h3><Ubah k="perencanaan.teknologi" label="Teknologi"><p>{p.teknologi}</p></Ubah>
+        <h3>Praktik pedagogis</h3><Ubah berjudul k="perencanaan.praktikPedagogis" label="Praktik pedagogis"><p>{p.praktikPedagogis}</p></Ubah>
+        <h3>Kemitraan</h3><Ubah berjudul k="perencanaan.kemitraan" label="Kemitraan"><p>{p.kemitraan}</p></Ubah>
+        <h3>Lingkungan belajar</h3><Ubah berjudul k="perencanaan.lingkungan" label="Lingkungan belajar"><p>{p.lingkungan}</p></Ubah>
+        <h3>Teknologi</h3><Ubah berjudul k="perencanaan.teknologi" label="Teknologi"><p>{p.teknologi}</p></Ubah>
         <h3>Dimensi profil lulusan</h3><p>{p.dimensi.map((d) => DIMENSI[d]).join(', ')}</p>
         {p.topikKbc && <><h3>Topik Kurikulum Berbasis Cinta</h3><p>{p.topikKbc}</p></>}
       </section>
@@ -214,7 +214,7 @@ function Pelaksanaan({ isi }: { isi: IsiModul }) {
 function Evaluasi({ isi: { evaluasi: e } }: { isi: IsiModul }) {
   return (
     <>
-      <section><h2>Selama pembelajaran</h2><Ubah k="evaluasi.formatif" label="Selama pembelajaran" bantuan="Satu butir per baris."><Butir isi={e.formatif} /></Ubah>{e.observasi && <><h3>Yang diamati</h3><Butir isi={e.observasi} /></>}</section>
+      <section><h2>Selama pembelajaran</h2><Ubah berjudul k="evaluasi.formatif" label="Selama pembelajaran" bantuan="Satu butir per baris."><Butir isi={e.formatif} /></Ubah>{e.observasi && <><h3>Yang diamati</h3><Butir isi={e.observasi} /></>}</section>
       <section><h2>Soal</h2><DaftarSoal soal={e.soal} kunci />{e.ketuntasan && <><h3>Mengolah nilai</h3><p>{e.ketuntasan}</p></>}</section>
       <section>
         <h2>Rubrik <Tetap /></h2>
@@ -225,7 +225,7 @@ function Evaluasi({ isi: { evaluasi: e } }: { isi: IsiModul }) {
           </table>
         </div>
       </section>
-      <section><h2>Tindak lanjut</h2><h3>Remedial</h3><Ubah k="evaluasi.remedial" label="Remedial" bantuan="Satu butir per baris."><Butir isi={e.remedial} /></Ubah><h3>Pengayaan</h3><Ubah k="evaluasi.pengayaan" label="Pengayaan" bantuan="Satu butir per baris."><Butir isi={e.pengayaan} /></Ubah></section>
+      <section><h2>Tindak lanjut</h2><h3>Remedial</h3><Ubah berjudul k="evaluasi.remedial" label="Remedial" bantuan="Satu butir per baris."><Butir isi={e.remedial} /></Ubah><h3>Pengayaan</h3><Ubah berjudul k="evaluasi.pengayaan" label="Pengayaan" bantuan="Satu butir per baris."><Butir isi={e.pengayaan} /></Ubah></section>
       <section><h2>Refleksi</h2><h3>Untuk guru</h3><Butir isi={e.refleksiGuru} /><h3>Untuk murid</h3><Butir isi={e.refleksiMurid} /></section>
     </>
   )
