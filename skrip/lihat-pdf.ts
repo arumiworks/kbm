@@ -49,7 +49,7 @@ export function pdfRencana({ peta, capaian }: Isi, id: string, kode: KodeRencana
   const topik = p.topik.filter((t) => !cabang || t.cabang === cabang)
   const sefase = [...new Set(topik.map((t) => t.kelas))].filter((k) => faseDariKelas(k) === fase).sort().map((k) => ({ kelas: k, baris: susunRencana(topik.filter((t) => t.kelas === k)) }))
   const cp = capaian.find((c) => c.kode === p.kode && c.capaian.some((b) => b.fase === fase))?.capaian.filter((b) => b.fase === fase) ?? []
-  return jadikanPdf(susunRencanaPdf({ id, nama: p.nama, kelas, jenjang: p.jenjang, cabang, capaian: cp, naskah: [], baris: sefase.find((k) => k.kelas === kelas)!.baris, sefase, kalender: kalenderAwal(kelas), seminggu: jpSeminggu(topik.filter((t) => t.kelas === kelas), kelas), disesuaikan: false }, kode, semester, {}, kertas))
+  return jadikanPdf(susunRencanaPdf({ id, nama: p.nama, mapel: p.mapel, kelas, jenjang: p.jenjang, cabang, capaian: cp, naskah: [], baris: sefase.find((k) => k.kelas === kelas)!.baris, sefase, kalender: kalenderAwal(kelas), seminggu: jpSeminggu(topik.filter((t) => t.kelas === kelas), kelas), disesuaikan: false }, kode, semester, {}, kertas))
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

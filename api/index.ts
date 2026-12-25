@@ -12,6 +12,7 @@ import { POLA_VERSI } from '../skema/modul.ts'
 import type { IsiModul } from '../skema/modul.ts'
 import type { Riset } from '../skema/riset.ts'
 import type { Speaking } from '../skema/speaking.ts'
+import { PENGAJAR, mapelKhusus } from '../skema/pengajar.ts'
 import type { Ujian } from '../skema/ujian.ts'
 
 type Ikatan = { Bindings: { DB: D1Database } & RahasiaB2 & IkatanSpeaking }
@@ -25,6 +26,7 @@ const Saring = z.object({
   cari: z.preprocess(kosongJadiHilang, z.string().trim().max(80).optional()),
   mode: z.preprocess(kosongJadiHilang, z.enum(Object.keys(MODE) as [string, ...string[]]).optional()),
   pendekatan: z.preprocess(kosongJadiHilang, z.enum(Object.keys(PENDEKATAN) as [string, ...string[]]).optional()),
+  pengajar: z.preprocess(kosongJadiHilang, z.enum(Object.keys(PENGAJAR) as [string, ...string[]]).optional()),
   halaman: z.preprocess(kosongJadiHilang, z.coerce.number().int().min(1).max(1000).default(1)),
 })
 
@@ -50,6 +52,11 @@ v1.get('/modul', async (c) => {
   const isi: (string | number)[] = []
   if (s.kelas) syarat.push('kelas = ?'), isi.push(s.kelas)
   if (s.mapel) syarat.push('mapel = ?'), isi.push(s.mapel)
+  if (s.pengajar) {
+    const khusus = mapelKhusus()
+    syarat.push(s.pengajar === 'guru-mapel-menengah' ? 'kelas > 6' : `kelas <= 6 AND mapel ${s.pengajar === 'guru-kelas' ? 'NOT ' : ''}IN (${khusus.map(() => '?').join(', ')})`)
+    if (s.pengajar !== 'guru-mapel-menengah') isi.push(...khusus)
+  }
   if (s.mode) syarat.push('mode = ?'), isi.push(s.mode)
   if (s.pendekatan) syarat.push('EXISTS (SELECT 1 FROM json_each(modul.pendekatan) WHERE value = ?)'), isi.push(s.pendekatan)
   if (s.jenjang) syarat.push('EXISTS (SELECT 1 FROM json_each(modul.jenjang) WHERE value = ?)'), isi.push(s.jenjang)

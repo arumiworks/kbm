@@ -2,10 +2,12 @@ import { useEffect, useState } from 'react'
 import type { TDocumentDefinitions } from 'pdfmake/interfaces'
 import { KERTAS } from '../../skema/format.ts'
 import type { KodeKertas } from '../../skema/format.ts'
+import { PERAN } from '../../skema/pengajar.ts'
 import { buatPdf } from '../pdf/buat.ts'
 import type { Identitas } from '../pdf/dokumen.ts'
 import { Keadaan } from './Dasar.tsx'
 
+type Isian = Exclude<keyof Identitas, 'peran'>
 const IDENTITAS = {
   sekolah: ['Nama sekolah', 'Contoh: MI Nurul Ilmi'],
   tahun: ['Tahun pelajaran', 'Contoh: 2026/2027'],
@@ -15,7 +17,7 @@ const IDENTITAS = {
   kepala: ['Nama kepala sekolah', ''],
   nipKepala: ['NIP kepala sekolah', 'Boleh dikosongkan'],
   tempat: ['Tempat dan tanggal', 'Contoh: Demak, 4 Januari 2027'],
-} as const satisfies Record<keyof Identitas, readonly [string, string]>
+} as const satisfies Record<Isian, readonly [string, string]>
 const SIMPANAN = 'cetak-identitas'
 
 const bacaSimpanan = (): Identitas => {
@@ -37,14 +39,15 @@ export function useIdentitas() {
   return [identitas, isi] as const
 }
 
-export function IsianIdentitas({ identitas, isi, tanpa = [] }: { identitas: Identitas; isi: (nama: keyof Identitas, nilai: string) => void; tanpa?: (keyof Identitas)[] }) {
+export function IsianIdentitas({ identitas, isi, tanpa = [], kelas }: { identitas: Identitas; isi: (nama: keyof Identitas, nilai: string) => void; tanpa?: Isian[]; kelas: number }) {
   return (
     <details>
       <summary>Isi identitas sekolah dan guru</summary>
       <div className="identitas">
-        {(Object.keys(IDENTITAS) as (keyof Identitas)[]).filter((k) => !tanpa.includes(k)).map((k) => (
+        {(Object.keys(IDENTITAS) as Isian[]).filter((k) => !tanpa.includes(k)).map((k) => (
           <label key={k}>{IDENTITAS[k][0]}<input value={identitas[k] ?? ''} placeholder={IDENTITAS[k][1]} maxLength={120} onChange={(e) => isi(k, e.target.value)} /></label>
         ))}
+        {kelas <= 6 && <label>Peran di tanda tangan<select value={identitas.peran ?? ''} onChange={(e) => isi('peran', e.target.value)}>{Object.entries(PERAN).map(([k, n]) => <option key={k} value={k}>{n}</option>)}</select></label>}
       </div>
       <p className="kecil">Isian ini hanya disimpan di perangkatmu.</p>
     </details>

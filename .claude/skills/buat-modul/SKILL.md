@@ -36,6 +36,14 @@ Pakai kalau bahasannya sudah punya modul, tetapi guru butuh jalan yang berbeda, 
 
 Contoh: `isi/modul/mat-b-4-bangun-datar`, `-permainan`, dan `-proyek`.
 
+## Siapa yang mengajar
+
+`skema/pengajar.ts` menentukannya. Sesuaikan kegiatan dengan gurunya:
+
+- **Guru kelas SD/MI** bersama murid yang sama sepanjang hari. Kegiatan boleh menyambung ke mata pelajaran lain di kelas itu, dan `lintasDisiplin` menyebut mata pelajaran yang juga diajarkannya.
+- **Guru mapel SD/MI** (PJOK, agama, dan Bahasa Inggris sampai 2026/2027) berpindah kelas. Alat harus mudah dibawa, persiapannya cepat, dan kegiatan selesai dalam jamnya sendiri.
+- **Guru mapel SMP/MTs** mengajar banyak kelas paralel. Tulis kegiatan yang bisa diulang di beberapa kelas, dan sebut rekan mapel lain kalau butuh kerja sama.
+
 ## Mutu isi
 
 - Mulai dari tujuan, lalu soal, baru kegiatan. Setiap tujuan harus punya soal.

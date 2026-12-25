@@ -4,7 +4,7 @@ Alamat dasar: `/api/v1`. Semua jawaban berbentuk JSON dan boleh disimpan 5 menit
 
 | Alamat | Hasil |
 |---|---|
-| `GET /modul` | Katalog. Saringan: `jenjang`, `kelas`, `mapel`, `pendekatan`, `mode`, `cari`, `halaman` |
+| `GET /modul` | Katalog. Saringan: `jenjang`, `kelas`, `mapel`, `pendekatan`, `mode`, `pengajar`, `cari`, `halaman` |
 | `GET /modul/:id` | Modul lengkap pada versi terbaru |
 | `GET /modul/:id/versi` | Riwayat versi |
 | `GET /modul/:id/versi/:versi` | Modul lengkap pada versi tertentu |
@@ -15,6 +15,8 @@ Alamat dasar: `/api/v1`. Semua jawaban berbentuk JSON dan boleh disimpan 5 menit
 | `GET /ujian` | Daftar paket ujian |
 | `GET /ujian/:id` | Paket ujian lengkap dengan kunci |
 | `GET /acuan` | Capaian dan peraturan |
+
+Nilai `pengajar`: `guru-kelas`, `guru-mapel-dasar`, atau `guru-mapel-menengah`.
 
 Gambar ada di luar alamat dasar itu: `GET /bahan/<berkas>`. Isinya tidak pernah berubah, jadi boleh disimpan selamanya.
 

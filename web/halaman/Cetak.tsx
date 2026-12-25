@@ -49,7 +49,7 @@ export function Cetak() {
         <Pilih judul="Kertas" nama="kertas" nilai={kertas} isi={KERTAS} ubah={setKertas} />
         {berubah > 0 && <Pilih judul="Isi" nama="isi" nilai={sumber} isi={SUMBER} ubah={setSumber} />}
       </div>
-      <IsianIdentitas identitas={identitas} isi={isiIdentitas} />
+      <IsianIdentitas identitas={identitas} isi={isiIdentitas} kelas={m.isi.kelas} />
       <HasilPdf pdf={pdf} nama={nama} kertas={kertas} cobaLagi={() => setUlang((n) => n + 1)} />
     </div>
   )

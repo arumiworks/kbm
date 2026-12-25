@@ -55,7 +55,7 @@ function Susun({ p, sefase, jenis }: { p: RinciPeta; sefase: Sefase['kelas']; je
       const { susunan } = bacaPilihan(k.id, cabang)
       return { kelas: k.kelas, baris: susunRencana(k.topik.filter((t) => !cabang || t.cabang === cabang), susunan), diatur: !!susunan }
     })())
-    return { id: p.id, nama: p.nama, kelas: p.kelas, jenjang: p.jenjang, cabang: cabang || undefined, capaian: p.capaian, naskah: p.naskah, baris, sefase: kelas, kalender: minggu, seminggu, disesuaikan: jenis === 'atp' ? kelas.some((k) => k.diatur) : !!pilihan.susunan }
+    return { id: p.id, nama: p.nama, mapel: p.mapel, kelas: p.kelas, jenjang: p.jenjang, cabang: cabang || undefined, capaian: p.capaian, naskah: p.naskah, baris, sefase: kelas, kalender: minggu, seminggu, disesuaikan: jenis === 'atp' ? kelas.some((k) => k.diatur) : !!pilihan.susunan }
   }, [p, sefase, cabang, baris, pilihan.susunan, minggu, seminggu, jenis])
   const pdf = usePdf(useMemo(() => async () => susunRencanaPdf(bahan, jenis, semester, identitas, kertas), [bahan, jenis, semester, identitas, kertas, ulang]))
 
@@ -121,7 +121,7 @@ function Susun({ p, sefase, jenis }: { p: RinciPeta; sefase: Sefase['kelas']; je
           {kalender.diatur && <button className="tombol kecil-tombol" onClick={() => gantiKalender(undefined)}>Kembalikan minggu awal</button>}
         </details>
       )}
-      <IsianIdentitas identitas={identitas} isi={isiIdentitas} tanpa={['semester']} />
+      <IsianIdentitas identitas={identitas} isi={isiIdentitas} tanpa={['semester']} kelas={p.kelas} />
       {!tersimpan && <p role="alert">Perubahan ini belum tersimpan karena penyimpanan browser penuh atau dimatikan. PDF tetap memakainya selama halaman terbuka.</p>}
       {jenis !== 'atp' && ([1, 2] as const).map((s) => (jenis === 'prota' || s === semester) && muat[s - 1]!.kurang > 0 && <p key={s} role="alert">{muat[s - 1]!.kurang} JP di semester {s} belum mendapat minggu. Tambah minggu efektif, atau kurangi jam topiknya.</p>)}
       <HasilPdf pdf={pdf} nama={nama} kertas={kertas} cobaLagi={() => setUlang((n) => n + 1)} />

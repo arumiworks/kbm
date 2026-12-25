@@ -3,11 +3,24 @@ import { bacaIsi } from '../skrip/isi.ts'
 import { pdfRencana } from '../skrip/lihat-pdf.ts'
 import { idPeta } from '../skema/peta.ts'
 import { bagiMinggu, cabangTerpisah, jadiSusunan, jpSeminggu, jumlahMinggu, kalenderAwal, pindahTopik, susunRencana, totalJp } from '../skema/rencana.ts'
+import { sebutanGuru, tahunPelajaran } from '../skema/pengajar.ts'
 import type { KodeRencana } from '../skema/rencana.ts'
 
 const isi = bacaIsi('isi')
 const semua = isi.peta.flatMap((p) => [...new Set(p.topik.map((t) => t.kelas))].map((kelas) => ({ id: idPeta(p.kode, kelas), kelas, kode: p.kode, topik: p.topik.filter((t) => t.kelas === kelas) })))
 const mtk4 = semua.find((p) => p.id === 'mtk-4')!.topik
+
+it('menentukan pengajar dari mata pelajaran, kelas, dan tahun pelajaran', () => {
+  expect(tahunPelajaran(undefined, new Date(2026, 11, 26))).toBe(2026)
+  expect(tahunPelajaran(undefined, new Date(2027, 5, 30))).toBe(2026)
+  expect(tahunPelajaran(undefined, new Date(2027, 6, 1))).toBe(2027)
+  expect(sebutanGuru('mat', 4)).toBe('Guru kelas 4')
+  expect(sebutanGuru('mat', 7, { peran: 'kelas' })).toBe('Guru mata pelajaran')
+  expect([sebutanGuru('pjok', 4), sebutanGuru('agama', 1), sebutanGuru('fikih', 5)]).toEqual(Array(3).fill('Guru mata pelajaran'))
+  expect(sebutanGuru('bing', 3, { tahun: '2026/2027' })).toBe('Guru mata pelajaran')
+  expect(sebutanGuru('bing', 3, { tahun: '2027/2028' })).toBe('Guru kelas 3')
+  expect(sebutanGuru('mat', 4, { peran: 'mapel' })).toBe('Guru mata pelajaran')
+})
 
 describe('susunan', () => {
   it('memindahkan topik, dan melewati batas semester lebih dulu', () => {

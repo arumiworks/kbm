@@ -164,6 +164,20 @@ it('menampilkan peta kurikulum dan menyalin perintah untuk topik kosong', async 
   expect(writeText).toHaveBeenCalledWith(expect.stringContaining('SIGRAK-SD-2026-R1-MTK-K4-01'))
 })
 
+it('menampilkan peta untuk guru kelas dan guru mapel SD', async () => {
+  const lain = (id: string, nama: string, mapel: string, kelas = 4) => ({ ...mat4, id, kode: id.split('-')[0]!.toUpperCase(), nama, mapel, kelas, jumlah: 5, terisi: 0, terbit: 0 })
+  balas = () => Response.json({ peta: [{ ...mat4, jumlah: 6, terisi: 1, terbit: 0 }, lain('mtk-3', 'Matematika', 'mat', 3), lain('pjok-4', 'PJOK', 'pjok')] })
+  buka('/peta?jenjang=sd&sebagai=kelas&kelas=4')
+  expect((await screen.findByRole('link', { name: 'Promes Matematika kelas 4' })).getAttribute('href')).toBe('/peta/mtk-4/rencana/promes')
+  expect(screen.queryByText('PJOK')).toBeNull()
+  expect(screen.queryByText('Kelas 3')).toBeNull()
+  fireEvent.click(screen.getByRole('radio', { name: 'Guru mapel' }))
+  await screen.findByRole('link', { name: /^PJOK kelas 4/ })
+  expect(screen.queryByRole('link', { name: /^Matematika/ })).toBeNull()
+  fireEvent.click(screen.getByRole('radio', { name: 'SMP' }))
+  expect(screen.queryByText('Mengajar sebagai')).toBeNull()
+})
+
 it('menampilkan artikel riset beserta batasnya', async () => {
   buka('/riset')
   const judul = await screen.findByRole('link', { name: /Etnomatematika pada Kain Tenun Troso/ })
