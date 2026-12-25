@@ -1,0 +1,103 @@
+{
+  "id": "bing-c-5-my-school-day",
+  "judul": "My school day",
+  "ringkasan": "Murid menceritakan kegiatan sekolahnya dari pagi sampai pulang.",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 5,
+  "status": "contoh",
+  "penulis": "Agent",
+  "peninjau": null,
+  "situasi": "Teman baru dari negara lain ingin tahu kegiatanmu di sekolah. Ceritakan dengan kalimat pendek.",
+  "nama": [],
+  "baca": [
+    {
+      "kalimat": "I get up at five o'clock.",
+      "arti": "Aku bangun pukul lima."
+    },
+    {
+      "kalimat": "I walk to school with my friends.",
+      "arti": "Aku berjalan ke sekolah bersama teman-temanku."
+    },
+    {
+      "kalimat": "We start our class at seven.",
+      "arti": "Kami mulai belajar pukul tujuh."
+    },
+    {
+      "kalimat": "I like science because we do experiments.",
+      "arti": "Aku suka IPA karena kami melakukan percobaan."
+    },
+    {
+      "kalimat": "After school, I help my mother at home.",
+      "arti": "Setelah sekolah, aku membantu ibu di rumah."
+    }
+  ],
+  "jawab": [
+    {
+      "tanya": "How do you go to school?",
+      "arti": "Bagaimana caramu pergi ke sekolah?",
+      "petunjuk": [
+        "go",
+        "school",
+        "by"
+      ],
+      "contoh": "I go to school by bicycle. My house is near the school.",
+      "detik": 20
+    },
+    {
+      "tanya": "What do you like at school? Why?",
+      "arti": "Apa yang kamu suka di sekolah? Mengapa?",
+      "petunjuk": [
+        "like",
+        "because"
+      ],
+      "contoh": "I like art because I can draw animals.",
+      "detik": 25
+    },
+    {
+      "tanya": "What do you do after school?",
+      "arti": "Apa yang kamu lakukan setelah sekolah?",
+      "petunjuk": [
+        "after",
+        "play",
+        "help"
+      ],
+      "contoh": "After school, I help my father. Then I play football.",
+      "detik": 30
+    }
+  ],
+  "rubrik": [
+    {
+      "aspek": "Kelancaran",
+      "perluBantuan": "Berhenti lama hampir di setiap kata",
+      "cukup": "Ada jeda, tetapi kalimatnya selesai",
+      "mahir": "Berbicara runtut dengan jeda yang wajar"
+    },
+    {
+      "aspek": "Pengucapan",
+      "perluBantuan": "Banyak kata sulit dipahami pendengar",
+      "cukup": "Sebagian besar kata dipahami",
+      "mahir": "Hampir semua kata mudah dipahami"
+    },
+    {
+      "aspek": "Isi",
+      "perluBantuan": "Belum menjawab pertanyaan",
+      "cukup": "Menjawab dengan satu informasi",
+      "mahir": "Menjawab dengan dua informasi atau lebih"
+    },
+    {
+      "aspek": "Pilihan kata",
+      "perluBantuan": "Hanya satu atau dua kata",
+      "cukup": "Memakai sebagian kata bantu",
+      "mahir": "Memakai kata bantu dan kata sendiri"
+    }
+  ],
+  "tanpaAi": "Berpasangan. Satu murid bertanya, satu menjawab, lalu bertukar. Pendengar menulis tiga kata yang didengarnya, kemudian mencocokkannya dengan pembicara.",
+  "riset": [
+    "ai-percaya-diri-speaking-smp-2026",
+    "chatgpt-cemas-berbicara-2025"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

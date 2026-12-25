@@ -12,6 +12,8 @@ export default defineConfig(async () => {
         {
           plugins: [
             cloudflareTest({
+              // AI diganti tiruan di uji, jadi tidak butuh akun Cloudflare.
+              remoteBindings: false,
               wrangler: { configPath: './wrangler.jsonc' },
               miniflare: { bindings: { UJI_MIGRASI: migrasi, UJI_SINKRON: sinkron } },
             }),

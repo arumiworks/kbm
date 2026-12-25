@@ -33,13 +33,13 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 - **Strategi di modul bersifat pilihan** di skema supaya versi lama tetap sah. Modul baru wajib mengisinya.
 
 - **Satu isi, tiga format cetak.** RPP, RPM, dan modul ajar disusun dari modul yang sama oleh `skema/format.ts`. PDF dibuat browser lewat jendela cetak. Identitas sekolah dan guru hanya disimpan di perangkat pengguna.
+- **Speaking memakai Whisper di Workers AI.** Rekaman diubah menjadi teks, lalu halaman membandingkannya dengan kalimat latihan. Rekaman dan teksnya tidak disimpan. AI tidak memberi nilai, karena penelitian di `isi/riset` mencatat umpan balik pengucapannya lemah. Izin orang tua diurus tiap guru di luar aplikasi.
+- **Jatah AI dipakai bersama.** API hanya menerima rekaman dari halaman sendiri, paling lama satu menit, dan dibatasi 60 rekaman per menit untuk satu alamat internet di satu lokasi Cloudflare.
 
 ## Batas paket gratis Cloudflare
 
-Dicek 25 Desember 2026: 100.000 permintaan API dan 5 juta baris D1 dibaca per hari, 10 milidetik kerja prosesor per permintaan, 500 MB per database.
+Dicek 25 Desember 2026: 100.000 permintaan API dan 5 juta baris D1 dibaca per hari, 10 milidetik kerja prosesor per permintaan, 500 MB per database. Workers AI memberi 10.000 neuron per hari. `whisper-large-v3-turbo` memakai 46,63 neuron per menit audio, jadi sekitar 214 menit rekaman per hari untuk seluruh pengguna. Kalau habis, latihan berhenti sampai besok tanpa tagihan.
 
 ## Belum dibuat
 
-API perubahan untuk ekosistem sekolah beserta kunci aksesnya, masuk dengan Google, bantuan kecil Gemini, mode mengajar, dan latihan speaking.
-
-Calon untuk speaking: Whisper di Workers AI. Dicek 25 Desember 2026, paket gratisnya 10.000 neuron per hari dan `whisper-large-v3-turbo` memakai 46,63 neuron per menit audio, jadi sekitar 214 menit per hari untuk seluruh pengguna. Kalau habis, permintaan gagal tanpa tagihan. Rekaman suara murid butuh izin orang tua dan tidak boleh disimpan.
+API perubahan untuk ekosistem sekolah beserta kunci aksesnya, masuk dengan Google, bantuan kecil Gemini, dan mode mengajar.

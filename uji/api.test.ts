@@ -109,3 +109,52 @@ describe('gambar dari B2', () => {
     expect((await minta('/bahan/lima.svg', b2, () => new Response('', { status: 403 }))).r.status).toBe(502)
   })
 })
+
+describe('speaking', () => {
+  const kirim = (opsi: { ai?: () => Promise<unknown>; boleh?: boolean; kepala?: Record<string, string>; isi?: Uint8Array<ArrayBuffer> } = {}) => {
+    const run = vi.fn(opsi.ai ?? (async () => ({ text: ' Welcome to my village. ' })))
+    const lingkungan = { ...env, AI: { run }, BATAS_SPEAKING: { limit: async () => ({ success: opsi.boleh ?? true }) } }
+    const kepala = { Origin: 'http://localhost', 'Content-Type': 'audio/webm;codecs=opus', ...opsi.kepala }
+    return { run, balasan: Promise.resolve(app.request('http://localhost/api/v1/speaking/dengar', { method: 'POST', headers: kepala, body: opsi.isi ?? new Uint8Array(900).fill(255) }, lingkungan as never)) }
+  }
+  it('mendaftar latihan dan memberi isinya', async () => {
+    const { isi } = await ambil('/speaking')
+    expect(isi.speaking.map((s: any) => s.id)).toEqual(['bing-c-5-my-school-day', 'bing-d-7-welcome-to-my-village'])
+    expect((await ambil('/speaking/bing-c-5-my-school-day')).isi.jawab).toHaveLength(3)
+    expect((await ambil('/speaking/tidak-ada')).r.status).toBe(404)
+  })
+  it('menulis rekaman tanpa menyimpannya', async () => {
+    const { run, balasan } = kirim()
+    const r = await balasan
+    expect(r.status).toBe(200)
+    expect(await r.json()).toEqual({ teks: 'Welcome to my village.' })
+    expect(r.headers.get('Cache-Control')).toBe('no-store')
+    expect(r.headers.get('Access-Control-Allow-Origin')).toBeNull()
+    const [model, masukan] = run.mock.calls[0] as unknown as [string, { audio: string; language: string }]
+    expect(model).toBe('@cf/openai/whisper-large-v3-turbo')
+    expect(atob(masukan.audio)).toHaveLength(900)
+    expect(masukan.language).toBe('en')
+  })
+  it('menolak situs lain, bentuk lain, rekaman kosong, dan rekaman besar tanpa memakai jatah AI', async () => {
+    const kasus = [
+      [{ kepala: { Origin: 'https://situs-lain.example' } }, 403],
+      [{ kepala: { 'Content-Type': 'text/plain' } }, 415],
+      [{ isi: new Uint8Array(10) }, 400],
+      [{ isi: new Uint8Array(1536 * 1024 + 1) }, 413],
+      [{ boleh: false }, 429],
+    ] as const
+    for (const [opsi, status] of kasus) {
+      const { run, balasan } = kirim(opsi)
+      expect((await balasan).status).toBe(status)
+      expect(run).not.toHaveBeenCalled()
+    }
+  })
+  it('menjelaskan saat jatah habis dan saat AI gagal', async () => {
+    const catat = vi.spyOn(console, 'error').mockImplementation(() => {})
+    const habis = await kirim({ ai: async () => { throw new Error('3036: You have used up your daily free allocation of 10,000 neurons') } }).balasan
+    expect(habis.status).toBe(503)
+    expect(((await habis.json()) as any).pesan).toMatch(/sudah habis/)
+    expect((await kirim({ ai: async () => { throw new Error('5004: Invalid data') } }).balasan).status).toBe(502)
+    catat.mockRestore()
+  })
+})

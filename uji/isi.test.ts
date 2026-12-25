@@ -9,6 +9,7 @@ import { cariRiset, tulisCalon } from '../skrip/cari-riset.ts'
 import { bacaIsi } from '../skrip/isi.ts'
 import { kirimBahan } from '../skrip/kirim-bahan.ts'
 import { buatSql } from '../skrip/sql.ts'
+import { bandingkan, kataTerpakai } from '../skema/ucapan.ts'
 import { susunDaftar } from '../skrip/visual-daftar.ts'
 import { pasangVisual } from '../skrip/visual-pasang.ts'
 import { bacaVisual, svgTidakAman } from '../skrip/visual.ts'
@@ -266,5 +267,28 @@ describe('pengunci versi terbit', () => {
     ubah('isi/modul/ipa-d-7-suhu/versi/1.0.0.json', (m) => (m.judul = 'Mengukur suhu'))
     simpan()
     expect(cek()).toMatch(/aman/)
+  })
+})
+
+describe('ucapan', () => {
+  const ringkas = (t: string, d: string, n?: string[]) => {
+    const b = bandingkan(t, d, n)
+    return [b.terdengar, b.jumlah, b.kata.filter((k) => k.keadaan === 'tidak').map((k) => k.teks)]
+  }
+  it('menyamakan singkatan, angka, tanda baca, dan huruf besar', () => {
+    expect(ringkas("I'm 25, and it's fine.", 'i am twenty-five and IT IS fine')).toEqual([5, 5, []])
+    expect(ringkas("I get up at five o'clock.", "I get up at 5 o'clock.")).toEqual([6, 6, []])
+    expect(ringkas("I can’t go.", 'I cannot go')).toEqual([3, 3, []])
+  })
+  it('menandai kata yang hilang tanpa menggeser kata lain', () => {
+    expect(ringkas('Many families here make cloth by hand.', 'Many family here um make cloth hand')).toEqual([5, 7, ['families', 'by']])
+    expect(ringkas('the cat and the dog', 'the dog').slice(0, 2)).toEqual([2, 5])
+    expect(ringkas('Good morning', '')).toEqual([0, 2, ['Good', 'morning']])
+  })
+  it('tidak menghitung nama', () => {
+    expect(ringkas('Welcome to Troso village.', 'Welcome to Toronto village', ['Troso'])).toEqual([3, 3, []])
+  })
+  it('mengenali kata bantu dalam bentuk lain', () => {
+    expect(kataTerpakai(['make', 'there is', 'price'], 'There is a woman making cloth')).toEqual(['make', 'there is'])
   })
 })

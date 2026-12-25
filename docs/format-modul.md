@@ -37,6 +37,10 @@ Bagian pilihan di `perencanaan`: `karakteristikMateri`, `lintasDisiplin`, `misko
 
 Satu artikel satu berkas: `isi/riset/artikel/<id>.json`. Sumber kebenarannya `skema/riset.ts`. Topik pencarian mingguan ada di `isi/riset/topik.json`.
 
+## Latihan speaking
+
+Satu latihan satu berkas: `isi/speaking/<id>.json`. Sumber kebenarannya `skema/speaking.ts`. Statusnya sama dengan soal ujian.
+
 ## Soal ujian
 
 Satu paket satu berkas: `isi/ujian/<id>.json`. Sumber kebenarannya `skema/ujian.ts`.

@@ -5,7 +5,7 @@ const q = (v: string | number | null | undefined) => (v == null ? 'NULL' : typeo
 const nilai = (...v: Parameters<typeof q>[0][]) => `(${v.map(q).join(', ')})`
 
 /** Perintah SQL yang membuat D1 sama persis dengan folder isi. Draf tidak ikut. */
-export function buatSql({ acuan, modul, ujian, riset }: Isi): string[] {
+export function buatSql({ acuan, modul, ujian, riset, speaking }: Isi): string[] {
   const tampil = modul.filter((m) => m.meta.status !== 'draf')
   const sql: string[] = []
   for (const a of acuan)
@@ -24,6 +24,9 @@ export function buatSql({ acuan, modul, ujian, riset }: Isi): string[] {
       `INSERT INTO ujian (id, mapel, kelas, isi) VALUES ${nilai(u.id, u.mapel, u.kelas, JSON.stringify(u))} ` +
         'ON CONFLICT (id) DO UPDATE SET mapel=excluded.mapel, kelas=excluded.kelas, isi=excluded.isi',
     )
+  const latihan = speaking.filter((s) => s.status !== 'draf')
+  for (const s of latihan)
+    sql.push(`INSERT INTO speaking (id, kelas, isi) VALUES ${nilai(s.id, s.kelas, JSON.stringify(s))} ON CONFLICT (id) DO UPDATE SET kelas=excluded.kelas, isi=excluded.isi`)
   for (const { meta, versi } of tampil) {
     const keluar = versi.filter((v) => urutVersi(v.versi, meta.versiTerbit) <= 0)
     const kini = keluar.find((v) => v.versi === meta.versiTerbit)!
@@ -52,5 +55,6 @@ export function buatSql({ acuan, modul, ujian, riset }: Isi): string[] {
   sql.push(acuan.length ? `DELETE FROM acuan WHERE id NOT IN ${nilai(...acuan.map((a) => a.id))}` : 'DELETE FROM acuan')
   sql.push(riset.length ? `DELETE FROM riset WHERE id NOT IN ${nilai(...riset.map((r) => r.id))}` : 'DELETE FROM riset')
   sql.push(paket.length ? `DELETE FROM ujian WHERE id NOT IN ${nilai(...paket.map((u) => u.id))}` : 'DELETE FROM ujian')
+  sql.push(latihan.length ? `DELETE FROM speaking WHERE id NOT IN ${nilai(...latihan.map((s) => s.id))}` : 'DELETE FROM speaking')
   return sql
 }

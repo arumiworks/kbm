@@ -1,0 +1,109 @@
+{
+  "id": "bing-d-7-welcome-to-my-village",
+  "judul": "Welcome to my village",
+  "ringkasan": "Murid menjadi pemandu yang mengenalkan desa penenun kepada tamu.",
+  "jenjang": [
+    "smp",
+    "mts"
+  ],
+  "kelas": 7,
+  "status": "contoh",
+  "penulis": "Agent",
+  "peninjau": null,
+  "situasi": "Kamu pemandu muda di Desa Troso, Jepara. Seorang tamu ingin melihat orang menenun. Guru di daerah lain bisa mengganti desanya dan kerajinannya.",
+  "nama": [
+    "Troso",
+    "Jepara",
+    "Ning"
+  ],
+  "baca": [
+    {
+      "kalimat": "Good morning. Welcome to Troso village.",
+      "arti": "Selamat pagi. Selamat datang di Desa Troso."
+    },
+    {
+      "kalimat": "My name is Ning, and I am your guide today.",
+      "arti": "Namaku Ning, dan aku pemandumu hari ini."
+    },
+    {
+      "kalimat": "Many families here make cloth by hand.",
+      "arti": "Banyak keluarga di sini membuat kain dengan tangan."
+    },
+    {
+      "kalimat": "The weaver follows a pattern, row by row.",
+      "arti": "Penenun mengikuti pola, baris demi baris."
+    },
+    {
+      "kalimat": "You can try it, but please touch the threads gently.",
+      "arti": "Kamu boleh mencobanya, tetapi sentuh benangnya pelan-pelan."
+    }
+  ],
+  "jawab": [
+    {
+      "tanya": "Where do you live, and what is it like?",
+      "arti": "Di mana kamu tinggal, dan seperti apa tempatnya?",
+      "petunjuk": [
+        "live",
+        "there is",
+        "village"
+      ],
+      "contoh": "I live in a small village near the sea. There is a big market, and the people are friendly.",
+      "detik": 30
+    },
+    {
+      "tanya": "What is special about your village or town?",
+      "arti": "Apa yang istimewa dari desa atau kotamu?",
+      "petunjuk": [
+        "special",
+        "people",
+        "make"
+      ],
+      "contoh": "My village is special because many people make cloth. The patterns are beautiful.",
+      "detik": 40
+    },
+    {
+      "tanya": "A visitor wants to buy a cloth. What do you say?",
+      "arti": "Seorang tamu ingin membeli kain. Apa yang kamu katakan?",
+      "petunjuk": [
+        "this",
+        "made",
+        "price"
+      ],
+      "contoh": "This cloth is made by hand. The price is fair because it takes two weeks to make.",
+      "detik": 40
+    }
+  ],
+  "rubrik": [
+    {
+      "aspek": "Kelancaran",
+      "perluBantuan": "Berhenti lama hampir di setiap kata",
+      "cukup": "Ada jeda, tetapi kalimatnya selesai",
+      "mahir": "Berbicara runtut dengan jeda yang wajar"
+    },
+    {
+      "aspek": "Pengucapan",
+      "perluBantuan": "Banyak kata sulit dipahami pendengar",
+      "cukup": "Sebagian besar kata dipahami",
+      "mahir": "Hampir semua kata mudah dipahami"
+    },
+    {
+      "aspek": "Isi",
+      "perluBantuan": "Belum menjawab pertanyaan",
+      "cukup": "Menjawab dengan satu informasi",
+      "mahir": "Menjawab dengan dua informasi atau lebih"
+    },
+    {
+      "aspek": "Pilihan kata",
+      "perluBantuan": "Hanya satu atau dua kata",
+      "cukup": "Memakai sebagian kata bantu",
+      "mahir": "Memakai kata bantu dan kata sendiri"
+    }
+  ],
+  "tanpaAi": "Bertiga. Satu pemandu, satu tamu, dan satu pengamat yang memegang rubrik. Bertukar peran setiap lima menit. Pengamat menyebut satu hal yang sudah jelas dan satu yang perlu diulang.",
+  "riset": [
+    "ai-percaya-diri-speaking-smp-2026",
+    "chatgpt-cemas-berbicara-2025",
+    "ai-chatbot-speaking-sidrap-2026"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}
