@@ -1,0 +1,531 @@
+{
+  "judul": "Rangka jembatan dari stik",
+  "ringkasan": "Murid membangun rangka jembatan, mencari pola banyak batangnya, lalu menguji rancangannya.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Murid dapat mengidentifikasi, meniru, dan mengembangkan pola gambar atau objek sederhana dan pola bilangan membesar dan mengecil yang dapat melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-02"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menirukan pola gambar dan menuliskan banyak benda pada setiap susunannya."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid mengembangkan pola gambar membesar dan mengecil serta memperkirakan susunan berikutnya."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menemukan aturan pola bilangan sampai 100 yang memakai penjumlahan atau pengurangan."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid merancang pola bilangan dari aturan yang ditentukan dan mengujinya kepada teman."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa menjumlahkan dan mengurangkan bilangan sampai 100.",
+      "Murid pernah mengenal pola berulang."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan satu segitiga dari 3 batang dan dua segitiga berderet dari 5 batang. Minta murid menebak batang untuk tiga segitiga.",
+      "Tulis 60, 49, 38. Tanyakan aturan dan bilangan berikutnya."
+    ],
+    "dimensi": [
+      "kreativitas",
+      "kolaborasi",
+      "penalaran-kritis"
+    ],
+    "praktikPedagogis": "Belajar berbasis proyek dengan langkah merancang, membangun, menguji, dan memperbaiki.",
+    "kemitraan": "Warga sekolah atau keluarga yang pernah bekerja di bangunan menceritakan rangka yang pernah dilihatnya. Murid juga boleh menggambar jembatan atau atap di sekitarnya.",
+    "lingkungan": "Meja kelompok yang rata. Tempat menguji berada di lantai supaya beban tidak jatuh dari tempat tinggi.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Sedotan atau stik es krim yang sama panjang, 60 batang untuk tiap kelompok",
+      "Selotip kertas atau plastisin untuk sambungan",
+      "Buku tipis yang sama sebagai beban",
+      "Kertas berpetak"
+    ],
+    "karakteristikMateri": "Pola berulang mempunyai bagian yang kembali sama. Pada pola membesar atau mengecil, banyak bendanya berubah menurut aturan. Perubahannya bisa tetap atau ikut bertambah.",
+    "miskonsepsi": [
+      {
+        "keliru": "Setiap pola selalu ditambah dengan bilangan yang sama.",
+        "luruskan": "Periksa semua selisihnya. Pada 1, 3, 6, 10, tambahannya 2, 3, lalu 4."
+      },
+      {
+        "keliru": "Satu persegi memakai 4 batang, jadi 3 persegi yang berderet memakai 12 batang.",
+        "luruskan": "Persegi yang bersebelahan memakai satu batang bersama. Tiga persegi memakai 10 batang."
+      },
+      {
+        "keliru": "Dua bilangan pertama sudah cukup untuk memastikan aturan.",
+        "luruskan": "2, 4 bisa dilanjutkan dengan 6 atau 8. Periksa beberapa bilangan dan tulis aturannya."
+      }
+    ],
+    "lintasDisiplin": "IPAS: gaya dan bentuk yang kokoh. Seni rupa: membuat rancangan."
+  },
+  "strategi": {
+    "pendekatan": [
+      "stem",
+      "berbasis-proyek"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Kekuatan rangka hanya bisa dirasakan saat murid membangun dan mengujinya."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Rancangan dan pengujian memakai benda nyata di meja kelompok."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Segitiga yang berderet",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menekan sudut rangka persegi dan rangka segitiga dari sedotan, lalu membandingkan mana yang mudah berubah bentuk.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Pasangan membuat 1, 2, dan 3 segitiga berderet, menggambarnya, dan mencatat 3, 5, dan 7 batang. Mereka menandai batang yang baru.",
+          "dibantu": "Angkat batang yang dipakai bersama, lalu letakkan lagi.",
+          "menantang": "Tunjukkan dua cara melihat batang yang bertambah.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Rangka Tertutup. Satu murid menutup salah satu susunan. Pasangannya membuat ulang susunan yang hilang dan menjelaskan petunjuknya.",
+          "dibantu": "Tutup susunan terakhir saja.",
+          "menantang": "Tutup susunan pertama.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid melengkapi kalimat: \"Setiap menambah satu segitiga, batang yang dibutuhkan bertambah ... karena ...\".",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Memperkirakan kebutuhan batang",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Tim menerima pesanan rangka 8 segitiga. Murid menebak banyak batangnya sebelum membuat.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membandingkan tabel persegi di materi dengan tabel segitiga. Persegi bertambah 3 batang, sedangkan segitiga bertambah 2 batang. Mereka mencari sebabnya pada bentuknya.",
+          "dibantu": "Buat susunan keempat dan kelima.",
+          "menantang": "Jelaskan arti 3 dan 2 pada 3 + 2 + 2.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1, lalu membuat satu rangka sisi untuk jembatannya. Mereka mencocokkan banyak batang dengan dugaan.",
+          "dibantu": "Buat rangka 5 segitiga.",
+          "menantang": "Tentukan segitiga terbanyak dari 25 batang tanpa membuatnya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan dugaan dengan hasil dan menulis penyebab perbedaannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Persediaan yang menyusut",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kotak bahan berisi 50 batang. Setiap rangka sisi memakai 11 batang. Murid menebak kapan persediaannya tidak cukup.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Pasangan mencatat 50, 39, 28, 17, 6 dan menulis aturannya. Mereka menjelaskan mengapa pola berhenti di 6.",
+          "dibantu": "Mulai dari 20 batang dan ambil 5.",
+          "menantang": "Cari persediaan awal supaya sisanya tepat 0 setelah 4 rangka.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 2 nomor 1 sampai 3 dan memeriksa apakah batangnya cukup untuk dua rangka sisi serta penghubungnya. Mereka melanjutkan pembangunan.",
+          "dibantu": "Hitung dengan batang yang nyata.",
+          "menantang": "Ubah rancangan supaya memakai 5 batang lebih sedikit.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan pola yang membesar pada rangka dan yang mengecil pada persediaan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Aturan di balik bilangan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat catatan beban 4, 9, 15, 22 buku dari jembatan contoh dan mencari yang ganjil dari selisihnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menulis selisih di antara bilangan. Mereka membedakan pola yang tambahannya tetap, seperti batang rangka, dan pola yang tambahannya ikut berubah.",
+          "dibantu": "Tulis tanda panah dan selisih pertama.",
+          "menantang": "Lanjutkan pola 4, 9, 15, 22 sampai melewati 50.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2 nomor 4 dan 5, lalu menguji jembatan dengan menambah buku satu per satu. Uji dilakukan di lantai, kaki dijauhkan, dan pengujian berhenti saat rangka mulai melengkung.",
+          "dibantu": "Catat hasil uji di tabel yang tersedia.",
+          "menantang": "Jelaskan mengapa hasil uji sungguhan belum tentu mengikuti pola.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu bagian rangka yang harus diperbaiki dan alasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Memperbaiki dan memamerkan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok menunjukkan bagian jembatan yang paling lemah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid membaca tugas merancang pada soal nomor 5 dan menentukan syarat yang harus diperiksa.",
+          "dibantu": "Beri contoh dengan pengurangan 10, lalu bahas mengapa belum memenuhi syarat.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok memperbaiki jembatan dan menulis pola batangnya di kartu pameran. Setelah itu, setiap murid mengerjakan soal nomor 5, lalu menukar polanya dengan teman untuk diuji.",
+          "dibantu": "Perbaiki satu sambungan saja.",
+          "menantang": "Tulis aturan batang untuk jembatan yang dua kali lebih panjang.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan rancangan pertama dan terakhir, lalu menulis pola yang paling berguna.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih satu cara menghemat batang yang paling menarik."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid menunjuk batang yang baru sebelum menyebut aturannya.",
+      "Periksa apakah tabel batang dibuat sebelum rangka selesai, bukan sesudahnya."
+    ],
+    "observasi": [
+      "Mencatat banyak batang secara berurutan",
+      "Memeriksa lebih dari satu selisih",
+      "Menguji dengan aman",
+      "Memperbaiki rancangan berdasarkan hasil uji"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Susunan kotak berturut-turut memuat 3, 5, 7, dan 9 kotak. Berapa kotak yang bertambah setiap kali? Berapa kotak pada susunan ke-5?",
+        "kunci": "Bertambah 2 kotak. Susunan ke-5 memuat 11 kotak."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Satu segitiga memakai 3 batang, dua segitiga berderet memakai 5 batang, dan tiga segitiga berderet memakai 7 batang. Berapa batang untuk 10 segitiga berderet? Jelaskan.",
+        "kunci": "Segitiga pertama memakai 3 batang. Setiap segitiga berikutnya menambah 2 batang karena satu sisinya dipakai bersama. Jadi 3 + 9 x 2 = 21 batang."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tumpukan pertama berisi 28 kaleng, tumpukan kedua 24, dan tumpukan ketiga 20. Berapa kaleng pada tumpukan keenam?",
+        "kunci": "Setiap tumpukan berkurang 4: 28, 24, 20, 16, 12, 8. Tumpukan keenam berisi 8 kaleng."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Pola bilangannya 5, 8, 12, 17, 23. Tulis dua bilangan berikutnya dan aturannya.",
+        "kunci": "30 dan 38. Tambahannya 3, 4, 5, 6, lalu 7 dan 8."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Buat pola mengecil yang dimulai dari 90 dan terdiri dari lima bilangan. Pengurangannya harus tetap dan bilangan kelima harus kurang dari 50. Tulis aturannya dan buktikan.",
+        "kunci": "Contoh: 90, 79, 68, 57, 46 dengan aturan dikurangi 11. Pengurangannya boleh 11 sampai 22, asalkan semua bilangannya tetap bilangan cacah."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Membaca dan menirukan pola gambar (T1)",
+        "perluBantuan": "Bentuknya ditiru, banyaknya belum tepat",
+        "cukup": "Bentuk dan banyaknya tepat",
+        "mahir": "Tepat dan menunjukkan bagian yang bertambah"
+      },
+      {
+        "kriteria": "Mengembangkan pola gambar (T2)",
+        "perluBantuan": "Baru bisa melanjutkan satu tahap dengan benda",
+        "cukup": "Bisa memperkirakan tahap berikutnya dari tabel",
+        "mahir": "Bisa memperkirakan tahap yang lebih jauh dan menjelaskannya dari bentuk"
+      },
+      {
+        "kriteria": "Menemukan aturan bilangan (T3)",
+        "perluBantuan": "Hanya memeriksa satu selisih",
+        "cukup": "Aturan dengan perubahan tetap ditemukan",
+        "mahir": "Aturan dengan perubahan tetap dan tidak tetap ditemukan"
+      },
+      {
+        "kriteria": "Merancang pola (T4)",
+        "perluBantuan": "Pola belum mengikuti satu aturan",
+        "cukup": "Pola mengikuti aturan yang ditulis",
+        "mahir": "Pola memenuhi semua syarat dan jelas bagi teman"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 membangun lagi polanya dengan batang.",
+    "remedial": [
+      "Bangun 1 sampai 4 segitiga dengan dua warna, lalu catat batangnya.",
+      "Lompat pada garis bilangan untuk melihat perubahan yang tetap."
+    ],
+    "pengayaan": [
+      "Tulis banyak batang untuk 20 segitiga berderet. Jawabannya 41.",
+      "Selidiki rangka yang tersusun dari persegi dengan satu batang miring. Berapa batang yang bertambah setiap kali? Jawabannya 4."
+    ],
+    "refleksiGuru": [
+      "Apakah murid memakai pola untuk merencanakan, atau hanya mencatat sesudah membangun?",
+      "Kelompok mana yang mengubah rancangan karena hasil uji?"
+    ],
+    "refleksiMurid": [
+      "Apa yang kulakukan saat rangkaku melengkung?",
+      "Aturan mana yang menghemat batang?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Apa yang berubah?",
+      "jenis": "materi",
+      "isi": "Buat deretan persegi dari batang.\n\nPersegi pertama membutuhkan 4 batang. Persegi berikutnya hanya membutuhkan 3 batang baru, karena satu sisinya sudah ada.\n\nJadi polanya 4, 7, 10, 13. Aturannya: mulai dari 4, lalu tambah 3.\n\nTidak semua pola bertambah dengan bilangan yang sama. Pada tangga 1, 3, 6, 10, tambahannya 2, 3, lalu 4.\n\nPola juga bisa mengecil. Pada 25, 21, 17, 13, aturannya dikurangi 4.\n\nSebelum yakin, periksa semua selisih yang terlihat.",
+      "tabel": {
+        "kepala": [
+          "Banyak persegi",
+          "Banyak batang",
+          "Batang baru"
+        ],
+        "baris": [
+          [
+            "1",
+            "4",
+            "4"
+          ],
+          [
+            "2",
+            "7",
+            "3"
+          ],
+          [
+            "3",
+            "10",
+            "3"
+          ],
+          [
+            "4",
+            "13",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Rangka segitiga",
+      "jenis": "lkpd",
+      "isi": "Kerjakan berpasangan dengan batang yang sama panjang.\n1. Lengkapi tabelnya sampai 5 segitiga.\n2. Tanpa membuatnya, perkirakan batang untuk 8 segitiga. Tulis alasanmu.\n3. Buat susunannya dan periksa.\n4. Kamu punya 25 batang. Berapa segitiga berderet yang bisa dibuat?\n5. Mengapa jawabannya bukan 25 dibagi 3?",
+      "tabel": {
+        "kepala": [
+          "Banyak segitiga",
+          "Banyak batang",
+          "Batang baru"
+        ],
+        "baris": [
+          [
+            "1",
+            "3",
+            "3"
+          ],
+          [
+            "2",
+            "5",
+            "2"
+          ],
+          [
+            "3",
+            "7",
+            "2"
+          ],
+          [
+            "4",
+            "",
+            ""
+          ],
+          [
+            "5",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. 4 segitiga 9 batang, 5 segitiga 11 batang. Batang barunya selalu 2.\n2. 3 + 7 x 2 = 17 batang.\n3. Hasilnya cocok kalau dugaannya benar.\n4. 12 segitiga, karena 3 + 11 x 2 = 25.\n5. Segitiga yang bersebelahan memakai satu batang bersama."
+    },
+    {
+      "judul": "LKPD 2: Persediaan dan beban",
+      "jenis": "lkpd",
+      "isi": "Satu rangka sisi terdiri dari 5 segitiga dan memakai 11 batang.\n1. Persediaan awal 50 batang. Tulis sisanya setiap kali satu rangka sisi dibuat.\n2. Berapa rangka sisi yang bisa dibuat? Berapa batang yang tersisa?\n3. Jembatan membutuhkan 2 rangka sisi dan 6 batang penghubung. Berapa batang semuanya?\n4. Data contoh: jembatan 1, 2, 3, dan 4 menahan 4, 9, 15, dan 22 buku. Kalau polanya berlanjut, berapa buku untuk jembatan 5? Tulis aturannya.\n5. Rangka 5, 6, dan 7 segitiga memakai 11, 13, dan 15 batang. Apa bedanya dengan pola nomor 4?",
+      "kunci": "1. 50, 39, 28, 17, 6.\n2. 4 rangka sisi, tersisa 6 batang.\n3. 11 + 11 + 6 = 28 batang.\n4. 30 buku. Tambahannya 5, 6, 7, lalu 8.\n5. Pola batang selalu bertambah 2. Pada nomor 4, tambahannya ikut bertambah."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "pola-batang-persegi.svg",
+      "untuk": {
+        "bahan": "Materi: Apa yang berubah?"
+      },
+      "alt": "Tiga susunan dari batang: satu persegi memakai 4 batang, dua persegi berderet memakai 7 batang, dan tiga persegi berderet memakai 10 batang.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "rangka-segitiga.svg",
+      "untuk": {
+        "bahan": "LKPD 1: Rangka segitiga"
+      },
+      "alt": "Tiga susunan segitiga berderet dari batang: satu segitiga memakai 3 batang, dua segitiga 5 batang, dan tiga segitiga 7 batang.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

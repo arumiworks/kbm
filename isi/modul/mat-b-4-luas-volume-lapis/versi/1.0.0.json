@@ -1,0 +1,583 @@
+{
+  "judul": "Luas dan volume kue lapis",
+  "ringkasan": "Murid memakai kue maksuba sebagai cerita untuk mengukur luas potongan dan menghitung volume lapis demi lapis dengan kertas dan kubus.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "mengukur dan mengestimasi luas dan volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-03"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid mengukur dan mengestimasi luas dengan satuan tidak baku serta menjelaskan perlunya satuan baku."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid mengukur dan mengestimasi luas dengan petak 1 cm² dan 1 m²."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menunjukkan hubungan cm², dm², dan m² dengan petak."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid mengukur dan mengestimasi volume dengan satuan tidak baku dan kubus 1 cm³."
+      },
+      {
+        "id": "T5",
+        "teks": "Murid menyelesaikan masalah sehari-hari tentang luas dan volume."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa mengukur panjang dalam cm dan m.",
+      "Murid bisa mengalikan bilangan sampai 100."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan garis 12 cm dan persegi panjang 3 baris berisi 4 petak. Tanyakan mana yang diukur panjangnya dan mana yang dihitung petaknya.",
+      "Minta murid membangun dua lapis yang masing-masing berisi 6 kubus, lalu menghitung semuanya."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kolaborasi",
+      "kewargaan"
+    ],
+    "praktikPedagogis": "Belajar dari benda yang dikenal, lalu ke kertas berpetak dan kubus. Cerita kue dipakai untuk memberi arti, sedangkan pengukuran memakai alat yang ukurannya tepat.",
+    "kemitraan": "Keluarga atau pedagang kue menceritakan cara membuat dan memotong kue lapis. Foto atau gambar sudah cukup.",
+    "lingkungan": "Meja kelompok dengan tempat khusus untuk kubus. Air dan lap disiapkan di pertemuan keempat.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Kertas berpetak 1 cm",
+      "Kubus 1 cm³, 60 buah untuk tiap kelompok, atau kubus kertas",
+      "Koran bekas untuk membuat 1 m²",
+      "Dua wadah berbeda bentuk, gelas kecil, air, dan lap",
+      "Gambar kue lapis dari daerah"
+    ],
+    "karakteristikMateri": "Luas menghitung satuan yang menutup permukaan. Volume menghitung satuan yang mengisi ruang. Satuannya harus sama besar, tidak bercelah, dan tidak bertumpuk.",
+    "miskonsepsi": [
+      {
+        "keliru": "Luas dan keliling sama saja.",
+        "luruskan": "Keliling menghitung panjang tepi. Luas menghitung petak yang menutup bagian dalam."
+      },
+      {
+        "keliru": "1 m² sama dengan 100 cm² karena 1 m sama dengan 100 cm.",
+        "luruskan": "Satu m² memuat 100 baris berisi 100 petak 1 cm². Jadi ada 10.000 cm²."
+      },
+      {
+        "keliru": "Wadah yang lebih tinggi pasti memuat lebih banyak.",
+        "luruskan": "Isi kedua wadah dengan gelas takar yang sama, lalu bandingkan banyaknya."
+      }
+    ],
+    "lintasDisiplin": "IPAS: keragaman budaya dan makanan daerah."
+  },
+  "strategi": {
+    "pendekatan": [
+      "etnomatematika",
+      "budaya-lokal"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Murid menutup permukaan dan menyusun lapisan dengan tangannya, jadi perbedaan luas dan volume terasa jelas."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Kertas berpetak dan kubus menunjukkan ukuran yang sebenarnya. Satu gambar kue cukup diperlihatkan dari kertas."
+    },
+    "konteksLokal": {
+      "provinsi": "Sumatera Selatan",
+      "kabupaten": "Kota Palembang",
+      "budaya": "Maksuba, kue berlapis khas Palembang yang dipanggang selapis demi selapis",
+      "kaitan": "Permukaan kue dipotong menjadi persegi panjang yang sama besar, sehingga bisa dipakai membahas luas. Lapisannya disusun dari bawah ke atas, seperti menghitung volume lapis demi lapis.",
+      "padanan": "Pakai lapis legit, wajik, tahu, bata, atau tumpukan tikar dari daerahmu. Pilih benda yang bentuknya mendekati balok dan bisa dibagi menjadi bagian yang sama besar."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Menutup permukaan kue",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat gambar kue lapis dari atas. Mereka menebak berapa potongan persegi panjang yang menutup seluruh permukaannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok menutup selembar kertas yang mewakili permukaan kue dengan kartu besar, lalu dengan kartu kecil. Mereka mencatat syaratnya: satuan sama besar, tidak bercelah, dan tidak bertumpuk.",
+          "dibantu": "Gambar garis batas untuk baris pertama.",
+          "menantang": "Jelaskan mengapa hasilnya berbeda walaupun kertasnya sama.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok memperkirakan luas meja, buku, dan papan kecil dengan potongan kertas pilihannya, lalu mengukurnya. Mereka menukar satuan dan mengukur ulang.",
+          "dibantu": "Pilih permukaan kecil dengan satuan yang besar.",
+          "menantang": "Cari dua satuan yang salah satunya tepat setengah dari yang lain.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis mengapa pembeli di dua kota perlu memakai satuan yang sama.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Potongan yang sama besar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mendapat kertas berpetak 12 cm x 8 cm dan memperkirakan luasnya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menghitung petak per baris dan menghubungkannya dengan 8 x 12. Mereka memotong kertas itu menjadi bagian yang sama besar dan memeriksa bahwa luas semuanya tetap.",
+          "dibantu": "Mulai dari kertas 6 cm x 4 cm.",
+          "menantang": "Cari tiga ukuran potongan yang menutup kertas tanpa sisa.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1. Setelah itu, mereka menjiplak satu daun, menghitung petak penuh, dan menghitung dua petak yang terisi kira-kira separuh sebagai satu petak.",
+          "dibantu": "Beri tanda pada petak yang sudah dihitung.",
+          "menantang": "Gambar bentuk L yang luasnya sama dengan sisa kue.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan kapan hasil ukurnya tepat dan kapan hanya perkiraan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Satuan untuk permukaan besar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan loyang, meja, dan lantai. Satuan 1 cm² cocok untuk yang mana?",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok membuat persegi 10 cm x 10 cm dan menghitung 100 petak kecil di dalamnya. Mereka menamainya 1 dm², lalu menyusunnya 10 ke samping dan 10 ke bawah pada koran 1 m².",
+          "dibantu": "Hitung petak per sepuluh.",
+          "menantang": "Hitung banyak dm² pada loyang berukuran 2 dm x 2 dm dan ubah menjadi cm².",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid memilih satuan untuk kartu, pintu, meja, dan lantai. Mereka memakai koran 1 m² untuk memperkirakan luas tempat jualan kue di halaman.",
+          "dibantu": "Pilih dari dua satuan saja.",
+          "menantang": "Tulis 3 m² sebagai dm² dan cm².",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memperbaiki kalimat: \"1 m² = 100 cm² karena 1 m = 100 cm.\"",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Mengisi, bukan menutup",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat dua wadah adonan yang berbeda bentuk dan mencatat mana yang isinya lebih banyak.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok mengisi kedua wadah dengan gelas kecil yang sama dan mencatat banyaknya. Air yang tumpah langsung dikeringkan supaya tidak ada yang terpeleset.",
+          "dibantu": "Pakai wadah yang selisih isinya jelas.",
+          "menantang": "Jelaskan mengapa wadah yang tinggi belum tentu isinya lebih banyak.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengisi kotak kecil dengan kubus 1 cm³ selapis demi selapis. Mereka menuliskan luas alas dan volumenya, lalu membedakan kedua satuannya.",
+          "dibantu": "Isi satu lapis saja.",
+          "menantang": "Cari kotak lain yang alasnya sama tetapi volumenya dua kali lipat.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis perbedaan luas permukaan kue dan volume kue dengan satu gambar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menunjuk benda di kelas yang bisa diukur luas permukaannya dan volumenya."
+        }
+      ]
+    },
+    {
+      "judul": "Selapis demi selapis",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menyusun balok dari kubus lalu menutup lapisan bawahnya. Murid menebak jumlah kubus semuanya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok membangun satu lapis berisi 4 x 3 kubus, lalu menambah lapis kedua. Mereka mencatat isi satu lapis dan banyak lapisnya.",
+          "dibantu": "Pakai warna berbeda untuk setiap lapis.",
+          "menantang": "Tentukan banyak lapis kalau volumenya 36 cm³.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2: memperkirakan, membangun, dan mencatat volume empat balok. Mereka juga menulis luas alasnya.",
+          "dibantu": "Kerjakan balok A dan C dulu.",
+          "menantang": "Buat dua balok dengan luas alas sama dan volume berbeda.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan mengapa lapisan yang tertutup tetap dihitung.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Merancang kotak kue",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid membaca pesanan: kotak untuk 48 kubus yang disusun 4 lapis.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menandai bagian pesanan yang meminta volume dan bagian yang meminta luas. Mereka menentukan isi satu lapis lebih dulu.",
+          "dibantu": "Beri 12 kubus untuk menyusun lapis pertama.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok membuat dua rancangan dari kertas berpetak dan mengujinya dengan kubus. Setelah itu, murid mengerjakan soal nomor 5 secara mandiri.",
+          "dibantu": "Pilih dari tiga ukuran alas yang tersedia.",
+          "menantang": "Buat rancangan untuk 48 kubus dengan banyak lapis yang berbeda.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Kelompok menulis satu perubahan yang membuat rancangannya lebih baik.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas menceritakan kue atau benda berlapis lain dari daerahnya."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan \"yang kamu hitung permukaannya atau isinya?\" saat murid menyebut ukuran.",
+      "Periksa apakah murid menghitung lapisan yang tidak terlihat."
+    ],
+    "observasi": [
+      "Memperkirakan sebelum mengukur",
+      "Memakai satuan yang sama besar",
+      "Menyebut cm² atau cm³ dengan tepat",
+      "Menghargai cerita dan makanan dari daerah lain"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Sebuah meja tertutup tepat oleh 12 buku. Meja yang sama tertutup tepat oleh 48 kartu. Satuan mana yang lebih besar? Berapa kartu yang luasnya sama dengan satu buku?",
+        "kunci": "Buku lebih besar, karena jumlah yang dibutuhkan lebih sedikit. 48 : 12 = 4, jadi satu buku sama luasnya dengan 4 kartu."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Bentuk L terdiri dari persegi panjang 5 cm x 3 cm dan persegi panjang 2 cm x 4 cm yang tidak bertumpuk. Berapa luasnya?",
+        "kunci": "5 x 3 = 15 dan 2 x 4 = 8. Luasnya 15 + 8 = 23 cm²."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Berapa cm² luas karton 3 dm²? Lalu, berapa karton berukuran 10 cm x 10 cm untuk menutup 1 m²?",
+        "kunci": "3 dm² = 300 cm². Karton 10 cm x 10 cm luasnya 1 dm², jadi dibutuhkan 100 karton untuk 1 m²."
+      },
+      {
+        "tujuan": "T4",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Sebuah kotak diisi kubus 1 cm³. Satu lapis berisi 4 baris, setiap baris 5 kubus. Ada 3 lapis. Berapa volumenya?",
+        "kunci": "Satu lapis berisi 4 x 5 = 20 kubus. Tiga lapis berisi 60 kubus, jadi volumenya 60 cm³."
+      },
+      {
+        "tujuan": "T5",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Sebuah kotak memuat 48 kubus 1 cm³ yang disusun 4 lapis sampai penuh. Berapa kubus pada satu lapis? Tulis dua ukuran alas yang mungkin dan luas alasnya.",
+        "kunci": "48 : 4 = 12 kubus pada satu lapis. Alasnya bisa 4 cm x 3 cm atau 6 cm x 2 cm. Luas alasnya 12 cm². Ukuran 12 cm x 1 cm juga benar."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Mengukur luas (T1 dan T2)",
+        "perluBantuan": "Satuan masih bercelah atau bertumpuk",
+        "cukup": "Hasil benar dengan menghitung petak",
+        "mahir": "Hasil benar, taksirannya masuk akal, dan caranya dijelaskan"
+      },
+      {
+        "kriteria": "Menghubungkan satuan luas (T3)",
+        "perluBantuan": "Masih memakai hubungan satuan panjang",
+        "cukup": "Hubungannya benar dengan bantuan petak",
+        "mahir": "Hubungannya dijelaskan dan dipakai dalam masalah"
+      },
+      {
+        "kriteria": "Mengukur volume (T4)",
+        "perluBantuan": "Hanya menghitung kubus yang terlihat",
+        "cukup": "Menghitung semua kubus per lapis",
+        "mahir": "Memperkirakan, menghitung per lapis, dan memeriksa"
+      },
+      {
+        "kriteria": "Menyelesaikan masalah (T5)",
+        "perluBantuan": "Luas dan volume masih tertukar",
+        "cukup": "Memilih ukuran yang tepat",
+        "mahir": "Membandingkan beberapa rancangan dengan alasan"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 atau 4 mengulang dengan petak dan kubus.",
+    "remedial": [
+      "Tutup persegi panjang 5 cm x 3 cm dengan petak, lalu susun kubus di atasnya selapis.",
+      "Bangun balok dua lapis dan hitung setiap lapisnya."
+    ],
+    "pengayaan": [
+      "Rancang dua kotak bervolume 60 cm³ dengan luas alas berbeda.",
+      "Cari benda berlapis lain di rumah dan perkirakan volumenya dengan kubus."
+    ],
+    "refleksiGuru": [
+      "Apakah cerita kue membantu murid membedakan luas dan volume?",
+      "Siapa yang masih menghitung kubus yang terlihat saja?"
+    ],
+    "refleksiMurid": [
+      "Apa bedanya menutup dan mengisi?",
+      "Benda berlapis apa yang ada di daerahku?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Petak dan kubus",
+      "jenis": "materi",
+      "isi": "Luas adalah banyak satuan yang menutup permukaan.\n\nPersegi panjang 6 cm x 4 cm punya 4 baris. Setiap baris berisi 6 petak 1 cm². Luasnya 4 x 6 = 24 cm².\n\nUntuk bentuk L, bagi menjadi dua persegi panjang, lalu jumlahkan luasnya.\n\nVolume adalah banyak satuan yang mengisi ruang. Satu lapis berisi 4 x 3 = 12 kubus. Kalau ada 2 lapis, volumenya 2 x 12 = 24 cm³.\n\nHubungan satuan luas:",
+      "tabel": {
+        "kepala": [
+          "Satuan",
+          "Sama dengan"
+        ],
+        "baris": [
+          [
+            "1 dm²",
+            "100 cm²"
+          ],
+          [
+            "1 m²",
+            "100 dm²"
+          ],
+          [
+            "1 m²",
+            "10.000 cm²"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Permukaan kue",
+      "jenis": "lkpd",
+      "isi": "Pakai kertas berpetak 1 cm sebagai permukaan kue, bukan kue sungguhan.\n1. Gambar persegi panjang 12 cm x 8 cm. Perkirakan luasnya, lalu hitung.\n2. Potong menjadi bagian berukuran 4 cm x 2 cm. Berapa potongan yang didapat? Berapa luas satu potongan?\n3. Kalau ukuran potongannya 3 cm x 4 cm, berapa potongan yang didapat?\n4. Satu potongan 4 cm x 4 cm diambil dari sudut. Berapa luas yang tersisa?\n5. Apakah semua potongan pada nomor 2 luasnya sama walaupun diputar? Jelaskan.",
+      "kunci": "1. 8 x 12 = 96 cm².\n2. 12 potongan, masing-masing 8 cm², karena 96 : 8 = 12.\n3. 8 potongan, karena 96 : 12 = 8.\n4. 96 - 16 = 80 cm².\n5. Ya. Memutar potongan tidak mengubah banyak petaknya."
+    },
+    {
+      "judul": "LKPD 2: Lapis demi lapis",
+      "jenis": "lkpd",
+      "isi": "Bangun dengan kubus 1 cm³, lalu lengkapi tabelnya.\n1. Perkirakan dulu volumenya.\n2. Balok mana yang volumenya sama?\n3. Balok mana yang luas alasnya paling besar? Apakah volumenya juga paling besar?\n4. Balok C ditambah satu lapis. Berapa volumenya sekarang?\n5. Tulis cara menghitung volume tanpa melihat semua kubusnya.",
+      "tabel": {
+        "kepala": [
+          "Balok",
+          "Isi satu lapis",
+          "Luas alas",
+          "Banyak lapis",
+          "Volume"
+        ],
+        "baris": [
+          [
+            "A",
+            "5 x 3",
+            "15 cm²",
+            "2",
+            ""
+          ],
+          [
+            "B",
+            "5 x 2",
+            "",
+            "3",
+            ""
+          ],
+          [
+            "C",
+            "4 x 2",
+            "",
+            "3",
+            ""
+          ],
+          [
+            "D",
+            "6 x 5",
+            "",
+            "1",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Luas alas: B 10 cm², C 8 cm², D 30 cm². Volume: A 30 cm³, B 30 cm³, C 24 cm³, D 30 cm³.\n2. A, B, dan D.\n3. D. Volumenya sama dengan A dan B, jadi bukan satu-satunya yang paling besar.\n4. 24 + 8 = 32 cm³.\n5. Hitung isi satu lapis, lalu kalikan dengan banyak lapisnya."
+    },
+    {
+      "judul": "Kalau ingin mencicipi kue",
+      "jenis": "bacaan",
+      "isi": "Pengukuran dalam modul ini memakai kertas dan kubus, jadi kue sungguhan tidak diperlukan.\n\nKalau kelas ingin mencicipi kue lapis, tanyakan alergi dan pantangan makanan murid kepada orang tua lebih dulu. Kue lapis biasanya memakai telur dan susu. Cuci tangan dulu, dan jangan memakan kue yang sudah dipakai untuk mengukur."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "luas-dan-volume.svg",
+      "untuk": {
+        "bahan": "Materi: Petak dan kubus"
+      },
+      "alt": "Kiri: persegi panjang 6 cm x 4 cm yang terbagi menjadi 24 petak. Kanan: balok dari kubus satuan dengan panjang 4, lebar 3, dan tinggi 2 lapis, berisi 24 kubus.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru.",
+    "Bentuk dan lapisan maksuba: Rifki dkk. (2026), Karmawibangga 8(1), halaman 62 sampai 74"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

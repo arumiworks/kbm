@@ -1,0 +1,406 @@
+{
+  "judul": "Domino pecahan",
+  "ringkasan": "Murid memasangkan kartu gambar dan kartu pecahan, lalu menemukan aturan pecahan senilai dari permainan.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 3,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "mengenal dan dapat menerapkan pecahan senilai",
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menunjukkan dua pecahan yang senilai dengan kertas lipat atau gambar."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menentukan pecahan senilai dengan mengalikan pembilang dan penyebut dengan bilangan yang sama."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal arti pembilang dan penyebut.",
+      "Murid hafal perkalian sampai 10 x 10 atau bisa memakai tabel perkalian."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan gambar 3 dari 4 bagian yang diarsir. Minta murid menulis pecahannya.",
+      "Tanyakan hasil 3 x 4 dan 5 x 4 untuk memeriksa kesiapan perkalian."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kolaborasi",
+      "komunikasi"
+    ],
+    "praktikPedagogis": "Belajar lewat permainan kartu. Setiap pasangan kartu harus dibuktikan dengan gambar sebelum aturannya dipakai.",
+    "kemitraan": "Murid membawa pulang selembar kartu untuk dimainkan bersama keluarga.",
+    "lingkungan": "Murid bermain bertiga atau berempat. Kartu bukti dan pita pecahan selalu ada di meja.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Kartu domino pecahan dari kertas tebal",
+      "Pita pecahan yang keutuhannya sama panjang",
+      "Kartu pengali 2, 3, 4, dan 5",
+      "Kertas dan pensil warna"
+    ],
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "karakteristikMateri": "Pecahan senilai menunjukkan bagian yang sama besar dari keutuhan yang sama. Pembilang dan penyebut dikali atau dibagi dengan bilangan yang sama, sehingga banyak potongannya berubah tetapi besarnya tetap.",
+    "miskonsepsi": [
+      {
+        "keliru": "1/2 = 2/3 karena pembilang dan penyebutnya sama-sama ditambah 1.",
+        "luruskan": "Tumpuk kertas setengah dan dua pertiga. Luasnya berbeda. Yang boleh dilakukan adalah mengalikan atau membagi keduanya dengan bilangan yang sama."
+      },
+      {
+        "keliru": "2/4 lebih besar daripada 1/2 karena angkanya lebih besar.",
+        "luruskan": "Potongannya memang lebih banyak, tetapi setiap potongan lebih kecil. Luas arsirannya sama."
+      },
+      {
+        "keliru": "Setengah dari kertas kecil sama dengan setengah dari kertas besar.",
+        "luruskan": "Pecahan hanya bisa dibandingkan kalau keutuhannya sama besar."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Domino gambar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menunjukkan dua gambar persegi panjang yang sama besar. Satu diarsir 1/2 dan satu diarsir 2/4. Murid memutuskan apakah bagiannya sama besar.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok membandingkan pita 1/2, 2/4, dan 4/8. Mereka meletakkan pita berdampingan dan mencatat pecahan yang panjangnya sama.",
+          "dibantu": "Mulai dari 1/2 dan 2/4.",
+          "menantang": "Cari pita lain yang sama panjang dengan 2/3.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok bermain Domino Gambar. Kartu boleh disambung kalau bagian yang diarsir sama besar. Pemain menunjukkan buktinya dengan pita. Setelah itu, mereka mengerjakan LKPD 1.",
+          "dibantu": "Pakai kartu pecahan 1/2, 1/3, dan 1/4 saja.",
+          "menantang": "Buat dua kartu baru yang bisa disambung ke 3/4.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan mengapa potongannya lebih banyak, tetapi bagiannya tetap sama besar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Kartu pengali",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat pasangan 2/3 dan 6/9 dari permainan kemarin. Apa yang terjadi pada pembilang dan penyebutnya?",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membagi setiap bagian pada gambar 2/3 menjadi tiga. Mereka melihat pembilang dan penyebut sama-sama dikali 3. Mereka juga menguji 1/2 dan 2/3 untuk membuktikan bahwa menambah 1 tidak membuat pecahan senilai.",
+          "dibantu": "Gambar potongannya sebelum menulis perkalian.",
+          "menantang": "Jelaskan cara kembali dari 6/9 ke 2/3.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan bermain Kartu Pengali. Satu murid membuka kartu pecahan, satu membuka kartu pengali. Keduanya menulis pecahan senilainya dan memeriksa jawaban. Lalu mereka mengerjakan LKPD 2.",
+          "dibantu": "Pakai pengali 2 dan 3.",
+          "menantang": "Tebak pengalinya dari dua pecahan yang sudah terbuka.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memperbaiki kalimat: \"Pecahan senilai didapat dengan menambah bilangan yang sama.\"",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2 dan 3."
+        }
+      ]
+    },
+    {
+      "judul": "Domino campuran",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid memilih kartu yang bisa disambung ke 3/4 dari tiga kartu di papan dan menjelaskan pilihannya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid membandingkan dua cara memeriksa: dengan gambar dan dengan mengalikan atau membagi. Mereka memilih cara yang cocok untuk 6/8 dan 9/12.",
+          "dibantu": "Periksa satu kartu bersama guru.",
+          "menantang": "Cari kartu yang senilai dengan 6/8, tetapi bukan 3/4.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Kelompok bermain Domino Campuran berisi gambar dan lambang. Lawan boleh meminta bukti. Setelah dua ronde, murid mengerjakan soal nomor 4 dan 5 secara mandiri.",
+          "dibantu": "Sediakan pita pecahan selama bermain.",
+          "menantang": "Buat satu kartu jebakan dan jelaskan mengapa kartunya tidak senilai.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kesalahan yang paling sering terjadi saat bermain dan cara memeriksanya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelompok menyimpan satu set kartu untuk dimainkan lagi."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta bukti dengan pita atau gambar saat murid menyambung kartu.",
+      "Catat murid yang menambah pembilang dan penyebut, lalu kembali ke gambar."
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Gambar dua persegi panjang yang sama besar. Tunjukkan bahwa 1/3 senilai dengan 2/6.",
+        "kunci": "Kedua gambar terarsir sama luas: 1 dari 3 bagian dan 2 dari 6 bagian."
+      },
+      {
+        "tujuan": "T2",
+        "level": "unistruktural",
+        "skor": 3,
+        "pertanyaan": "Lengkapi: 2/5 = .../10 dan 3/4 = .../8.",
+        "kunci": "4/10, karena dikali 2. 6/8, karena dikali 2."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Dina menulis 1/2 = 2/3 karena keduanya ditambah 1. Apakah Dina benar? Jelaskan.",
+        "kunci": "Tidak. Pecahan senilai didapat dengan mengalikan atau membagi dengan bilangan yang sama, bukan menambah. Contoh yang benar: 1/2 = 2/4."
+      },
+      {
+        "tujuan": "T1",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Kartu di meja menunjukkan 3/4. Di tanganmu ada kartu 6/8, 4/5, dan 9/12. Kartu mana yang boleh disambung? Tunjukkan dengan gambar atau hitungan.",
+        "kunci": "Kartu 6/8 dan 9/12. 3/4 dikali 2 menjadi 6/8, dan dikali 3 menjadi 9/12. Kartu 4/5 tidak senilai, karena didapat dengan menambah 1."
+      },
+      {
+        "tujuan": "T2",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Tulis tiga pecahan yang senilai dengan 2/3. Salah satunya harus berpenyebut 12. Jelaskan caramu memeriksanya.",
+        "kunci": "Contoh: 4/6, 6/9, dan 8/12. Pembilang dan penyebut dikali 2, 3, dan 4. Pemeriksaan bisa dengan gambar atau dengan membagi kembali."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menunjukkan pecahan senilai (T1)",
+        "perluBantuan": "Bagian yang diarsir belum sama besar",
+        "cukup": "Gambar benar, tetapi alasannya belum lengkap",
+        "mahir": "Gambar benar dan alasannya jelas"
+      },
+      {
+        "kriteria": "Menentukan pecahan senilai (T2)",
+        "perluBantuan": "Masih menambah pembilang dan penyebut",
+        "cukup": "Benar untuk bilangan kecil",
+        "mahir": "Benar dan bisa menjelaskan aturannya"
+      }
+    ],
+    "remedial": [
+      "Main lagi dengan kartu gambar 1/2, 1/3, dan 1/4 saja.",
+      "Lipat kertas untuk menunjukkan 1/2 = 2/4 sebelum memakai lambang."
+    ],
+    "pengayaan": [
+      "Buat satu lingkaran domino dari delapan kartu yang semua sisinya tersambung.",
+      "Cari lima pecahan yang senilai dengan 2/5."
+    ],
+    "refleksiGuru": [
+      "Apakah murid masih meminta bukti setelah hafal pasangannya?",
+      "Pasangan kartu mana yang paling sering keliru?"
+    ],
+    "refleksiMurid": [
+      "Bagaimana aku tahu dua kartu senilai?",
+      "Aturan apa yang ingin kuubah dari permainannya?"
+    ],
+    "observasi": [
+      "Membuktikan pasangan kartu",
+      "Mengalikan pembilang dan penyebut dengan bilangan yang sama",
+      "Menjelaskan kepada lawan main",
+      "Menerima koreksi dengan baik"
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 atau 3 bermain lagi dengan kartu gambar."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Bacaan: Bagian yang sama besar",
+      "jenis": "bacaan",
+      "isi": "Setengah kue tetap setengah, walaupun dipotong lagi menjadi dua. Potongannya menjadi 2 dari 4, tetapi banyaknya kue tidak berubah. Pecahan yang menunjukkan bagian sama besar disebut pecahan senilai.\n\n1/2 = 2/4 = 4/8\n\nDari 1/2 ke 2/4, pembilang dan penyebut sama-sama dikali 2. Dari 2/4 ke 1/2, keduanya sama-sama dibagi 2.\n\nIngat, keutuhannya harus sama. Setengah kue kecil tidak sama besar dengan setengah kue besar."
+    },
+    {
+      "judul": "LKPD 1: Cari pasangan kartu",
+      "jenis": "lkpd",
+      "isi": "Kartu kiri harus dipasangkan dengan kartu kanan yang senilai.\n1. Pasangkan semua kartu kiri.\n2. Kartu kanan mana yang tidak punya pasangan?\n3. Pilih satu pasangan. Gambar kedua pecahannya pada persegi panjang yang sama besar.\n4. Buat satu kartu untuk pasangan kartu yang tersisa itu.\n5. Rio memasangkan 2/3 dengan 3/4. Apa kekeliruannya?",
+      "tabel": {
+        "kepala": [
+          "Kartu kiri",
+          "Kartu kanan"
+        ],
+        "baris": [
+          [
+            "1/2",
+            "6/9"
+          ],
+          [
+            "2/3",
+            "4/10"
+          ],
+          [
+            "3/4",
+            "4/8"
+          ],
+          [
+            "2/5",
+            "5/6"
+          ],
+          [
+            "",
+            "9/12"
+          ]
+        ]
+      },
+      "kunci": "1. 1/2 dengan 4/8. 2/3 dengan 6/9. 3/4 dengan 9/12. 2/5 dengan 4/10.\n2. 5/6.\n3. Kedua gambar harus terarsir sama luas.\n4. Contoh: 10/12.\n5. Rio menambah 1 pada pembilang dan penyebut. Bagian yang diarsir tidak sama besar."
+    },
+    {
+      "judul": "LKPD 2: Kartu pengali",
+      "jenis": "lkpd",
+      "isi": "Pembilang dan penyebut dikali dengan bilangan pada kartu pengali.\n1. Lengkapi tabelnya.\n2. Kartu baru mana yang menunjukkan setengah?\n3. Ubah 12/20 kembali menjadi 3/5. Apa yang kamu lakukan?\n4. Kartu pengalinya 1. Apa yang terjadi pada pecahannya?\n5. Buat dua baris baru dan minta teman melengkapinya.",
+      "tabel": {
+        "kepala": [
+          "Kartu awal",
+          "Pengali",
+          "Kartu baru"
+        ],
+        "baris": [
+          [
+            "1/4",
+            "2",
+            ""
+          ],
+          [
+            "2/3",
+            "3",
+            ""
+          ],
+          [
+            "3/5",
+            "",
+            "12/20"
+          ],
+          [
+            "5/6",
+            "",
+            "10/12"
+          ],
+          [
+            "",
+            "5",
+            "5/10"
+          ]
+        ]
+      },
+      "kunci": "1. 2/8, 6/9, pengali 4, pengali 2, dan kartu awal 1/2.\n2. 5/10.\n3. Pembilang dan penyebut sama-sama dibagi 4.\n4. Pecahannya tetap.\n5. Jawaban beragam. Pembilang dan penyebut harus dikali bilangan yang sama."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "pecahan-setengah.svg",
+      "untuk": {
+        "bahan": "Bacaan: Bagian yang sama besar"
+      },
+      "alt": "Tiga persegi panjang sama besar. Yang pertama dibagi 2 dan 1 bagian diarsir, yang kedua dibagi 4 dan 2 bagian diarsir, yang ketiga dibagi 8 dan 4 bagian diarsir. Luas arsirannya sama.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0",
+  "strategi": {
+    "pendekatan": [
+      "permainan"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Kartu bisa dipegang, dipindah, dan dibuktikan dengan pita pecahan di atas meja."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Permainan berjalan di kelompok kecil, jadi setiap murid mendapat giliran tanpa layar."
+    },
+    "riset": []
+  }
+}

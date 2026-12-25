@@ -1,0 +1,67 @@
+{
+  "id": "mat-b-4-piktogram-batang",
+  "judul": "Piktogram dan diagram batang kelas 4",
+  "capaian": "Mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+  "kodeCapaian": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-05"
+  ],
+  "tujuan": [
+    {
+      "id": "T1",
+      "teks": "Murid mengumpulkan data dan menyajikannya dalam piktogram dengan kunci yang jelas."
+    },
+    {
+      "id": "T2",
+      "teks": "Murid membaca informasi dalam piktogram."
+    },
+    {
+      "id": "T3",
+      "teks": "Murid menyajikan data dalam diagram batang dengan skala satu satuan."
+    },
+    {
+      "id": "T4",
+      "teks": "Murid membandingkan data pada diagram dan menulis kesimpulan yang didukung bilangan."
+    }
+  ],
+  "karakteristikMateri": "Piktogram memakai kunci, misalnya 1 gambar mewakili 2 anak. Diagram batang di kelas ini memakai skala satu satuan dan dimulai dari 0.",
+  "miskonsepsi": [
+    {
+      "keliru": "Setiap gambar di piktogram selalu berarti satu.",
+      "luruskan": "Baca kuncinya dulu. Kalau 1 gambar berarti 4 buku, 3 gambar berarti 12 buku."
+    },
+    {
+      "keliru": "Batang yang lebih lebar menunjukkan data yang lebih banyak.",
+      "luruskan": "Yang dibandingkan adalah tinggi batang. Semua lebar dan jaraknya dibuat sama."
+    },
+    {
+      "keliru": "Data satu kelas berlaku untuk semua anak.",
+      "luruskan": "Sebut siapa yang ditanya. Kesimpulannya hanya untuk kelompok itu."
+    }
+  ],
+  "rubrik": [
+    {
+      "kriteria": "Menyajikan piktogram (T1)",
+      "perluBantuan": "Gambar ada, kuncinya belum tertulis",
+      "cukup": "Kunci dan jumlah gambarnya benar",
+      "mahir": "Kuncinya cocok dengan data dan pilihannya dijelaskan"
+    },
+    {
+      "kriteria": "Membaca piktogram (T2)",
+      "perluBantuan": "Menghitung gambar tanpa membaca kunci",
+      "cukup": "Membaca nilai dengan kunci",
+      "mahir": "Membaca nilai, termasuk setengah gambar, dan membandingkannya"
+    },
+    {
+      "kriteria": "Menyajikan diagram batang (T3)",
+      "perluBantuan": "Tinggi atau label masih banyak yang keliru",
+      "cukup": "Tinggi dan labelnya benar",
+      "mahir": "Diagram lengkap, rapi, dan diperiksa dengan tabel"
+    },
+    {
+      "kriteria": "Membandingkan dan menyimpulkan (T4)",
+      "perluBantuan": "Kesimpulan belum memakai bilangan",
+      "cukup": "Kesimpulan memakai bilangan dari data",
+      "mahir": "Kesimpulan tepat, menyebut siapa yang ditanya, dan mengenali diagram yang menyesatkan"
+    }
+  ]
+}

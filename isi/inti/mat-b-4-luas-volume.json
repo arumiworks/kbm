@@ -1,0 +1,71 @@
+{
+  "id": "mat-b-4-luas-volume",
+  "judul": "Luas dan volume kelas 4",
+  "capaian": "mengukur dan mengestimasi luas dan volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah.",
+  "kodeCapaian": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-03"
+  ],
+  "tujuan": [
+    {
+      "id": "T1",
+      "teks": "Murid mengukur dan mengestimasi luas dengan satuan tidak baku serta menjelaskan perlunya satuan baku."
+    },
+    {
+      "id": "T2",
+      "teks": "Murid mengukur dan mengestimasi luas dengan petak 1 cm² dan 1 m²."
+    },
+    {
+      "id": "T3",
+      "teks": "Murid menunjukkan hubungan cm², dm², dan m² dengan petak."
+    },
+    {
+      "id": "T4",
+      "teks": "Murid mengukur dan mengestimasi volume dengan satuan tidak baku dan kubus 1 cm³."
+    },
+    {
+      "id": "T5",
+      "teks": "Murid menyelesaikan masalah sehari-hari tentang luas dan volume."
+    }
+  ],
+  "karakteristikMateri": "Luas menghitung satuan yang menutup permukaan. Volume menghitung satuan yang mengisi ruang. Satuannya harus sama besar, tidak bercelah, dan tidak bertumpuk.",
+  "miskonsepsi": [
+    {
+      "keliru": "Luas dan keliling sama saja.",
+      "luruskan": "Keliling menghitung panjang tepi. Luas menghitung petak yang menutup bagian dalam."
+    },
+    {
+      "keliru": "1 m² sama dengan 100 cm² karena 1 m sama dengan 100 cm.",
+      "luruskan": "Satu m² memuat 100 baris berisi 100 petak 1 cm². Jadi ada 10.000 cm²."
+    },
+    {
+      "keliru": "Wadah yang lebih tinggi pasti memuat lebih banyak.",
+      "luruskan": "Isi kedua wadah dengan gelas takar yang sama, lalu bandingkan banyaknya."
+    }
+  ],
+  "rubrik": [
+    {
+      "kriteria": "Mengukur luas (T1 dan T2)",
+      "perluBantuan": "Satuan masih bercelah atau bertumpuk",
+      "cukup": "Hasil benar dengan menghitung petak",
+      "mahir": "Hasil benar, taksirannya masuk akal, dan caranya dijelaskan"
+    },
+    {
+      "kriteria": "Menghubungkan satuan luas (T3)",
+      "perluBantuan": "Masih memakai hubungan satuan panjang",
+      "cukup": "Hubungannya benar dengan bantuan petak",
+      "mahir": "Hubungannya dijelaskan dan dipakai dalam masalah"
+    },
+    {
+      "kriteria": "Mengukur volume (T4)",
+      "perluBantuan": "Hanya menghitung kubus yang terlihat",
+      "cukup": "Menghitung semua kubus per lapis",
+      "mahir": "Memperkirakan, menghitung per lapis, dan memeriksa"
+    },
+    {
+      "kriteria": "Menyelesaikan masalah (T5)",
+      "perluBantuan": "Luas dan volume masih tertukar",
+      "cukup": "Memilih ukuran yang tepat",
+      "mahir": "Membandingkan beberapa rancangan dengan alasan"
+    }
+  ]
+}

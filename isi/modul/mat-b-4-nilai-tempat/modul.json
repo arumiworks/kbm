@@ -5,6 +5,11 @@
   "topik": [
     "SIGRAK-SD-2026-R1-MTK-K4-01"
   ],
+  "inti": "mat-b-4-nilai-tempat",
+  "varian": {
+    "nama": "Permainan kartu",
+    "cocok": "Cocok untuk memulai dari benda, dengan lidi dan kartu yang mudah dibuat."
+  },
   "perubahan": [
     {
       "versi": "1.0.0",

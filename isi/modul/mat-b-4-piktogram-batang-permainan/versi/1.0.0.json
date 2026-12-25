@@ -1,0 +1,551 @@
+{
+  "judul": "Arena data",
+  "ringkasan": "Data berasal dari permainan di kelas. Murid mencatat skor, menyajikannya dalam piktogram dan diagram batang, lalu membuktikan kesimpulannya.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-05"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid mengumpulkan data dan menyajikannya dalam piktogram dengan kunci yang jelas."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid membaca informasi dalam piktogram."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyajikan data dalam diagram batang dengan skala satu satuan."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid membandingkan data pada diagram dan menulis kesimpulan yang didukung bilangan."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membaca tabel sederhana.",
+      "Murid bisa mengalikan dan membagi bilangan sampai 100."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan turus untuk 7 dan minta murid membacanya.",
+      "Gambar 3 bola dengan kunci 1 gambar = 2 bola. Tanyakan berapa bola sebenarnya."
+    ],
+    "dimensi": [
+      "kolaborasi",
+      "penalaran-kritis",
+      "komunikasi"
+    ],
+    "praktikPedagogis": "Belajar lewat permainan. Permainan dibuat singkat supaya sebagian besar waktu dipakai untuk mencatat, menyajikan, dan membahas data.",
+    "kemitraan": "Murid mengajari keluarga satu permainan dan membawa pulang tabel kosong untuk mencatat hasilnya.",
+    "lingkungan": "Ada garis lempar dan arah jalan yang jelas. Bola kertas dipakai supaya aman.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Bola kertas dan keranjang",
+      "Satu dadu untuk tiap pasangan",
+      "Potongan kertas kecil untuk piktogram",
+      "Kertas berpetak dan pensil warna"
+    ],
+    "karakteristikMateri": "Piktogram memakai kunci, misalnya 1 gambar mewakili 2 anak. Diagram batang di kelas ini memakai skala satu satuan dan dimulai dari 0.",
+    "miskonsepsi": [
+      {
+        "keliru": "Setiap gambar di piktogram selalu berarti satu.",
+        "luruskan": "Baca kuncinya dulu. Kalau 1 gambar berarti 4 buku, 3 gambar berarti 12 buku."
+      },
+      {
+        "keliru": "Batang yang lebih lebar menunjukkan data yang lebih banyak.",
+        "luruskan": "Yang dibandingkan adalah tinggi batang. Semua lebar dan jaraknya dibuat sama."
+      },
+      {
+        "keliru": "Data satu kelas berlaku untuk semua anak.",
+        "luruskan": "Sebut siapa yang ditanya. Kesimpulannya hanya untuk kelompok itu."
+      }
+    ],
+    "lintasDisiplin": "PJOK: melempar dengan sasaran dan bermain sportif."
+  },
+  "strategi": {
+    "pendekatan": [
+      "permainan"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Data muncul dari permainan yang dilakukan murid, lalu disusun dengan potongan kertas dan kertas berpetak."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Diagram kelompok dibuat di atas kertas supaya semua anggota ikut mengerjakan."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Mencatat permainan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat satu ronde lempar bola kertas ke keranjang tanpa ada yang mencatat. Mereka membahas mengapa skornya bisa diperdebatkan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelas menyepakati apa yang dihitung sebagai lemparan masuk. Murid belajar mencatat dengan turus dan memeriksa jumlahnya.",
+          "dibantu": "Tulis turus bersama untuk lima lemparan pertama.",
+          "menantang": "Jelaskan apa yang terjadi kalau dua pencatat berbeda hasil.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Setiap kelompok melempar 15 kali secara bergantian. Dua pencatat menulis hasilnya dan mencocokkannya. Yang dicatat adalah skor kelompok, bukan skor tiap anak.",
+          "dibantu": "Dekatkan garis lempar.",
+          "menantang": "Usulkan data lain yang bisa dicatat dari permainan ini.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal yang bisa membuat datanya keliru dan cara mencegahnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelompok menyimpan tabel datanya untuk pertemuan berikutnya."
+        }
+      ]
+    },
+    {
+      "judul": "Skor dalam gambar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menempel 3 gambar bola dan bertanya berapa skornya. Kunci 1 gambar = 4 bola diperlihatkan sesudah murid menjawab.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca piktogram bekal buah di materi. Mereka mengubah setiap baris gambar menjadi bilangan dan mencari jumlah semuanya.",
+          "dibantu": "Tutup baris yang belum dibaca.",
+          "menantang": "Jelaskan arti setengah gambar kalau kuncinya 4.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1, lalu membuat piktogram dari data kelompoknya. Kelompok lain membaca hasilnya tanpa melihat tabel.",
+          "dibantu": "Pakai kunci 1 gambar = 1 bola dulu.",
+          "menantang": "Buat dua piktogram dari data yang sama dengan kunci berbeda.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan alasan memilih kunci itu.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Lomba batang",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Setiap pasangan melempar satu dadu 30 kali. Setiap angka yang muncul mewarnai satu petak pada kolomnya. Kolom mana yang paling tinggi?",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menandai bagian diagram batang: judul, nama kolom, garis bilangan dari 0, lebar batang, dan jarak. Satu petak ke atas berarti satu lemparan.",
+          "dibantu": "Cocokkan bagian diagram dengan kartu namanya.",
+          "menantang": "Periksa apakah jumlah tinggi semua batang sama dengan 30.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid membuat diagram batang yang rapi dari hasil dadunya dan dari skor lempar bola. Mereka menukar diagram dan mencari satu hal yang belum lengkap.",
+          "dibantu": "Beri kertas yang garis bilangannya sudah ada.",
+          "menantang": "Bandingkan diagram dua pasangan dan jelaskan mengapa hasilnya berbeda.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa diagram pasangan dengan daftar: judul, label, mulai dari 0, lebar sama, tinggi benar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid memperbaiki satu bagian diagramnya."
+        }
+      ]
+    },
+    {
+      "judul": "Buktikan!",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membaca kalimat tentang diagram dadu. Murid berdiri kalau benar, duduk kalau salah, dan mengangkat tangan kalau tidak bisa diketahui.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca bilangan pada batang, menghitung selisih dan jumlahnya, lalu melihat diagram yang garis bilangannya tidak mulai dari 0. Mereka menjelaskan kesan yang keliru.",
+          "dibantu": "Tulis bilangan di atas setiap batang.",
+          "menantang": "Tulis kalimat yang kelihatannya benar, tetapi tidak bisa diketahui dari data.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 2, lalu bermain Buktikan dengan kalimat buatannya. Poin diberikan kalau jawaban disertai bilangan dari diagram.",
+          "dibantu": "Mulai dari kalimat tentang paling banyak dan paling sedikit.",
+          "menantang": "Buat kalimat yang memakai jumlah dua batang.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih satu kesimpulan dan menunjuk bilangan yang mendukungnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 5."
+        }
+      ]
+    },
+    {
+      "judul": "Papan skor kelas",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok menata tabel, piktogram, dan diagram batang dari permainannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid mencocokkan ketiga penyajian. Jumlahnya harus sama. Mereka memilih penyajian yang paling mudah dibaca dan memberi alasan.",
+          "dibantu": "Periksa satu baris data dulu.",
+          "menantang": "Jelaskan kapan piktogram lebih mudah dibaca daripada diagram batang.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok menulis dua kesimpulan dan satu usul untuk memperbaiki permainan, lalu mengunjungi papan lain. Setelah itu, murid mengerjakan soal nomor 2, 3, dan 4 secara mandiri.",
+          "dibantu": "Pakai awalan \"Data menunjukkan ...\".",
+          "menantang": "Uji usulnya dengan satu ronde baru dan bandingkan datanya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan dugaan awal dengan hasil data.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih satu permainan untuk jam istirahat."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Cocokkan jumlah turus dengan banyak lemparan sebelum diagram dibuat.",
+      "Minta murid menunjuk bilangan yang mendukung kesimpulannya."
+    ],
+    "observasi": [
+      "Mencatat setiap hasil satu kali",
+      "Menulis judul, label, dan kunci",
+      "Membedakan data dari pendapat",
+      "Menerima hasil permainan dengan sportif"
+    ],
+    "soal": [
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Pada piktogram, 1 gambar mewakili 4 buku yang dipinjam. Senin ada 3 gambar, Selasa 5 gambar, dan Rabu 2 setengah gambar. Berapa buku yang dipinjam setiap hari?",
+        "kunci": "Senin 3 x 4 = 12 buku. Selasa 5 x 4 = 20 buku. Rabu 2 x 4 + 2 = 10 buku."
+      },
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Skor empat tim adalah 15, 20, 10, dan 25. Buat piktogramnya dengan kunci 1 gambar = 5 poin. Berapa gambar untuk setiap tim?",
+        "kunci": "15 : 5 = 3, 20 : 5 = 4, 10 : 5 = 2, dan 25 : 5 = 5 gambar. Piktogram harus memuat judul, nama tim, dan kunci."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Buat diagram batang dengan skala satu satuan untuk permainan kesukaan: bola 8, lompat tali 5, petak umpet 7, dan congklak 4.",
+        "kunci": "Ada judul dan label. Garis bilangan mulai dari 0 dan naik satu-satu. Lebar dan jarak batang sama. Tingginya 8, 5, 7, dan 4."
+      },
+      {
+        "tujuan": "T4",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Dari data nomor 3, berapa selisih permainan yang paling banyak dan paling sedikit dipilih? Berapa jumlah murid kalau setiap murid memilih satu? Tulis satu perbandingan lain.",
+        "kunci": "Selisihnya 8 - 4 = 4. Jumlahnya 8 + 5 + 7 + 4 = 24 murid. Contoh lain: pemilih bola dua kali pemilih congklak."
+      },
+      {
+        "tujuan": "T4",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Diagram penjualan toko mulai dari angka 5. Batang susu sampai angka 6 dan batang roti sampai angka 8. Rafi berkata, \"Roti terjual tiga kali susu, karena batangnya tiga kali lebih tinggi.\" Benarkah? Bagaimana memperbaiki diagramnya?",
+        "kunci": "Tidak benar. Susu terjual 6 dan roti 8, jadi selisihnya hanya 2. Batangnya tampak 1 dan 3 petak karena garis bilangan mulai dari 5. Gambar ulang dengan garis bilangan mulai dari 0."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menyajikan piktogram (T1)",
+        "perluBantuan": "Gambar ada, kuncinya belum tertulis",
+        "cukup": "Kunci dan jumlah gambarnya benar",
+        "mahir": "Kuncinya cocok dengan data dan pilihannya dijelaskan"
+      },
+      {
+        "kriteria": "Membaca piktogram (T2)",
+        "perluBantuan": "Menghitung gambar tanpa membaca kunci",
+        "cukup": "Membaca nilai dengan kunci",
+        "mahir": "Membaca nilai, termasuk setengah gambar, dan membandingkannya"
+      },
+      {
+        "kriteria": "Menyajikan diagram batang (T3)",
+        "perluBantuan": "Tinggi atau label masih banyak yang keliru",
+        "cukup": "Tinggi dan labelnya benar",
+        "mahir": "Diagram lengkap, rapi, dan diperiksa dengan tabel"
+      },
+      {
+        "kriteria": "Membandingkan dan menyimpulkan (T4)",
+        "perluBantuan": "Kesimpulan belum memakai bilangan",
+        "cukup": "Kesimpulan memakai bilangan dari data",
+        "mahir": "Kesimpulan tepat, menyebut siapa yang ditanya, dan mengenali diagram yang menyesatkan"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 atau 2 berlatih membaca kunci dengan potongan kertas.",
+    "remedial": [
+      "Buat piktogram dengan kunci 1 gambar = 1 dari skor kecil.",
+      "Susun kubus sebagai batang, lalu salin ke kertas berpetak."
+    ],
+    "pengayaan": [
+      "Lempar dadu 30 kali lagi dan gabungkan datanya. Apa yang berubah?",
+      "Buat dua kunci piktogram untuk data yang sama dan bandingkan kemudahannya."
+    ],
+    "refleksiGuru": [
+      "Apakah waktu bermain dan waktu membahas data seimbang?",
+      "Apakah ada anak yang merasa dibandingkan karena skornya?"
+    ],
+    "refleksiMurid": [
+      "Apa yang membuat catatanku bisa dipercaya?",
+      "Kesimpulan apa yang ternyata tidak didukung data?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Dari tabel ke diagram",
+      "jenis": "materi",
+      "isi": "Data ini adalah contoh, bukan hasil survei sungguhan. Dua puluh delapan anak memilih satu buah untuk bekal.\n\nPada piktogram, kuncinya 1 gambar = 2 anak. Pisang dipilih 8 anak, jadi gambarnya 8 : 2 = 4.\n\nPada diagram batang, satu petak ke atas berarti satu anak. Batang pisang setinggi 8 petak.\n\nDiagram batang yang jelas punya judul, nama setiap batang, garis bilangan mulai dari 0, serta lebar dan jarak yang sama.\n\nContoh kesimpulan: jeruk paling banyak dipilih, yaitu oleh 10 anak. Pemilih jeruk 6 lebih banyak daripada pemilih salak.",
+      "tabel": {
+        "kepala": [
+          "Buah",
+          "Banyak anak",
+          "Banyak gambar"
+        ],
+        "baris": [
+          [
+            "Pisang",
+            "8",
+            "4"
+          ],
+          [
+            "Pepaya",
+            "6",
+            "3"
+          ],
+          [
+            "Jeruk",
+            "10",
+            "5"
+          ],
+          [
+            "Salak",
+            "4",
+            "2"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Skor lempar bola",
+      "jenis": "lkpd",
+      "isi": "Tabel ini adalah contoh skor empat tim.\n1. Berapa bola yang masuk dari semua tim?\n2. Dengan kunci 1 gambar = 2 bola, berapa gambar untuk setiap tim?\n3. Dengan kunci 1 gambar = 4 bola, tim mana yang membutuhkan setengah gambar?\n4. Berapa selisih skor tertinggi dan terendah?\n5. Kunci mana yang kamu pilih? Beri alasan.",
+      "tabel": {
+        "kepala": [
+          "Tim",
+          "Bola masuk"
+        ],
+        "baris": [
+          [
+            "Elang",
+            "12"
+          ],
+          [
+            "Merpati",
+            "8"
+          ],
+          [
+            "Kasuari",
+            "10"
+          ],
+          [
+            "Jalak",
+            "6"
+          ]
+        ]
+      },
+      "kunci": "1. 36 bola.\n2. 6, 4, 5, dan 3 gambar.\n3. Kasuari 2 setengah gambar dan Jalak 1 setengah gambar.\n4. 12 - 6 = 6 bola.\n5. Jawaban beragam. Kunci 2 tidak membutuhkan setengah gambar, sedangkan kunci 4 memakai gambar lebih sedikit."
+    },
+    {
+      "judul": "LKPD 2: Buktikan dari data dadu",
+      "jenis": "lkpd",
+      "isi": "Sebuah dadu dilempar 30 kali. Buat diagram batangnya, lalu tulis benar, salah, atau tidak bisa diketahui. Beri alasan.\n1. Angka 5 paling sering muncul.\n2. Angka 2 muncul dua kali lebih banyak daripada angka 4.\n3. Angka 1, 2, dan 3 muncul lebih banyak daripada angka 4, 5, dan 6.\n4. Pada lemparan berikutnya pasti muncul angka 5.\n5. Dadu itu dilempar oleh anak kelas 4.",
+      "tabel": {
+        "kepala": [
+          "Angka dadu",
+          "Banyak muncul"
+        ],
+        "baris": [
+          [
+            "1",
+            "4"
+          ],
+          [
+            "2",
+            "6"
+          ],
+          [
+            "3",
+            "5"
+          ],
+          [
+            "4",
+            "3"
+          ],
+          [
+            "5",
+            "7"
+          ],
+          [
+            "6",
+            "5"
+          ]
+        ]
+      },
+      "kunci": "Tinggi batang 4, 6, 5, 3, 7, dan 5 petak.\n1. Benar, 7 kali.\n2. Benar, 6 = 2 x 3.\n3. Salah. Keduanya sama, yaitu 15.\n4. Salah. Angka lain juga bisa muncul.\n5. Tidak bisa diketahui, karena tidak tertulis dalam data."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "piktogram-bekal-buah.svg",
+      "untuk": {
+        "bahan": "Materi: Dari tabel ke diagram"
+      },
+      "alt": "Piktogram bekal buah dengan kunci 1 gambar = 2 anak: pisang 4 gambar, pepaya 3, jeruk 5, dan salak 2.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "batang-bekal-buah.svg",
+      "untuk": {
+        "bahan": "Materi: Dari tabel ke diagram"
+      },
+      "alt": "Diagram batang bekal buah dengan garis bilangan dari 0 sampai 10: pisang 8, pepaya 6, jeruk 10, dan salak 4 anak.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

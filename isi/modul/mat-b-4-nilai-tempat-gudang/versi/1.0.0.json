@@ -1,0 +1,521 @@
+{
+  "judul": "Gudang pesanan",
+  "ringkasan": "Murid menjadi petugas gudang yang membaca pesanan, mengemas bilangan sampai 10.000, dan menata nomor pesanan di rak.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memiliki pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000; membaca, menulis, membandingkan, dan mengurutkan bilangan; menentukan dan menggunakan nilai tempat; melakukan komposisi dan dekomposisi bilangan cacah sampai 10.000.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid membaca dan menulis bilangan cacah sampai 10.000 serta menentukan nilai setiap angkanya."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menyusun dan mengurai bilangan cacah sampai 10.000 dengan lebih dari satu cara."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid membandingkan dan mengurutkan bilangan cacah sampai 10.000, lalu menjelaskan alasannya."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membaca dan menulis bilangan sampai 1.000.",
+      "Murid tahu 10 satuan sama dengan 1 puluhan, dan 10 puluhan sama dengan 1 ratusan."
+    ],
+    "asesmenAwal": [
+      "Bacakan \"dua ribu delapan kelereng\". Minta murid menulis bilangannya, lalu perhatikan siapa yang menulis 20008 atau 208.",
+      "Tanyakan berapa kantong isi 100 yang dibutuhkan untuk 500 kelereng."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kolaborasi",
+      "komunikasi"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah. Setiap pertemuan dimulai dari pesanan yang harus diselesaikan, lalu murid mencari cara yang bisa diperiksa petugas lain.",
+    "kemitraan": "Keluarga menceritakan satu barang yang dijual dalam kemasan berisi banyak, misalnya satu dus atau satu ikat, dan isinya.",
+    "lingkungan": "Meja kelompok menjadi meja kemas. Satu dinding menjadi rak gudang dengan tanda 0 sampai 10.000.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Kartu kemasan dari kertas bekas: dus isi 1.000, kantong besar isi 100, kantong kecil isi 10, dan kelereng lepas",
+      "Lembar pesanan",
+      "Kertas kecil untuk nomor pesanan",
+      "Pita atau kapur untuk tanda rak"
+    ],
+    "karakteristikMateri": "Nilai sebuah angka bergantung pada tempatnya. Setiap pindah satu tempat ke kiri, nilainya menjadi sepuluh kali. Angka 0 menjaga tempat yang kosong.",
+    "miskonsepsi": [
+      {
+        "keliru": "Empat ribu tujuh puluh lima ditulis 400075.",
+        "luruskan": "Letakkan kartu 4.000, 70, dan 5 bertumpuk. Setiap tempat hanya diisi satu angka, jadi bilangannya 4.075."
+      },
+      {
+        "keliru": "987 lebih besar daripada 1.002 karena angka depannya 9.",
+        "luruskan": "Bandingkan nilainya. 1.002 punya satu ribuan, sedangkan 987 belum sampai seribu."
+      },
+      {
+        "keliru": "Angka 0 boleh dibuang karena tidak ada isinya.",
+        "luruskan": "Tanpa 0, 4.075 berubah menjadi 475. Angka 0 menunjukkan tempat ratusan yang kosong."
+      }
+    ],
+    "lintasDisiplin": "Bahasa Indonesia: membaca dan menulis surat pesanan dengan jelas."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-masalah"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Kartu kemasan bisa dibuka dan digabung di meja, sehingga murid melihat bilangannya tetap saat kemasannya berubah."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Murid bekerja dengan kartu di meja masing-masing. Papan besar tidak menambah kesempatan mengemas."
+    },
+    "riset": [
+      {
+        "id": "papan-nilai-tempat-2026",
+        "dipakaiUntuk": "Pengingat bahwa alat peraga saja belum tentu lebih baik. Karena itu, murid harus menjelaskan pesanannya kepada petugas lain."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Kemasan sepuluh-sepuluh",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat gambar 134 kelereng yang berserakan, lalu mengusulkan cara mengemas supaya mudah dihitung.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok membuat aturan kemasan: 10 kelereng menjadi 1 kantong kecil, 10 kantong kecil menjadi 1 kantong besar, dan 10 kantong besar menjadi 1 dus. Mereka menunjukkan isi setiap kemasan dengan kartu.",
+          "dibantu": "Mulai dengan 34 kelereng dan kantong kecil saja.",
+          "menantang": "Perkirakan berapa kantong kecil yang mengisi satu dus.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Setiap kelompok menerima tumpukan kartu acak dan merapikannya menjadi kemasan sesedikit mungkin. Kelompok lain memeriksa pertukarannya.",
+          "dibantu": "Rapikan kartu kelereng lepas dulu.",
+          "menantang": "Cari dua tumpukan berbeda yang jumlah kelerengnya sama.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid melengkapi kalimat: \"Satu dus sama dengan ... kantong kecil, karena ...\".",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menunjukkan 1.000 dengan kartu sebanyak satu, lalu sebanyak sepuluh kartu."
+        }
+      ]
+    },
+    {
+      "judul": "Membaca surat pesanan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membacakan pesanan 4.075 kelereng. Dua petugas menulis bilangan yang berbeda, dan kelas menentukan mana yang benar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca materi, lalu menyiapkan kartu untuk 1.324 dan 4.075. Mereka mencari kemasan yang tidak dipakai dan membahas mengapa tempatnya ditulis 0.",
+          "dibantu": "Beri papan dengan judul Dus, Kantong besar, Kantong kecil, dan Lepas.",
+          "menantang": "Bandingkan nilai kedua angka 6 pada pesanan 6.363.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Pesan dan Siapkan. Satu murid membacakan pesanan tanpa menunjukkan angkanya, murid kedua menulis, murid ketiga menyiapkan kartu, dan murid keempat memeriksa. Setelah itu, mereka mengisi LKPD 1.",
+          "dibantu": "Pakai pesanan tiga angka pada putaran pertama.",
+          "menantang": "Buat pesanan yang dua kemasannya kosong.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu pesanan yang sempat keliru dan bagian yang harus dibaca lebih teliti.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Dusnya habis",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Ada pesanan 2.450 kelereng, tetapi gudang kehabisan dus. Murid mencari cara tetap mengirimnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Pasangan membuka dus menjadi 10 kantong besar, lalu menulis setiap kemasan sebagai penjumlahan. Mereka menyiapkan 2.450 dengan tiga cara.",
+          "dibantu": "Mulai dari 240 dengan kantong besar dan kantong kecil.",
+          "menantang": "Siapkan 2.450 hanya dengan kantong kecil.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menerima tiga pesanan dan persediaan kemasan yang berbeda. Mereka memilih kemasan yang bisa dipakai dan membuktikan jumlahnya tetap sama.",
+          "dibantu": "Kerjakan satu pesanan dengan kartu.",
+          "menantang": "Buat persediaan yang membuat satu pesanan hanya bisa dikemas dengan satu cara.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan apa yang berubah dan apa yang tetap saat dus dibuka.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Pesanan mana yang lebih besar?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dua nomor pesanan, 987 dan 1.002, datang bersamaan. Murid memilih pesanan yang isinya lebih banyak dan memberi alasan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membandingkan pesanan dari dus, lalu kantong besar, kantong kecil, dan kelereng lepas. Mereka berhenti di kemasan pertama yang berbeda dan memakai tanda lebih dari atau kurang dari.",
+          "dibantu": "Tulis kedua bilangan bersusun di papan kemasan.",
+          "menantang": "Jelaskan mengapa pesanan tanpa dus tidak mungkin lebih besar dari pesanan dengan dus kalau semuanya dikemas sehemat mungkin.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Setiap kelompok membuat lima pesanan yang bilangannya mirip, lalu menukarnya. Penerima mengurutkannya dan menulis alasan untuk satu pasang.",
+          "dibantu": "Pakai pesanan yang ribuannya berbeda.",
+          "menantang": "Buat lima pesanan dengan angka yang sama, tetapi urutannya berbeda.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis tempat pertama yang mereka lihat saat membandingkan dan alasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Rak nomor pesanan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dinding kelas menjadi rak dari 0 sampai 10.000. Murid memperkirakan tempat nomor 5.000.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid menempelkan nomor 2.500, 7.500, 4.900, dan 9.100, lalu menjelaskan jaraknya dari nomor lain.",
+          "dibantu": "Pasang dulu nomor 1.000, 2.000, sampai 9.000.",
+          "menantang": "Tempatkan 9.999 dan sebutkan nomor sesudahnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid mengerjakan LKPD 2, kemudian soal nomor 2 dan 5 secara mandiri.",
+          "dibantu": "Bacakan soal dan sediakan kartu kemasan.",
+          "menantang": "Buat aturan rak baru dan coba dengan lima nomor.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa jawabannya dengan rubrik dan menandai satu bagian yang ingin diperbaiki.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas menata semua nomor pesanan dari yang terkecil."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid menyebut isi kemasannya, bukan hanya banyak kemasannya. Contohnya \"tujuh kantong kecil, jadi tujuh puluh\".",
+      "Saat dus dibuka, tanyakan apakah jumlah kelerengnya berubah."
+    ],
+    "observasi": [
+      "Menukar tepat sepuluh kemasan dengan satu kemasan yang lebih besar",
+      "Menulis 0 untuk kemasan yang tidak dipakai",
+      "Memeriksa jumlah setelah kemasan dibuka",
+      "Memberi alasan saat mengurutkan"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "unistruktural",
+        "skor": 2,
+        "pertanyaan": "Tulis bilangan \"empat ribu tujuh puluh lima\" dengan angka. Angka berapa yang menempati ratusan?",
+        "kunci": "4.075. Tempat ratusannya berisi angka 0."
+      },
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Pada bilangan 6.363, tulis nilai setiap angka. Berapa kali nilai angka 3 di kiri dibandingkan angka 3 di kanan?",
+        "kunci": "Nilainya 6.000, 300, 60, dan 3. Angka 3 di kiri bernilai 300, yaitu 100 kali 3."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Toko memesan 1.680 kelereng. Tulis tiga cara mengemasnya dengan dus isi 1.000, kantong isi 100, dan kantong isi 10. Salah satunya tanpa dus.",
+        "kunci": "Contoh: 1 dus + 6 kantong isi 100 + 8 kantong isi 10; 16 kantong isi 100 + 8 kantong isi 10; 1 dus + 5 kantong isi 100 + 18 kantong isi 10. Cara lain benar kalau jumlahnya 1.680."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Urutkan dari yang terkecil: 3.809, 3.890, 3.098, 3.980. Jelaskan cara membandingkan 3.809 dan 3.890.",
+        "kunci": "3.098, 3.809, 3.890, 3.980. Ribuan dan ratusan 3.809 dan 3.890 sama, jadi bandingkan puluhannya: 0 puluhan kurang dari 9 puluhan."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 6,
+        "pertanyaan": "Pakai angka 2, 0, 7, dan 5 masing-masing sekali. Buat bilangan empat angka yang terbesar, yang terkecil, dan yang paling dekat dengan 5.000. Jelaskan pilihanmu.",
+        "kunci": "Terbesar 7.520. Terkecil 2.057, karena bilangan empat angka tidak dimulai dengan 0. Paling dekat dengan 5.000 adalah 5.027, selisihnya 27."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Membaca, menulis, dan menentukan nilai angka (T1)",
+        "perluBantuan": "Tempat yang kosong sering hilang atau berlebih",
+        "cukup": "Bilangan benar, nilai angkanya kadang masih disebut sebagai angka saja",
+        "mahir": "Bilangan dan nilai setiap angkanya tepat, termasuk yang memuat 0"
+      },
+      {
+        "kriteria": "Menyusun dan mengurai (T2)",
+        "perluBantuan": "Baru bisa satu cara dengan bantuan kartu",
+        "cukup": "Bisa dua cara dan jumlahnya tetap",
+        "mahir": "Bisa tiga cara atau lebih dan menjelaskan pertukarannya"
+      },
+      {
+        "kriteria": "Membandingkan dan mengurutkan (T3)",
+        "perluBantuan": "Hanya melihat angka depan",
+        "cukup": "Urutannya benar, alasannya belum lengkap",
+        "mahir": "Urutannya benar dan alasannya menyebut tempat yang berbeda"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 kembali menyiapkan pesanan dengan kartu kemasan.",
+    "remedial": [
+      "Siapkan pesanan tiga angka dengan kantong besar, kantong kecil, dan kelereng lepas. Setelah lancar, tambahkan dus.",
+      "Tulis 0 di semua kolom kemasan, lalu ganti yang ada isinya."
+    ],
+    "pengayaan": [
+      "Buat pesanan dengan tiga petunjuk dan pastikan jawabannya hanya satu.",
+      "Cari berapa cara mengemas 1.300 kelereng dengan dus dan kantong besar saja. Jawabannya dua: 1 dus dan 3 kantong besar, atau 13 kantong besar."
+    ],
+    "refleksiGuru": [
+      "Apakah murid memakai kemasan untuk menjelaskan nilai angka, atau hanya menghitung kartu?",
+      "Pesanan mana yang paling sering salah ditulis?"
+    ],
+    "refleksiMurid": [
+      "Kemasan mana yang paling membantuku membaca bilangan?",
+      "Bagaimana aku memeriksa pesanan teman?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Setiap angka punya tempat",
+      "jenis": "materi",
+      "isi": "Bilangan 1.324 punya empat angka. Tempat setiap angka menentukan nilainya.\n\nBacaannya: seribu tiga ratus dua puluh empat.\n\nCara panjangnya: 1.324 = 1.000 + 300 + 20 + 4.\n\nBilangan yang sama bisa disusun dengan cara lain, misalnya 13 ratusan + 2 puluhan + 4 satuan.\n\nUntuk membandingkan dua bilangan empat angka, mulai dari ribuan. Kalau sama, lihat ratusan, lalu puluhan, lalu satuan. Berhenti di tempat pertama yang berbeda.\n\nSesudah 9.999 ada 10.000, yaitu sepuluh ribuan.",
+      "tabel": {
+        "kepala": [
+          "Tempat",
+          "Angka",
+          "Nilai"
+        ],
+        "baris": [
+          [
+            "Ribuan",
+            "1",
+            "1.000"
+          ],
+          [
+            "Ratusan",
+            "3",
+            "300"
+          ],
+          [
+            "Puluhan",
+            "2",
+            "20"
+          ],
+          [
+            "Satuan",
+            "4",
+            "4"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Surat pesanan",
+      "jenis": "lkpd",
+      "isi": "Kerjakan sebagai petugas gudang. Pakai kemasan sesedikit mungkin.\n1. Isi tabel untuk semua pesanan.\n2. Pesanan mana yang punya kemasan kosong? Bagaimana menuliskannya dalam bilangan?\n3. Dus habis. Siapkan 3.160 kelereng tanpa dus.\n4. Seorang petugas membawa 2 dus, 11 kantong besar, dan 6 kantong kecil. Berapa kelerengnya? Pesanan mana yang cocok?\n5. Tulis satu pesanan untuk kelompok lain.",
+      "tabel": {
+        "kepala": [
+          "Pesanan",
+          "Dus (1.000)",
+          "Kantong besar (100)",
+          "Kantong kecil (10)",
+          "Lepas"
+        ],
+        "baris": [
+          [
+            "3.160",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4.075",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2.008",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "1.990",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. 3.160: 3, 1, 6, 0. 4.075: 4, 0, 7, 5. 2.008: 2, 0, 0, 8. 1.990: 1, 9, 9, 0.\n2. Semuanya punya kemasan kosong. Tempatnya ditulis 0.\n3. 31 kantong besar dan 6 kantong kecil.\n4. 2.000 + 1.100 + 60 = 3.160, cocok dengan pesanan pertama.\n5. Jawaban beragam."
+    },
+    {
+      "judul": "LKPD 2: Rak nomor pesanan",
+      "jenis": "lkpd",
+      "isi": "Rak A untuk nomor 3.000 sampai 3.999. Rak B untuk 4.000 sampai 4.199. Rak C untuk 4.200 sampai 4.999.\n1. Urutkan nomor 4.380, 4.308, 3.840, dan 4.083 dari yang terkecil.\n2. Tulis rak untuk setiap nomor.\n3. Nomor baru berada di antara 4.308 dan 4.380. Angka puluhannya 5 dan satuannya 0. Nomor berapa?\n4. Nomor berapa yang datang sesudah 4.999? Rak apa yang harus dibuat?\n5. Jelaskan cara membandingkan 4.380 dan 4.308.",
+      "kunci": "1. 3.840, 4.083, 4.308, 4.380.\n2. 3.840 di rak A, 4.083 di rak B, 4.308 dan 4.380 di rak C.\n3. 4.350.\n4. 5.000, jadi perlu rak baru yang dimulai dari 5.000.\n5. Ribuan dan ratusannya sama. Bandingkan puluhannya: 8 puluhan lebih dari 0 puluhan."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "nilai-tempat-1324.svg",
+      "untuk": {
+        "bahan": "Materi: Setiap angka punya tempat"
+      },
+      "alt": "Bilangan 1.324 digambar sebagai 1 kotak ribuan, 3 lembar ratusan, 2 batang puluhan, dan 4 kotak satuan.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

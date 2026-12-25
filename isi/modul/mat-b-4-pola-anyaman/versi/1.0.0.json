@@ -1,0 +1,581 @@
+{
+  "judul": "Pola dalam anyaman bambu",
+  "ringkasan": "Murid menganyam kertas, membaca pola naik dan turun, lalu mengembangkan motif yang membesar dan mengecil.",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 5,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Murid dapat mengidentifikasi, meniru, dan mengembangkan pola gambar atau objek sederhana dan pola bilangan membesar dan mengecil yang dapat melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-MTK-B-02"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menirukan pola gambar dan menuliskan banyak benda pada setiap susunannya."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid mengembangkan pola gambar membesar dan mengecil serta memperkirakan susunan berikutnya."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menemukan aturan pola bilangan sampai 100 yang memakai penjumlahan atau pengurangan."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid merancang pola bilangan dari aturan yang ditentukan dan mengujinya kepada teman."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa menjumlahkan dan mengurangkan bilangan sampai 100.",
+      "Murid pernah mengenal pola berulang."
+    ],
+    "asesmenAwal": [
+      "Tunjukkan naik, turun, naik, turun dengan tangan. Minta murid melanjutkannya.",
+      "Tulis 4, 10, 16. Tanyakan apa yang terjadi dari satu bilangan ke bilangan berikutnya."
+    ],
+    "dimensi": [
+      "kreativitas",
+      "penalaran-kritis",
+      "kewargaan"
+    ],
+    "praktikPedagogis": "Belajar lewat membuat. Murid menganyam, mencatat, menduga aturan, lalu menguji dugaannya pada anyaman.",
+    "kemitraan": "Perajin atau anggota keluarga yang bisa menganyam menunjukkan satu motif. Kalau tidak bisa, murid membawa atau menggambar benda anyaman dari rumah.",
+    "lingkungan": "Meja untuk berpasangan. Benda anyaman dipajang supaya bisa diamati dari dekat.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Bilah kertas dua warna, 12 bilah tiap warna untuk tiap pasangan",
+      "Alas kertas yang sudah diberi celah",
+      "Kertas berpetak dan pensil warna",
+      "Contoh benda anyaman atau gambarnya"
+    ],
+    "karakteristikMateri": "Pola berulang mempunyai bagian yang kembali sama. Pada pola membesar atau mengecil, banyak bendanya berubah menurut aturan. Perubahannya bisa tetap atau ikut bertambah.",
+    "miskonsepsi": [
+      {
+        "keliru": "Setiap pola selalu ditambah dengan bilangan yang sama.",
+        "luruskan": "Periksa semua selisihnya. Pada 1, 3, 6, 10, tambahannya 2, 3, lalu 4."
+      },
+      {
+        "keliru": "Satu persegi memakai 4 batang, jadi 3 persegi yang berderet memakai 12 batang.",
+        "luruskan": "Persegi yang bersebelahan memakai satu batang bersama. Tiga persegi memakai 10 batang."
+      },
+      {
+        "keliru": "Dua bilangan pertama sudah cukup untuk memastikan aturan.",
+        "luruskan": "2, 4 bisa dilanjutkan dengan 6 atau 8. Periksa beberapa bilangan dan tulis aturannya."
+      }
+    ],
+    "lintasDisiplin": "Seni rupa: menyusun motif. IPAS: mengenal bahan alam dan pekerjaan di daerah sekitar."
+  },
+  "strategi": {
+    "pendekatan": [
+      "etnomatematika",
+      "budaya-lokal"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Menganyam dengan kertas membuat murid merasakan pola naik dan turun pada setiap bilah."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Setiap pasangan memegang anyamannya sendiri. Layar tidak bisa menggantikan gerakan menganyam."
+    },
+    "konteksLokal": {
+      "provinsi": "Jawa Barat",
+      "kabupaten": "Kabupaten Tasikmalaya",
+      "budaya": "Anyaman bambu di Desa Salawu, antara lain nyiru dengan pola dua naik dua turun",
+      "kaitan": "Pola dua naik dua turun terus berulang setiap empat bilah. Penelitian di Desa Salawu juga menemukan barisan bilangan dengan selisih tetap pada anyaman tolombong.",
+      "padanan": "Pakai tikar pandan, ketupat janur, tas purun, noken, atau tenun dari daerahmu. Cari bagian yang berulang dan bagian yang bertambah."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Dua naik, dua turun",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mengamati benda anyaman dari dekat dan menunjuk bilah yang berada di atas dan di bawah.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Pasangan menganyam satu baris dengan pola dua naik dua turun. Baris berikutnya digeser satu bilah. Mereka menggambar hasilnya di kertas berpetak dan mencatat banyak kotak gelap di setiap baris.",
+          "dibantu": "Mulai dengan satu naik satu turun.",
+          "menantang": "Jelaskan mengapa muncul garis miring saat barisnya digeser.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 1, lalu menganyam delapan baris. Pasangan lain mencari satu kesalahan dan menjelaskan petunjuknya.",
+          "dibantu": "Beri tanda angka pada setiap bilah.",
+          "menantang": "Buat pola tiga naik satu turun dan bandingkan bentuknya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid melengkapi kalimat: \"Dari satu baris ke baris berikutnya, yang berubah adalah ... dan yang tetap adalah ...\".",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Motif yang membesar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menunjukkan motif belah ketupat dengan 1, 5, lalu 13 kotak gelap. Murid menebak motif berikutnya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menggambar ketiga motif di kertas berpetak. Mereka mewarnai kotak yang baru dengan warna berbeda dan mengisi tabel tambahannya.",
+          "dibantu": "Gambar kotak baru satu sisi demi satu sisi.",
+          "menantang": "Jelaskan mengapa setiap tambahan bisa dibagi 4.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2 nomor 1 dan 2, lalu menggambar motif keempat untuk memeriksa dugaannya. Mereka juga membaca pola batang di materi dan membandingkan perubahannya.",
+          "dibantu": "Buat motif keempat sebelum menduga yang kelima.",
+          "menantang": "Hitung kotak pada motif keenam tanpa menggambarnya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan dugaan dengan gambar dan menulis penyebab perbedaannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Motif yang mengecil",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat motif 13 kotak dan membayangkan lapisan luarnya dilepas. Berapa kotak yang tersisa?",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Pasangan mulai dari motif 25 kotak dan melepas lapisan luarnya. Mereka mencatat 25, 13, 5, 1 dan menulis pengurangannya. Setelah itu, mereka membuat pola mengecil dengan pengurangan tetap dari bilah kertas.",
+          "dibantu": "Mulai dari 13 kotak.",
+          "menantang": "Cari pola lain yang berakhir tepat di 1.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid merancang dua pinggiran anyaman yang mengecil. Pasangan lain menulis aturannya dan melanjutkan dua tahap.",
+          "dibantu": "Pilih pengurangan 2 atau 4.",
+          "menantang": "Buat pola yang pengurangannya 1, 2, 3, dan seterusnya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan pola membesar dan mengecil: apa yang sama dan apa yang berbeda.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Aturan di balik bilangan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Empat murid memegang 4, 10, 16, dan 22. Kelas mencari kartu untuk murid kelima.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menulis selisih di antara bilangan. Mereka membandingkan pola pinggiran 8, 12, 16 yang tambahannya tetap dengan motif 1, 5, 13 yang tambahannya ikut bertambah.",
+          "dibantu": "Tulis tanda panah dan selisih pertama.",
+          "menantang": "Buat pola yang selisihnya mengecil.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid menyelesaikan LKPD 2 nomor 3 sampai 5. Setiap jawaban harus disertai aturan yang bisa diperiksa teman.",
+          "dibantu": "Kerjakan pola dengan perubahan tetap dulu.",
+          "menantang": "Buat dua lanjutan berbeda untuk 1, 5 dan tulis kedua aturannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih satu aturan dan menulis cara membuktikannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Merancang motif sendiri",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menceritakan benda anyaman dari rumah dan pola yang ditemukan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid membaca tugas pada soal nomor 5 dan menentukan syarat yang harus diperiksa.",
+          "dibantu": "Beri contoh dengan pengurangan 10, lalu bahas mengapa belum memenuhi syarat.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Murid mengerjakan soal nomor 5, kemudian merancang satu motif anyaman dengan aturan tertulis. Teman melanjutkan motifnya tanpa melihat aturan, lalu keduanya mencocokkan jawaban.",
+          "dibantu": "Pilih dari tiga aturan yang tersedia.",
+          "menantang": "Gabungkan pola berulang dan pola membesar dalam satu motif.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Perancang memeriksa apakah motifnya jelas bagi orang lain dan memperbaiki satu bagian.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memajang motif beserta nama perancang dan aturannya."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid menunjuk bagian yang berulang sebelum menyebut aturannya.",
+      "Kalau anyamannya keliru, minta murid membaca barisnya dari bilah pertama."
+    ],
+    "observasi": [
+      "Mengikuti pola saat menganyam",
+      "Mencatat banyak kotak secara berurutan",
+      "Memeriksa lebih dari satu selisih",
+      "Menghargai karya dan asal motif"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Susunan kotak berturut-turut memuat 3, 5, 7, dan 9 kotak. Berapa kotak yang bertambah setiap kali? Berapa kotak pada susunan ke-5?",
+        "kunci": "Bertambah 2 kotak. Susunan ke-5 memuat 11 kotak."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Satu persegi memakai 4 batang, dua persegi berderet memakai 7 batang, dan tiga persegi berderet memakai 10 batang. Berapa batang untuk 6 persegi berderet? Jelaskan.",
+        "kunci": "Persegi pertama memakai 4 batang. Setiap persegi berikutnya menambah 3 batang karena satu sisinya dipakai bersama. Jadi 4 + 5 x 3 = 19 batang."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Seorang perajin menata bilah bambu. Tumpukan pertama berisi 45 bilah, tumpukan kedua 39, dan tumpukan ketiga 33. Berapa bilah pada tumpukan keenam?",
+        "kunci": "Setiap tumpukan berkurang 6: 45, 39, 33, 27, 21, 15. Tumpukan keenam berisi 15 bilah."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Pola bilangannya 5, 8, 12, 17, 23. Tulis dua bilangan berikutnya dan aturannya.",
+        "kunci": "30 dan 38. Tambahannya 3, 4, 5, 6, lalu 7 dan 8."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Buat pola mengecil yang dimulai dari 90 dan terdiri dari lima bilangan. Pengurangannya harus tetap dan bilangan kelima harus kurang dari 50. Tulis aturannya dan buktikan.",
+        "kunci": "Contoh: 90, 79, 68, 57, 46 dengan aturan dikurangi 11. Pengurangannya boleh 11 sampai 22, asalkan semua bilangannya tetap bilangan cacah."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Membaca dan menirukan pola gambar (T1)",
+        "perluBantuan": "Bentuknya ditiru, banyaknya belum tepat",
+        "cukup": "Bentuk dan banyaknya tepat",
+        "mahir": "Tepat dan menunjukkan bagian yang bertambah"
+      },
+      {
+        "kriteria": "Mengembangkan pola gambar (T2)",
+        "perluBantuan": "Baru bisa melanjutkan satu tahap dengan benda",
+        "cukup": "Bisa memperkirakan tahap berikutnya dari tabel",
+        "mahir": "Bisa memperkirakan tahap yang lebih jauh dan menjelaskannya dari bentuk"
+      },
+      {
+        "kriteria": "Menemukan aturan bilangan (T3)",
+        "perluBantuan": "Hanya memeriksa satu selisih",
+        "cukup": "Aturan dengan perubahan tetap ditemukan",
+        "mahir": "Aturan dengan perubahan tetap dan tidak tetap ditemukan"
+      },
+      {
+        "kriteria": "Merancang pola (T4)",
+        "perluBantuan": "Pola belum mengikuti satu aturan",
+        "cukup": "Pola mengikuti aturan yang ditulis",
+        "mahir": "Pola memenuhi semua syarat dan jelas bagi teman"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 1 membangun lagi polanya dengan bilah kertas.",
+    "remedial": [
+      "Anyam pola satu naik satu turun, lalu catat setiap baris.",
+      "Lanjutkan pola tambah 2 dan kurang 2 di kertas berpetak."
+    ],
+    "pengayaan": [
+      "Hitung kotak pada motif belah ketupat ketujuh. Jawabannya 85, karena polanya 1, 5, 13, 25, 41, 61, 85.",
+      "Cari motif anyaman dari dua daerah dan bandingkan aturannya."
+    ],
+    "refleksiGuru": [
+      "Apakah murid membaca pola dari anyamannya, atau hanya meniru contoh?",
+      "Apakah asal motif disebut dengan benar?"
+    ],
+    "refleksiMurid": [
+      "Apa yang kulakukan saat anyamanku salah?",
+      "Pola apa yang kutemukan di rumah?"
+    ]
+  },
+  "bahanAjar": [
+    {
+      "judul": "Materi: Apa yang berubah?",
+      "jenis": "materi",
+      "isi": "Buat deretan persegi dari batang.\n\nPersegi pertama membutuhkan 4 batang. Persegi berikutnya hanya membutuhkan 3 batang baru, karena satu sisinya sudah ada.\n\nJadi polanya 4, 7, 10, 13. Aturannya: mulai dari 4, lalu tambah 3.\n\nTidak semua pola bertambah dengan bilangan yang sama. Pada tangga 1, 3, 6, 10, tambahannya 2, 3, lalu 4.\n\nPola juga bisa mengecil. Pada 25, 21, 17, 13, aturannya dikurangi 4.\n\nSebelum yakin, periksa semua selisih yang terlihat.",
+      "tabel": {
+        "kepala": [
+          "Banyak persegi",
+          "Banyak batang",
+          "Batang baru"
+        ],
+        "baris": [
+          [
+            "1",
+            "4",
+            "4"
+          ],
+          [
+            "2",
+            "7",
+            "3"
+          ],
+          [
+            "3",
+            "10",
+            "3"
+          ],
+          [
+            "4",
+            "13",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Dua naik, dua turun",
+      "jenis": "lkpd",
+      "isi": "Bilah diberi nomor 1, 2, 3, dan seterusnya. Pada baris pertama, bilah 1 dan 2 naik, bilah 3 dan 4 turun, lalu berulang.\n1. Tutup gambarnya dulu. Isi baris pertama sampai bilah 12, lalu cocokkan dengan gambar.\n2. Apakah bilah ke-14 naik atau turun? Bagaimana dengan bilah ke-20?\n3. Pada baris kedua, pola digeser satu bilah. Bilah 2 dan 3 naik. Bilah mana lagi yang naik sampai 12?\n4. Apa yang terjadi pada baris kelima kalau setiap baris digeser satu?\n5. Bentuk apa yang terlihat pada anyamannya?",
+      "tabel": {
+        "kepala": [
+          "Bilah",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "baris": [
+          [
+            "Baris 1",
+            "naik",
+            "naik",
+            "turun",
+            "turun",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Bilah 5, 6, 9, dan 10 naik. Bilah 7, 8, 11, dan 12 turun.\n2. Bilah ke-14 naik. Bilah ke-20 turun. Pola berulang setiap 4 bilah.\n3. Bilah 6, 7, 10, dan 11.\n4. Baris kelima sama dengan baris pertama, karena sudah digeser 4 bilah.\n5. Garis miring seperti tangga."
+    },
+    {
+      "judul": "LKPD 2: Motif belah ketupat dan pinggiran",
+      "jenis": "lkpd",
+      "isi": "Motif belah ketupat dibuat dari kotak gelap.\n1. Lengkapi tabelnya.\n2. Tulis aturan tambahannya. Berapa kotak pada motif keenam?\n3. Motif kelima dilepas lapis demi lapis dari luar. Tulis banyak kotaknya sampai tinggal satu.\n4. Pinggiran anyaman persegi memakai 8, 12, 16, dan 20 kotak. Berapa kotak pada susunan keenam?\n5. Pola mana yang perubahannya tetap: belah ketupat atau pinggiran?",
+      "tabel": {
+        "kepala": [
+          "Motif ke-",
+          "Banyak kotak gelap",
+          "Tambahan"
+        ],
+        "baris": [
+          [
+            "1",
+            "1",
+            "-"
+          ],
+          [
+            "2",
+            "5",
+            "4"
+          ],
+          [
+            "3",
+            "13",
+            "8"
+          ],
+          [
+            "4",
+            "",
+            ""
+          ],
+          [
+            "5",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Motif keempat 25 dengan tambahan 12. Motif kelima 41 dengan tambahan 16.\n2. Tambahannya naik 4 setiap kali. Motif keenam 41 + 20 = 61.\n3. 41, 25, 13, 5, 1.\n4. 8, 12, 16, 20, 24, 28. Susunan keenam 28 kotak.\n5. Pinggiran, selalu tambah 4."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "pola-batang-persegi.svg",
+      "untuk": {
+        "bahan": "Materi: Apa yang berubah?"
+      },
+      "alt": "Tiga susunan dari batang: satu persegi memakai 4 batang, dua persegi berderet memakai 7 batang, dan tiga persegi berderet memakai 10 batang.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "anyaman-dua-naik-dua-turun.svg",
+      "untuk": {
+        "bahan": "LKPD 1: Dua naik, dua turun"
+      },
+      "alt": "Anyaman 8 baris dan 12 bilah. Di setiap baris, dua kotak gelap diikuti dua kotak terang. Setiap baris bergeser satu kotak sehingga terlihat garis miring.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "belah-ketupat-anyaman.svg",
+      "untuk": {
+        "bahan": "LKPD 2: Motif belah ketupat dan pinggiran"
+      },
+      "alt": "Tiga motif belah ketupat dari kotak gelap di petak: 1 kotak, 5 kotak, dan 13 kotak.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Ditulis untuk repositori ini. Belum ditinjau guru.",
+    "Anyaman bambu Salawu: Restiani, Patmawati, dan Rustina (2023), Study Etnomatematika Dalam Anyaman Kerajinan Bambu Di Desa Salawu, Jurnal Kongruen 2(2)"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

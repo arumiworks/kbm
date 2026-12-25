@@ -1,0 +1,22 @@
+{
+  "id": "mat-b-4-pola-jembatan",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-MTK-K4-03"
+  ],
+  "inti": "mat-b-4-pola",
+  "varian": {
+    "nama": "Proyek jembatan",
+    "cocok": "Cocok kalau kamu ingin menyambungkan pola dengan merancang, membangun, dan menguji."
+  },
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}

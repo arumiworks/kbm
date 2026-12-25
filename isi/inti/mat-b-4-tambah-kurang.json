@@ -1,0 +1,57 @@
+{
+  "id": "mat-b-4-tambah-kurang",
+  "judul": "Penjumlahan dan pengurangan sampai 1.000 kelas 4",
+  "capaian": "Murid dapat melakukan dan menyelesaikan masalah operasi bilangan penjumlahan dan pengurangan bilangan cacah sampai 1.000",
+  "kodeCapaian": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+  ],
+  "tujuan": [
+    {
+      "id": "T1",
+      "teks": "Murid menaksir dan menghitung penjumlahan sampai 1.000 dengan sedikitnya dua cara."
+    },
+    {
+      "id": "T2",
+      "teks": "Murid menghitung pengurangan sampai 1.000 dan memeriksanya dengan penjumlahan."
+    },
+    {
+      "id": "T3",
+      "teks": "Murid menyelesaikan masalah penjumlahan dan pengurangan serta menjelaskan pilihan operasinya."
+    }
+  ],
+  "karakteristikMateri": "Cara bersusun mengumpulkan nilai yang setempat. Garis bilangan memperlihatkan lompatan. Keduanya harus memberi hasil yang sama.",
+  "miskonsepsi": [
+    {
+      "keliru": "356 + 278 = 524 karena setiap kolom dijumlahkan dan simpanannya diabaikan.",
+      "luruskan": "14 satuan adalah 1 puluhan dan 4 satuan. Puluhan itu ikut dihitung, sehingga hasilnya 634."
+    },
+    {
+      "keliru": "502 - 186 dihitung dengan mengurangkan angka kecil dari angka besar di setiap kolom.",
+      "luruskan": "Yang dikurangi tetap 502. Tukar satu ratusan menjadi puluhan, lalu satu puluhan menjadi satuan."
+    },
+    {
+      "keliru": "Kata \"lebih\" selalu berarti dijumlahkan.",
+      "luruskan": "Gambar dulu keadaannya. \"Ani punya 20 lebih banyak daripada Budi\" bisa meminta pengurangan kalau yang dicari milik Budi."
+    }
+  ],
+  "rubrik": [
+    {
+      "kriteria": "Menaksir dan menjumlahkan (T1)",
+      "perluBantuan": "Simpanan sering tertinggal",
+      "cukup": "Hasil benar dengan satu cara",
+      "mahir": "Hasil benar dengan dua cara dan dibandingkan dengan taksiran"
+    },
+    {
+      "kriteria": "Mengurangkan dan memeriksa (T2)",
+      "perluBantuan": "Masih membalik angka saat harus menukar",
+      "cukup": "Menukar dengan benar, belum selalu memeriksa",
+      "mahir": "Menukar dengan benar dan memeriksa dengan penjumlahan"
+    },
+    {
+      "kriteria": "Menyelesaikan masalah (T3)",
+      "perluBantuan": "Memilih operasi dari satu kata saja",
+      "cukup": "Operasi tepat untuk masalah satu langkah",
+      "mahir": "Operasi tepat untuk dua langkah dan alasannya jelas"
+    }
+  ]
+}

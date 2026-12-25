@@ -1,0 +1,57 @@
+{
+  "id": "mat-b-4-nilai-tempat",
+  "judul": "Nilai tempat sampai 10.000 kelas 4",
+  "capaian": "Memiliki pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 10.000; membaca, menulis, membandingkan, dan mengurutkan bilangan; menentukan dan menggunakan nilai tempat; melakukan komposisi dan dekomposisi bilangan cacah sampai 10.000.",
+  "kodeCapaian": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+  ],
+  "tujuan": [
+    {
+      "id": "T1",
+      "teks": "Murid membaca dan menulis bilangan cacah sampai 10.000 serta menentukan nilai setiap angkanya."
+    },
+    {
+      "id": "T2",
+      "teks": "Murid menyusun dan mengurai bilangan cacah sampai 10.000 dengan lebih dari satu cara."
+    },
+    {
+      "id": "T3",
+      "teks": "Murid membandingkan dan mengurutkan bilangan cacah sampai 10.000, lalu menjelaskan alasannya."
+    }
+  ],
+  "karakteristikMateri": "Nilai sebuah angka bergantung pada tempatnya. Setiap pindah satu tempat ke kiri, nilainya menjadi sepuluh kali. Angka 0 menjaga tempat yang kosong.",
+  "miskonsepsi": [
+    {
+      "keliru": "Empat ribu tujuh puluh lima ditulis 400075.",
+      "luruskan": "Letakkan kartu 4.000, 70, dan 5 bertumpuk. Setiap tempat hanya diisi satu angka, jadi bilangannya 4.075."
+    },
+    {
+      "keliru": "987 lebih besar daripada 1.002 karena angka depannya 9.",
+      "luruskan": "Bandingkan nilainya. 1.002 punya satu ribuan, sedangkan 987 belum sampai seribu."
+    },
+    {
+      "keliru": "Angka 0 boleh dibuang karena tidak ada isinya.",
+      "luruskan": "Tanpa 0, 4.075 berubah menjadi 475. Angka 0 menunjukkan tempat ratusan yang kosong."
+    }
+  ],
+  "rubrik": [
+    {
+      "kriteria": "Membaca, menulis, dan menentukan nilai angka (T1)",
+      "perluBantuan": "Tempat yang kosong sering hilang atau berlebih",
+      "cukup": "Bilangan benar, nilai angkanya kadang masih disebut sebagai angka saja",
+      "mahir": "Bilangan dan nilai setiap angkanya tepat, termasuk yang memuat 0"
+    },
+    {
+      "kriteria": "Menyusun dan mengurai (T2)",
+      "perluBantuan": "Baru bisa satu cara dengan bantuan kartu",
+      "cukup": "Bisa dua cara dan jumlahnya tetap",
+      "mahir": "Bisa tiga cara atau lebih dan menjelaskan pertukarannya"
+    },
+    {
+      "kriteria": "Membandingkan dan mengurutkan (T3)",
+      "perluBantuan": "Hanya melihat angka depan",
+      "cukup": "Urutannya benar, alasannya belum lengkap",
+      "mahir": "Urutannya benar dan alasannya menyebut tempat yang berbeda"
+    }
+  ]
+}

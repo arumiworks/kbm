@@ -1,0 +1,47 @@
+{
+  "id": "mat-b-4-pecahan-senilai",
+  "judul": "Pecahan senilai kelas 4",
+  "capaian": "mengenal dan dapat menerapkan pecahan senilai",
+  "kodeCapaian": [
+    "CP-UMUM-SD-BSKAP-046-2025-MTK-B-01"
+  ],
+  "tujuan": [
+    {
+      "id": "T1",
+      "teks": "Murid menunjukkan dua pecahan yang senilai dengan kertas lipat atau gambar."
+    },
+    {
+      "id": "T2",
+      "teks": "Murid menentukan pecahan senilai dengan mengalikan pembilang dan penyebut dengan bilangan yang sama."
+    }
+  ],
+  "karakteristikMateri": "Pecahan senilai menunjukkan bagian yang sama besar dari keutuhan yang sama. Pembilang dan penyebut dikali atau dibagi dengan bilangan yang sama, sehingga banyak potongannya berubah tetapi besarnya tetap.",
+  "miskonsepsi": [
+    {
+      "keliru": "1/2 = 2/3 karena pembilang dan penyebutnya sama-sama ditambah 1.",
+      "luruskan": "Tumpuk kertas setengah dan dua pertiga. Luasnya berbeda. Yang boleh dilakukan adalah mengalikan atau membagi keduanya dengan bilangan yang sama."
+    },
+    {
+      "keliru": "2/4 lebih besar daripada 1/2 karena angkanya lebih besar.",
+      "luruskan": "Potongannya memang lebih banyak, tetapi setiap potongan lebih kecil. Luas arsirannya sama."
+    },
+    {
+      "keliru": "Setengah dari kertas kecil sama dengan setengah dari kertas besar.",
+      "luruskan": "Pecahan hanya bisa dibandingkan kalau keutuhannya sama besar."
+    }
+  ],
+  "rubrik": [
+    {
+      "kriteria": "Menunjukkan pecahan senilai (T1)",
+      "perluBantuan": "Bagian yang diarsir belum sama besar",
+      "cukup": "Gambar benar, tetapi alasannya belum lengkap",
+      "mahir": "Gambar benar dan alasannya jelas"
+    },
+    {
+      "kriteria": "Menentukan pecahan senilai (T2)",
+      "perluBantuan": "Masih menambah pembilang dan penyebut",
+      "cukup": "Benar untuk bilangan kecil",
+      "mahir": "Benar dan bisa menjelaskan aturannya"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "mat-b-4-nilai-tempat-proyek",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-MTK-K4-01"
+  ],
+  "inti": "mat-b-4-nilai-tempat",
+  "varian": {
+    "nama": "Proyek kelas",
+    "cocok": "Cocok kalau kamu ingin murid melihat seberapa banyak 10.000 dan bekerja bersama satu kelas."
+  },
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}
