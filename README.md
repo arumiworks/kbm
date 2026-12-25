@@ -33,4 +33,10 @@ Hasilnya berupa pull request yang diperiksa guru sebelum terbit.
 - [Penerbitan ke Cloudflare](docs/penerbitan.md)
 - [Panduan desain](DESIGN.md)
 
+## Kunci jawaban
+
+Kunci jawaban ada di berkas modul dan tidak dikirim lewat API umum. Selama repositori ini publik, siapa pun bisa membacanya di GitHub. Jangan menaruh soal ujian di sini.
+
+## Catatan
+
 Tiga modul yang ada sekarang adalah contoh format. Belum ada guru yang meninjaunya.

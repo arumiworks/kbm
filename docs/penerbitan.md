@@ -17,7 +17,7 @@ Setiap perubahan di `main` diuji, lalu diterbitkan ke Cloudflare oleh GitHub Act
 
 Database D1 dibuat otomatis pada penerbitan pertama. Selama rahasia Cloudflare belum diisi, uji tetap berjalan dan penerbitan dilewati dengan peringatan. Selama rahasia B2 belum diisi, aplikasi tetap terbit tanpa gambar.
 
-Disarankan: di **Settings**, **Rules**, lindungi `main` supaya hanya menerima pull request yang lolos **Uji**. Di repositori privat, fitur ini mungkin butuh paket GitHub berbayar.
+Disarankan: di **Settings**, **Rules**, lindungi `main` supaya hanya menerima pull request yang lolos **Uji**.
 
 ## Membatalkan penerbitan
 

@@ -24,7 +24,7 @@ isi/bahan/ (GitHub) -> B2 privat -> Hono di Workers -> /bahan/<berkas>
 - **D1 untuk pencarian dan API.** Setiap penerbitan menyamakan D1 dengan `isi/`. Draf tidak ikut dikirim.
 - **B2, bukan R2.** R2 harus diaktifkan lewat checkout. Bucket B2 dibuat **privat**, karena bucket publik meminta riwayat pembayaran. Worker menandatangani permintaan ke B2, jadi kuncinya tidak pernah sampai ke browser. Gambar disimpan browser selama setahun, dan juga oleh Cloudflare kalau aplikasinya memakai domain sendiri. Batas gratis B2 10 GB.
 - **Gambar tidak pernah diganti.** Versi lama modul masih memakainya, jadi perbaikan selalu memakai nama baru.
-- **Kunci jawaban** disimpan di berkas modul dan dibuang oleh API. Karena itu repositori ini harus tetap privat.
+- **Kunci jawaban** disimpan di berkas modul dan dibuang oleh API. Selama repositori ini publik, kuncinya tetap bisa dibaca di GitHub. Jadi jangan menaruh soal ujian di sini.
 
 ## Batas paket gratis Cloudflare
 
