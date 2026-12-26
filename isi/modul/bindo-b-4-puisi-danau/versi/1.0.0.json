@@ -1,0 +1,595 @@
+{
+  "judul": "Dari Danau Toba ke puisi",
+  "ringkasan": "Murid membaca tentang bentang alam, menikmati puisi, lalu menulis puisi dan laporan perjalanan tentang tempat yang mereka kenal.",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memahami isi teks sastra berbentuk teks aural.\nMemahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.\nMenceritakan kembali isi dan/atau informasi dari berbagai tipe teks yang dibaca, dipirsa, atau didengar.\nMenulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam.\nMenggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan arti kosakata baru dari teks tentang bentang alam Indonesia."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid memperbaiki kalimat menjadi efektif dan menjelaskan makna puisi."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menceritakan kembali informasi dari teks narasi dan teks informatif."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menulis puisi serta laporan perjalanan yang punya awal, tengah, dan akhir."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membedakan teks cerita dan teks informasi.",
+      "Murid pernah mengunjungi atau mengamati satu tempat di sekitarnya."
+    ],
+    "karakteristikMateri": "Kalimat efektif menyampaikan maksud dengan jelas tanpa kata yang berlebihan. Puisi memakai kata yang dipilih untuk menggambarkan perasaan dan suasana. Laporan perjalanan menceritakan kejadian secara urut.",
+    "miskonsepsi": [
+      {
+        "keliru": "Puisi harus selalu berima.",
+        "luruskan": "Banyak puisi tidak berima. Yang penting kata-katanya dipilih supaya pembaca merasakan sesuatu."
+      },
+      {
+        "keliru": "Kalimat yang panjang lebih bagus.",
+        "luruskan": "Kalimat yang baik jelas dan tidak mengulang arti. \"Naik ke atas\" cukup ditulis \"naik\"."
+      }
+    ],
+    "asesmenAwal": [
+      "Tunjukkan gambar gunung, danau, dan pantai. Minta murid menulis satu kata untuk setiap gambar.",
+      "Minta murid menceritakan satu perjalanan dengan urutan awal, tengah, dan akhir."
+    ],
+    "dimensi": [
+      "kreativitas",
+      "komunikasi",
+      "penalaran-kritis"
+    ],
+    "praktikPedagogis": "Belajar lewat pengalaman. Murid mengamati tempat yang dekat, mengumpulkan kata, lalu menulis untuk pembaca.",
+    "kemitraan": "Keluarga menceritakan perjalanan yang pernah dilakukan, dekat atau jauh. Tidak semua murid pernah berwisata, jadi perjalanan ke pasar atau sawah sama berharganya.",
+    "lingkungan": "Halaman sekolah atau tempat dekat sekolah untuk mengamati, dengan pendamping dan batas yang jelas.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Teks bacaan, puisi, dan LKPD",
+      "Gambar bentang alam",
+      "Alas tulis dan kertas",
+      "Kertas berwarna untuk kumpulan puisi"
+    ],
+    "lintasDisiplin": "IPAS: bentang alam Indonesia. Seni: membaca puisi dan membuat ilustrasi."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-proyek"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Murid mengamati tempat nyata dan mencatatnya dengan pensil."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Foto bentang alam membantu murid yang belum pernah melihat danau besar."
+    },
+    "konteksLokal": {
+      "provinsi": "Sumatera Utara",
+      "budaya": "Danau Toba dan Pulau Samosir",
+      "kaitan": "Danau Toba menjadi contoh teks informatif, cerita, dan puisi tentang satu tempat yang sama.",
+      "padanan": "Pakai gunung, sungai, pantai, rawa, atau bukit di daerahmu. Cari informasinya dari laman pemerintah atau papan informasi setempat."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Danau di dalam gunung",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menutup mata dan membayangkan danau yang sangat luas. Mereka menulis tiga kata yang muncul.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Danau yang lahir dari letusan\" dan menandai kata baru. Mereka menduga arti kata dari kalimat, lalu mencocokkannya dengan daftar kata.",
+          "dibantu": "Cocokkan kata dengan gambar.",
+          "menantang": "Jelaskan hubungan kata kaldera, letusan, dan danau.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengerjakan LKPD 1. Setelah itu, satu orang menceritakan kembali isi teks tanpa membaca, dan pasangannya memeriksa faktanya.",
+          "dibantu": "Ceritakan dengan tiga kata kunci.",
+          "menantang": "Bedakan informasi utama dan tambahan yang menarik.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu informasi yang paling mengejutkan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Cerita dari atas kapal",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak perasaan orang yang pertama kali melihat Danau Toba.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Naik kapal ke Samosir\" dan menandai awal, tengah, dan akhir perjalanan. Mereka membandingkannya dengan teks informasi: tujuan, urutan, dan bahasanya.",
+          "dibantu": "Beri tiga label untuk ditempel.",
+          "menantang": "Temukan kalimat yang memuat fakta dan kalimat yang memuat perasaan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menceritakan kembali perjalanan itu secara berantai. Setiap orang menambahkan satu bagian sesuai urutan.",
+          "dibantu": "Pakai gambar urutan.",
+          "menantang": "Ceritakan sebagai pemandu wisata.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis beda menceritakan kembali dan membaca ulang.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Kata yang tidak perlu",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membaca: \"Kami naik ke atas kapal, lalu maju ke depan.\" Murid mencari kata yang bisa dihapus.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid memperbaiki kalimat yang mengulang arti, tidak jelas pelakunya, atau terlalu panjang. Mereka membacakan kalimat sebelum dan sesudah diperbaiki.",
+          "dibantu": "Tandai dua kata yang artinya sama.",
+          "menantang": "Pecah satu kalimat panjang menjadi dua kalimat.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2 bagian A, lalu memperbaiki dua kalimat dari catatannya sendiri.",
+          "dibantu": "Pilih kalimat yang lebih jelas dari dua pilihan.",
+          "menantang": "Tulis satu kalimat tidak efektif untuk diperbaiki teman.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu pertanyaan untuk memeriksa kalimatnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Menyimak puisi",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membacakan \"Danau pagi\" dua kali. Murid menyimak dengan mata tertutup pada bacaan kedua.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menggambar yang mereka bayangkan, lalu mencari kata yang memunculkannya. Mereka membahas arti baris \"danau melipat langit\". Arti yang berbeda diterima kalau punya alasan dari puisinya.",
+          "dibantu": "Bahas satu bait saja.",
+          "menantang": "Jelaskan perubahan perasaan dari awal sampai akhir puisi.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok membacakan puisi dengan volume, jeda, dan gerak yang dipilih bersama. Kelompok lain menyebut suasana yang mereka rasakan.",
+          "dibantu": "Baca satu baris bergantian.",
+          "menantang": "Baca puisi yang sama dengan suasana berbeda.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kata dalam puisi yang paling disukainya dan alasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Mengumpulkan kata",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 15,
+          "kegiatan": "Kelas keluar mengamati satu tempat selama sepuluh menit dengan batas yang ditunjukkan guru.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid mengisi LKPD 2 bagian B dengan yang dilihat, didengar, dicium, dan dirasakan. Mereka memilih lima kata yang paling kuat.",
+          "dibantu": "Gambar dulu, lalu tulis katanya.",
+          "menantang": "Bandingkan benda dengan sesuatu yang tidak biasa.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid menulis puisi pendek dari kata-kata itu, membacanya pelan, lalu menghapus kata yang tidak perlu.",
+          "dibantu": "Lengkapi puisi dengan awalan baris.",
+          "menantang": "Coba pindahkan baris terakhir ke awal.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 5,
+          "kegiatan": "Murid menulis perasaan yang ingin disampaikan puisinya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Puisi disimpan untuk kumpulan kelas."
+        }
+      ]
+    },
+    {
+      "judul": "Laporan perjalanan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menunjukkan urutan perjalanan yang akan ditulis dengan tiga jari: awal, tengah, akhir.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid menyusun kerangka laporan dan memeriksa apakah tempat, waktu, dan kejadiannya jelas.",
+          "dibantu": "Pakai kalimat pembuka yang tersedia.",
+          "menantang": "Tambahkan satu fakta dan sumbernya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 40,
+          "kegiatan": "Murid menulis laporan perjalanan tiga paragraf pendek sebagai jawaban soal nomor 5. Setelah selesai, kelas menyusun puisi dan laporan menjadi satu buku.",
+          "dibantu": "Tulis dua kalimat untuk setiap bagian.",
+          "menantang": "Selipkan satu baris puisinya dalam laporan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 5,
+          "kegiatan": "Murid membandingkan puisi dan laporannya tentang tempat yang sama atau berbeda.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Beberapa murid membacakan karya yang ingin dibagikan."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan kata mana yang memunculkan gambaran saat murid menjelaskan puisi.",
+      "Minta murid membaca kalimatnya keras-keras untuk menemukan kata berulang."
+    ],
+    "observasi": [
+      "Menduga arti dari kalimat di sekitarnya",
+      "Menerima arti puisi yang berbeda",
+      "Memilih kata dengan sengaja",
+      "Menulis kejadian secara urut"
+    ],
+    "remedial": [
+      "Susun empat gambar perjalanan, lalu ceritakan.",
+      "Lengkapi puisi tiga baris tentang hujan."
+    ],
+    "pengayaan": [
+      "Tulis puisi dari sudut pandang danau.",
+      "Cari informasi tentang satu bentang alam di daerahmu dan catat sumbernya."
+    ],
+    "refleksiGuru": [
+      "Apakah murid yang belum pernah berwisata tetap punya bahan cerita?",
+      "Apakah aku menerima arti puisi yang berbeda dari dugaanku?"
+    ],
+    "refleksiMurid": [
+      "Kata apa yang kupilih dengan paling hati-hati?",
+      "Tempat dekat mana yang ternyata menarik?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Jelaskan arti \"kaldera\" dan \"curam\" menurut \"Danau yang lahir dari letusan\". Buat satu kalimat dengan kata \"curam\".",
+        "kunci": "Kaldera adalah kawah sangat besar yang terbentuk setelah gunung meletus. Curam berarti sangat miring. Contoh: Jalan ke puncak bukit itu curam."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Perbaiki menjadi kalimat efektif: a. Kami turun ke bawah untuk melihat danau. b. Para murid-murid menulis puisi.",
+        "kunci": "a. Kami turun untuk melihat danau. b. Para murid menulis puisi, atau Murid-murid menulis puisi."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Apa arti baris \"danau melipat langit\" dalam \"Danau pagi\"? Beri alasan dari puisinya.",
+        "kunci": "Contoh: langit terlihat di permukaan air, seperti kertas yang dilipat. Alasannya, airnya diam dan awan tampak di bawah perahu. Arti lain diterima kalau alasannya sesuai."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Ceritakan kembali \"Naik kapal ke Samosir\" dalam empat kalimat. Mulai dari awal sampai akhir.",
+        "kunci": "Memuat: Tiur dan Opung berangkat dari Ajibata, kapal menyeberang dan Tiur melihat tebing, Opung menceritakan asal danau, lalu mereka tiba di Tomok dan Tiur menulis di bukunya. Skor 1 untuk setiap bagian yang urut."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Tulis laporan perjalanan ke satu tempat, dekat atau jauh. Pakai bagian awal, tengah, dan akhir.",
+        "kunci": "Skor 3 untuk bagian awal, tengah, dan akhir yang jelas, 1 untuk rincian tempat, dan 1 untuk kalimat efektif."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Kosakata (T1)",
+        "perluBantuan": "Menebak tanpa petunjuk",
+        "cukup": "Menjelaskan arti dengan daftar kata",
+        "mahir": "Menjelaskan arti dan memakainya dengan tepat"
+      },
+      {
+        "kriteria": "Kalimat dan puisi (T2)",
+        "perluBantuan": "Belum menemukan kata yang berulang",
+        "cukup": "Memperbaiki kalimat dan menyebut arti umum puisi",
+        "mahir": "Kalimatnya efektif dan arti puisi dijelaskan dengan alasan"
+      },
+      {
+        "kriteria": "Menceritakan kembali (T3)",
+        "perluBantuan": "Urutannya tertukar",
+        "cukup": "Urut, tetapi ada bagian penting yang hilang",
+        "mahir": "Urut, lengkap, dan memakai kata sendiri"
+      },
+      {
+        "kriteria": "Menulis puisi dan laporan (T4)",
+        "perluBantuan": "Isinya masih berupa daftar",
+        "cukup": "Bagian karyanya lengkap",
+        "mahir": "Karyanya lengkap dan membuat pembaca membayangkan tempatnya"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 membaca lagi kalimatnya keras-keras dan mencari kata yang berulang."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Danau yang lahir dari letusan",
+      "jenis": "bacaan",
+      "isi": "Danau Toba di Sumatera Utara sangat luas. Dari tepinya, daratan di seberang bisa tampak samar tertutup kabut. Luas permukaannya sekitar 1.103 kilometer persegi. Bagian terdalamnya mencapai 505 meter.\n\nDanau ini lahir dari letusan gunung api yang sangat besar, lebih dari tujuh puluh ribu tahun yang lalu. Setelah isi gunung keluar, bagian atasnya runtuh. Terbentuklah kawah raksasa yang disebut kaldera. Air kemudian mengisi kaldera itu dan menjadi danau.\n\nDi tengah danau ada Pulau Samosir. Dorongan magma dari bawah mengangkat dasar kaldera sehingga muncul daratan. Tebing di sekeliling danau banyak yang curam, sedangkan sebagian tepinya landai dan dihuni orang."
+    },
+    {
+      "judul": "Naik kapal ke Samosir",
+      "jenis": "bacaan",
+      "isi": "Pagi-pagi Tiur dan Opung sudah berdiri di dermaga Ajibata. Tiur membawa buku kecil bersampul hijau. Ini perjalanan pertamanya menyeberangi Danau Toba.\n\nKapal bergerak pelan. Tiur memandang tebing yang curam. Awan menempel di puncaknya seperti kapas. \"Dulu di sini ada gunung,\" kata Opung. Tiur menoleh ke kiri dan ke kanan. Gunung sebesar apa yang bisa menyimpan danau seluas ini?\n\nAngin bertiup kencang. Topi Tiur hampir terbang, tetapi Opung menangkapnya. Mereka tertawa sampai kapal merapat di Tomok, Pulau Samosir.\n\nSebelum turun, Tiur membuka bukunya. Ia hanya menulis satu kalimat: \"Hari ini aku berlayar di dalam gunung.\""
+    },
+    {
+      "judul": "Danau pagi",
+      "jenis": "bacaan",
+      "isi": "Perahu kecil belum bangun\nair diam sekali\ndi bawahnya awan berjalan\n\nPagi ini\ndanau melipat langit\ndan menyimpannya di pangkuan\n\nSeekor burung lewat\nlangit pun bergoyang\naku menahan napas\nsampai semuanya kembali diam"
+    },
+    {
+      "judul": "Kata bentang alam dan kalimat efektif",
+      "jenis": "materi",
+      "isi": "Kalimat efektif jelas dan hemat. Hapus kata yang mengulang arti.\n\nKurang tepat: Kami naik ke atas kapal.\nLebih tepat: Kami naik kapal.\n\nKurang tepat: Semua anak-anak tertawa.\nLebih tepat: Semua anak tertawa.\n\nUntuk memahami puisi, tanyakan: Apa yang kubayangkan? Kata mana yang membuatku membayangkannya? Bagaimana perasaannya?",
+      "tabel": {
+        "kepala": [
+          "Kata",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "kaldera",
+            "kawah sangat besar yang terbentuk setelah gunung meletus"
+          ],
+          [
+            "magma",
+            "batuan cair yang sangat panas di dalam bumi"
+          ],
+          [
+            "tebing",
+            "dinding batu atau tanah yang tinggi dan curam"
+          ],
+          [
+            "curam",
+            "sangat miring, hampir tegak"
+          ],
+          [
+            "landai",
+            "sedikit miring"
+          ],
+          [
+            "dermaga",
+            "tempat kapal bersandar"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Fakta tentang danau",
+      "jenis": "lkpd",
+      "isi": "1. Lengkapi tabel dari bacaan.\n2. Urutkan: air mengisi kaldera, gunung meletus, bagian atas gunung runtuh.\n3. Bagaimana Pulau Samosir muncul?\n4. Apa lawan kata landai?\n5. Ceritakan kembali isi teks dalam tiga kalimat.",
+      "tabel": {
+        "kepala": [
+          "Informasi",
+          "Jawaban"
+        ],
+        "baris": [
+          [
+            "Letak",
+            ""
+          ],
+          [
+            "Luas permukaan",
+            ""
+          ],
+          [
+            "Bagian terdalam",
+            ""
+          ],
+          [
+            "Pulau di tengahnya",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Sumatera Utara, sekitar 1.103 kilometer persegi, 505 meter, Pulau Samosir.\n2. Gunung meletus, bagian atas gunung runtuh, air mengisi kaldera.\n3. Dorongan magma dari bawah mengangkat dasar kaldera.\n4. Curam.\n5. Jawaban memuat letak, asal, dan Pulau Samosir."
+    },
+    {
+      "judul": "LKPD 2: Kalimat dan kata pilihan",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Perbaiki menjadi kalimat efektif.\n1. Tiur masuk ke dalam kapal.\n2. Banyak burung-burung terbang di atas danau.\n3. Opung sangat senang sekali.\n4. Mereka saling tolong-menolong.\n\nBagian B. Amati satu tempat. Isi tabel dan lingkari lima kata terkuat. Pakai kata itu dalam puisimu.",
+      "tabel": {
+        "kepala": [
+          "Pancaindra",
+          "Kata yang kutemukan"
+        ],
+        "baris": [
+          [
+            "Melihat",
+            ""
+          ],
+          [
+            "Mendengar",
+            ""
+          ],
+          [
+            "Mencium",
+            ""
+          ],
+          [
+            "Meraba",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Tiur masuk kapal.\n2. Banyak burung terbang di atas danau.\n3. Opung sangat senang, atau Opung senang sekali.\n4. Mereka tolong-menolong, atau Mereka saling menolong.\n\nBagian B beragam. Puisi memakai kata hasil pengamatan."
+    }
+  ],
+  "gambar": [],
+  "sumber": [
+    "Semua teks bacaan ditulis untuk repositori ini. Belum ditinjau guru.",
+    "Informasi Danau Toba: Kementerian Energi dan Sumber Daya Mineral, Pesona Danau Toba, Berkah Bentukan Kaldera Terbesar di Dunia"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

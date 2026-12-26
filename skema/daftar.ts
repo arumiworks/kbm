@@ -92,6 +92,7 @@ export const TEMA = {
   ifp: 'Papan interaktif (IFP)',
   lkpd: 'LKPD',
   media: 'Media belajar',
+  menulis: 'Membaca dan menulis',
   proyek: 'Belajar lewat proyek',
   miskonsepsi: 'Miskonsepsi',
   komik: 'Komik',

@@ -1,0 +1,559 @@
+{
+  "judul": "Asal-usul lumpia Semarang",
+  "ringkasan": "Murid menyimak rekaman cerita tentang lumpia Semarang, berdiskusi tentang pembauran budaya, lalu menulis asal-usul makanan atau benda dari daerahnya.",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memahami isi teks sastra berbentuk teks aural.\nMemahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.\nMenyajikan pendapat dengan pilihan kata dan sikap tubuh/gestur yang sesuai, menggunakan volume dan intonasi yang tepat sesuai konteks.\nMenanggapi diskusi sesuai tata cara.\nMenulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam.\nMenggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan isi teks yang diperdengarkan lewat rekaman suara."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menjelaskan pesan dan informasi dalam cerita tentang asal-usul dan pembauran budaya."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyampaikan pendapat dengan santun dalam diskusi."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menulis teks dengan rima dan kata penghubung antarkalimat yang tepat."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa menceritakan kejadian secara urut.",
+      "Murid mengenal pantun atau lagu yang bunyi akhirnya sama."
+    ],
+    "karakteristikMateri": "Pembauran budaya terjadi saat dua kebiasaan bertemu dan menghasilkan sesuatu yang baru. Kata penghubung antarkalimat, seperti oleh karena itu dan akan tetapi, menghubungkan dua kalimat dan diikuti tanda koma.",
+    "miskonsepsi": [
+      {
+        "keliru": "Cerita asal-usul pasti benar semuanya.",
+        "luruskan": "Sebagian cerita diteruskan dari mulut ke mulut. Tulis \"menurut cerita\" kalau belum ada bukti yang pasti."
+      },
+      {
+        "keliru": "Kata \"tetapi\" dan \"akan tetapi\" bisa saling mengganti di mana saja.",
+        "luruskan": "\"Tetapi\" menghubungkan bagian dalam satu kalimat. \"Akan tetapi,\" membuka kalimat baru."
+      }
+    ],
+    "asesmenAwal": [
+      "Putar atau bacakan cerita 30 detik. Minta murid menyebut tokoh dan kejadiannya.",
+      "Minta murid mencari dua kata yang bunyi akhirnya sama dengan \"kota\"."
+    ],
+    "dimensi": [
+      "kewargaan",
+      "komunikasi",
+      "kreativitas"
+    ],
+    "praktikPedagogis": "Belajar dari makanan yang dekat dengan murid untuk memahami pertemuan budaya, lalu menulis asal-usul dari sumber keluarga atau warga.",
+    "kemitraan": "Keluarga, penjual makanan, atau tetua menceritakan asal makanan atau benda setempat. Murid mencatat nama narasumbernya.",
+    "lingkungan": "Pengeras suara diletakkan di tengah kelas. Kalau rekaman tidak bisa diputar, guru membacakannya dari balik sekat supaya murid tetap berlatih menyimak suara.",
+    "teknologi": "Rekaman suara guru dari ponsel. Cadangannya guru membacakan langsung.",
+    "alatBahan": [
+      "Teks simakan yang direkam guru dengan ponsel",
+      "Pengeras suara kecil",
+      "LKPD dan kartu kata penghubung",
+      "Peta Indonesia"
+    ],
+    "lintasDisiplin": "Pendidikan Pancasila: menghargai keberagaman. IPAS: asal-usul daerah dan masyarakatnya."
+  },
+  "strategi": {
+    "pendekatan": [
+      "budaya-lokal"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Murid hanya mendengarkan rekaman dari satu alat milik guru, lalu bekerja dengan kertas."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Kegiatan utamanya menyimak suara. Gambar di layar justru bisa mengalihkan perhatian."
+    },
+    "konteksLokal": {
+      "provinsi": "Jawa Tengah",
+      "kabupaten": "Kota Semarang",
+      "budaya": "Lumpia Semarang, Warisan Budaya Takbenda Indonesia sejak tahun 2014",
+      "kaitan": "Ceritanya mempertemukan kebiasaan memasak Tionghoa dan Jawa, sehingga cocok untuk membahas pembauran budaya dan asal-usul.",
+      "padanan": "Pakai soto, pempek, bika, tenun, musik, atau nama tempat dari daerahmu. Tanyakan ceritanya kepada warga dan bandingkan dua sumber."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Suara dari Gang Lombok",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak makanan dari tiga petunjuk suara: digulung, berisi rebung, bisa digoreng atau tidak.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menyimak rekaman \"Pikulan di tepi kota\" dua kali. Mereka mencatat tokoh, tempat, dan perubahan yang terjadi pada masakannya.",
+          "dibantu": "Hentikan rekaman sesudah setiap bagian.",
+          "menantang": "Catat kata yang menunjukkan bahwa ceritanya turun-temurun.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengerjakan LKPD 1 bagian A dan menceritakan kembali isinya. Mereka memeriksa jawaban dengan satu kali pemutaran lagi.",
+          "dibantu": "Urutkan gambar kejadian.",
+          "menantang": "Jelaskan bagian yang tidak bisa diketahui dari rekaman.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis beda menyimak rekaman dan menyimak orang yang berbicara langsung.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Dua dapur satu gulungan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menyebut makanan di daerahnya yang ada kemiripannya dengan makanan dari daerah atau negara lain.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Gulungan yang bercerita\" dan memisahkan informasi, dugaan, dan pesan. Mereka membahas arti pembauran budaya dari contoh dalam teks.",
+          "dibantu": "Tandai informasi dengan satu warna.",
+          "menantang": "Jelaskan mengapa penulis memakai kata \"menurut cerita\".",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 1 bagian B dan membuat bagan: yang dibawa, yang ada di sini, dan yang baru.",
+          "dibantu": "Lengkapi bagan yang sebagian sudah terisi.",
+          "menantang": "Buat bagan untuk makanan lain dengan sumbernya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis pesan bacaan dengan kata-katanya sendiri.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Boleh diubah atau tetap?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membacakan: \"Makanan tradisional tidak boleh diubah.\" Murid memilih tempat berdiri: setuju, tidak setuju, atau belum yakin.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid berlatih menyatakan pendapat, memberi contoh, dan menanggapi. Mereka memakai kalimat \"Aku memahami alasanmu. Akan tetapi, ...\".",
+          "dibantu": "Pakai kartu kalimat pembuka.",
+          "menantang": "Sebutkan kelemahan pendapatmu sendiri.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok berdiskusi dengan giliran bicara, lalu menyampaikan satu kesimpulan dan satu hal yang masih berbeda pendapat.",
+          "dibantu": "Sampaikan satu alasan dari bacaan.",
+          "menantang": "Pimpin diskusi dan ajak teman yang belum berbicara.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis alasan teman yang paling masuk akal.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Kata yang menyambung",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menyambung dua kalimat guru dengan kata yang tepat: \"Hujan turun. ..., kami membawa payung.\"",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid memilah oleh karena itu, akan tetapi, selain itu, dan setelah itu menurut artinya: akibat, pertentangan, tambahan, dan urutan. Mereka memperhatikan huruf besar dan koma sesudahnya.",
+          "dibantu": "Pasangkan kata dengan artinya.",
+          "menantang": "Ganti kata penghubung dan jelaskan perubahan artinya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2 bagian A, lalu menulis tiga kalimat tentang makanan dengan dua kata penghubung.",
+          "dibantu": "Lengkapi kalimat rumpang.",
+          "menantang": "Tulis paragraf pendek dengan tiga kata penghubung yang berbeda.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa apakah hubungan kedua kalimatnya masuk akal.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Bunyi yang berakhir sama",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid membacakan \"Gulung, gulung\" bersama sambil mengetuk meja.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menandai bunyi akhir yang sama pada setiap baris dan mencatat polanya. Mereka mengumpulkan kata lain yang berima.",
+          "dibantu": "Cari pasangan kata dari kartu.",
+          "menantang": "Buat rima untuk kata yang lebih panjang.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid menulis satu bait berima tentang makanan atau benda dari daerahnya di LKPD 2 bagian B. Isinya tetap harus masuk akal.",
+          "dibantu": "Lengkapi dua baris terakhir.",
+          "menantang": "Buat dua bait dengan pola rima berbeda.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kata yang diganti supaya rimanya tepat.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid bertanya kepada keluarga tentang asal-usul benda atau makanan pilihannya."
+        }
+      ]
+    },
+    {
+      "judul": "Cerita asal-usul kami",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menceritakan hasil bertanya kepada narasumber dalam satu menit.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid menyusun urutan: apa bendanya, dari mana ceritanya, apa yang berubah, dan apa pesannya. Nama narasumber dicatat.",
+          "dibantu": "Isi kerangka empat kalimat.",
+          "menantang": "Bandingkan dua cerita yang berbeda.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Murid menulis teks asal-usul satu sampai dua paragraf sebagai jawaban soal nomor 5, lalu menempelkannya di peta kelas.",
+          "dibantu": "Pakai dua kata penghubung yang tersedia.",
+          "menantang": "Tutup teks dengan dua baris berima.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal baru tentang daerahnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas membaca peta asal-usul bersama."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan \"Dari mana kita tahu?\" saat murid menyebut asal-usul.",
+      "Periksa hubungan dua kalimat sebelum memeriksa kata penghubungnya."
+    ],
+    "observasi": [
+      "Menyimak sampai rekaman selesai",
+      "Memakai kata \"menurut cerita\" dengan tepat",
+      "Menanggapi dengan santun",
+      "Mencatat sumber cerita"
+    ],
+    "remedial": [
+      "Dengarkan lagi satu bagian rekaman dan urutkan tiga gambar.",
+      "Pasangkan lima kata yang berima."
+    ],
+    "pengayaan": [
+      "Rekam cerita asal-usul dari warga dengan izinnya, lalu tulis ringkasannya.",
+      "Buat peta kecil perjalanan satu makanan dari beberapa tempat."
+    ],
+    "refleksiGuru": [
+      "Apakah cerita tentang suku dan budaya disampaikan dengan hormat?",
+      "Apakah murid membedakan cerita turun-temurun dan fakta?"
+    ],
+    "refleksiMurid": [
+      "Dari siapa aku mendengar cerita terbaik?",
+      "Pertemuan budaya apa yang ada di rumahku?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Dari rekaman \"Pikulan di tepi kota\", apa yang dijual Tjoa Thay Joe dan istrinya? Mengapa isinya berubah?",
+        "kunci": "Mereka menjual makanan yang digulung kulit tipis dan berisi rebung. Isinya berubah karena resep dari dua kebiasaan memasak digabungkan sehingga rasanya cocok untuk lebih banyak pembeli."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Apa arti pembauran budaya menurut \"Gulungan yang bercerita\"? Beri contoh dari bacaan.",
+        "kunci": "Pembauran terjadi saat dua kebiasaan bertemu dan menghasilkan sesuatu yang baru. Contohnya, kulit gulung dari kebiasaan Tionghoa bertemu dengan isi yang rasanya disesuaikan dengan kesukaan warga Semarang."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Apakah makanan tradisional boleh dibuat dengan rasa baru? Tulis pendapatmu dengan santun, satu alasan, dan satu tanggapan untuk orang yang berbeda pendapat.",
+        "kunci": "Kedua pendapat bisa benar. Skor 1 untuk pendapat yang jelas, 1 untuk kesantunan, 1 untuk alasan, dan 1 untuk tanggapan."
+      },
+      {
+        "tujuan": "T4",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Lengkapi dengan oleh karena itu, akan tetapi, atau selain itu. a. Rebung cepat rusak. ..., penjual mengolahnya setiap hari. b. Lumpia ini kecil. ..., isinya banyak. Tulis huruf besar dan komanya.",
+        "kunci": "a. Oleh karena itu, penjual mengolahnya setiap hari. b. Akan tetapi, isinya banyak."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Tulis asal-usul satu makanan atau benda dari daerahmu dalam enam kalimat. Pakai dua kata penghubung antarkalimat dan satu pasang kata yang berima.",
+        "kunci": "Skor 2 untuk cerita yang urut dan sumbernya disebut, 2 untuk dua kata penghubung yang tepat, dan 1 untuk rima."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menyimak rekaman (T1)",
+        "perluBantuan": "Menangkap satu bagian",
+        "cukup": "Menyebut tokoh dan kejadian",
+        "mahir": "Menjelaskan urutan dan sebab perubahannya"
+      },
+      {
+        "kriteria": "Memahami asal-usul (T2)",
+        "perluBantuan": "Menyalin informasi",
+        "cukup": "Menjelaskan informasi dan pesannya",
+        "mahir": "Membedakan informasi, dugaan, dan pesan"
+      },
+      {
+        "kriteria": "Berdiskusi (T3)",
+        "perluBantuan": "Belum memberi alasan",
+        "cukup": "Memberi alasan dengan santun",
+        "mahir": "Menanggapi pendapat lain dengan alasan dan rasa hormat"
+      },
+      {
+        "kriteria": "Menulis (T4)",
+        "perluBantuan": "Kalimatnya belum tersambung",
+        "cukup": "Kata penghubung sebagian besar tepat",
+        "mahir": "Kata penghubung tepat dan rimanya mendukung isi"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 4 memasangkan lagi kata penghubung dan hubungannya."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Gulungan yang bercerita",
+      "jenis": "bacaan",
+      "isi": "Lumpia Semarang terlihat sederhana: kulit tipis, isi rebung, lalu digulung. Akan tetapi, ada dua kebiasaan memasak di dalamnya.\n\nKata lunpia berasal dari bahasa Hokkien. Artinya kira-kira kue yang lunak. Kebiasaan menggulung isian dengan kulit tipis dibawa oleh perantau dari Tiongkok. Di Semarang, isinya disesuaikan dengan bahan dan rasa yang disukai warga setempat. Ada rasa manis dari gula dan kecap.\n\nMenurut cerita, lumpia ini bermula dari pernikahan Tjoa Thay Joe dan Wasih pada akhir abad kesembilan belas. Waktu yang tepat tidak diketahui karena ceritanya diteruskan dari mulut ke mulut. Setelah itu, keturunan mereka meneruskan usaha tersebut.\n\nPada tahun 2014, lumpia Semarang ditetapkan sebagai Warisan Budaya Takbenda Indonesia. Orang boleh datang dari tempat yang berbeda. Di atas satu meja, mereka bisa membuat sesuatu yang baru bersama.\n\nCatatan: penjual menulisnya lumpia atau lunpia."
+    },
+    {
+      "judul": "Kata penghubung antarkalimat dan rima",
+      "jenis": "materi",
+      "isi": "Kata penghubung antarkalimat menghubungkan dua kalimat. Tulis di awal kalimat kedua dengan huruf besar, lalu beri koma.\n\nRima adalah bunyi yang sama, biasanya di akhir baris. Contoh: kota dan cerita.",
+      "tabel": {
+        "kepala": [
+          "Kata penghubung",
+          "Hubungan",
+          "Contoh"
+        ],
+        "baris": [
+          [
+            "Oleh karena itu,",
+            "akibat",
+            "Hujan turun. Oleh karena itu, kami berteduh."
+          ],
+          [
+            "Akan tetapi,",
+            "pertentangan",
+            "Lumpia itu kecil. Akan tetapi, isinya banyak."
+          ],
+          [
+            "Selain itu,",
+            "tambahan",
+            "Rasanya manis. Selain itu, baunya harum."
+          ],
+          [
+            "Setelah itu,",
+            "urutan",
+            "Rebung direbus. Setelah itu, rebung ditumis."
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Gulung, gulung",
+      "jenis": "bacaan",
+      "isi": "Gulung, gulung, kulit yang tipis\nrebung di dalam, rasanya manis\n\nDua dapur bertemu di kota\nsatu gulungan, seribu cerita"
+    },
+    {
+      "judul": "LKPD 1: Mendengar dan membaca",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Sesudah menyimak rekaman:\n1. Siapa dua tokohnya dan dari mana asalnya?\n2. Apa saja isi gulungannya?\n3. Kalimat apa yang menunjukkan bahwa ini cerita turun-temurun?\n\nBagian B. Sesudah membaca, isi tabelnya.\n4. Mengapa waktu yang tepat tidak diketahui?\n5. Tulis pesan bacaan dalam satu kalimat.",
+      "tabel": {
+        "kepala": [
+          "Dari kebiasaan Tionghoa",
+          "Dari Semarang",
+          "Hasilnya"
+        ],
+        "baris": [
+          [
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Tjoa Thay Joe dari Fujian dan Wasih, perempuan Jawa.\n2. Rebung, telur, dan udang.\n3. \"Menurut cerita yang diteruskan keluarganya.\"\n4. Ceritanya diteruskan dari mulut ke mulut.\n5. Contoh: perbedaan bisa melahirkan sesuatu yang baru. Tabel: menggulung isian dengan kulit tipis, bahan dan rasa manis yang disukai warga, lumpia Semarang."
+    },
+    {
+      "judul": "LKPD 2: Sambung dan rimakan",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Pilih kata penghubung yang tepat dan tulis lagi kalimat keduanya.\n1. Wati lupa membawa catatan. (Oleh karena itu / Selain itu) ia bertanya kepada Nenek.\n2. Soto ini berasal dari kota lain. (Setelah itu / Akan tetapi) rasanya sudah disesuaikan.\n3. Nenek menceritakan asal nama desa. (Selain itu / Akan tetapi) Nenek menunjukkan foto lama.\n4. Kami mencatat ceritanya. (Setelah itu / Akan tetapi) kami menulisnya kembali.\n\nBagian B. Tulis satu bait empat baris tentang makanan atau benda dari daerahmu. Baris pertama dan kedua berima. Baris ketiga dan keempat juga berima.",
+      "kunci": "1. Oleh karena itu, ia bertanya kepada Nenek.\n2. Akan tetapi, rasanya sudah disesuaikan.\n3. Selain itu, Nenek menunjukkan foto lama.\n4. Setelah itu, kami menulisnya kembali.\n\nBagian B beragam. Periksa bunyi akhir dan isinya."
+    },
+    {
+      "judul": "Teks simakan: Pikulan di tepi kota",
+      "jenis": "materi",
+      "isi": "Rekam suara guru saat membacakan teks ini dengan ponsel, atau bacakan langsung. Percakapannya dibuat untuk bahan belajar.\n\nPada akhir abad kesembilan belas, seorang perantau bernama Tjoa Thay Joe tinggal di Semarang. Ia berasal dari Fujian, Tiongkok. Ia menjual makanan yang digulung dengan kulit tipis. Isinya rebung.\n\nDi kota itu, ia mengenal Wasih, perempuan Jawa yang pandai memasak. Orang di dekat pikulan mereka sering berhenti karena mencium bau harum.\n\nMenurut cerita yang diteruskan keluarganya, keduanya menikah dan memasak bersama. \"Tambahkan sedikit rasa manis,\" kata yang satu. \"Kulitnya jangan terlalu tebal,\" kata yang lain. Rebung, telur, dan udang bertemu dalam satu gulungan.\n\nPembeli bertambah. Anak-anak mereka meneruskan usaha itu. Bertahun-tahun kemudian, orang mencari gulungan itu setiap kali datang ke Semarang."
+    }
+  ],
+  "gambar": [],
+  "sumber": [
+    "Semua teks bacaan ditulis untuk repositori ini. Belum ditinjau guru.",
+    "Asal-usul lumpia Semarang: Wasino dkk. (2026), The Historical Development of Lunpia Semarang, naskah pracetak di Research Square, belum melalui tinjauan sejawat"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

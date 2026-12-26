@@ -1,0 +1,646 @@
+{
+  "judul": "Belanja, menabung, dan berbagi",
+  "ringkasan": "Murid membaca cerita dan infografik tentang uang saku, menulis nilai uang dengan tepat, lalu menulis langkah menabung.",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.\nMenanggapi diskusi sesuai tata cara.\nMenceritakan kembali isi dan/atau informasi dari berbagai tipe teks yang dibaca, dipirsa, atau didengar.\nMenulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam.\nMenggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan pesan dan informasi dari cerita serta infografik tentang belanja dan menabung."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menulis nilai uang dengan angka dan huruf secara tepat."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid berdiskusi tentang penggunaan uang dengan santun."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menulis teks prosedur dan pengalaman sederhana tentang uang."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal nilai uang rupiah.",
+      "Murid bisa menjumlahkan bilangan ribuan."
+    ],
+    "karakteristikMateri": "Infografik menyampaikan informasi dengan gambar, angka, dan sedikit kata. Teks prosedur berisi tujuan, bahan, dan langkah yang berurutan.",
+    "miskonsepsi": [
+      {
+        "keliru": "Nilai uang ditulis Rp. 5.000 dengan titik sesudah Rp.",
+        "luruskan": "Rp tidak diikuti titik atau spasi. Penulisannya Rp5.000."
+      },
+      {
+        "keliru": "Barang yang diinginkan sama dengan barang yang dibutuhkan.",
+        "luruskan": "Kebutuhan perlu dipenuhi lebih dulu. Keinginan boleh menunggu."
+      }
+    ],
+    "asesmenAwal": [
+      "Minta murid membaca Rp2.500 dan menuliskannya dengan huruf.",
+      "Tanyakan urutan membeli barang di warung."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kemandirian",
+      "komunikasi"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah. Murid membantu tokoh cerita membuat keputusan, lalu menulis langkah yang bisa diikuti orang lain.",
+    "kemitraan": "Penjaga kantin atau pemilik warung menceritakan cara mencatat jual beli. Murid tidak diminta menyebut penghasilan keluarga atau besar uang sakunya.",
+    "lingkungan": "Sudut kelas menjadi warung bermain dengan uang kertas buatan murid.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Teks bacaan, komik, dan LKPD",
+      "Uang mainan buatan murid dengan tulisan \"uang mainan\"",
+      "Barang bekas bersih sebagai dagangan",
+      "Kaleng atau botol bekas untuk celengan"
+    ],
+    "lintasDisiplin": "Matematika: menjumlahkan nilai uang. Pendidikan Pancasila: jujur dan berbagi."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-masalah",
+      "permainan"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Jual beli diperankan langsung, dan infografiknya cukup dicetak."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Infografik satu halaman lebih mudah dibaca berpasangan daripada dari layar bersama."
+    },
+    "riset": [
+      {
+        "id": "komik-digital-lamongan-2025",
+        "dipakaiUntuk": "Memakai komik pendek sebagai pembuka cerita."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Uang di ujung jari",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dua murid memerankan komik \"Tinggal seribu\". Kelas menebak apa yang akan dilakukan Tika.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Sepatu bola Bayu\" dan menandai keputusan yang dibuat Bayu. Mereka menjelaskan sebab dan akibat setiap keputusan.",
+          "dibantu": "Baca bersama dan berhenti sesudah setiap keputusan.",
+          "menantang": "Duga akhir cerita kalau Bayu membeli kelereng.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengerjakan LKPD 1, lalu merumuskan pesan cerita dengan bukti dari bacaan.",
+          "dibantu": "Pilih bukti dari dua kalimat.",
+          "menantang": "Bandingkan pesan komik dan pesan cerita.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu keputusan Bayu yang disetujui dan satu yang diragukan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Membaca gambar dan angka",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat infografik selama sepuluh detik, lalu menyebut yang diingatnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca infografik dari judul, gambar, angka, sampai keterangannya. Mereka menyatakan isinya dalam kalimat lengkap.",
+          "dibantu": "Tutup sebagian infografik dan baca satu bagian.",
+          "menantang": "Tulis informasi yang tidak ada di infografik.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menjawab pertanyaan tentang infografik di LKPD 1 nomor 4 dan 5, lalu membuat satu pertanyaan untuk kelompok lain.",
+          "dibantu": "Tunjuk angka yang dibutuhkan sebelum menghitung.",
+          "menantang": "Buat infografik kecil dari cerita Bayu.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kapan infografik lebih mudah dibaca daripada paragraf.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Warung kelas",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menulis Rp5.000 dengan tiga cara, dan hanya satu yang benar. Murid memilihnya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membandingkan penulisan dengan angka dan huruf. Mereka memeriksa titik ribuan, huruf Rp, dan spasi di antara kata.",
+          "dibantu": "Pakai kartu kata bilangan.",
+          "menantang": "Tulis Rp105.050 dengan huruf.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok bermain warung. Pembeli dan penjual memakai kalimat yang santun, menyebut harga, menghitung kembalian, dan menulis nota. Setelah itu mereka mengerjakan LKPD 2 bagian A.",
+          "dibantu": "Pakai harga kelipatan seribu.",
+          "menantang": "Tulis nota untuk tiga barang dan periksa jumlahnya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu kesalahan penulisan yang sudah bisa ia betulkan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Butuh atau ingin?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid memilah gambar barang menjadi kebutuhan dan keinginan. Barang yang diperdebatkan diletakkan di tengah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelas menyepakati aturan diskusi dan memakai kalimat \"Menurutku ... karena ...\" serta \"Bagaimana kalau ...\". Mereka menyadari bahwa kebutuhan setiap orang bisa berbeda.",
+          "dibantu": "Pakai kartu kalimat.",
+          "menantang": "Beri contoh barang yang bisa menjadi kebutuhan atau keinginan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mendiskusikan: apa yang sebaiknya dilakukan Bayu dengan uang hadiah Rp20.000? Satu orang memimpin, satu mencatat, dan semua berpendapat.",
+          "dibantu": "Pilih dari tiga usul.",
+          "menantang": "Rangkum pendapat yang berbeda tanpa menilai orangnya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis pendapat teman yang membuatnya berpikir ulang.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Langkah yang bisa diikuti",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru mengikuti petunjuk membuat celengan yang salah urutan. Murid membetulkannya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Celengan dari botol bekas\", lalu menandai tujuan, bahan, dan langkahnya. Mereka mencari kata perintah dan kata urutan.",
+          "dibantu": "Susun potongan langkah.",
+          "menantang": "Tambahkan peringatan keselamatan yang masih kurang.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid menulis teks prosedur menabung atau membuat celengan di LKPD 2 bagian B. Pasangan mencoba mengikuti langkahnya. Bagian yang tajam digunting guru.",
+          "dibantu": "Tulis empat langkah.",
+          "menantang": "Tambahkan alasan pada satu langkah.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memperbaiki langkah yang membingungkan pasangannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Draf disimpan."
+        }
+      ]
+    },
+    {
+      "judul": "Pengalamanku dengan uang",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Beberapa murid menceritakan pengalaman membeli, menukar, menabung, atau berbagi. Bercerita tentang uang saku tidak wajib.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid menyusun cerita dengan urutan awal, kejadian, dan akhir. Mereka boleh memakai pengalaman tokoh rekaan.",
+          "dibantu": "Pakai tiga kotak urutan.",
+          "menantang": "Tambahkan percakapan singkat.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid menulis pengalaman satu paragraf, memeriksa penulisan nilai uang, lalu mengerjakan soal nomor 5 secara mandiri.",
+          "dibantu": "Lengkapi kalimat pembuka.",
+          "menantang": "Tutup cerita dengan pelajaran yang tidak menggurui.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu kebiasaan kecil yang ingin dicoba.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memajang teks prosedur di dekat celengan."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid membaca nilai uang dengan suara sebelum menuliskannya.",
+      "Amati apakah murid menilai keputusan, bukan keadaan keluarga temannya."
+    ],
+    "observasi": [
+      "Membaca angka beserta keterangannya",
+      "Memakai kalimat jual beli yang santun",
+      "Menghargai pilihan yang berbeda",
+      "Menulis langkah secara urut"
+    ],
+    "remedial": [
+      "Pasangkan kartu angka dan kartu huruf untuk lima nilai uang.",
+      "Susun empat langkah menabung dari potongan kertas."
+    ],
+    "pengayaan": [
+      "Buat infografik rencana menabung untuk satu kegiatan kelas.",
+      "Tulis cerita pendek tentang uang yang ditemukan di jalan."
+    ],
+    "refleksiGuru": [
+      "Apakah kegiatan ini aman bagi murid yang tidak membawa uang saku?",
+      "Apakah permainan warung melatih bahasa, atau hanya hitungan?"
+    ],
+    "refleksiMurid": [
+      "Keputusan apa yang pernah kusyukuri?",
+      "Bagian mana dari petunjukku yang paling mudah diikuti?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Mengapa Bayu akhirnya bisa membeli sepatu bola? Tulis dua keputusan yang ia buat.",
+        "kunci": "Bayu menyisihkan Rp5.000 setiap pekan dan tidak jadi membeli kelereng. Ia juga mencatat tabungannya. Dua keputusan sudah cukup."
+      },
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Lihat infografik. Berapa uang yang ditabung setiap pekan? Berapa pekan sampai target tercapai?",
+        "kunci": "Rp5.000 setiap pekan. Target Rp60.000 tercapai dalam 12 pekan."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis dengan huruf: Rp12.500 dan Rp40.000. Tulis dengan angka: tujuh ribu dua ratus rupiah dan seratus lima ribu rupiah.",
+        "kunci": "Dua belas ribu lima ratus rupiah, empat puluh ribu rupiah, Rp7.200, dan Rp105.000."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Temanmu ingin menghabiskan semua uang hadiah untuk jajan. Tulis tanggapan yang santun dan satu usul dengan alasan.",
+        "kunci": "Contoh: \"Jajan memang menyenangkan. Bagaimana kalau sebagian ditabung, supaya nanti kamu bisa membeli buku yang kamu mau?\" Tanggapan harus santun, punya usul, dan punya alasan."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Tulis teks prosedur untuk menabung selama empat pekan. Tulis tujuan, alat, dan sedikitnya empat langkah.",
+        "kunci": "Skor 1 untuk tujuan, 1 untuk alat, 2 untuk langkah yang lengkap dan urut, dan 1 untuk kalimat perintah yang jelas."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Cerita dan infografik (T1)",
+        "perluBantuan": "Menyebut satu angka atau kejadian",
+        "cukup": "Menjelaskan informasi yang tertulis",
+        "mahir": "Menghubungkan informasi dengan pesan atau keputusan"
+      },
+      {
+        "kriteria": "Nilai uang (T2)",
+        "perluBantuan": "Tanda titik atau kata bilangan masih tertukar",
+        "cukup": "Sebagian besar penulisannya tepat",
+        "mahir": "Menulis angka dan huruf dengan tepat"
+      },
+      {
+        "kriteria": "Berdiskusi (T3)",
+        "perluBantuan": "Memaksakan pilihan",
+        "cukup": "Berpendapat dengan santun",
+        "mahir": "Berpendapat dengan alasan dan menanggapi usul teman"
+      },
+      {
+        "kriteria": "Teks prosedur dan pengalaman (T4)",
+        "perluBantuan": "Langkah belum urut",
+        "cukup": "Urut, tetapi ada langkah yang kurang",
+        "mahir": "Lengkap, urut, dan bisa diikuti"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 3 memasangkan lagi kartu angka dan kartu huruf."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Tinggal seribu",
+      "jenis": "komik",
+      "isi": "Komik pembuka untuk diperankan dua murid.",
+      "panel": [
+        {
+          "adegan": "Tika berdiri di depan kantin sambil memegang selembar uang Rp5.000.",
+          "dialog": [
+            {
+              "siapa": "Tika",
+              "kata": "Es satu, Bu. Eh, stiker juga!"
+            }
+          ]
+        },
+        {
+          "adegan": "Bu Kantin menghitung dengan jarinya. Es Rp2.000 dan stiker Rp2.000.",
+          "dialog": [
+            {
+              "siapa": "Bu Kantin",
+              "kata": "Semuanya empat ribu. Ini kembalianmu."
+            }
+          ]
+        },
+        {
+          "adegan": "Tika melihat satu keping uang Rp1.000 di telapak tangannya. Pensilnya patah.",
+          "dialog": [
+            {
+              "siapa": "Tika",
+              "kata": "Oh, tidak. Tadi aku ke sini mau membeli pensil."
+            }
+          ]
+        },
+        {
+          "adegan": "Bayu menunjukkan buku kecil bertuliskan \"Dibutuhkan dulu\".",
+          "dialog": [
+            {
+              "siapa": "Bayu",
+              "kata": "Aku juga pernah begitu. Mau lihat caraku?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "judul": "Sepatu bola Bayu",
+      "jenis": "bacaan",
+      "isi": "Sepatu bola di toko Pak Umar berharga Rp60.000. Bayu menghitung uang di kotaknya. Kosong. Pekan lalu semuanya habis untuk stiker.\n\n\"Boleh ditawar, Pak?\" tanya Bayu.\n\n\"Boleh, tetapi tetap harus dibayar,\" jawab Pak Umar sambil tertawa.\n\nMalam itu Bayu membuat catatan. Setiap pekan ia akan menyisihkan Rp5.000 sebelum jajan. Sisanya boleh dipakai, dan sebagian untuk berbagi.\n\nPekan ketiga, teman-temannya membeli kelereng baru. Bayu hampir ikut. Tangannya sudah membuka kotak ketika ia melihat catatannya: sudah Rp15.000. Ia menutup kotak itu lagi. \"Aku pinjam satu kelerengmu, ya,\" katanya kepada Ucup. Mereka tetap bermain sampai sore.\n\nPekan kedua belas, Bayu meletakkan uangnya di meja Pak Umar. Pak Umar menghitung pelan-pelan. Tepat Rp60.000.\n\n\"Sepatu ini tidak kuturunkan harganya,\" kata Pak Umar, \"tetapi talinya kutambah sepasang. Warna merah.\""
+    },
+    {
+      "judul": "Infografik: Rencana menabung Bayu",
+      "jenis": "media",
+      "isi": "Baca judul, gambar, angka, lalu keterangannya. Angka ini milik tokoh cerita. Uang saku setiap anak bisa berbeda, dan ada anak yang tidak mendapat uang saku."
+    },
+    {
+      "judul": "Menulis nilai uang dan teks prosedur",
+      "jenis": "materi",
+      "isi": "Rp ditulis tanpa titik dan tanpa spasi: Rp5.000.\n\nDengan huruf, kata bilangan dipisah dengan spasi: dua belas ribu lima ratus rupiah. Kata \"seribu\" dan \"seratus\" ditulis serangkai.\n\nTeks prosedur punya tujuan, bahan atau alat, dan langkah yang urut. Langkahnya memakai kata perintah, misalnya siapkan, tulis, dan masukkan.",
+      "tabel": {
+        "kepala": [
+          "Angka",
+          "Huruf"
+        ],
+        "baris": [
+          [
+            "Rp1.000",
+            "seribu rupiah"
+          ],
+          [
+            "Rp7.500",
+            "tujuh ribu lima ratus rupiah"
+          ],
+          [
+            "Rp20.000",
+            "dua puluh ribu rupiah"
+          ],
+          [
+            "Rp115.000",
+            "seratus lima belas ribu rupiah"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Celengan dari botol bekas",
+      "jenis": "bacaan",
+      "isi": "Tujuan: membuat celengan yang isinya bisa dilihat.\n\nBahan dan alat: botol plastik bekas yang bersih, kertas, lem, pensil warna, dan gunting.\n\nLangkah:\n1. Cuci botol, lalu keringkan.\n2. Mintalah orang dewasa membuat celah di sisi botol. Celahnya harus muat untuk uang logam.\n3. Tempelkan kertas di tepi celah supaya tidak tajam.\n4. Tulis tujuan menabungmu dan tempelkan di botol.\n5. Masukkan uang yang sudah kamu sisihkan, lalu catat jumlahnya."
+    },
+    {
+      "judul": "LKPD 1: Keputusan Bayu",
+      "jenis": "lkpd",
+      "isi": "1. Isi tabel dari cerita.\n2. Apa pesan cerita ini? Tulis satu bukti.\n3. Apa arti \"menyisihkan\" dalam cerita ini?\n4. Lihat infografik. Untuk apa saja uang saku Bayu dipakai? Berapa jumlahnya?\n5. Berapa tabungan Bayu sesudah 4 pekan dan 8 pekan?",
+      "tabel": {
+        "kepala": [
+          "Keputusan Bayu",
+          "Akibatnya"
+        ],
+        "baris": [
+          [
+            "Membeli stiker pekan lalu",
+            ""
+          ],
+          [
+            "Menyisihkan uang sebelum jajan",
+            ""
+          ],
+          [
+            "Meminjam kelereng",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Uangnya habis. Tabungannya bertambah setiap pekan. Ia tetap bisa bermain tanpa memakai tabungan.\n2. Contoh: keinginan bisa tercapai kalau kita sabar menabung. Buktinya, uangnya cukup pada pekan kedua belas.\n3. Memisahkan sebagian uang.\n4. Jajan Rp15.000, menabung Rp5.000, dan berbagi Rp5.000. Jumlahnya Rp25.000.\n5. 4 x Rp5.000 = Rp20.000 dan 8 x Rp5.000 = Rp40.000."
+    },
+    {
+      "judul": "LKPD 2: Nota dan langkah",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Lengkapi nota warung kelas. Tulis jumlahnya dengan angka dan huruf. Pembeli membayar Rp20.000. Berapa kembaliannya?\n\nBagian B. Tulis teks prosedur menabung atau membuat celengan. Beri judul, tujuan, alat, dan langkahnya.",
+      "tabel": {
+        "kepala": [
+          "Barang",
+          "Banyak",
+          "Harga satuan",
+          "Jumlah"
+        ],
+        "baris": [
+          [
+            "Pensil",
+            "2",
+            "Rp2.500",
+            ""
+          ],
+          [
+            "Buku tulis",
+            "1",
+            "Rp4.500",
+            ""
+          ],
+          [
+            "Penghapus",
+            "1",
+            "Rp1.500",
+            ""
+          ],
+          [
+            "Jumlah semua",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Pensil Rp5.000, buku tulis Rp4.500, penghapus Rp1.500. Jumlahnya Rp11.000, ditulis sebelas ribu rupiah. Kembaliannya Rp9.000, ditulis sembilan ribu rupiah.\n\nBagian B beragam. Periksa tujuan, alat, urutan, dan kata perintahnya."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "infografik-menabung.svg",
+      "untuk": {
+        "bahan": "Infografik: Rencana menabung Bayu"
+      },
+      "alt": "Infografik rencana menabung. Uang saku sepekan Rp25.000 dibagi menjadi jajan Rp15.000, menabung Rp5.000, dan berbagi Rp5.000. Target Rp60.000 tercapai dalam 12 pekan.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks bacaan ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}
