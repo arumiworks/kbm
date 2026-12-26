@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Link, NavLink, Route, Routes, useParams } from 'react-router'
 import './gaya.css'
 import './cetak.css'
+import './tampil.css'
 import { Acuan } from './halaman/Acuan.tsx'
 import { Cetak } from './halaman/Cetak.tsx'
 import { Katalog } from './halaman/Katalog.tsx'
@@ -12,6 +13,7 @@ import { DaftarUjian, Ujian } from './halaman/Ujian.tsx'
 import { DaftarSpeaking, Speaking } from './halaman/Speaking.tsx'
 import { Riset } from './halaman/Riset.tsx'
 import { Modul } from './halaman/Modul.tsx'
+import { Tampil } from './halaman/Tampil.tsx'
 
 /** key membuat tab dan isi mulai lagi saat modul atau versinya berganti. */
 function ModulBaru() {
@@ -19,9 +21,14 @@ function ModulBaru() {
   return <Modul key={`${id}@${versi}`} />
 }
 
-createRoot(document.getElementById('akar')!).render(
-  <StrictMode>
-    <BrowserRouter>
+function TampilBaru() {
+  const { id, versi } = useParams()
+  return <Tampil key={`${id}@${versi}`} />
+}
+
+function Situs() {
+  return (
+    <>
       <header className="kepala">
         <div className="wadah">
           <Link className="logo" to="/">Pusat Modul</Link>
@@ -47,6 +54,17 @@ createRoot(document.getElementById('akar')!).render(
         </Routes>
       </main>
       <footer className="kaki"><div className="wadah kecil">Modul berlisensi terbuka. Lisensinya tertulis di setiap modul. <Link to="/acuan">Acuan kurikulum</Link></div></footer>
+    </>
+  )
+}
+
+createRoot(document.getElementById('akar')!).render(
+  <StrictMode>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/modul/:id/versi/:versi/tampil" element={<TampilBaru />} />
+        <Route path="*" element={<Situs />} />
+      </Routes>
     </BrowserRouter>
   </StrictMode>,
 )

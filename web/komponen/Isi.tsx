@@ -36,13 +36,14 @@ export function Kunci({ children }: { children: string }) {
   return <p className="kunci"><b>Kunci:</b> {children}</p>
 }
 
-export function DaftarSoal({ soal, kunci }: { soal: IsiModul['evaluasi']['soal']; kunci: boolean }) {
+/** nomor: nomor asli kalau yang tampil hanya sebagian. ringkas: tanpa level dan skor. */
+export function DaftarSoal({ soal, kunci, nomor, ringkas }: { soal: IsiModul['evaluasi']['soal']; kunci: boolean; nomor?: number[]; ringkas?: boolean }) {
   return (
     <ol className="soal">
-      {soal.map((s) => (
-        <li key={s.pertanyaan}>
+      {soal.map((s, i) => (
+        <li key={s.pertanyaan} value={nomor?.[i]}>
           {s.pertanyaan}
-          {(s.level || s.skor) && <span className="kecil"> ({[s.level && LEVEL[s.level], s.skor && `skor ${s.skor}`].filter(Boolean).join(', ')})</span>}
+          {!ringkas && (s.level || s.skor) && <span className="kecil"> ({[s.level && LEVEL[s.level], s.skor && `skor ${s.skor}`].filter(Boolean).join(', ')})</span>}
           {kunci && <Kunci>{s.kunci}</Kunci>}
         </li>
       ))}
