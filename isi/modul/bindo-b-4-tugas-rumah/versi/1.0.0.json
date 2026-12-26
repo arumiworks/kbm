@@ -1,0 +1,606 @@
+{
+  "judul": "Berbagi tugas di rumah",
+  "ringkasan": "Murid membaca cerita tentang pembagian tugas, berdiskusi dengan santun, lalu menulis paragraf deskripsi tentang tempat yang mereka rawat.",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.\nMenanggapi diskusi sesuai tata cara.\nMenyajikan pendapat dengan pilihan kata dan sikap tubuh/gestur yang sesuai, menggunakan volume dan intonasi yang tepat sesuai konteks.\nMenulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam.\nMenggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan informasi dan pesan dalam cerita tentang tugas di rumah dan sekolah."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid membedakan arti homonim dan memakai kata berimbuhan me- dengan tepat."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid berdiskusi dan mempresentasikan hasilnya dengan santun."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menulis paragraf deskripsi dengan pola SPOK dan kalimat majemuk."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal kalimat transitif dan objek.",
+      "Murid pernah ikut mengerjakan tugas di rumah atau di kelas."
+    ],
+    "karakteristikMateri": "Homonim adalah kata yang tulisan dan bunyinya sama, tetapi artinya berbeda dan tidak berhubungan. Awalan me- berubah bentuk mengikuti huruf awal kata dasarnya. Paragraf deskripsi membuat pembaca bisa membayangkan sesuatu.",
+    "miskonsepsi": [
+      {
+        "keliru": "Awalan me- cukup ditempelkan di depan semua kata.",
+        "luruskan": "Bunyinya menyesuaikan: sapu menjadi menyapu, cuci menjadi mencuci, dan pel menjadi mengepel."
+      },
+      {
+        "keliru": "Paragraf deskripsi hanya menyebut nama benda.",
+        "luruskan": "Tulis juga yang terlihat, terdengar, tercium, atau teraba, supaya pembaca bisa membayangkannya."
+      }
+    ],
+    "asesmenAwal": [
+      "Minta murid menyebut tiga pekerjaan rumah dan siapa yang bisa mengerjakannya.",
+      "Tulis \"Adik menyapu lantai\". Minta murid menunjuk pelaku, pekerjaan, dan objeknya."
+    ],
+    "dimensi": [
+      "kolaborasi",
+      "komunikasi",
+      "kemandirian"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah. Kelas mencari pembagian tugas yang adil, lalu menuliskan hasilnya.",
+    "kemitraan": "Murid bertanya kepada keluarga tentang satu tugas yang bisa mereka ambil. Hargai keadaan setiap keluarga yang berbeda.",
+    "lingkungan": "Kelompok berempat. Aturan diskusi yang disepakati ditempel di dinding.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Teks cerita dan LKPD",
+      "Kartu kata dasar dan kartu awalan",
+      "Kertas besar untuk papan tugas kelas",
+      "Benda untuk bergiliran bicara, misalnya bola kertas"
+    ],
+    "lintasDisiplin": "Pendidikan Pancasila: gotong royong dan musyawarah. IPAS: menjaga kebersihan lingkungan."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-masalah"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Pembagian tugas dibahas langsung, dan hasilnya dipakai di kelas."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Papan tugas dari kertas terlihat setiap hari dan bisa ditandai murid."
+    },
+    "riset": [
+      {
+        "id": "menulis-deskripsi-siantar-2026",
+        "dipakaiUntuk": "Memberi bantuan khusus pada pemilihan kata dan urutan kalimat, karena keduanya paling sulit bagi murid."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Piring yang tidak mencuci dirinya",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak siapa yang bekerja paling banyak di rumah tokoh cerita dari judulnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Rapat di meja makan\" dalam hati, lalu membacanya bergantian sebagai tokoh. Mereka mencatat tugas setiap tokoh sebelum dan sesudah rapat.",
+          "dibantu": "Baca berpasangan dan tandai nama tokoh.",
+          "menantang": "Temukan kalimat yang menunjukkan perubahan sikap Bimo.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 1, lalu merumuskan pesan cerita dalam satu kalimat. Mereka menunjuk bagian bacaan yang mendukungnya.",
+          "dibantu": "Pilih pesan dari tiga kalimat yang tersedia.",
+          "menantang": "Tulis pesan lain yang juga didukung cerita.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu tugas di rumah yang jarang diperhatikan orang.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Kata kembar beda arti",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menulis \"Atap itu gentingnya bocor\" dan \"Keadaannya genting\". Murid mencari yang aneh.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid mencocokkan kartu kalimat dengan arti yang tepat untuk kata bisa, genting, hak, dan kali. Mereka menemukan petunjuk di kata-kata sekitarnya.",
+          "dibantu": "Gambarkan arti setiap kalimat.",
+          "menantang": "Cari homonim lain dan periksa artinya di kamus.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid membuat dua kalimat untuk satu homonim, lalu teman menebak artinya.",
+          "dibantu": "Lengkapi kalimat rumpang.",
+          "menantang": "Buat satu kalimat yang memakai kedua arti sekaligus.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis cara mengetahui arti homonim.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Awalan yang menyesuaikan diri",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mengucapkan \"mesapu\", \"mecuci\", dan \"mebuang\", lalu membetulkannya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok menyambung kartu awalan dan kartu kata dasar. Mereka mengelompokkan hasilnya menurut bentuk me-, mem-, men-, meng-, meny-, dan menge-.",
+          "dibantu": "Mulai dari sapu, cuci, dan buang.",
+          "menantang": "Temukan apa yang terjadi pada huruf awal kata sapu, tulis, kupas, dan pukul.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2 bagian A, lalu menulis tiga kalimat tentang tugasnya. Setiap kalimat diperiksa polanya: subjek, predikat, objek, keterangan.",
+          "dibantu": "Isi kerangka kalimat SPOK.",
+          "menantang": "Gabungkan dua kalimat dengan dan, tetapi, atau sedangkan.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih satu bentuk me- yang masih membingungkan dan bertanya kepada teman.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Rapat kelas",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid memperagakan dua cara menolak pendapat: yang santun dan yang menyakitkan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Kelas menyepakati aturan diskusi: mengangkat tangan, tidak memotong, menanggapi gagasan dan bukan orangnya, serta memberi alasan. Mereka berlatih kalimat \"Aku setuju karena ...\" dan \"Aku punya usul lain ...\".",
+          "dibantu": "Pakai kartu kalimat pembuka.",
+          "menantang": "Rangkum pendapat teman sebelum menanggapinya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Kelompok merancang papan tugas kelas untuk satu minggu, lalu mempresentasikannya. Kelompok lain memberi satu pertanyaan dan satu usul.",
+          "dibantu": "Siapkan satu kalimat untuk diucapkan.",
+          "menantang": "Jelaskan cara membagi tugas untuk teman yang sedang sakit.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menilai sikapnya sendiri dengan daftar aturan diskusi.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih papan tugas dengan musyawarah."
+        }
+      ]
+    },
+    {
+      "judul": "Membuat pembaca melihatnya",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membacakan paragraf tentang satu sudut kelas tanpa menyebut namanya. Murid menebak tempatnya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca contoh paragraf \"Dapur di pagi hari\" dan menandai kata yang membuat mereka melihat, mendengar, atau mencium sesuatu. Mereka mencari kalimat majemuknya.",
+          "dibantu": "Tandai dengan tiga warna.",
+          "menantang": "Ganti satu kata umum dengan kata yang lebih jelas.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengamati tempat yang akan ditulis, mengisi LKPD 2 bagian B, lalu menulis draf paragraf deskripsi.",
+          "dibantu": "Tulis lima kalimat pendek dulu, lalu sambung dua di antaranya.",
+          "menantang": "Pakai sedikitnya dua kalimat majemuk yang berbeda.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membaca drafnya pelan dan menandai kalimat yang belum jelas.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Draf disimpan untuk diperbaiki."
+        }
+      ]
+    },
+    {
+      "judul": "Tebak tempatku",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Beberapa murid membacakan paragrafnya, dan kelas menebak tempatnya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Pasangan bertukar draf dan memeriksa: tempatnya jelas, urutannya runtut, kata me- tepat, dan kalimatnya lengkap.",
+          "dibantu": "Periksa satu hal saja.",
+          "menantang": "Beri saran tentang kalimat pembuka.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Murid memperbaiki dan menyalin paragrafnya, lalu mengerjakan soal nomor 4 dan 5 secara mandiri.",
+          "dibantu": "Perbaiki dua kalimat yang ditandai.",
+          "menantang": "Tambahkan satu kalimat majemuk yang memuat alasan.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu perubahan yang membuat paragrafnya lebih hidup.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas menjalankan papan tugas dan menentukan hari untuk meninjaunya."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Dengarkan apakah murid menanggapi gagasan, bukan orangnya.",
+      "Minta murid menunjuk kata petunjuk saat menjelaskan arti homonim."
+    ],
+    "observasi": [
+      "Mengambil giliran bicara",
+      "Mendukung pendapat dengan alasan",
+      "Memeriksa bentuk me-",
+      "Mengerjakan tugas yang disepakati"
+    ],
+    "remedial": [
+      "Sambungkan lagi kartu awalan dan kata dasar, lalu ucapkan hasilnya.",
+      "Lengkapi paragraf rumpang tentang ruang kelas."
+    ],
+    "pengayaan": [
+      "Tulis paragraf tentang tempat yang sama pada pagi dan malam hari.",
+      "Buat teka-teki dari tiga homonim."
+    ],
+    "refleksiGuru": [
+      "Apakah semua murid mendapat giliran bicara?",
+      "Apakah contoh tugas rumah menghargai keadaan keluarga yang berbeda?"
+    ],
+    "refleksiMurid": [
+      "Tugas apa yang ingin kuambil di rumah?",
+      "Bagaimana perasaanku saat pendapatku ditanggapi?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Apa pesan cerita \"Rapat di meja makan\"? Tulis satu bukti dari cerita.",
+        "kunci": "Contoh: pekerjaan rumah terasa ringan kalau dibagi. Buktinya, setelah tugas dibagi, Ibu sempat duduk minum teh bersama mereka."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Apa arti kata \"bisa\" pada dua kalimat ini? a. Aku bisa mengepel lantai. b. Bisa ular itu berbahaya.",
+        "kunci": "a. Dapat atau mampu. b. Racun."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tambahkan awalan me- pada kata dasar ini: sapu, cuci, buang, pel. Pakai salah satunya dalam kalimat.",
+        "kunci": "Menyapu, mencuci, membuang, mengepel. Contoh kalimat: Bimo mengepel lantai dapur."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Temanmu mengusulkan bahwa hanya murid perempuan yang menyapu kelas. Tulis tanggapanmu dengan santun dan beri alasan.",
+        "kunci": "Contoh: Terima kasih atas usulmu. Aku punya usul lain. Semua murid memakai kelas ini, jadi semua sebaiknya bergiliran menyapu. Tanggapan harus santun dan punya alasan."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Tulis paragraf deskripsi tentang tempat yang kamu rawat. Pakai sedikitnya lima kalimat dan satu kalimat majemuk.",
+        "kunci": "Skor 1 untuk setiap hal: tempatnya jelas, ada rincian dari pancaindra, urutannya runtut, kalimatnya lengkap, dan ada kalimat majemuk yang tepat."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Memahami cerita (T1)",
+        "perluBantuan": "Menyebut kejadian tanpa pesan",
+        "cukup": "Menyebut pesan",
+        "mahir": "Menjelaskan pesan dengan bukti dari cerita"
+      },
+      {
+        "kriteria": "Kosakata dan imbuhan (T2)",
+        "perluBantuan": "Menempelkan me- tanpa perubahan",
+        "cukup": "Sebagian besar bentuknya tepat",
+        "mahir": "Bentuknya tepat dan arti homonim dijelaskan dari konteks"
+      },
+      {
+        "kriteria": "Berdiskusi (T3)",
+        "perluBantuan": "Memotong atau diam saja",
+        "cukup": "Berbicara sesuai giliran",
+        "mahir": "Menanggapi dengan alasan dan mengajak orang lain berbicara"
+      },
+      {
+        "kriteria": "Menulis deskripsi (T4)",
+        "perluBantuan": "Hanya daftar benda",
+        "cukup": "Ada rincian, urutannya kadang melompat",
+        "mahir": "Rinciannya hidup, runtut, dan kalimatnya beragam"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 3 menyambung lagi kartu awalan dan kata dasar."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Rapat di meja makan",
+      "jenis": "bacaan",
+      "isi": "Setiap malam, Ibu orang terakhir yang duduk. Setelah semua selesai makan, Ibu masih mencuci piring. Bimo tidak pernah memikirkannya sampai suatu malam lampu padam.\n\n\"Bu, istirahat saja. Besok kan bisa,\" kata Bimo.\n\n\"Besok pagi piringnya mau dipakai lagi,\" jawab Ibu sambil meraba-raba mencari spons.\n\nBimo mengambil senter dan menerangi bak cuci. Baru saat itu ia melihat tumpukan piring, panci, dan gelas. Banyak sekali!\n\nMalam berikutnya Bimo meminta izin untuk memimpin rapat. Ayah, Ibu, Kak Sari, dan Bimo duduk mengelilingi meja makan. Bimo menulis semua pekerjaan rumah di selembar kertas. Ada sebelas!\n\n\"Tujuh di antaranya dikerjakan Ibu,\" kata Kak Sari pelan.\n\nMereka membagi ulang. Ayah memasak pada hari Sabtu dan Minggu. Kak Sari menyapu dan mengepel. Bimo mencuci piring sesudah makan malam. Mula-mula ia memecahkan satu gelas, tetapi tidak ada yang marah.\n\nSeminggu kemudian Ibu duduk minum teh bersama mereka sesudah makan malam. \"Tehnya enak,\" kata Ibu, \"karena diminum selagi hangat.\""
+    },
+    {
+      "judul": "Homonim, awalan me-, dan kalimat",
+      "jenis": "materi",
+      "isi": "Homonim adalah kata yang tulisan dan bunyinya sama, tetapi artinya berbeda. Contoh: \"Ayah memperbaiki genting\" berarti penutup atap. \"Keadaannya genting\" berarti gawat.\n\nPola SPOK: Bimo (S) mencuci (P) piring (O) sesudah makan malam (K).\n\nKalimat majemuk menggabungkan dua kalimat. Contoh: Ayah memasak dan Kak Sari menyapu. Bimo lelah, tetapi ia tetap tersenyum.\n\nHuruf awal k, p, s, dan t biasanya luluh setelah diberi awalan me-. Kata yang hanya satu suku kata mendapat menge-.",
+      "tabel": {
+        "kepala": [
+          "Kata dasar",
+          "Dengan awalan me-"
+        ],
+        "baris": [
+          [
+            "lipat",
+            "melipat"
+          ],
+          [
+            "buang",
+            "membuang"
+          ],
+          [
+            "pukul",
+            "memukul"
+          ],
+          [
+            "cuci",
+            "mencuci"
+          ],
+          [
+            "tulis",
+            "menulis"
+          ],
+          [
+            "antar",
+            "mengantar"
+          ],
+          [
+            "kupas",
+            "mengupas"
+          ],
+          [
+            "sapu",
+            "menyapu"
+          ],
+          [
+            "pel",
+            "mengepel"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Dapur di pagi hari",
+      "jenis": "bacaan",
+      "isi": "Dapur kami sempit, tetapi selalu terang pada pagi hari. Cahaya matahari masuk dari jendela kecil di atas bak cuci. Di sudut kiri, Ayah menumis bawang, sedangkan Ibu mengisi botol minum kami. Bau bawang goreng memenuhi ruangan. Terdengar bunyi sendok yang beradu dengan piring. Lantainya terasa dingin di telapak kakiku. Aku mengelap meja kayu yang permukaannya sudah licin, lalu menata empat piring di atasnya."
+    },
+    {
+      "judul": "LKPD 1: Sebelum dan sesudah rapat",
+      "jenis": "lkpd",
+      "isi": "1. Isi tabel dari bacaan. Tulis \"tidak disebutkan\" kalau tidak ada.\n2. Kejadian apa yang membuat Bimo sadar?\n3. Menurutmu, apakah pembagian barunya adil? Beri alasan.\n4. Tulis pesan cerita dengan satu kalimat.",
+      "tabel": {
+        "kepala": [
+          "Tokoh",
+          "Sebelum rapat",
+          "Sesudah rapat"
+        ],
+        "baris": [
+          [
+            "Ibu",
+            "",
+            ""
+          ],
+          [
+            "Ayah",
+            "",
+            ""
+          ],
+          [
+            "Kak Sari",
+            "",
+            ""
+          ],
+          [
+            "Bimo",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Ibu: mengerjakan tujuh dari sebelas pekerjaan, sesudahnya sempat minum teh, tugas barunya tidak disebutkan. Ayah: sebelumnya tidak disebutkan, sesudahnya memasak Sabtu dan Minggu. Kak Sari: sebelumnya tidak disebutkan, sesudahnya menyapu dan mengepel. Bimo: sebelumnya tidak disebutkan, sesudahnya mencuci piring sesudah makan malam.\n2. Lampu padam dan ia melihat tumpukan cucian saat menerangi bak cuci.\n3. Pendapat beragam dan harus disertai alasan.\n4. Contoh: pekerjaan rumah adalah tanggung jawab bersama."
+    },
+    {
+      "judul": "LKPD 2: Dari kata ke paragraf",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Beri awalan me- pada kata di dalam kurung.\n1. Kak Sari (sapu) halaman setiap pagi.\n2. Kami (tulis) daftar tugas di papan.\n3. Dodi (pel) lantai kelas.\n4. Ayah (kupas) bawang di dapur.\n5. Bimo (buang) sampah pada sore hari.\n\nBagian B. Pilih satu tempat yang kamu rawat. Isi tabel, lalu tulis paragraf deskripsi di ruang kerja.",
+      "tabel": {
+        "kepala": [
+          "Yang kuamati",
+          "Catatanku"
+        ],
+        "baris": [
+          [
+            "Yang terlihat",
+            ""
+          ],
+          [
+            "Yang terdengar",
+            ""
+          ],
+          [
+            "Yang tercium atau teraba",
+            ""
+          ],
+          [
+            "Yang kulakukan di sana",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. menyapu.\n2. menulis.\n3. mengepel.\n4. mengupas.\n5. membuang.\n\nBagian B beragam. Paragraf memuat rincian dari tabel dan urutannya jelas."
+    }
+  ],
+  "gambar": [],
+  "sumber": [
+    "Semua teks bacaan ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

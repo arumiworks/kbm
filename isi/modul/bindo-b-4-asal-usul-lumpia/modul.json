@@ -1,0 +1,17 @@
+{
+  "id": "bindo-b-4-asal-usul-lumpia",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-BIN-K4-07"
+  ],
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-26",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}

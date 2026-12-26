@@ -1,0 +1,584 @@
+{
+  "judul": "Bertanya tentang pencak silat",
+  "ringkasan": "Murid mencari ide pokok dalam teks tentang pencak silat, mewawancarai narasumber, lalu menulis laporan tentang kegiatan gerak di daerahnya.",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memahami ide pokok suatu informasi dari teks nonsastra berbentuk teks aural.\nMemahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.\nMenyajikan pendapat dengan pilihan kata dan sikap tubuh/gestur yang sesuai, menggunakan volume dan intonasi yang tepat sesuai konteks.\nMenceritakan kembali isi dan/atau informasi dari berbagai tipe teks yang dibaca, dipirsa, atau didengar.\nMenulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menemukan ide pokok pesan lisan serta ide pokok dan ide pendukung dalam teks informatif."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid berbicara dengan volume dan intonasi yang sesuai keadaan."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyusun pertanyaan, mewawancarai, dan melaporkan hasilnya."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menulis informasi tentang kegiatan gerak atau budaya di sekitarnya."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membedakan kalimat tanya dan kalimat berita.",
+      "Murid bisa mencatat kata kunci."
+    ],
+    "karakteristikMateri": "Ide pokok adalah hal utama yang dibahas satu paragraf. Ide pendukung menjelaskan ide pokok dengan contoh, alasan, atau rincian.",
+    "miskonsepsi": [
+      {
+        "keliru": "Ide pokok selalu ada di kalimat pertama.",
+        "luruskan": "Ide pokok bisa ada di awal atau di akhir. Tanyakan: \"Semua kalimat ini membahas apa?\""
+      },
+      {
+        "keliru": "Wawancara berarti membacakan daftar pertanyaan sampai habis.",
+        "luruskan": "Dengarkan jawabannya, lalu ajukan pertanyaan lanjutan."
+      }
+    ],
+    "asesmenAwal": [
+      "Bacakan tiga kalimat tentang satu permainan. Minta murid menyebut yang sedang dibahas.",
+      "Minta murid membuat dua pertanyaan untuk mengenal teman sebangku."
+    ],
+    "dimensi": [
+      "komunikasi",
+      "kewargaan",
+      "penalaran-kritis"
+    ],
+    "praktikPedagogis": "Belajar dari narasumber. Murid menyiapkan pertanyaan, mendengarkan, lalu menuliskan informasi dengan kata-katanya sendiri.",
+    "kemitraan": "Pelatih silat, penari, atlet, atau warga yang menguasai permainan tradisional diundang. Kalau tidak ada, warga sekolah menceritakan kegiatan gerak yang dikuasainya.",
+    "lingkungan": "Halaman atau ruang yang lapang untuk peragaan narasumber. Murid duduk di luar garis saat gerakan diperagakan.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Teks bacaan dan LKPD",
+      "Lembar catatan wawancara",
+      "Alas tulis",
+      "Kertas untuk majalah dinding"
+    ],
+    "lintasDisiplin": "PJOK: mengenal gerak dasar bersama guru PJOK. Seni: musik pengiring gerak."
+  },
+  "strategi": {
+    "pendekatan": [
+      "budaya-lokal",
+      "berbasis-proyek"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Narasumber hadir langsung, dan murid berlatih bertanya serta mendengarkan."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Peragaan nyata dan percakapan langsung sudah cukup. Video pendek bisa diputar di layar biasa kalau narasumber tidak ada."
+    },
+    "konteksLokal": {
+      "provinsi": "Sumatera Barat",
+      "budaya": "Silat, bagian dari tradisi pencak silat yang diakui UNESCO pada tahun 2019",
+      "kaitan": "Teks informatif tentang silat dipakai untuk mencari ide pokok. Narasumber setempat menjadi sumber wawancara dan laporan.",
+      "padanan": "Ganti dengan pencak dari Jawa, tari daerah, egrang, gasing, dayung, atau olahraga lain yang benar-benar ada di sekitar sekolahmu."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Pesan yang paling utama",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membacakan pengumuman pendek satu kali. Murid menulis satu hal yang paling penting.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Guru membacakan \"Pengumuman latihan\" dua kali. Murid mencatat kata kunci, lalu memisahkan ide pokok dari rinciannya.",
+          "dibantu": "Beri pertanyaan \"Apa, kapan, di mana?\" sebelum membaca ulang.",
+          "menantang": "Sampaikan lagi pengumuman itu dalam dua kalimat.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Pesan Lengkap. Murid menyampaikan pengumuman dengan suara yang sesuai untuk tiga keadaan: berbisik di perpustakaan, berbicara di kelas, dan memanggil di lapangan.",
+          "dibantu": "Berlatih dengan satu kalimat.",
+          "menantang": "Ubah intonasi supaya pengumuman terdengar mengajak.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kapan suara keras dibutuhkan dan kapan mengganggu.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Gerak yang menjaga",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menyebut kegiatan gerak yang ada di daerahnya dan yang mereka ketahui tentangnya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca teks per paragraf. Sesudah setiap paragraf, mereka menutup teks dan menyebut hal utama yang dibahas.",
+          "dibantu": "Pilih ide pokok dari dua kalimat.",
+          "menantang": "Jelaskan mengapa pilihan yang lain hanya ide pendukung.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 1 dan membandingkan ide pokok yang ditemukan. Mereka menunjuk kalimat yang mendukungnya.",
+          "dibantu": "Kerjakan paragraf pertama bersama.",
+          "menantang": "Tambahkan satu kalimat pendukung yang cocok untuk paragraf kedua.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis cara mencari ide pokok dengan kata-katanya sendiri.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Pertanyaan yang membuka cerita",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menjawab dua pertanyaan: \"Apakah Ibu suka olahraga?\" dan \"Bagaimana Ibu mulai suka olahraga?\" Murid membandingkan panjang jawabannya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membedakan pertanyaan yang dijawab ya atau tidak dan pertanyaan yang membuka cerita. Mereka memakai apa, siapa, kapan, di mana, mengapa, dan bagaimana.",
+          "dibantu": "Ubah satu pertanyaan tertutup bersama guru.",
+          "menantang": "Susun pertanyaan lanjutan dari satu jawaban.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyusun enam pertanyaan di LKPD 2, mengurutkannya, lalu berlatih wawancara dengan kelompok lain.",
+          "dibantu": "Pakai kata tanya yang sudah disediakan.",
+          "menantang": "Siapkan cara menanggapi kalau jawabannya sangat pendek.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memperbaiki satu pertanyaan yang jawabannya kurang berguna.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Bertemu narasumber",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelas mengulang tata cara: memberi salam, memperkenalkan diri, meminta izin mencatat, dan berterima kasih.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 25,
+          "kegiatan": "Murid menyimak cerita dan peragaan narasumber, lalu menulis kata kunci. Gerakan hanya ditirukan kalau dipimpin guru atau pelatih, tanpa saling menyentuh.",
+          "dibantu": "Bagi tugas: penanya, pencatat, dan pengingat waktu.",
+          "menantang": "Catat satu kutipan yang menarik dengan tepat.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Setiap kelompok mengajukan pertanyaannya dan satu pertanyaan lanjutan. Sesudahnya mereka mencocokkan catatan dan menandai yang masih perlu ditanyakan.",
+          "dibantu": "Ajukan satu pertanyaan bersama teman.",
+          "menantang": "Rangkum jawaban di depan narasumber untuk memastikan artinya benar.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 5,
+          "kegiatan": "Murid menulis jawaban yang paling tidak terduga.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas mengucapkan terima kasih kepada narasumber."
+        }
+      ]
+    },
+    {
+      "judul": "Dari catatan ke laporan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid memilih tiga informasi yang paling penting dari catatannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca contoh laporan, lalu menandai pembuka, isi, dan penutup. Setiap paragraf diperiksa ide pokoknya.",
+          "dibantu": "Beri urutan bagian laporan.",
+          "menantang": "Bandingkan kalimat langsung dan kalimat yang dirangkum.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid menulis laporan dua paragraf. Paragraf pertama mengenalkan kegiatan dan narasumbernya. Paragraf kedua menjelaskan satu hal menarik.",
+          "dibantu": "Lengkapi kerangka laporan.",
+          "menantang": "Tambahkan satu kutipan dengan tanda petik.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa apakah nama dan fakta sesuai dengan catatan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Draf disimpan."
+        }
+      ]
+    },
+    {
+      "judul": "Warta gerak",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok berlatih menyampaikan laporan dari belakang kelas supaya volumenya terdengar.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Pasangan memeriksa laporan: ide pokok jelas, ide pendukung cocok, dan ejaannya tepat.",
+          "dibantu": "Periksa satu paragraf.",
+          "menantang": "Sarankan judul yang lebih menarik.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Murid memperbaiki laporan, menempelkannya di majalah dinding, lalu menyampaikannya dalam satu menit. Setelah itu mereka mengerjakan soal nomor 4 dan 5.",
+          "dibantu": "Sampaikan dengan kartu kata kunci.",
+          "menantang": "Jawab satu pertanyaan dari pendengar.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal yang membuat pendengar memperhatikan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Satu salinan laporan diberikan kepada narasumber."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid menutup teks dan menyebut hal utama setiap paragraf.",
+      "Amati apakah pertanyaan lanjutan muncul dari jawaban narasumber."
+    ],
+    "observasi": [
+      "Mendengarkan narasumber sampai selesai",
+      "Mencatat kata kunci",
+      "Menyesuaikan volume suara",
+      "Menulis fakta sesuai catatan"
+    ],
+    "remedial": [
+      "Pilih ide pokok dari paragraf tiga kalimat.",
+      "Berlatih wawancara dengan teman memakai tiga pertanyaan."
+    ],
+    "pengayaan": [
+      "Wawancarai orang kedua tentang kegiatan yang sama dan bandingkan jawabannya.",
+      "Tulis pengantar satu paragraf untuk majalah dinding."
+    ],
+    "refleksiGuru": [
+      "Apakah narasumber dan peragaannya aman serta dihormati?",
+      "Apakah murid bertanya karena ingin tahu, atau hanya membaca daftar?"
+    ],
+    "refleksiMurid": [
+      "Pertanyaan mana yang membuka cerita terbaik?",
+      "Apa yang kuketahui sekarang tentang daerahku?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Pengumuman: \"Latihan silat hari Sabtu pindah ke balai desa karena lapangan becek. Datanglah pukul 07.00 dan bawalah air minum.\" Apa ide pokoknya? Tulis dua rinciannya.",
+        "kunci": "Ide pokok: latihan silat hari Sabtu pindah ke balai desa. Rinciannya: lapangan becek, datang pukul 07.00, dan membawa air minum. Dua rincian sudah cukup."
+      },
+      {
+        "tujuan": "T1",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Baca paragraf kedua \"Gerak yang menjaga\". Tulis ide pokok dan dua ide pendukungnya.",
+        "kunci": "Ide pokok: setiap daerah punya ciri silat sendiri. Ide pendukung: gerakan, musik, pakaian, dan alatnya berbeda, serta sebutan pencak lebih dikenal di Jawa dan silat di Sumatera Barat. Dua sudah cukup."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Ubah menjadi pertanyaan yang membuka cerita, lalu tulis satu pertanyaan lanjutan: \"Apakah latihan silat sulit?\"",
+        "kunci": "Contoh: \"Bagian latihan mana yang paling sulit, dan mengapa?\" Pertanyaan lanjutan: \"Bagaimana cara Bapak mengatasinya?\""
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Sampaikan laporanmu selama satu menit di depan kelas. Atur volume supaya terdengar sampai belakang, lalu beri tekanan pada informasi terpenting.",
+        "kunci": "Skor 1 untuk setiap hal: suara terdengar, ucapan jelas, intonasi sesuai, dan memandang pendengar. Murid yang punya hambatan bicara boleh memakai cara lain untuk menyampaikan."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Tulis satu paragraf informasi tentang kegiatan gerak atau budaya di daerahmu. Pakai satu ide pokok dan sedikitnya tiga ide pendukung.",
+        "kunci": "Skor 1 untuk ide pokok yang jelas, 3 untuk tiga ide pendukung yang sesuai, dan 1 untuk ejaan yang tepat."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menemukan ide pokok (T1)",
+        "perluBantuan": "Menyalin satu kalimat sembarang",
+        "cukup": "Menemukan ide pokok dengan bantuan",
+        "mahir": "Menjelaskan ide pokok dan ide pendukungnya"
+      },
+      {
+        "kriteria": "Berbicara (T2)",
+        "perluBantuan": "Suara belum terdengar",
+        "cukup": "Terdengar, tetapi intonasinya datar",
+        "mahir": "Volume dan intonasi sesuai keadaan"
+      },
+      {
+        "kriteria": "Wawancara (T3)",
+        "perluBantuan": "Membaca pertanyaan tanpa menanggapi",
+        "cukup": "Pertanyaannya jelas dan jawaban dicatat",
+        "mahir": "Mengajukan pertanyaan lanjutan dari jawaban"
+      },
+      {
+        "kriteria": "Menulis informasi (T4)",
+        "perluBantuan": "Informasi belum berurutan",
+        "cukup": "Ada ide pokok dan sebagian pendukung",
+        "mahir": "Ide pokok jelas dan semua pendukungnya cocok"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 berlatih dengan paragraf yang lebih pendek."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Gerak yang menjaga",
+      "jenis": "bacaan",
+      "isi": "Pencak silat adalah seni bela diri dari Indonesia yang tidak hanya melatih tubuh. Pesilat belajar mengendalikan diri, menghormati lawan, dan menjaga hubungan baik dengan orang lain. Mereka juga belajar melindungi diri tanpa sengaja mencelakai orang yang menyerang.\n\nSetiap daerah mempunyai ciri silat sendiri. Sebutan pencak lebih dikenal di Jawa, sedangkan sebutan silat lebih dikenal di Sumatera Barat. Gerakan, musik pengiring, pakaian, dan alatnya juga bisa berbeda.\n\nMusik mengiringi gerakan pesilat. Tubuh bergerak mengikuti iramanya. Karena itu, ada pesilat yang juga belajar lagu dan cara memainkan alat musik.\n\nGuru silat menyampaikan ilmu secara lisan. Murid mendengar nasihat, salam, dan pantun sambil berlatih. Dengan cara itu, ilmu lama sampai kepada anak-anak sekarang. Pada tahun 2019, UNESCO memasukkan tradisi pencak silat ke dalam daftar warisan budaya takbenda."
+    },
+    {
+      "judul": "Mencari ide pokok",
+      "jenis": "materi",
+      "isi": "Ide pokok adalah hal utama yang dibahas satu paragraf. Ide pendukung menjelaskan ide pokok.\n\nContoh: \"Egrang melatih keseimbangan. Pemainnya berdiri di atas dua bambu. Mereka harus menjaga tubuh supaya tidak jatuh.\"\n\nIde pokoknya: egrang melatih keseimbangan. Dua kalimat berikutnya adalah pendukung.\n\nUntuk memeriksa, hapus satu kalimat. Kalau paragraf kehilangan arah, kalimat itu mungkin memuat ide pokok."
+    },
+    {
+      "judul": "Contoh laporan: Bertemu Bu Ayu",
+      "jenis": "bacaan",
+      "isi": "Tokoh dalam contoh ini adalah tokoh cerita.\n\nHari Rabu, kelas kami mewawancarai Bu Ayu, seorang pelatih tari. Ia mulai menari sejak kelas dua. Sekarang ia melatih dua puluh anak di balai desa setiap Sabtu sore.\n\nBagian tersulit menurut Bu Ayu adalah mendengarkan musik sambil mengingat gerakan. \"Kalau lupa, dengarkan musiknya, jangan melihat kaki temanmu,\" katanya. Dari Bu Ayu kami belajar bahwa menari juga melatih pendengaran."
+    },
+    {
+      "judul": "LKPD 1: Ide pokok dan pendukung",
+      "jenis": "lkpd",
+      "isi": "Baca \"Gerak yang menjaga\".\n1. Isi tabelnya.\n2. Di paragraf mana ide pokoknya tidak langsung terlihat? Jelaskan.\n3. Mengapa ada pesilat yang belajar alat musik?\n4. Buat satu pertanyaan yang belum dijawab teks.",
+      "tabel": {
+        "kepala": [
+          "Paragraf",
+          "Ide pokok",
+          "Satu ide pendukung"
+        ],
+        "baris": [
+          [
+            "1",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "",
+            ""
+          ],
+          [
+            "4",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Paragraf 1: pencak silat tidak hanya melatih tubuh, misalnya melatih pengendalian diri. Paragraf 2: setiap daerah punya ciri sendiri, misalnya sebutan yang berbeda. Paragraf 3: musik mengiringi gerakan, misalnya tubuh mengikuti irama. Paragraf 4: ilmu silat diteruskan secara lisan, misalnya lewat nasihat dan pantun.\n2. Jawaban beragam. Contoh: paragraf 4, karena ada juga informasi tentang UNESCO.\n3. Karena gerakannya mengikuti musik.\n4. Pertanyaan beragam dan belum terjawab dalam teks."
+    },
+    {
+      "judul": "LKPD 2: Lembar wawancara",
+      "jenis": "lkpd",
+      "isi": "Nama narasumber:\nKegiatan yang dikuasai:\n\n1. Tulis enam pertanyaan dan urutkan.\n2. Tulis jawaban dengan kata kunci.\n3. Tulis satu pertanyaan lanjutan sesudah mendengar jawaban.\n4. Lingkari tiga jawaban yang akan masuk ke laporan.",
+      "tabel": {
+        "kepala": [
+          "Kata tanya",
+          "Pertanyaanku",
+          "Kata kunci jawaban"
+        ],
+        "baris": [
+          [
+            "Apa",
+            "",
+            ""
+          ],
+          [
+            "Siapa",
+            "",
+            ""
+          ],
+          [
+            "Kapan",
+            "",
+            ""
+          ],
+          [
+            "Di mana",
+            "",
+            ""
+          ],
+          [
+            "Mengapa",
+            "",
+            ""
+          ],
+          [
+            "Bagaimana",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Jawaban mengikuti narasumber. Periksa: pertanyaannya jelas, sedikitnya empat pertanyaan membuka cerita, catatan sesuai dengan jawaban, dan ada satu pertanyaan lanjutan."
+    },
+    {
+      "judul": "Teks simakan: Pengumuman latihan",
+      "jenis": "materi",
+      "isi": "Dibacakan guru dua kali.\n\nSelamat pagi, teman-teman. Pekan ini sekolah kita membuka latihan gerak untuk murid kelas empat. Latihannya setiap hari Rabu pukul 15.00 di halaman belakang. Pakailah baju olahraga dan bawalah air minum. Yang sedang sakit boleh datang untuk melihat. Pendaftaran dibuka sampai hari Selasa di meja Pak Jefri. Ajaklah temanmu. Terima kasih.\n\nIde pokok: sekolah membuka latihan gerak untuk kelas empat."
+    }
+  ],
+  "gambar": [],
+  "sumber": [
+    "Semua teks bacaan ditulis untuk repositori ini. Belum ditinjau guru.",
+    "Informasi pencak silat: UNESCO, Traditions of Pencak Silat, Representative List of the Intangible Cultural Heritage of Humanity, 2019"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

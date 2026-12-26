@@ -1,0 +1,584 @@
+{
+  "judul": "Kabar sehat: fakta atau pendapat?",
+  "ringkasan": "Murid menyimak dan membaca informasi kesehatan, memisahkan fakta dari pendapat, lalu membuat poster kabar sehat untuk sekolah.",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memahami ide pokok suatu informasi dari teks nonsastra berbentuk teks aural.\nMemahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.\nMenceritakan kembali isi dan/atau informasi dari berbagai tipe teks yang dibaca, dipirsa, atau didengar.\nMenulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam.\nMenggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan pesan dan informasi kesehatan dari teks lisan dan tulis."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menemukan ide pokok dan ide pendukung dalam teks informatif dan cerita."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menceritakan kembali informasi yang dibaca atau didengar."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menulis informasi kesehatan dengan membedakan fakta dan opini serta memakai ejaan yang tepat."
+      }
+    ],
+    "prasyarat": [
+      "Murid pernah mencari ide pokok sebuah paragraf.",
+      "Murid mengenal kebiasaan menjaga kebersihan."
+    ],
+    "karakteristikMateri": "Fakta bisa diperiksa kebenarannya. Opini adalah pendapat seseorang dan bisa berbeda. Sebuah kalimat yang salah bukan otomatis opini, karena kebenarannya tetap bisa diperiksa.",
+    "miskonsepsi": [
+      {
+        "keliru": "Fakta adalah kalimat yang kita setujui.",
+        "luruskan": "Fakta bisa diperiksa, walaupun kita tidak menyukainya. Opini bergantung pada pendapat seseorang."
+      },
+      {
+        "keliru": "Semua kabar yang memuat angka pasti benar.",
+        "luruskan": "Angka juga perlu diperiksa sumbernya. Tanyakan siapa yang menulis dan dari mana datanya."
+      }
+    ],
+    "asesmenAwal": [
+      "Bacakan dua kalimat: \"Air mendidih menghasilkan uap\" dan \"Teh lebih enak daripada susu\". Tanyakan mana yang bisa diperiksa.",
+      "Minta murid menyebut satu kebiasaan sehat dan manfaat yang mereka ketahui."
+    ],
+    "dimensi": [
+      "kesehatan",
+      "penalaran-kritis",
+      "komunikasi"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah. Murid memeriksa kabar kesehatan sebelum meneruskannya kepada orang lain.",
+    "kemitraan": "Petugas puskesmas atau guru UKS membantu memeriksa isi poster. Bahan rujukan resmi bisa dicetak guru.",
+    "lingkungan": "Kelas yang tidak membandingkan tubuh, berat badan, penyakit, atau bekal murid.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Teks bacaan dan LKPD",
+      "Kartu pernyataan",
+      "Sabun, air mengalir, dan lap bersih atau tisu",
+      "Kertas untuk poster"
+    ],
+    "lintasDisiplin": "PJOK: kebiasaan hidup bersih. IPAS: menjaga tubuh."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-masalah"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Pernyataan dipilah dengan kartu, dan guru menyediakan sumber cetak yang sudah diperiksa."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Kartu dan poster bisa dipegang serta diperbaiki bersama kelompok."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Pesan dari Bu Mantri",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid memperagakan cara mencuci tangan yang biasa dilakukan. Belum ada yang dinilai.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Guru membacakan \"Pesan dari puskesmas\" dua kali. Murid mencatat ide pokok dan tiga waktu penting untuk mencuci tangan.",
+          "dibantu": "Dengarkan sambil menandai gambar.",
+          "menantang": "Bedakan pesan utama dan alasannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan menceritakan kembali pesan itu kepada pasangan lain, lalu mempraktikkan cuci tangan dengan sabun dan air mengalir. Lantai yang basah segera dikeringkan.",
+          "dibantu": "Pakai tiga gambar sebagai pengingat.",
+          "menantang": "Sampaikan pesan yang sama untuk adik kelas.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis informasi yang hampir terlupa saat bercerita.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Malam tanpa kantuk",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak akibat tidur terlalu larut bagi tokoh dalam cerita.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Kiper yang mengantuk\" dan \"Tidur bekerja untukmu\". Mereka mencari ide pokok paragraf dan pesan cerita.",
+          "dibantu": "Pilih ide pokok dari dua kalimat.",
+          "menantang": "Jelaskan informasi yang sama dalam dua bentuk teks.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 1 dan membandingkan informasi dari cerita serta teks informatif.",
+          "dibantu": "Kerjakan satu paragraf bersama.",
+          "menantang": "Tulis ide pendukung lain yang ada sumbernya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis bentuk teks yang lebih mudah diingatnya dan alasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Bisa diperiksa?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membacakan empat kalimat. Murid mengangkat tangan kalau kalimatnya bisa diperiksa.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok memilah kartu menjadi fakta, opini, dan perlu diperiksa. Mereka menulis cara memeriksanya: melihat, mengukur, bertanya kepada ahli, atau membaca sumber.",
+          "dibantu": "Cari kata seperti paling enak dan menurutku.",
+          "menantang": "Buat kalimat yang salah, tetapi tetap bisa diperiksa.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2 bagian A, lalu memperbaiki satu kabar yang tidak menyebut sumbernya.",
+          "dibantu": "Kerjakan empat kalimat pertama.",
+          "menantang": "Tulis pertanyaan untuk pembuat kabar itu.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid melengkapi: \"Dulu aku mengira fakta adalah ... Sekarang ...\".",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Kabar berantai",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Satu kabar kesehatan dibisikkan sampai orang terakhir. Kelas membandingkan kabar awal dan akhir.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membahas mengapa informasi berubah. Mereka berlatih menceritakan kembali dengan urutan: sumber, ide pokok, dua informasi penting.",
+          "dibantu": "Pakai kartu urutan.",
+          "menantang": "Sebutkan bagian yang belum pasti.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Setiap murid membaca satu kabar, lalu menceritakannya tanpa membaca. Pendengar memeriksa apakah faktanya tetap sama.",
+          "dibantu": "Ceritakan dengan tiga kalimat.",
+          "menantang": "Jawab pertanyaan dan akui kalau belum tahu.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis cara menjaga informasi supaya tidak berubah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Poster kabar sehat",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan dua judul poster: \"Harus begini!\" dan \"Cuci tangan sebelum makan\".",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid menentukan pembaca, satu pesan utama, dua fakta, dan sumbernya. Mereka memeriksa ejaan, kata baku, dan tanda baca.",
+          "dibantu": "Pilih fakta dari bacaan.",
+          "menantang": "Jelaskan alasan memilih kata untuk pembacanya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menulis isi poster di LKPD 2 bagian B, memeriksanya dengan daftar, lalu membuat posternya.",
+          "dibantu": "Bagi tugas penulis, pemeriksa, dan penggambar.",
+          "menantang": "Tambahkan satu opini yang diberi tanda jelas sebagai pendapat.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Kelompok menulis satu kalimat yang dihapus karena belum bisa diperiksa.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Poster disimpan untuk diperiksa guru atau petugas kesehatan."
+        }
+      ]
+    },
+    {
+      "judul": "Kabar yang bisa dipercaya",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok menunjukkan sumber setiap fakta pada posternya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid memperbaiki poster dari saran kelompok lain. Mereka memeriksa: fakta benar, opini ditandai, pesan jelas, dan ejaan tepat.",
+          "dibantu": "Periksa satu bagian.",
+          "menantang": "Beri saran untuk judul dan urutan informasi.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok menjelaskan posternya kepada pengunjung selama satu menit. Setelah itu, murid mengerjakan soal nomor 5 secara mandiri.",
+          "dibantu": "Jelaskan satu fakta dengan gambar.",
+          "menantang": "Tanggapi pertanyaan dengan menunjuk sumber.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu kebiasaan yang ingin dijaga tanpa membandingkan diri dengan teman.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Poster yang sudah diperiksa dipasang di sekolah."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan \"Bagaimana kita memeriksanya?\" saat murid menyebut fakta.",
+      "Dengarkan bagian yang hilang atau berubah saat murid bercerita."
+    ],
+    "observasi": [
+      "Mencari sumber",
+      "Memakai kata \"menurutku\" untuk pendapat",
+      "Menceritakan informasi tanpa mengubahnya",
+      "Berbicara tentang tubuh dengan hormat"
+    ],
+    "remedial": [
+      "Pilah enam kartu yang dekat dengan kehidupan murid.",
+      "Cari ide pokok dari paragraf tiga kalimat."
+    ],
+    "pengayaan": [
+      "Periksa satu kabar kesehatan bersama guru memakai dua sumber resmi.",
+      "Tulis tanya jawab untuk pembaca poster."
+    ],
+    "refleksiGuru": [
+      "Apakah kegiatan ini menjaga perasaan murid yang sakit atau punya keadaan khusus?",
+      "Apakah murid memeriksa sumber, atau hanya percaya kepada guru?"
+    ],
+    "refleksiMurid": [
+      "Kabar apa yang dulu langsung kupercaya?",
+      "Bagaimana caraku memeriksa kabar?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Dari \"Pesan dari puskesmas\", tulis pesan utamanya dan tiga waktu penting untuk mencuci tangan.",
+        "kunci": "Pesan utamanya: cuci tangan dengan sabun dan air mengalir pada waktu yang tepat. Waktunya: sebelum makan, setelah buang air besar, sebelum menyiapkan makanan, dan setelah menyentuh hewan. Tiga waktu sudah cukup."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Tulis ide pokok paragraf pertama \"Tidur bekerja untukmu\" dan dua ide pendukungnya.",
+        "kunci": "Ide pokok: anak membutuhkan tidur yang cukup. Pendukung: anak berumur 6 sampai 12 tahun disarankan tidur 9 sampai 12 jam sehari, dan kurang tidur bisa membuat sulit memperhatikan pelajaran."
+      },
+      {
+        "tujuan": "T4",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis fakta atau opini. a. Sabun wangi melati paling enak baunya. b. Anak umur 6 sampai 12 tahun disarankan tidur 9 sampai 12 jam sehari. c. Bermain di pagi hari lebih seru. d. Puskesmas adalah tempat layanan kesehatan.",
+        "kunci": "a. Opini. b. Fakta, karena anjuran itu bisa diperiksa di sumbernya. c. Opini. d. Fakta."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Ceritakan kembali \"Kiper yang mengantuk\" dalam tiga kalimat tanpa menyalin.",
+        "kunci": "Memuat: Ucup tidur larut karena menonton, ia mengantuk saat bertanding, lalu ia mengubah waktu tidurnya. Skor 1 untuk setiap bagian."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Tulis kabar sehat satu paragraf untuk teman sekolahmu. Pakai dua fakta, sebutkan sumbernya, dan tulis satu opini yang jelas sebagai pendapatmu.",
+        "kunci": "Skor 2 untuk dua fakta yang benar, 1 untuk sumber, 1 untuk opini yang ditandai, dan 1 untuk ejaan yang tepat."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Memahami informasi (T1)",
+        "perluBantuan": "Menyebut satu informasi",
+        "cukup": "Menyebut pesan dan beberapa informasi",
+        "mahir": "Menjelaskan pesan beserta alasannya"
+      },
+      {
+        "kriteria": "Ide pokok (T2)",
+        "perluBantuan": "Memilih rincian sebagai ide pokok",
+        "cukup": "Menemukan ide pokok dengan bantuan",
+        "mahir": "Menemukan ide pokok dan ide pendukungnya"
+      },
+      {
+        "kriteria": "Menceritakan kembali (T3)",
+        "perluBantuan": "Isinya berubah",
+        "cukup": "Isinya tepat, tetapi belum lengkap",
+        "mahir": "Tepat, urut, dan memakai kata sendiri"
+      },
+      {
+        "kriteria": "Menulis kabar (T4)",
+        "perluBantuan": "Fakta dan opini tercampur",
+        "cukup": "Fakta dan opini dipisahkan",
+        "mahir": "Fakta punya sumber, opini jelas, dan ejaannya tepat"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 3 memilah lagi kartu dengan pertanyaan \"Bisakah ini diperiksa?\"."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Kiper yang mengantuk",
+      "jenis": "bacaan",
+      "isi": "Ucup kiper terbaik di kelasnya. Sayangnya, malam sebelum bertanding ia menonton cuplikan pertandingan. Satu cuplikan lagi. Lalu satu lagi.\n\nPagi harinya, langkah Ucup terasa berat. Bola pertama datang pelan. Ucup melihatnya, tetapi tangannya terlambat bergerak. Gol!\n\n\"Kamu sakit?\" tanya Bayu.\n\n\"Mengantuk,\" jawab Ucup sambil menguap.\n\nMereka kalah satu gol. Tidak ada yang memarahinya. Pak Guru hanya bertanya, \"Kapan pertandingan berikutnya dimulai?\"\n\n\"Sabtu pagi,\" kata Ucup. Ia berpikir sebentar. \"Bukan, Pak. Dimulai Jumat malam, saat aku tidur.\"\n\nSabtu itu, bola pertama datang sangat kencang. Kali ini Ucup sudah melompat."
+    },
+    {
+      "judul": "Tidur bekerja untukmu",
+      "jenis": "bacaan",
+      "isi": "Anak membutuhkan tidur yang cukup. Anak berumur 6 sampai 12 tahun disarankan tidur 9 sampai 12 jam dalam sehari. Anak yang kurang tidur bisa sulit memperhatikan pelajaran.\n\nKebiasaan kecil bisa membantu. Tidurlah dan bangunlah pada waktu yang kurang lebih sama setiap hari. Matikan layar sebelum tidur. Buat kamar tenang dan redup kalau bisa.\n\nKeadaan setiap rumah berbeda. Ada yang kamarnya ramai atau harus bangun sangat pagi. Kalau kamu sering sulit tidur, ceritakan kepada orang dewasa yang kamu percaya."
+    },
+    {
+      "judul": "Fakta, opini, dan sumber",
+      "jenis": "materi",
+      "isi": "Fakta bisa diperiksa. Contoh: Puskesmas kami buka pada hari Senin.\n\nOpini adalah pendapat. Contoh: Puskesmas kami paling nyaman.\n\nKalimat \"Semua anak tidur 12 jam setiap malam\" bukan opini. Kalimat itu bisa diperiksa, dan ternyata salah.\n\nUntuk memeriksa kabar, tanyakan: Siapa yang menulis? Dari mana informasinya? Apakah sumber lain mengatakan hal yang sama?",
+      "tabel": {
+        "kepala": [
+          "Kata tidak baku",
+          "Kata baku"
+        ],
+        "baris": [
+          [
+            "apotik",
+            "apotek"
+          ],
+          [
+            "resiko",
+            "risiko"
+          ],
+          [
+            "nafas",
+            "napas"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "LKPD 1: Dua teks tentang tidur",
+      "jenis": "lkpd",
+      "isi": "1. Tulis ide pokok paragraf kedua \"Tidur bekerja untukmu\".\n2. Tulis dua ide pendukungnya.\n3. Apa pesan cerita \"Kiper yang mengantuk\"?\n4. Apa maksud Ucup saat berkata pertandingannya dimulai Jumat malam?\n5. Bandingkan kedua teks dalam tabel.",
+      "tabel": {
+        "kepala": [
+          "Yang dibandingkan",
+          "Kiper yang mengantuk",
+          "Tidur bekerja untukmu"
+        ],
+        "baris": [
+          [
+            "Bentuk teks",
+            "",
+            ""
+          ],
+          [
+            "Cara menyampaikan informasi",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Kebiasaan kecil bisa membantu tidur.\n2. Contoh: tidur pada waktu yang sama dan mematikan layar sebelum tidur.\n3. Contoh: tidur cukup membantu kita siap beraktivitas.\n4. Persiapannya dimulai dengan tidur cukup pada malam sebelumnya.\n5. Yang pertama cerita, menyampaikan lewat tokoh dan kejadian. Yang kedua teks informatif, menyampaikan langsung dengan penjelasan."
+    },
+    {
+      "judul": "LKPD 2: Periksa dan tulis",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Tulis fakta, opini, atau perlu diperiksa. Tulis juga caramu memeriksanya.\n\nBagian B. Rancang isi poster: judul, satu pesan utama, dua fakta, sumber, dan ajakan yang santun. Periksa kata bakunya.",
+      "tabel": {
+        "kepala": [
+          "Kalimat",
+          "Jenis",
+          "Cara memeriksa"
+        ],
+        "baris": [
+          [
+            "Air di gelas ini 200 mililiter.",
+            "",
+            ""
+          ],
+          [
+            "Olahraga paling seru adalah renang.",
+            "",
+            ""
+          ],
+          [
+            "Minuman ini menyembuhkan semua penyakit.",
+            "",
+            ""
+          ],
+          [
+            "Menurutku, bekal kemarin enak.",
+            "",
+            ""
+          ],
+          [
+            "Sabun dipakai untuk mencuci tangan.",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Air di gelas: bisa diperiksa dengan gelas ukur, jadi fakta kalau ukurannya benar.\n2. Renang paling seru: opini.\n3. Minuman menyembuhkan semua penyakit: perlu diperiksa. Tanyakan kepada tenaga kesehatan. Klaim \"semua\" patut dicurigai.\n4. Bekal enak: opini.\n5. Sabun untuk mencuci tangan: fakta, bisa diamati.\n\nBagian B beragam. Faktanya harus punya sumber."
+    },
+    {
+      "judul": "Teks simakan: Pesan dari puskesmas",
+      "jenis": "materi",
+      "isi": "Dibacakan guru dua kali.\n\nSelamat pagi, anak-anak. Tangan yang tampak bersih belum tentu bebas kuman. Karena itu, cucilah tangan dengan sabun dan air mengalir pada waktu yang tepat.\n\nLakukan sebelum makan dan setelah buang air besar. Lakukan juga sebelum menyiapkan makanan dan setelah menyentuh hewan. Kebiasaan sederhana ini membantu mencegah diare dan penyakit pernapasan.\n\nBasahi tangan, pakai sabun, gosok semua bagian, bilas, lalu keringkan. Ingat, sela jari dan kuku juga perlu digosok. Terima kasih."
+    }
+  ],
+  "gambar": [],
+  "sumber": [
+    "Semua teks bacaan ditulis untuk repositori ini. Belum ditinjau guru.",
+    "Waktu penting mencuci tangan dan manfaatnya: Kementerian Kesehatan, Biasakan Cuci Tangan Pakai Sabun pada 5 Waktu Kritis",
+    "Lama tidur anak: Centers for Disease Control and Prevention, Sleep and Health"
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

@@ -1,0 +1,621 @@
+{
+  "judul": "Surat tentang tumbuh besar",
+  "ringkasan": "Murid menyimak dan membaca cerita tentang anak yang mulai mandiri, lalu menulis surat dengan tulisan tegak bersambung.",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memahami isi teks sastra berbentuk teks aural.\nMembaca kata-kata baru dengan fasih dari bacaan dan/atau tayangan yang dipirsa.\nMemahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.\nMenceritakan kembali isi dan/atau informasi dari berbagai tipe teks yang dibaca, dipirsa, atau didengar.\nMenulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam.\nMenggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan informasi penting dari cerita yang dibacakan."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid membedakan kalimat transitif dan intransitif serta memakai tanda baca dengan tepat."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menjelaskan makna denotatif kosakata baru dan memakainya dalam kalimat."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menulis surat sederhana dengan tulisan tegak bersambung."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membaca teks pendek dengan lancar.",
+      "Murid mengenal bentuk huruf tegak bersambung."
+    ],
+    "karakteristikMateri": "Kalimat transitif membutuhkan objek, sedangkan kalimat intransitif sudah lengkap tanpa objek. Surat pribadi punya tempat dan tanggal, salam pembuka, isi, salam penutup, dan nama pengirim.",
+    "miskonsepsi": [
+      {
+        "keliru": "Setiap kalimat yang panjang adalah kalimat transitif.",
+        "luruskan": "Panjang kalimat tidak menentukan. \"Rani berangkat ke sekolah pagi-pagi\" panjang, tetapi tidak punya objek."
+      },
+      {
+        "keliru": "Kata sesudah kata kerja selalu objek.",
+        "luruskan": "Tanyakan \"apa?\" atau \"siapa?\" sesudah kata kerjanya. Pada \"Rani tidur di kamar\", bagian \"di kamar\" menunjukkan tempat."
+      }
+    ],
+    "asesmenAwal": [
+      "Bacakan dua kalimat, lalu minta murid menyebut siapa yang melakukan sesuatu dan apa yang dilakukannya.",
+      "Minta murid menyalin satu kalimat pendek dengan tulisan tegak bersambung."
+    ],
+    "dimensi": [
+      "kemandirian",
+      "komunikasi",
+      "kreativitas"
+    ],
+    "praktikPedagogis": "Belajar lewat cerita dan menulis untuk pembaca yang nyata. Setiap keterampilan dipakai untuk menyiapkan surat.",
+    "kemitraan": "Penerima surat adalah orang dewasa yang dipilih murid, misalnya anggota keluarga atau guru lamanya. Kalau tidak bisa dikirim, surat dibacakan atau disimpan dalam kotak surat kelas.",
+    "lingkungan": "Tempat duduk melingkar saat menyimak. Contoh surat ditempel di dinding selama enam pertemuan.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Teks cerita dan LKPD",
+      "Kertas bergaris untuk tegak bersambung",
+      "Kartu kata dan kartu kalimat",
+      "Amplop buatan sendiri dari kertas bekas"
+    ],
+    "lintasDisiplin": "Pendidikan Pancasila: bertanggung jawab atas tugas sendiri."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-proyek"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Menulis tegak bersambung membutuhkan pensil dan kertas, dan surat dibaca orang yang nyata."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Contoh huruf bisa ditulis langsung di papan tulis, dan murid berlatih di kertasnya sendiri."
+    },
+    "riset": [
+      {
+        "id": "mading-menulis-narasi-2026",
+        "dipakaiUntuk": "Memajang tulisan murid supaya punya pembaca nyata."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Kunci di tangan Damar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menunjukkan dengan tangan tinggi badannya dulu dan sekarang, lalu menyebut satu hal yang dulu belum bisa dilakukan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Guru membacakan \"Kunci di tangan Damar\" dua kali. Pada bacaan pertama murid menyimak tanpa menulis. Pada bacaan kedua mereka mencatat siapa, di mana, masalahnya, dan akhirnya.",
+          "dibantu": "Bacakan per bagian dan berhenti sebentar.",
+          "menantang": "Catat satu kalimat yang menunjukkan perasaan Damar.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengerjakan LKPD 1, lalu menceritakan kembali cerita itu bergantian. Satu orang memulai, temannya melanjutkan.",
+          "dibantu": "Beri empat kata kunci sebagai urutan cerita.",
+          "menantang": "Ceritakan dari sudut pandang Bu Tuti.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal yang membuatnya lebih mudah menyimak.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1 dari ingatan dan catatannya."
+        }
+      ]
+    },
+    {
+      "judul": "Sepatu yang tidak muat lagi",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak isi bacaan dari judulnya. Tiga dugaan ditulis di papan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca dalam hati, lalu bergantian membaca nyaring per paragraf. Mereka menandai kata baru dan menduga artinya dari kalimat di sekitarnya.",
+          "dibantu": "Baca bersama guru dan tandai tiga kata saja.",
+          "menantang": "Cari dua kalimat yang mendukung dugaan arti kata.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mencocokkan dugaan arti dengan kamus atau daftar kata di \"Kata dan kalimat\". Setiap murid memakai dua kata baru dalam kalimat tentang dirinya.",
+          "dibantu": "Pakai kerangka: \"Aku ... karena ...\".",
+          "menantang": "Tulis dua kalimat yang saling menyambung dengan kata baru.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan dugaan awal dengan isi bacaan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3 dengan membuka bacaan."
+        }
+      ]
+    },
+    {
+      "judul": "Perlu objek atau tidak?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menulis \"Rani membuka\". Murid membahas mengapa kalimat itu terasa belum selesai.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid memilah kartu kalimat menjadi dua kelompok dengan pertanyaan \"apa?\" sesudah kata kerja. Mereka lalu menamai kelompok itu transitif dan intransitif.",
+          "dibantu": "Peragakan kalimatnya sebelum memilah.",
+          "menantang": "Ubah satu kalimat intransitif menjadi kalimat transitif dengan kata kerja lain.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2 bagian A dan B, termasuk membetulkan tanda baca. Pasangan memeriksa jawaban dengan membaca kalimatnya keras-keras.",
+          "dibantu": "Kerjakan empat kalimat pertama bersama.",
+          "menantang": "Tulis percakapan dua baris dengan tanda petik.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis cara mengenali kalimat transitif dengan kata-katanya sendiri.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Bagian-bagian surat",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid membaca surat Rani untuk Nenek dan menebak hubungan pengirim dan penerimanya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid mencocokkan lima bagian surat dengan contohnya. Mereka membandingkan surat dengan pesan singkat di ponsel: apa yang sama dan apa yang berbeda.",
+          "dibantu": "Beri label bagian surat untuk ditempel.",
+          "menantang": "Jelaskan mengapa salam untuk Nenek berbeda dengan salam untuk teman.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid memilih penerima dan membuat rencana isi: kabar, satu hal yang sekarang sudah bisa dilakukan, dan satu pertanyaan. Mereka menceritakan rencana itu kepada pasangan.",
+          "dibantu": "Isi rencana dengan kata kunci.",
+          "menantang": "Tambahkan satu kejadian kecil yang lucu atau mengharukan.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memilih bagian rencana yang paling ingin diceritakan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Rencana surat disimpan di map kelas."
+        }
+      ]
+    },
+    {
+      "judul": "Tulisan yang bersambung",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Murid menggerakkan jari di udara mengikuti sambungan huruf pada kata \"rumah\".",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid mengamati tinggi huruf pada kertas bergaris, lalu berlatih menyambung kata yang akan dipakai dalam suratnya. Mereka memeriksa jarak antarkata.",
+          "dibantu": "Tebalkan contoh sebelum menulis sendiri.",
+          "menantang": "Bandingkan dua sambungan huruf dan pilih yang lebih mudah dibaca.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Murid menulis draf surat, membacanya pelan, lalu memperbaiki isi dan tanda baca sebelum menyalinnya dengan tulisan tegak bersambung.",
+          "dibantu": "Salin tiga kalimat terpenting dengan tegak bersambung. Sisanya boleh huruf lepas.",
+          "menantang": "Pakai sedikitnya dua kalimat transitif dan dua kalimat intransitif.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 5,
+          "kegiatan": "Murid melingkari kata yang paling rapi dan kata yang ingin ditulis ulang.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid mengembalikan alat tulis dan menyimpan surat."
+        }
+      ]
+    },
+    {
+      "judul": "Surat siap dikirim",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menukar surat dengan pasangan. Hanya bagian yang boleh dibaca orang lain yang diperlihatkan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Pasangan memeriksa kelengkapan surat dengan daftar lima bagian dan memberi satu pujian serta satu saran.",
+          "dibantu": "Periksa salam dan nama pengirim dulu.",
+          "menantang": "Beri saran pada urutan kalimat.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Murid memperbaiki surat, membuat amplop, lalu mengerjakan soal nomor 4 dan 5 secara mandiri.",
+          "dibantu": "Tulis ulang satu bagian saja.",
+          "menantang": "Tulis surat balasan yang mungkin diterima.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu kemampuan baru yang membuatnya merasa sudah besar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Surat dimasukkan ke kotak surat kelas atau dibawa pulang."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan \"siapa, di mana, masalahnya apa?\" sesudah cerita dibacakan.",
+      "Minta murid menunjuk objek sebelum menyebut transitif."
+    ],
+    "observasi": [
+      "Menyimak tanpa memotong",
+      "Mencari arti kata dari kalimat di sekitarnya",
+      "Memeriksa tulisan sebelum menyalin",
+      "Menghargai cerita pribadi teman"
+    ],
+    "remedial": [
+      "Bacakan ulang satu bagian cerita dan minta murid menggambar kejadiannya.",
+      "Berlatih menyambung tiga kata pendek pada kertas bergaris."
+    ],
+    "pengayaan": [
+      "Tulis surat dari sudut pandang sepatu Rani.",
+      "Kumpulkan lima kalimat transitif dari buku cerita dan tandai objeknya."
+    ],
+    "refleksiGuru": [
+      "Apakah murid menulis untuk pembacanya, atau hanya memenuhi tugas?",
+      "Siapa yang membutuhkan lebih banyak waktu untuk tegak bersambung?"
+    ],
+    "refleksiMurid": [
+      "Bagian surat mana yang paling kusukai?",
+      "Hal apa yang ingin bisa kulakukan sendiri tahun ini?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Dari cerita \"Kunci di tangan Damar\", tulis masalah yang dihadapi Damar dan dua hal yang ia lakukan untuk menyelesaikannya.",
+        "kunci": "Masalahnya: kunci rumah tidak ada di saku Damar. Ia mengingat jalan yang dilaluinya, bertanya kepada Bu Tuti di warung, lalu menemukan kuncinya. Dua tindakan yang benar sudah cukup."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis transitif atau intransitif. a. Rani membersihkan sepatu. b. Adik tertawa. c. Ayah memperbaiki pagar. d. Kami berangkat ke sekolah.",
+        "kunci": "a. Transitif, objeknya sepatu. b. Intransitif. c. Transitif, objeknya pagar. d. Intransitif, \"ke sekolah\" menunjukkan tempat."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Apa arti kata \"menyisihkan\" pada kalimat \"Rani menyisihkan sepatu yang masih bagus\"? Buat satu kalimat lain dengan kata itu.",
+        "kunci": "Artinya memisahkan dari yang lain. Contoh kalimat: Ibu menyisihkan nasi untuk Ayah. Kalimat lain benar kalau artinya cocok."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Betulkan tanda baca dan huruf besarnya: damar bertanya apakah kunciku tertinggal di sini bu",
+        "kunci": "Damar bertanya, \"Apakah kunciku tertinggal di sini, Bu?\""
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Tulis surat pendek kepada orang yang kamu pilih. Ceritakan satu hal yang sekarang sudah bisa kamu lakukan. Pakai lima bagian surat dan tulisan tegak bersambung.",
+        "kunci": "Skor 1 untuk setiap hal: bagian surat lengkap, isi jelas, kalimat runtut, tanda baca tepat, dan tulisan tegak bersambung mudah dibaca."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menjelaskan isi cerita (T1)",
+        "perluBantuan": "Menyebut tokoh saja",
+        "cukup": "Menyebut masalah dan akhirnya",
+        "mahir": "Menjelaskan masalah, tindakan, dan alasannya"
+      },
+      {
+        "kriteria": "Kalimat dan tanda baca (T2)",
+        "perluBantuan": "Belum menemukan objek",
+        "cukup": "Membedakan dengan bantuan pertanyaan",
+        "mahir": "Membedakan sendiri dan memakai tanda baca dengan tepat"
+      },
+      {
+        "kriteria": "Kosakata (T3)",
+        "perluBantuan": "Menyalin arti dari daftar",
+        "cukup": "Menjelaskan arti dengan kata sendiri",
+        "mahir": "Memakai kata baru dengan tepat di kalimat lain"
+      },
+      {
+        "kriteria": "Menulis surat (T4)",
+        "perluBantuan": "Bagian surat belum lengkap",
+        "cukup": "Lengkap, tetapi isinya masih singkat",
+        "mahir": "Lengkap, isinya menarik, dan tulisannya mudah dibaca"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 memilah lagi kartu kalimat dengan pertanyaan \"apa?\"."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Sepatu yang tidak muat lagi",
+      "jenis": "bacaan",
+      "isi": "Sudah tiga hari Rani berjalan sambil meringis. Jari kakinya terjepit di ujung sepatu.\n\n\"Sepatumu tidak menyusut,\" kata Kakek. \"Kakimu yang bertambah panjang.\"\n\nHari Minggu, Rani membuka lemari sepatu. Ia menyisihkan sepatu yang masih bagus, tetapi sudah sempit. Ada tiga pasang. Rani membersihkan solnya dengan sikat, menjemurnya, lalu mengganti tali yang putus.\n\n\"Untuk siapa?\" tanya Kakek.\n\n\"Untuk Made. Kakinya lebih kecil daripada kakiku,\" jawab Rani.\n\nSore itu Made mencoba sepatu yang biru. Ia berlari mengelilingi halaman, lalu melompat dua kali. Sepatu itu pas.\n\nMalamnya Kakek memberi Rani sepatu baru yang sederhana. Rani memakainya dengan hati-hati. Ia teringat sepatu biru yang dulu dipakainya saat belajar naik sepeda. Sekarang sepatu itu akan menemani Made.\n\n\"Ternyata tumbuh besar itu bukan hanya soal kaki,\" kata Rani. Kakek mengangguk."
+    },
+    {
+      "judul": "Kata dan kalimat",
+      "jenis": "materi",
+      "isi": "Kalimat transitif membutuhkan objek. Contoh: Rani membuka lemari. Tanyakan \"membuka apa?\" Jawabannya lemari.\n\nKalimat intransitif sudah lengkap tanpa objek. Contoh: Made melompat. Bagian seperti \"di halaman\" atau \"dua kali\" menunjukkan tempat atau berapa kali, bukan objek.\n\nMakna denotatif adalah makna sebenarnya, seperti yang tertulis di kamus.\n\nKalimat yang diucapkan tokoh diapit tanda petik. Contoh: \"Untuk siapa?\" tanya Kakek.",
+      "tabel": {
+        "kepala": [
+          "Kata",
+          "Makna denotatif"
+        ],
+        "baris": [
+          [
+            "meringis",
+            "menggerakkan bibir karena menahan sakit"
+          ],
+          [
+            "menyusut",
+            "menjadi lebih kecil atau berkurang"
+          ],
+          [
+            "menyisihkan",
+            "memisahkan dari yang lain"
+          ],
+          [
+            "merogoh",
+            "memasukkan tangan ke dalam lubang atau saku untuk mengambil sesuatu"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Surat Rani untuk Nenek",
+      "jenis": "bacaan",
+      "isi": "Sleman, 26 Desember 2026\n\nNenek yang kusayangi,\n\nApa kabar, Nek? Semoga Nenek sehat. Kami di sini juga sehat.\n\nNek, sekarang aku sudah bisa membersihkan sepatuku sendiri. Kemarin aku memberikan sepatu lamaku kepada Made. Ia berlari terus sampai napasnya habis!\n\nApakah pohon jambu di halaman Nenek sudah berbuah? Ceritakan, ya.\n\nSalam sayang,\nRani"
+    },
+    {
+      "judul": "LKPD 1: Peta cerita Damar",
+      "jenis": "lkpd",
+      "isi": "Kerjakan sesudah menyimak.\n1. Lengkapi tabelnya dengan kata kunci.\n2. Mengapa Damar kembali ke warung, bukan ke sekolah lebih dulu? Beri pendapatmu.\n3. Apa yang Damar lakukan supaya kuncinya tidak hilang lagi?\n4. Ceritakan kembali kepada pasanganmu dalam lima kalimat.",
+      "tabel": {
+        "kepala": [
+          "Bagian",
+          "Kata kunci"
+        ],
+        "baris": [
+          [
+            "Tokoh",
+            ""
+          ],
+          [
+            "Tempat",
+            ""
+          ],
+          [
+            "Masalah",
+            ""
+          ],
+          [
+            "Penyelesaian",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Tokoh: Damar, Ibu, Bu Tuti. Tempat: sekolah, warung, rumah. Masalah: kunci tidak ada di saku. Penyelesaian: kunci ditemukan di kaleng pensil warung.\n2. Pendapat beragam. Contoh: warung adalah tempat terakhir ia berhenti.\n3. Mengikat gantungan kunci di dalam tas.\n4. Cerita memuat awal, masalah, dan akhir."
+    },
+    {
+      "judul": "LKPD 2: Kalimat Rani",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Tandai objeknya kalau ada, lalu tulis jenis kalimatnya di tabel.\n\nBagian B. Betulkan tanda baca dan huruf besarnya.\n1. rani bertanya kakek di mana sikat sepatunya\n2. wah sepatunya pas seru made\n3. rani membeli tali sikat dan sabun",
+      "tabel": {
+        "kepala": [
+          "Kalimat",
+          "Objek",
+          "Jenis kalimat"
+        ],
+        "baris": [
+          [
+            "Rani membersihkan sepatu.",
+            "sepatu",
+            "transitif"
+          ],
+          [
+            "Made berlari di halaman.",
+            "",
+            ""
+          ],
+          [
+            "Rani menjemur sepatu.",
+            "",
+            ""
+          ],
+          [
+            "Rani mengganti tali yang putus.",
+            "",
+            ""
+          ],
+          [
+            "Kakek mengangguk.",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Bagian A: Made berlari di halaman, intransitif. Rani menjemur sepatu, transitif, objeknya sepatu. Rani mengganti tali yang putus, transitif, objeknya tali yang putus. Kakek mengangguk, intransitif.\n\nBagian B.\n1. Rani bertanya, \"Kakek, di mana sikat sepatunya?\"\n2. \"Wah, sepatunya pas!\" seru Made.\n3. Rani membeli tali, sikat, dan sabun."
+    },
+    {
+      "judul": "Lembar tegak bersambung",
+      "jenis": "lkpd",
+      "isi": "Tulis dengan tulisan tegak bersambung. Perhatikan tinggi huruf dan jarak antarkata.\n1. rumah\n2. sepatu biru\n3. Aku sudah bisa menyapu.\n4. Satu kalimat dari suratmu.",
+      "kunci": "Periksa: huruf tersambung, tinggi huruf konsisten, dan jarak antarkata jelas."
+    },
+    {
+      "judul": "Teks simakan: Kunci di tangan Damar",
+      "jenis": "materi",
+      "isi": "Dibacakan guru dua kali. Jangan dibagikan sebelum kegiatan menyimak selesai.\n\nHari itu Ibu bekerja sampai sore. Untuk pertama kalinya Damar membawa kunci rumah sendiri. \"Simpan baik-baik, ya,\" pesan Ibu.\n\nPulang sekolah, Damar mampir ke warung Bu Tuti untuk membeli pensil. Setelah itu ia berjalan pulang sambil bersiul. Di depan pintu, ia merogoh saku celananya. Kosong! Damar merogoh saku yang lain. Kosong juga.\n\nDamar ingin menangis, tetapi ia menarik napas dan mengingat jalan yang dilaluinya. Sekolah, gerbang, warung. Ia berjalan kembali ke warung.\n\n\"Bu Tuti, apakah kunciku tertinggal di sini?\" tanyanya.\n\nBu Tuti tersenyum dan menunjuk kaleng pensil. Kunci itu ada di sana, dengan gantungan ikan berwarna biru. \"Tadi kamu meletakkannya saat memilih pensil,\" katanya.\n\nSesampainya di rumah, Damar mengikat gantungan kunci itu di dalam tasnya. Ketika Ibu pulang, nasi sudah hangat dan Damar punya cerita untuk dibagikan."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "bagian-surat.svg",
+      "untuk": {
+        "bahan": "Surat Rani untuk Nenek"
+      },
+      "alt": "Lembar surat dengan lima bagian: tempat dan tanggal di kanan atas, salam pembuka, isi surat, salam penutup, dan nama pengirim.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "garis-tegak-bersambung.svg",
+      "untuk": {
+        "bahan": "Lembar tegak bersambung"
+      },
+      "alt": "Enam baris kertas bergaris untuk berlatih tulisan tegak bersambung.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks bacaan ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

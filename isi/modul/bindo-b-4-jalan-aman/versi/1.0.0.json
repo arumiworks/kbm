@@ -1,0 +1,548 @@
+{
+  "judul": "Jalan aman ke sekolah",
+  "ringkasan": "Murid membaca tentang keselamatan di jalan, menyimak petunjuk arah pada denah, lalu menulis pendapat dengan alasan yang masuk akal.",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Memahami ide pokok suatu informasi dari teks nonsastra berbentuk teks aural.\nMemahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.\nMenanggapi diskusi sesuai tata cara.\nMenulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam.\nMenggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-BIN-B-04"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan kosakata dan informasi tentang lalu lintas dari bacaan."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menulis pendapat dengan alasan yang masuk akal."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid berdiskusi sesuai tata cara dan memakai kata berawalan ber- dengan tepat."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid mengikuti petunjuk lisan dan menulis rute berdasarkan denah."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal kiri dan kanan.",
+      "Murid bisa menulis paragraf pendek."
+    ],
+    "karakteristikMateri": "Teks argumentasi berisi pendapat dan alasan yang mendukungnya. Petunjuk rute harus urut dan menyebut arah serta tanda yang mudah dilihat.",
+    "miskonsepsi": [
+      {
+        "keliru": "Pendapat menjadi kuat kalau ditulis dengan huruf besar atau tanda seru.",
+        "luruskan": "Pendapat menjadi kuat kalau alasannya jelas dan bisa diperiksa."
+      },
+      {
+        "keliru": "Kiri pada denah selalu kiri orang yang berjalan.",
+        "luruskan": "Kiri dan kanan bergantung pada arah berjalan. Putar badan atau denahnya untuk memeriksa."
+      }
+    ],
+    "asesmenAwal": [
+      "Minta murid berjalan tiga langkah, lalu berbelok ke kiri dan ke kanan sesuai petunjuk.",
+      "Tanyakan tanda lalu lintas yang pernah mereka lihat dan artinya."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "komunikasi",
+      "kesehatan"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah. Murid memeriksa jalan di sekitar sekolah dari dalam pagar, lalu mengusulkan satu perbaikan.",
+    "kemitraan": "Satpam, petugas penyeberangan, atau polisi setempat diundang menceritakan tempat yang perlu diwaspadai. Guru bisa mewakili kalau tidak ada yang bisa datang.",
+    "lingkungan": "Halaman sekolah untuk permainan arah. Pengamatan jalan dilakukan dari dalam pagar bersama guru, tanpa menyeberang.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Denah kampung dan LKPD",
+      "Kapur atau tali untuk membuat jalan di halaman",
+      "Kartu tanda lalu lintas buatan sendiri",
+      "Kertas untuk poster usul"
+    ],
+    "lintasDisiplin": "Pendidikan Pancasila: menaati aturan bersama. Matematika: membaca denah dan arah."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-masalah",
+      "permainan"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Petunjuk arah dilatih dengan bergerak di halaman, lalu dipindahkan ke denah kertas."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Denah dipegang setiap pasangan supaya bisa diputar mengikuti arah berjalan."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Garis putih di jalan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menunjukkan gerakan untuk tanda berhenti, hati-hati, dan jalan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Empat garis putih\", lalu menandai kata tentang lalu lintas. Mereka menduga artinya dari kalimat di sekitarnya dan memeriksanya di daftar kata.",
+          "dibantu": "Baca berpasangan dengan bantuan daftar kata.",
+          "menantang": "Tulis pertanyaan yang belum dijawab bacaan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 1 dan mempraktikkan urutan menyeberang di jalan dari tali di halaman.",
+          "dibantu": "Ikuti kartu urutan bergambar.",
+          "menantang": "Jelaskan apa yang dilakukan kalau pandangan terhalang mobil parkir.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu kebiasaan menyeberang yang akan diubah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Ikuti suaraku",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid berdiri dan mengikuti tiga petunjuk arah tanpa contoh gerakan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Guru membacakan petunjuk dari Teks simakan. Murid menelusuri denah dengan jari dan menulis tempat tujuannya. Setelah itu mereka mencocokkan jalur dan membahas kata yang paling membantu.",
+          "dibantu": "Bacakan satu petunjuk dalam satu waktu.",
+          "menantang": "Jelaskan rute yang sama dari arah sebaliknya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Permainan Penunjuk Jalan. Satu murid memberi petunjuk lisan pada denah, dan pasangannya menelusuri tanpa bertanya. Setelah sampai, mereka memperbaiki petunjuk yang membingungkan.",
+          "dibantu": "Pakai rute dengan satu belokan.",
+          "menantang": "Beri petunjuk tanpa menyebut nama jalan.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kata yang harus ada dalam petunjuk yang baik.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 5a."
+        }
+      ]
+    },
+    {
+      "judul": "Berjalan, bersepeda, bekerja",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menyebut cara mereka berangkat ke sekolah dengan kata berawalan ber-.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok menyambung ber- dengan kartu jalan, sepeda, kerja, henti, dan rambut. Mereka menemukan bentuk yang berubah menjadi be- dan membahas artinya.",
+          "dibantu": "Ucapkan dulu, baru tulis.",
+          "menantang": "Bandingkan arti bersepeda, bersepatu, dan bertemu.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Murid mengerjakan LKPD 2 bagian A, lalu menceritakan perjalanan ke sekolah dengan lima kata berawalan ber-.",
+          "dibantu": "Pakai gambar perjalanan sebagai urutan.",
+          "menantang": "Tulis dua kalimat yang memakai ber- dengan arti berbeda.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memeriksa satu kalimat teman dan menjelaskan bentuk ber- di dalamnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Setuju atau tidak?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membacakan: \"Semua murid sebaiknya berjalan kaki ke sekolah.\" Murid berdiri di sisi setuju, tidak setuju, atau belum yakin.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membedakan pendapat, alasan, dan contoh. Mereka memeriksa apakah alasannya benar-benar mendukung pendapat.",
+          "dibantu": "Pakai kerangka: \"Menurutku ... karena ...\".",
+          "menantang": "Temukan alasan yang lemah dan perbaiki.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok berdiskusi dengan aturan giliran bicara. Juru catat menulis dua alasan setuju dan dua alasan tidak setuju. Rumah yang jauh atau jalan yang berbahaya ikut dipertimbangkan.",
+          "dibantu": "Siapkan satu alasan sebelum diskusi.",
+          "menantang": "Tanggapi alasan lawan sebelum menyampaikan alasanmu.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid boleh berpindah sisi dan menjelaskan alasan yang mengubah pikirannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Menulis usul",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 15,
+          "kegiatan": "Murid melihat jalan di depan sekolah dari dalam pagar bersama guru. Mereka mencatat satu hal yang bisa dibuat lebih aman.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid membaca contoh \"Zebra cross di depan pasar\" dan menandai pendapat, dua alasan, dan penutupnya.",
+          "dibantu": "Tandai dengan tiga warna.",
+          "menantang": "Usulkan alasan ketiga untuk contoh itu.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid menulis usulnya: satu pendapat, dua alasan, dan satu penutup. Pasangan bertanya \"Mengapa?\" sesudah setiap alasan supaya tulisannya menjadi lebih jelas.",
+          "dibantu": "Isi kerangka tulisan.",
+          "menantang": "Tambahkan tanggapan untuk orang yang tidak setuju.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 5,
+          "kegiatan": "Murid memilih alasannya yang paling kuat.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Draf disimpan."
+        }
+      ]
+    },
+    {
+      "judul": "Rute dan poster",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Pasangan membacakan usulnya, dan teman menebak pendapat utamanya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid memperbaiki usul dengan daftar: pendapat jelas, dua alasan, kata ber- tepat, dan tanda baca benar.",
+          "dibantu": "Perbaiki satu bagian saja.",
+          "menantang": "Periksa apakah usul itu bisa dilakukan sekolah.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Murid menyalin usul ke poster, lalu mengerjakan LKPD 2 bagian B dan soal nomor 4 dan 5b.",
+          "dibantu": "Tulis rute dengan tiga langkah.",
+          "menantang": "Tulis rute pulang sebagai kebalikan rute berangkat.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal yang membuat petunjuknya mudah diikuti.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih satu usul untuk disampaikan kepada kepala sekolah."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid memutar denah sesuai arah berjalan saat menentukan kiri dan kanan.",
+      "Tanyakan \"Mengapa itu mendukung pendapatmu?\" pada setiap alasan."
+    ],
+    "observasi": [
+      "Mengikuti petunjuk secara berurutan",
+      "Mengambil giliran bicara",
+      "Mendukung pendapat dengan alasan",
+      "Mengikuti aturan keselamatan"
+    ],
+    "remedial": [
+      "Main lagi di jalan dari tali dengan petunjuk satu langkah.",
+      "Lengkapi kalimat \"Menurutku ... karena ...\" untuk tiga keadaan."
+    ],
+    "pengayaan": [
+      "Buat denah halaman sekolah dan tulis dua rute ke perpustakaan.",
+      "Tulis dua pendapat yang berlawanan tentang satu usul."
+    ],
+    "refleksiGuru": [
+      "Apakah pengamatan jalan dilakukan dari tempat yang aman?",
+      "Apakah murid menilai alasan, atau hanya mengikuti teman dekatnya?"
+    ],
+    "refleksiMurid": [
+      "Alasan siapa yang mengubah pikiranku?",
+      "Kata apa yang membuat petunjukku jelas?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Dari \"Empat garis putih\", tulis urutan yang dilakukan Laras sebelum dan saat menyeberang. Apa arti \"bahu jalan\"?",
+        "kunci": "Berhenti di tepi, melihat ke kanan, ke kiri, lalu ke kanan lagi, menunggu kendaraan berhenti, dan berjalan lurus tanpa berlari. Bahu jalan adalah bagian tepi jalan di samping jalur kendaraan."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Tambahkan awalan ber- pada kata dasar: jalan, kerja, sepeda. Pakai salah satunya dalam kalimat.",
+        "kunci": "Berjalan, bekerja, bersepeda. Contoh: Ayah bekerja di bengkel."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 3,
+        "pertanyaan": "Temanmu berkata, \"Pendapatmu salah!\" Tulis cara yang lebih santun untuk tidak setuju, lengkap dengan alasan.",
+        "kunci": "Contoh: \"Aku mengerti pendapatmu, tetapi aku kurang setuju karena jalan ke rumahku tidak punya trotoar.\" Kalimatnya santun dan punya alasan."
+      },
+      {
+        "tujuan": "T2",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Tulis pendapatmu: perlukah kendaraan berjalan pelan di depan sekolah? Beri dua alasan dan satu kalimat penutup.",
+        "kunci": "Skor 1 untuk pendapat yang jelas, 2 untuk dua alasan yang mendukung, 1 untuk penutup, dan 1 untuk kalimat serta tanda baca yang tepat."
+      },
+      {
+        "tujuan": "T4",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Pakai denah. a. Dari rumah Sinta, berjalanlah ke timur di Jalan Anggrek, belok kiri di Jalan Merdeka, lalu belok kiri di Jalan Melati. Bangunan apa yang ada di sebelah kananmu? b. Tulis rute dari rumah Sinta ke sekolah.",
+        "kunci": "a. Taman baca. b. Berjalan ke timur di Jalan Anggrek. Belok kiri di Jalan Merdeka. Menyeberang di zebra cross menjelang Jalan Melati, lalu belok kanan ke Jalan Melati. Menyeberang di zebra cross. Sekolah ada di sebelah kiri. Skor 1 untuk a dan 4 untuk b."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Informasi lalu lintas (T1)",
+        "perluBantuan": "Menyebut satu informasi",
+        "cukup": "Menyebut urutan dengan bantuan bacaan",
+        "mahir": "Menjelaskan urutan dan alasannya"
+      },
+      {
+        "kriteria": "Menulis pendapat (T2)",
+        "perluBantuan": "Pendapat tanpa alasan",
+        "cukup": "Ada alasan, tetapi belum semuanya mendukung",
+        "mahir": "Dua alasan mendukung pendapat dengan jelas"
+      },
+      {
+        "kriteria": "Diskusi dan awalan ber- (T3)",
+        "perluBantuan": "Belum menunggu giliran",
+        "cukup": "Mengikuti giliran dan sebagian besar kata tepat",
+        "mahir": "Menanggapi alasan teman dan memakai ber- dengan tepat"
+      },
+      {
+        "kriteria": "Petunjuk rute (T4)",
+        "perluBantuan": "Urutannya tertukar",
+        "cukup": "Urut, tetapi ada petunjuk yang kurang",
+        "mahir": "Urut, jelas, dan bisa diikuti orang lain"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 5 berlatih lagi di jalan dari tali."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Empat garis putih",
+      "jenis": "bacaan",
+      "isi": "Laras selalu menghitung garis putih di depan sekolahnya. Ada delapan, tetapi cat empat garis di antaranya sudah pudar.\n\nGaris-garis itu bernama zebra cross, tempat pejalan kaki menyeberang. Laras berjalan di trotoar bersama Kakek. Di bagian yang tidak punya trotoar, mereka berjalan di bahu jalan. Kakek selalu mengambil sisi yang lebih dekat dengan kendaraan.\n\nSebelum menyeberang, Laras berhenti di tepi. Ia melihat ke kanan, ke kiri, lalu ke kanan lagi. Sebuah motor masih melaju. Laras menunggu sampai motor itu berhenti. Setelah itu, ia dan Kakek berjalan lurus tanpa berlari.\n\n\"Mengapa tidak lari saja supaya cepat?\" tanya Laras dulu.\n\n\"Kalau kamu berlari, kamu bisa tersandung, dan pengendara sulit menebak gerakmu,\" jawab Kakek.\n\nHari ini Laras membawa surat dari kelasnya. Isinya usul supaya empat garis yang pudar dicat lagi. Kepala sekolah membacanya dua kali, lalu berkata, \"Besok kita sampaikan kepada Pak Lurah.\""
+    },
+    {
+      "judul": "Kata lalu lintas dan awalan ber-",
+      "jenis": "materi",
+      "isi": "Awalan ber- bisa berarti melakukan sesuatu, seperti berjalan. Bisa juga berarti memakai, seperti bersepatu.\n\nBentuknya kadang berubah. Ber- dan kerja menjadi bekerja. Ber- dan ajar menjadi belajar.\n\nPendapat adalah yang kamu pikirkan. Alasan menjawab pertanyaan \"Mengapa?\".",
+      "tabel": {
+        "kepala": [
+          "Kata",
+          "Arti"
+        ],
+        "baris": [
+          [
+            "trotoar",
+            "jalur khusus pejalan kaki di tepi jalan"
+          ],
+          [
+            "bahu jalan",
+            "bagian tepi jalan di samping jalur kendaraan"
+          ],
+          [
+            "zebra cross",
+            "garis putih tempat pejalan kaki menyeberang"
+          ],
+          [
+            "persimpangan",
+            "tempat bertemunya beberapa jalan"
+          ],
+          [
+            "melaju",
+            "bergerak maju dengan cepat"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Zebra cross di depan pasar",
+      "jenis": "bacaan",
+      "isi": "Menurutku, zebra cross di depan pasar perlu dicat ulang. Alasan pertama, catnya sudah pudar sehingga pengendara sulit melihatnya. Alasan kedua, banyak orang tua dan anak menyeberang di sana setiap pagi. Dengan garis yang jelas, pejalan kaki dan pengendara bisa saling memperhatikan. Oleh karena itu, aku berharap garisnya segera dicat."
+    },
+    {
+      "judul": "LKPD 1: Memahami bacaan",
+      "jenis": "lkpd",
+      "isi": "1. Berapa garis yang masih jelas?\n2. Menurutmu, mengapa Kakek berjalan di sisi yang lebih dekat dengan kendaraan?\n3. Urutkan: berjalan lurus, berhenti di tepi, menunggu kendaraan berhenti, melihat ke kanan dan kiri.\n4. Apa usul kelas Laras? Apa alasannya?\n5. Pilih dua kata dari daftar dan buat kalimatmu sendiri.",
+      "kunci": "1. 8 - 4 = 4 garis.\n2. Untuk melindungi Laras. Jawaban ini disimpulkan dari bacaan.\n3. Berhenti di tepi, melihat ke kanan dan kiri, menunggu kendaraan berhenti, berjalan lurus.\n4. Mengecat lagi garis yang pudar. Alasannya, garis yang pudar sulit terlihat. Alasan ini disimpulkan dari bacaan.\n5. Kalimat beragam. Arti katanya harus tepat."
+    },
+    {
+      "judul": "LKPD 2: Kata dan rute",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Beri awalan ber- pada kata di dalam kurung.\n1. Laras dan Kakek (jalan) di trotoar.\n2. Paman (kerja) di pelabuhan.\n3. Motor itu (henti) di depan garis.\n4. Kami (ajar) membaca denah.\n5. Dewi (sepeda) dengan helm.\n\nBagian B. Lihat denah. Tulis rute dari pasar ke taman baca. Sebutkan nama jalan, belokan, dan satu bangunan yang dilewati.",
+      "kunci": "1. berjalan.\n2. bekerja.\n3. berhenti.\n4. belajar.\n5. bersepeda.\n\nBagian B, contoh: dari pasar, berjalan ke barat di Jalan Anggrek, belok kanan di Jalan Merdeka, melewati puskesmas di sebelah kanan, belok kiri di Jalan Melati, dan taman baca ada di sebelah kanan. Menyeberang di zebra cross."
+    },
+    {
+      "judul": "Teks simakan: Mencari tempat",
+      "jenis": "materi",
+      "isi": "Dibacakan guru. Murid memegang denah.\n\nRute pertama. Kamu berdiri di depan rumah Sinta dan menghadap ke Jalan Anggrek. Berjalanlah ke timur sampai Jalan Merdeka. Belok kanan. Berjalanlah sedikit. Bangunan apa yang ada di seberang jalan, di sebelah kirimu? Jawaban: pasar.\n\nRute kedua. Kamu keluar dari sekolah ke Jalan Melati. Berjalanlah ke barat dan lewati Jalan Merdeka. Bangunan apa yang ada di sebelah kananmu? Jawaban: taman baca."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "denah-kampung.svg",
+      "untuk": {
+        "bahan": "LKPD 2: Kata dan rute"
+      },
+      "alt": "Denah dengan utara di atas. Jalan Melati di utara dan Jalan Anggrek di selatan membentang dari barat ke timur. Jalan Merdeka memotong keduanya di tengah. Rumah Sinta di barat, di atas Jalan Anggrek. Taman baca di barat laut dan sekolah di timur laut, keduanya di atas Jalan Melati. Puskesmas di timur Jalan Merdeka. Pasar di tenggara, di bawah Jalan Anggrek.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks bacaan ditulis untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}
