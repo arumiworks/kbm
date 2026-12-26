@@ -74,6 +74,7 @@ export function Modul() {
 
       <div className="aksi">
         <Link className="tombol utama" to={`/modul/${id}/versi/${m.versi}/cetak/rpm`}>Cetak dokumen</Link>
+        <Link className="tombol" to={`/modul/${id}/versi/${m.versi}/tampil`}>Tampilkan di kelas</Link>
         <button className="tombol" aria-pressed={menyunting} onClick={() => { setMenyunting(!menyunting); setYakin(false) }}>{menyunting ? 'Selesai mengubah' : 'Sesuaikan untuk kelasku'}</button>
       </div>
       {(menyunting || berubah > 0) && (
@@ -95,7 +96,7 @@ export function Modul() {
       <div className="isi">
         <div role="tabpanel" id="panel" aria-labelledby={`tab-${tab}`} tabIndex={0}>
           {tab === 'perencanaan' && <Perencanaan isi={isi} />}
-          {tab === 'pelaksanaan' && <Pelaksanaan isi={isi} />}
+          {tab === 'pelaksanaan' && <Pelaksanaan isi={isi} tampil={`/modul/${id}/versi/${m.versi}/tampil`} />}
           {tab === 'evaluasi' && <Evaluasi isi={isi} />}
           {tab === 'bahan' && <Bahan isi={isi} />}
         </div>
@@ -189,11 +190,12 @@ function Bahan({ isi }: { isi: IsiModul }) {
   )
 }
 
-function Pelaksanaan({ isi }: { isi: IsiModul }) {
+function Pelaksanaan({ isi, tampil }: { isi: IsiModul; tampil: string }) {
   return isi.pelaksanaan.map((p, i) => (
     <section key={i}>
       <h2>Pertemuan {i + 1}. <span className="dua">{p.judul}</span></h2>
       <Ubah k={`pelaksanaan.${i}.judul`} label={`Judul pertemuan ${i + 1}`} />
+      <p><Link to={`${tampil}?pertemuan=${i + 1}`}>Tampilkan pertemuan {i + 1} di kelas</Link></p>
       <JumlahMenit langkah={p.langkah} menit={isi.alokasi.menitPerPertemuan} />
       <div className="langkah">
         {p.langkah.map((l, n) => (

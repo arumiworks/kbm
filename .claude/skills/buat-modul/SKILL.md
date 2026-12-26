@@ -47,6 +47,7 @@ Contoh: `isi/modul/mat-b-4-bangun-datar`, `-permainan`, dan `-proyek`.
 ## Mutu isi
 
 - Mulai dari tujuan, lalu soal, baru kegiatan. Setiap tujuan harus punya soal.
+- Sebut bahan dengan judulnya ("LKPD 1", "Empat garis putih") dan soal dengan nomornya ("soal nomor 2 sampai 4"). Tampilan kelas membuat tombolnya dari situ. Teks yang dibacakan guru diawali "Dibacakan guru" supaya tertutup dulu di layar.
 - Tujuan memakai kata kerja yang bisa diamati: menunjukkan, menghitung, menjelaskan. Hindari "memahami" sebagai tujuan.
 - Kegiatan ditulis sebagai apa yang dilakukan murid, bukan "guru menjelaskan materi".
 - Pakai alat yang mudah didapat di sekolah mana pun. Sebut pengganti kalau alatnya khusus.

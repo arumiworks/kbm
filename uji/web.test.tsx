@@ -10,6 +10,7 @@ import { Modul } from '../web/halaman/Modul.tsx'
 import { DaftarPeta, Peta } from '../web/halaman/Peta.tsx'
 import { DaftarSpeaking, Speaking } from '../web/halaman/Speaking.tsx'
 import { Rencana } from '../web/halaman/Rencana.tsx'
+import { Tampil } from '../web/halaman/Tampil.tsx'
 import { Riset } from '../web/halaman/Riset.tsx'
 import { DaftarUjian, Ujian } from '../web/halaman/Ujian.tsx'
 import { buatPdf } from '../web/pdf/buat.ts'
@@ -48,7 +49,7 @@ beforeEach(() => {
 afterEach(() => (cleanup(), vi.unstubAllGlobals()))
 
 const buka = (alamat: string) =>
-  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/riset" element={<Riset />} /><Route path="/peta" element={<DaftarPeta />} /><Route path="/peta/:id" element={<Peta />} /><Route path="/peta/:id/rencana/:jenis" element={<Rencana />} /><Route path="/speaking" element={<DaftarSpeaking />} /><Route path="/speaking/:id" element={<Speaking />} /><Route path="/ujian" element={<DaftarUjian />} /><Route path="/ujian/:id" element={<Ujian />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
+  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/riset" element={<Riset />} /><Route path="/peta" element={<DaftarPeta />} /><Route path="/peta/:id" element={<Peta />} /><Route path="/peta/:id/rencana/:jenis" element={<Rencana />} /><Route path="/speaking" element={<DaftarSpeaking />} /><Route path="/speaking/:id" element={<Speaking />} /><Route path="/ujian" element={<DaftarUjian />} /><Route path="/ujian/:id" element={<Ujian />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/tampil" element={<Tampil />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
 
 it('menampilkan katalog dengan tautan ke modul', async () => {
   buka('/')
@@ -377,5 +378,70 @@ describe('berkas belum tersedia sesaat setelah terbit', () => {
     const h = jalankan('4')
     h.pendengar.load!({})
     expect(h.simpan.size).toBe(0)
+  })
+})
+
+describe('tampilan kelas', () => {
+  const alamat = (id: string, cari = '') => `/modul/${id}/versi/1.0.0/tampil${cari}`
+  const tekan = (nama: string | RegExp) => fireEvent.click(screen.getByRole('button', { name: nama }))
+
+  it('berjalan per langkah dengan tombol dan papan ketik', async () => {
+    buka(alamat('mat-b-4-luas-volume', '?pertemuan=2'))
+    const p = modul.find((m) => m.meta.id === 'mat-b-4-luas-volume')!.versi[0]!.isi.pelaksanaan[1]!
+    await screen.findByRole('heading', { level: 1, name: p.judul })
+    tekan('Mulai')
+    screen.getByText(p.langkah[0]!.kegiatan)
+    fireEvent.keyDown(window, { key: 'PageDown' })
+    screen.getByText(p.langkah[1]!.kegiatan)
+    fireEvent.keyDown(window, { key: 'ArrowLeft' })
+    screen.getByText('Langkah 1 dari 5')
+  })
+
+  it('menutup kunci dan teks simakan sampai guru menekannya', async () => {
+    buka(alamat('mat-b-4-luas-volume', '?pertemuan=2&langkah=3'))
+    const b = modul.find((m) => m.meta.id === 'mat-b-4-luas-volume')!.versi[0]!.isi.bahanAjar.find((x) => x.judul.startsWith('LKPD 1'))!
+    fireEvent.click(await screen.findByRole('button', { name: b.judul }))
+    expect(document.querySelector('.kunci')).toBeNull()
+    tekan('Tampilkan kunci')
+    expect(document.querySelector('.kunci')!.textContent).toContain(b.kunci!)
+    fireEvent.keyDown(window, { key: 'Escape' })
+    screen.getByText('Langkah 3 dari 5')
+    cleanup()
+    buka(alamat('bindo-b-4-jalan-aman', '?pertemuan=2&langkah=2'))
+    fireEvent.click(await screen.findByRole('button', { name: /Teks simakan/ }))
+    expect(screen.queryByText(/Rute pertama/)).toBeNull()
+    tekan('Tampilkan teks')
+    screen.getByText(/Rute pertama/)
+  })
+
+  it('menampilkan soal dengan nomor aslinya', async () => {
+    buka(alamat('mat-b-4-luas-volume', '?pertemuan=2&langkah=5'))
+    fireEvent.click(await screen.findByRole('button', { name: 'Soal nomor 2' }))
+    expect(screen.getAllByRole('listitem').map((l) => (l as HTMLLIElement).value)).toEqual([2])
+  })
+
+  it('menghitung waktu dan tetap berjalan saat bahan dibuka', async () => {
+    buka(alamat('mat-b-4-luas-volume', '?langkah=1'))
+    await screen.findByText('10.00')
+    vi.useFakeTimers()
+    try {
+      tekan('Mulai waktu')
+      tekan('Semua bahan')
+      act(() => void vi.advanceTimersByTime(61_000))
+      screen.getByText('8.59')
+      act(() => void vi.advanceTimersByTime(539_000))
+      screen.getByText('Waktu habis')
+      tekan('Tambah 1 menit')
+      screen.getByText('1.00')
+    } finally { vi.useRealTimers() }
+  })
+
+  it('memakai perubahan guru dan tidak memajang catatan bantuan', async () => {
+    const m = modul.find((x) => x.versi[0]!.isi.pelaksanaan[0]!.langkah.some((l) => l.dibantu))!
+    const n = m.versi[0]!.isi.pelaksanaan[0]!.langkah.findIndex((l) => l.dibantu)
+    localStorage.setItem(`sesuaikan:${m.meta.id}@${m.versi[0]!.versi}`, JSON.stringify({ [`pelaksanaan.0.langkah.${n}.kegiatan`]: 'Kegiatan buatanku sendiri.' }))
+    buka(alamat(m.meta.id, `?langkah=${n + 1}`))
+    await screen.findByText('Kegiatan buatanku sendiri.')
+    expect(document.body.textContent).not.toContain(m.versi[0]!.isi.pelaksanaan[0]!.langkah[n]!.dibantu)
   })
 })

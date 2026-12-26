@@ -32,6 +32,10 @@ Setiap Senin GitHub mencari artikel dua tahun terakhir di DOAJ dan Crossref, lal
 
 Tugas untuk agent visual ada di [visual/DAFTAR.md](visual/DAFTAR.md), lengkap dengan prompt Inggris. Alurnya ada di [visual/README.md](visual/README.md).
 
+## Tampilan kelas
+
+Tombol "Tampilkan di kelas" membuka modul di proyektor atau papan interaktif, satu langkah per layar dengan pengatur waktu. Bahan dan soal yang disebut kegiatan muncul sebagai tombol di langkahnya. Kunci jawaban dan teks simakan baru terlihat setelah guru menekannya. Catatan bantuan per murid tidak ditampilkan. Aturannya ada di `skema/tampil.ts`.
+
 ## Untuk aplikasi lain
 
 Cara mengambil isi yang berubah ada di [docs/sinkronisasi.md](docs/sinkronisasi.md).
