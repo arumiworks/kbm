@@ -4,7 +4,7 @@ import { Link, useParams, useSearchParams } from 'react-router'
 import { TAHAP } from '../../skema/daftar.ts'
 import type { IsiModul } from '../../skema/modul.ts'
 import { terapkan } from '../../skema/sesuaikan.ts'
-import { gambarUntuk, namaBahan } from '../../skema/susun.ts'
+import { gambarUntuk } from '../../skema/susun.ts'
 import { bahanDisebut, dibacakan, soalDisebut } from '../../skema/tampil.ts'
 import { Butir, Keadaan, Memuat } from '../komponen/Dasar.tsx'
 import { Gambar } from '../komponen/Gambar.tsx'
@@ -133,7 +133,7 @@ function Langkah({ isi, langkah: l, pilih }: { isi: IsiModul; langkah: IsiModul[
       <p className="kegiatan">{l.kegiatan}</p>
       {(bahan.length > 0 || soal.length > 0 || l.tahap === 'merefleksi') && (
         <div className="lompat">
-          {bahan.map((i) => <button key={i} className="tombol" onClick={() => pilih(`bahan-${i + 1}`)}>{namaBahan(isi.bahanAjar[i]!)}</button>)}
+          {bahan.map((i) => <button key={i} className="tombol" onClick={() => pilih(`bahan-${i + 1}`)}>{isi.bahanAjar[i]!.judul}</button>)}
           {soal.length > 0 && <button className="tombol" onClick={() => pilih(`soal-${soal.join('-')}`)}>Soal nomor {soal.join(', ')}</button>}
           {l.tahap === 'merefleksi' && <button className="tombol" onClick={() => pilih('refleksi')}>Pertanyaan refleksi</button>}
         </div>
@@ -153,7 +153,7 @@ function Terbuka({ isi, buka, pilih }: { isi: IsiModul; buka: string; pilih: (b:
     const tertutup = dibacakan(b) && !teks
     return (
       <>
-        <h1>{namaBahan(b)}</h1>
+        <h1>{b.judul}</h1>
         {tertutup
           ? <><p className="kegiatan">Teks ini dibacakan guru, jadi isinya ditutup dulu.</p><div className="lompat"><button className="tombol" onClick={() => setTeks(true)}>Tampilkan teks</button></div></>
           : <div className={bergambar ? 'bahan bergambar' : 'bahan'}><IsiBahan b={b} isi={isi} teks={<p className="bebas">{b.isi}</p>} /></div>}
@@ -172,7 +172,7 @@ function Terbuka({ isi, buka, pilih }: { isi: IsiModul; buka: string; pilih: (b:
     <>
       <h1>Semua bahan</h1>
       <div className="lompat tegak">
-        {isi.bahanAjar.map((x, i) => <button key={x.judul} className="tombol" onClick={() => pilih(`bahan-${i + 1}`)}>{namaBahan(x)}</button>)}
+        {isi.bahanAjar.map((x, i) => <button key={x.judul} className="tombol" onClick={() => pilih(`bahan-${i + 1}`)}>{x.judul}</button>)}
         {gambarUntuk(isi).length > 0 && <button className="tombol" onClick={() => pilih('gambar')}>Gambar</button>}
         <button className="tombol" onClick={() => pilih('soal')}>Semua soal</button>
         <button className="tombol" onClick={() => pilih('refleksi')}>Pertanyaan refleksi</button>

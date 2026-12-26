@@ -13,7 +13,7 @@
 .tampil .semua { margin-left: auto; }
 .waktu { display: flex; align-items: center; gap: 8px; margin-left: auto; }
 .waktu + .semua { margin-left: 0; }
-.waktu .angka { min-width: 3.2em; font-size: 34px; line-height: 1.2; letter-spacing: -0.03em; text-align: right; }
+.waktu .angka { min-width: 3.2em; font-size: clamp(34px, 3.2vw, 72px); line-height: 1; letter-spacing: -0.04em; text-align: right; }
 .waktu .tombol { padding-inline: 18px; }
 .waktu.habis { padding: 0 0 0 16px; border-radius: 4px; background: var(--primary); color: var(--on-primary); font-size: 18px; font-weight: 500; }
 
@@ -33,7 +33,7 @@
 .layar .bahan { margin-top: 0.8em; }
 .layar .bahan > * + * { margin-top: 0.8em; }
 .layar :is(ul, .soal) { padding-left: 1.4em; margin: 0; }
-.layar li + li { margin-top: 0.5em; }
+.layar :is(ul, .soal) > li + li { margin-top: 0.5em; }
 .layar table { font-size: 0.85em; }
 .layar .sempit { max-width: 24em; }
 .layar .kunci { margin-top: 0.8em; padding: 0.5em 0.8em; }
@@ -47,7 +47,7 @@
   .bergambar { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 1.5em; align-items: start; }
   .bergambar > * { grid-column: 1; }
   .bergambar > figure { grid-column: 2; }
-  .bergambar > figure:first-of-type { grid-row: 1 / span 9; margin-top: 0; }
+  .bergambar > figure:first-of-type { grid-row: 1 / span 9; margin-top: 0; position: sticky; top: 0; }
 }
 @media (max-width: 700px) {
   .tampil > header, .tampil > footer { gap: 8px; padding-block: 8px; }
