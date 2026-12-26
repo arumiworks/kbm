@@ -49,6 +49,7 @@ export function Ujian() {
       <h1>{u.judul}. <span className="dua">{u.soal.length} soal, {u.menit} menit, skor {skor}.</span></h1>
       <div className="tanda-baris"><span className="tanda">{JENIS_UJIAN[u.jenis]}</span><span className="tanda">{STATUS_UJIAN[u.status]}</span></div>
       {u.modul.length > 0 && <p style={{ marginTop: 24 }}>Diambil dari {u.modul.map((m, i) => <span key={m}>{i > 0 && ', '}<Link to={`/modul/${m}`}>modul {m}</Link></span>)}.</p>}
+      <div className="aksi"><Link className="tombol utama" to={`/ujian/${u.id}/cetak/soal`}>Cetak ujian</Link></div>
       <ol className="soal ujian">
         {u.soal.map((s) => (
           <li key={s.pertanyaan}>

@@ -87,6 +87,9 @@ export function tandaTangan(d: Identitas, jenjang: Jenjang[], guru: string, ruan
   return { margin: [0, 24, 0, 0], columns: [pengesah(ruang, 'Mengetahui,', kepala, d.kepala, d.nipKepala), pengesah(ruang, d.tempat ?? '', guru, d.guru, d.nipGuru)], columnGap: 24 }
 }
 
+/** Baris nama, kelas, dan tanggal untuk diisi murid. */
+export const barisIsian = (): Content => ({ table: { widths: ['auto', '*', 'auto', 60, 'auto', 80], body: [['Nama', '', 'Kelas', '', 'Tanggal', ''].map((x) => ({ text: x, border: [false, false, false, !x] }))] }, layout: { hLineWidth: () => 0.5, vLineWidth: () => 0, hLineColor: () => ABU, paddingLeft: (i) => (i % 2 ? 0 : i ? 12 : 0), paddingRight: () => 4, paddingTop: () => 2, paddingBottom: () => 1 }, margin: [0, 2, 0, 12] })
+
 export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: KodeKertas, gambar: GambarPdf): TDocumentDefinitions {
   const { isi } = m
   const f = FORMAT[kode]
@@ -161,7 +164,6 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
     if (sel.length % 2) sel.push('')
     return { table: { widths: ['*', '*'], dontBreakRows: true, body: Array.from({ length: sel.length / 2 }, (_, i) => sel.slice(i * 2, i * 2 + 2)) }, layout: { ...kotak, hLineWidth: () => 1, vLineWidth: () => 1, hLineColor: () => HITAM, vLineColor: () => HITAM, paddingLeft: () => 8, paddingRight: () => 8, paddingTop: () => 8, paddingBottom: () => 6 }, margin: [0, 6, 0, 6] }
   }
-  const isian = (): Content => ({ table: { widths: ['auto', '*', 'auto', 60, 'auto', 80], body: [['Nama', '', 'Kelas', '', 'Tanggal', ''].map((x) => ({ text: x, border: [false, false, false, !x] }))] }, layout: { hLineWidth: () => 0.5, vLineWidth: () => 0, hLineColor: () => ABU, paddingLeft: (i) => (i % 2 ? 0 : i ? 12 : 0), paddingRight: () => 4, paddingTop: () => 2, paddingBottom: () => 1 }, margin: [0, 2, 0, 12] })
   const lampiran: Content[] = !(f.lampiran as readonly Bagian[]).includes('bahan') ? [] : isi.bahanAjar.flatMap((b, i): Content[] => {
     const lembar = b.jenis === 'lkpd' || b.jenis === 'lkpd-digital'
     const sebelum = isi.bahanAjar[i - 1]
@@ -169,10 +171,11 @@ export function susunPdf(m: BahanPdf, kode: KodeFormat, d: Identitas, kertas: Ko
     const baru = i === 0 || lembar || b.jenis === 'komik' || ['lkpd', 'lkpd-digital', 'komik'].includes(sebelum!.jenis)
     return [
       { stack: [{ text: `Lampiran ${i + 1}`, style: 'kecil' }, { text: namaBahan(b), style: 'lampiran' }], headlineLevel: 2, ...(baru ? { pageBreak: 'before' as const } : { margin: [0, 16, 0, 0] }) },
-      ...(lembar ? [isian()] : []),
+      ...(lembar ? [barisIsian()] : []),
       ...teksBebas(b.isi),
       ...(b.panel ? [komik(b)] : []),
-      ...(b.tabel ? [tabel(b.tabel.kepala, b.tabel.baris, b.tabel.kepala.map(() => (b.tabel!.kepala.length > 3 ? '*' : 'auto')))] : []),
+      // Kolom yang punya sel kosong diisi murid, jadi dilebarkan.
+      ...(b.tabel ? [tabel(b.tabel.kepala, b.tabel.baris, b.tabel.kepala.map((_, n) => (b.tabel!.kepala.length > 3 || b.tabel!.baris.some((r) => !r[n]) ? '*' : 'auto')))] : []),
       ...gambarUntuk(isi, b.judul).flatMap((g) => foto(g, ruang, 68 * MM)),
       ...(b.jenis === 'lkpd' ? [{ unbreakable: true, margin: [0, 8, 0, 0], stack: [{ text: 'Ruang kerja', style: 'kecil', margin: [0, 0, 0, 3] }, { canvas: [{ type: 'rect', x: 0, y: 0, w: ruang, h: 75 * MM, lineWidth: 0.5, lineColor: GARIS }] }] } as Content] : []),
     ]

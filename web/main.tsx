@@ -10,6 +10,7 @@ import { Katalog } from './halaman/Katalog.tsx'
 import { DaftarPeta, Peta } from './halaman/Peta.tsx'
 import { Rencana } from './halaman/Rencana.tsx'
 import { DaftarUjian, Ujian } from './halaman/Ujian.tsx'
+import { CetakUjian } from './halaman/CetakUjian.tsx'
 import { DaftarSpeaking, Speaking } from './halaman/Speaking.tsx'
 import { Riset } from './halaman/Riset.tsx'
 import { Modul } from './halaman/Modul.tsx'
@@ -44,6 +45,7 @@ function Situs() {
           <Route path="/peta/:id/rencana/:jenis" element={<Rencana />} />
           <Route path="/ujian" element={<DaftarUjian />} />
           <Route path="/ujian/:id" element={<Ujian />} />
+          <Route path="/ujian/:id/cetak/:jenis" element={<CetakUjian />} />
           <Route path="/speaking" element={<DaftarSpeaking />} />
           <Route path="/speaking/:id" element={<Speaking />} />
           <Route path="/riset" element={<Riset />} />

@@ -11,6 +11,7 @@ import { DaftarPeta, Peta } from '../web/halaman/Peta.tsx'
 import { DaftarSpeaking, Speaking } from '../web/halaman/Speaking.tsx'
 import { Rencana } from '../web/halaman/Rencana.tsx'
 import { Tampil } from '../web/halaman/Tampil.tsx'
+import { CetakUjian } from '../web/halaman/CetakUjian.tsx'
 import { Riset } from '../web/halaman/Riset.tsx'
 import { DaftarUjian, Ujian } from '../web/halaman/Ujian.tsx'
 import { buatPdf } from '../web/pdf/buat.ts'
@@ -49,7 +50,7 @@ beforeEach(() => {
 afterEach(() => (cleanup(), vi.unstubAllGlobals()))
 
 const buka = (alamat: string) =>
-  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/riset" element={<Riset />} /><Route path="/peta" element={<DaftarPeta />} /><Route path="/peta/:id" element={<Peta />} /><Route path="/peta/:id/rencana/:jenis" element={<Rencana />} /><Route path="/speaking" element={<DaftarSpeaking />} /><Route path="/speaking/:id" element={<Speaking />} /><Route path="/ujian" element={<DaftarUjian />} /><Route path="/ujian/:id" element={<Ujian />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/tampil" element={<Tampil />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
+  render(<MemoryRouter initialEntries={[alamat]}><Routes><Route path="/" element={<Katalog />} /><Route path="/riset" element={<Riset />} /><Route path="/peta" element={<DaftarPeta />} /><Route path="/peta/:id" element={<Peta />} /><Route path="/peta/:id/rencana/:jenis" element={<Rencana />} /><Route path="/speaking" element={<DaftarSpeaking />} /><Route path="/speaking/:id" element={<Speaking />} /><Route path="/ujian" element={<DaftarUjian />} /><Route path="/ujian/:id" element={<Ujian />} /><Route path="/ujian/:id/cetak/:jenis" element={<CetakUjian />} /><Route path="/modul/:id" element={<Modul />} /><Route path="/modul/:id/versi/:versi/tampil" element={<Tampil />} /><Route path="/modul/:id/versi/:versi/cetak/:format" element={<Cetak />} /></Routes></MemoryRouter>)
 
 it('menampilkan katalog dengan tautan ke modul', async () => {
   buka('/')
@@ -230,6 +231,26 @@ describe('cetak', () => {
     fireEvent.click(await screen.findByRole('button', { name: 'Coba lagi' }))
     await screen.findByText(/PDF siap/)
     catat.mockRestore()
+  })
+  it('mengunduh Word dari isi yang sama', async () => {
+    const unduhan: string[] = [], isi: Blob[] = []
+    URL.createObjectURL = (b) => (isi.push(b as Blob), 'blob:berkas')
+    const klik = vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(function (this: HTMLAnchorElement) { unduhan.push(this.download) })
+    buka(alamat('mat-b-4-pecahan-senilai', 'rpp'))
+    fireEvent.click(await screen.findByRole('button', { name: 'Unduh Word' }))
+    await waitFor(() => expect(unduhan).toEqual(['RPP Pecahan senilai kelas 4.docx']), { timeout: 5000 })
+    expect(isi.at(-1)!.type).toContain('wordprocessingml')
+    klik.mockRestore()
+  })
+  it('mencetak lembar soal tanpa kunci, dan kuncinya terpisah', async () => {
+    buka('/ujian/mat-b-4-ulangan-pecahan/cetak/soal')
+    await waitFor(() => expect(terakhir()).toContain('Lingkari huruf'))
+    expect(terakhir()).not.toContain('Raka keliru')
+    fireEvent.click(screen.getByRole('radio', { name: 'Di lembar jawaban' }))
+    await waitFor(() => expect(terakhir()).toContain('Tulis semua jawaban di lembar jawaban'))
+    fireEvent.click(screen.getByRole('radio', { name: 'Kunci dan kisi-kisi' }))
+    await waitFor(() => expect(terakhir()).toContain('Raka keliru'))
+    expect(screen.queryByText('Tempat menjawab')).toBeNull()
   })
   it('menolak format yang tidak dikenal', async () => {
     buka(alamat('ipa-d-7-suhu', 'constructor'))
