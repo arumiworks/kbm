@@ -10,6 +10,16 @@ export const JENIS_UJIAN = {
   harian: 'Ulangan harian', 'tengah-semester': 'Tengah semester', 'akhir-semester': 'Akhir semester', 'akhir-jenjang': 'Akhir jenjang',
 } as const
 
+export const BENTUK_SOAL = { 'pilihan-ganda': 'Pilihan ganda', isian: 'Isian singkat', uraian: 'Uraian' } as const
+export const CETAK_UJIAN = {
+  soal: { nama: 'Lembar soal', keterangan: 'Untuk murid, tanpa kunci.' },
+  jawaban: { nama: 'Lembar jawaban', keterangan: 'Dipakai kalau murid menjawab di kertas terpisah.' },
+  kunci: { nama: 'Kunci dan kisi-kisi', keterangan: 'Untuk guru: kunci, pedoman skor, dan tujuan yang diukur setiap soal.' },
+} as const
+export type KodeCetakUjian = keyof typeof CETAK_UJIAN
+export const TEMPAT_JAWAB = { lembar: { nama: 'Di lembar soal' }, terpisah: { nama: 'Di lembar jawaban' } } as const
+export type TempatJawab = keyof typeof TEMPAT_JAWAB
+
 /** Satu paket soal ujian: isi/ujian/<id>.json. Draf hanya ada di repositori. */
 export const SkemaUjian = z
   .strictObject({

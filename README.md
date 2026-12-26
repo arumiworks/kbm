@@ -36,6 +36,10 @@ Tugas untuk agent visual ada di [visual/DAFTAR.md](visual/DAFTAR.md), lengkap de
 
 Tombol "Tampilkan di kelas" membuka modul di proyektor atau papan interaktif, satu langkah per layar dengan pengatur waktu. Bahan dan soal yang disebut kegiatan muncul sebagai tombol di langkahnya. Kunci jawaban dan teks simakan baru terlihat setelah guru menekannya. Catatan bantuan per murid tidak ditampilkan. Aturannya ada di `skema/tampil.ts`.
 
+## Cetak dan unduh
+
+Setiap dokumen bisa diunduh sebagai PDF atau Word: RPP, RPM, modul ajar, ATP, Prota, Promes, serta lembar soal, lembar jawaban, dan kunci ujian. Susunannya ditulis sekali di `web/pdf/`, lalu `web/pdf/word.ts` mengubahnya menjadi Word.
+
 ## Untuk aplikasi lain
 
 Cara mengambil isi yang berubah ada di [docs/sinkronisasi.md](docs/sinkronisasi.md).

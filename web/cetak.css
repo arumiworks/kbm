@@ -37,3 +37,4 @@
 .minggu label { display: grid; place-items: center; height: 44px; cursor: pointer; }
 .minggu input { width: 20px; height: 20px; accent-color: var(--primary); }
 @media (max-width: 600px) { .atur-topik li { grid-template-columns: auto auto 1fr; } .atur-topik li > span { grid-column: 1 / -1; } .atur-topik .tombol:last-child { justify-self: start; } }
+@media (max-width: 600px) { .sakelar, .sakelar > div { max-width: 100%; min-width: 0; } .sakelar > div { flex-wrap: wrap; } }

@@ -24,6 +24,7 @@
   "dependencies": {
     "@fontsource-variable/geist": "^6.0.0",
     "aws4fetch": "^1.0.20",
+    "docx": "^9.21.0",
     "hono": "^5.0.5",
     "pdfmake": "^0.3.16",
     "react": "^19.3.1",
