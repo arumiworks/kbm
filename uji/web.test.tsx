@@ -363,18 +363,19 @@ describe('speaking', () => {
 
 describe('berkas belum tersedia sesaat setelah terbit', () => {
   const skrip = readFileSync('index.html', 'utf8').match(/<script>([^]*?)<\/script>/)![1]!
-  const jalankan = (ke: string | null) => {
+  const jalankan = (ke: string | null, gaya = 'Geist') => {
     const simpan = new Map(ke ? [['muat-ulang', ke]] : [])
     const pendengar: Record<string, (e: unknown) => void> = {}
     const muat = vi.fn()
     const akar = { textContent: '' }
     const jeda: number[] = []
-    new Function('addEventListener', 'sessionStorage', 'location', 'setTimeout', 'document', skrip)(
+    new Function('addEventListener', 'sessionStorage', 'location', 'setTimeout', 'document', 'getComputedStyle', skrip)(
       (n: string, f: (e: unknown) => void) => { pendengar[n] = f },
       { getItem: (k: string) => simpan.get(k) ?? null, setItem: (k: string, v: string) => simpan.set(k, v), removeItem: (k: string) => simpan.delete(k) },
       { reload: muat },
       (f: () => void, ms: number) => { jeda.push(ms); f() },
-      { getElementById: () => akar },
+      { getElementById: () => akar, documentElement: {} },
+      () => ({ getPropertyValue: () => gaya }),
     )
     return { simpan, pendengar, muat, akar, jeda }
   }
@@ -394,6 +395,13 @@ describe('berkas belum tersedia sesaat setelah terbit', () => {
     h.pendengar.error!({ target: { src: 'https://contoh/assets/index-a.js' } })
     expect(h.muat).not.toHaveBeenCalled()
     expect(h.akar.textContent).toMatch(/belum bisa dimuat/)
+  })
+  it('memuat ulang saat gaya tidak terpasang walau browser tidak melaporkan galat', () => {
+    const h = jalankan(null, '')
+    h.pendengar.load!({})
+    expect(h.muat).toHaveBeenCalledTimes(1)
+    expect(h.jeda).toEqual([2000])
+    expect(h.simpan.get('muat-ulang')).toBe('1')
   })
   it('menghapus hitungan saat halaman berhasil dimuat', () => {
     const h = jalankan('4')
