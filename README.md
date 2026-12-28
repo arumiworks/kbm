@@ -5,7 +5,7 @@ Sumber utama modul ajar, RPP, RPM, dan bahan ajar untuk guru SD, MI, SMP, dan MT
 ## Cara kerjanya
 
 1. Agent atau guru mengubah isi di GitHub lewat pull request.
-2. GitHub menguji dan membuat alamat pratinjau.
+2. GitHub menguji setiap pull request.
 3. Setelah digabungkan ke `main`, aplikasi terbit ke Cloudflare dan gambarnya terkirim ke Backblaze B2.
 
 ## Bekerja dengan agent
