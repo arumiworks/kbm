@@ -101,7 +101,7 @@ if (import.meta.main) {
     process.exit(1)
   }
   try {
-    console.log(`Terpasang: ${(await pasangVisual('.', id)).join(', ')}. Jalankan npm run cek:isi, lalu lihat hasilnya di pratinjau.`)
+    console.log(`Terpasang: ${(await pasangVisual('.', id)).join(', ')}. Jalankan npm run cek:isi, lalu lihat hasilnya dengan npm run pdf.`)
   } catch (e) {
     console.error((e as Error).message)
     process.exit(1)

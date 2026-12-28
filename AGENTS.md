@@ -50,7 +50,7 @@ Repositori ini adalah sumber utama modul ajar SD, MI, SMP, dan MTs. Aplikasi eko
 | `npm run visual:pasang` | Memasang satu hasil visual ke modul |
 | `npm run uji:semua` | Semua pemeriksaan yang juga dijalankan GitHub |
 
-Hasil tampilan dilihat di alamat pratinjau pull request, jadi aplikasinya tidak perlu dijalankan di komputer sendiri.
+Pull request tidak punya alamat pratinjau. Periksa hasilnya dengan uji dan `npm run pdf`, lalu lihat halamannya di aplikasi setelah digabungkan.
 
 ## Cara bekerja
 

@@ -2,7 +2,7 @@
 import { execFileSync } from 'node:child_process'
 import { readFileSync, writeFileSync } from 'node:fs'
 
-const NAMA = process.env.NAMA_D1 ?? 'pusat-modul'
+const NAMA = 'pusat-modul'
 const wrangler = (...a: string[]) => execFileSync('npx', ['wrangler', ...a], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'inherit'] })
 const cari = () => {
   const teks = wrangler('d1', 'list', '--json')
@@ -17,6 +17,6 @@ if (!id) {
 if (!id) throw new Error('Database D1 tidak ditemukan setelah dibuat')
 writeFileSync(
   'wrangler.jsonc',
-  readFileSync('wrangler.jsonc', 'utf8').replace(/("database_id":\s*")[^"]*"/, `$1${id}"`).replace(/("database_name":\s*")[^"]*"/, `$1${NAMA}"`),
+  readFileSync('wrangler.jsonc', 'utf8').replace(/("database_id":\s*")[^"]*"/, `$1${id}"`),
 )
 console.log(`D1 ${NAMA} siap.`)
