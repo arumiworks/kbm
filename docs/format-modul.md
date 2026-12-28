@@ -69,4 +69,5 @@ Satu paket satu berkas: `isi/ujian/<id>.json`. Sumber kebenarannya `skema/ujian.
 | `jenis` | `harian`, `tengah-semester`, `akhir-semester`, atau `akhir-jenjang` |
 | `status` | `draf`, `contoh`, atau `siap`. Draf tidak tampil di aplikasi. Status `siap` butuh nama `peninjau` |
 | `modul` | Id modul yang diujikan |
-| `soal` | `bentuk` berisi `pilihan-ganda`, `isian`, atau `uraian`. Uraian wajib punya `pedomanSkor` |
+| `rujukan` | Bacaan, tabel, atau gambar untuk soal `dari` sampai `sampai`. Tampil di atas soal pertamanya. Semua soalnya harus berbentuk sama, dan antar-rujukan tidak boleh bertumpuk |
+| `soal` | `bentuk` berisi `pilihan-ganda`, `isian`, atau `uraian`. Uraian wajib punya `pedomanSkor`. Tulis `"jawab": "gambar"` kalau murid perlu kotak kosong untuk menggambar |

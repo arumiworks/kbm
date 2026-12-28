@@ -37,6 +37,7 @@ const ubah = (berkas: string, fn: (d: any) => void, tujuan = berkas) => {
 /** Menyisakan satu modul, supaya uji tidak bergantung pada banyaknya isi. */
 const hanyaSatuModul = () => {
   for (const m of readdirSync(join(akar, 'isi/modul'))) if (m !== 'mat-b-4-pecahan-senilai') rmSync(join(akar, 'isi/modul', m), { recursive: true })
+  for (const u of readdirSync(join(akar, 'isi/ujian'))) if (u !== 'mat-b-4-ulangan-pecahan.json') rmSync(join(akar, 'isi/ujian', u))
 }
 const baca = () => bacaIsi(join(akar, 'isi'))
 const tambahVersi = (versi: string) =>
@@ -168,6 +169,18 @@ describe('soal ujian', () => {
     tulis({ ...paket, status: 'siap', soal: [{ ...paket.soal[0], kunci: 'E' }] })
     expect(baca).toThrow(/Kunci E tidak ada/)
     expect(baca).toThrow(/peninjau/)
+  })
+  it('menolak rujukan yang kosong, bertumpuk, di luar nomor, atau gambarnya hilang', () => {
+    const r = { judul: 'Bacaan uji', dari: 1, sampai: 1, isi: 'Teks bacaan.' }
+    tulis({ ...paket, rujukan: [r] })
+    expect(baca).not.toThrow()
+    tulis({ ...paket, rujukan: [r, { ...r, isi: undefined }] })
+    expect(baca).toThrow(/bertumpuk/)
+    expect(baca).toThrow(/Isi dengan teks/)
+    tulis({ ...paket, rujukan: [{ ...r, sampai: 2 }] })
+    expect(baca).toThrow(/paling besar 1/)
+    tulis({ ...paket, rujukan: [{ ...r, gambar: { berkas: 'tidak-ada.svg', alt: 'Uji', sumber: 'Uji', lisensi: 'CC0' } }] })
+    expect(baca).toThrow(/tidak-ada\.svg tidak ada/)
   })
 })
 

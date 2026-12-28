@@ -1,0 +1,352 @@
+{
+  "id": "ipas-b-4-akhir-semester-1",
+  "judul": "IPAS akhir semester 1",
+  "jenis": "akhir-semester",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "menit": 90,
+  "status": "contoh",
+  "penulis": "Agent",
+  "peninjau": null,
+  "modul": [
+    "ipas-b-4-kincir-energi",
+    "ipas-b-4-arena-gaya",
+    "ipas-b-4-peta-tamu",
+    "ipas-b-4-detektif-iklim"
+  ],
+  "rujukan": [
+    {
+      "judul": "Percobaan kincir angin kertas",
+      "dari": 5,
+      "sampai": 6,
+      "isi": "Kelompok Yohana menguji kincir angin kertas di depan kipas yang sama. Jarak dan kecepatan kipasnya sama. Hanya banyak bilahnya yang berbeda.",
+      "tabel": {
+        "kepala": [
+          "Banyak bilah",
+          "Putaran dalam 10 detik"
+        ],
+        "baris": [
+          [
+            "3",
+            "8"
+          ],
+          [
+            "4",
+            "11"
+          ],
+          [
+            "6",
+            "15"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Peta Pulau Kencana",
+      "dari": 11,
+      "sampai": 13,
+      "gambar": {
+        "berkas": "peta-pulau-kencana.svg",
+        "alt": "Peta pulau rekaan dengan petak A sampai E dan 1 sampai 3. Gunung Lawang di D1, Kota Raya di B2, Desa Lembah di D2, dan Pelabuhan Ombak di B3. Satu petak sama dengan 5 km, dan utara ada di atas.",
+        "sumber": "Dibuat untuk repositori ini",
+        "lisensi": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "soal": [
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan sumber dan perubahan bentuk energi",
+      "pertanyaan": "Sumber energi yang selalu tersedia di alam adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "angin",
+        "B": "batu bara",
+        "C": "minyak bumi",
+        "D": "gas alam"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan sumber dan perubahan bentuk energi",
+      "pertanyaan": "Pada setrika listrik, energi listrik terutama berubah menjadi energi ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "bunyi",
+        "B": "gerak",
+        "C": "panas",
+        "D": "kimia"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan sumber dan perubahan bentuk energi",
+      "pertanyaan": "Kincir di sungai memutar alat penggiling jagung. Energi yang mula-mula memutar kincir berasal dari ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "panas matahari",
+        "B": "gerak air",
+        "C": "listrik",
+        "D": "makanan"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan sumber dan perubahan bentuk energi",
+      "pertanyaan": "Saat membuat makanan, tumbuhan mengubah energi cahaya menjadi energi ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "kimia",
+        "B": "listrik",
+        "C": "bunyi",
+        "D": "gerak"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyelidiki dan membaca hasil percobaan",
+      "pertanyaan": "Apa yang sengaja dibuat berbeda dalam percobaan itu?",
+      "skor": 1,
+      "pilihan": {
+        "A": "jarak kincir ke kipas",
+        "B": "kecepatan kipas",
+        "C": "lama menghitung putaran",
+        "D": "banyak bilah kincir"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyelidiki dan membaca hasil percobaan",
+      "pertanyaan": "Kesimpulan yang sesuai dengan data adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Pada uji ini, bilah yang lebih banyak membuat putaran lebih sedikit.",
+        "B": "Banyak bilah tidak berpengaruh pada putaran.",
+        "C": "Pada uji ini, bilah yang lebih banyak membuat putaran lebih banyak.",
+        "D": "Kincir dengan 3 bilah berputar paling cepat."
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan jenis gaya dan pengaruhnya",
+      "pertanyaan": "Sepeda berhenti setelah remnya ditekan. Gaya yang membuat roda melambat adalah gaya ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "gesek",
+        "B": "magnet",
+        "C": "gravitasi",
+        "D": "pegas"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan jenis gaya dan pengaruhnya",
+      "pertanyaan": "Tanah liat ditekan sampai pipih. Kejadian ini menunjukkan bahwa gaya bisa mengubah ... benda.",
+      "skor": 1,
+      "pilihan": {
+        "A": "warna",
+        "B": "bentuk",
+        "C": "jenis",
+        "D": "suhu"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan sifat dan manfaat magnet",
+      "pertanyaan": "Benda yang ditarik kuat oleh magnet adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "cincin emas",
+        "B": "sendok aluminium",
+        "C": "kelereng kaca",
+        "D": "peniti baja"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan sifat dan manfaat magnet",
+      "pertanyaan": "Dua magnet saling menolak saat ujungnya didekatkan. Artinya kedua ujung itu ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "kutubnya berbeda",
+        "B": "tidak punya kutub",
+        "C": "kutubnya sama",
+        "D": "terbuat dari plastik"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membaca letak, arah, dan jarak pada peta",
+      "pertanyaan": "Gunung Lawang terletak di petak ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "D1",
+        "B": "B2",
+        "C": "D2",
+        "D": "B3"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membaca letak, arah, dan jarak pada peta",
+      "pertanyaan": "Dari Kota Raya, Pelabuhan Ombak ada di sebelah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "utara",
+        "B": "timur",
+        "C": "selatan",
+        "D": "barat"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membaca letak, arah, dan jarak pada peta",
+      "pertanyaan": "Panjang satu petak sama dengan 5 km. Jarak lurus dari Kota Raya ke Desa Lembah adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "5 km",
+        "B": "10 km",
+        "C": "2 km",
+        "D": "20 km"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membedakan cuaca dan iklim serta menjelaskan perubahan iklim",
+      "pertanyaan": "Pernyataan tentang iklim adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Siang tadi hujan deras turun selama hampir satu jam.",
+        "B": "Daerah ini hangat dan lembap selama puluhan tahun.",
+        "C": "Pagi ini langit di atas sekolah berawan tebal.",
+        "D": "Besok diperkirakan berangin kencang."
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membedakan cuaca dan iklim serta menjelaskan perubahan iklim",
+      "pertanyaan": "Kegiatan yang menambah gas karbon dioksida di udara adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "menanam pohon di halaman",
+        "B": "bersepeda ke sekolah",
+        "C": "menjemur baju di bawah matahari",
+        "D": "membakar batu bara untuk listrik"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menjelaskan sumber dan perubahan bentuk energi",
+      "pertanyaan": "Bentuk energi yang tersimpan di dalam baterai adalah energi ....",
+      "skor": 2,
+      "kunci": "kimia"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menjelaskan jenis gaya dan pengaruhnya",
+      "pertanyaan": "Buah yang lepas dari tangkainya jatuh ke tanah karena ditarik gaya ....",
+      "skor": 2,
+      "kunci": "gravitasi"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Mengenali letak daerah tempat tinggal",
+      "pertanyaan": "Satu provinsi terbagi menjadi beberapa ... dan kota.",
+      "skor": 2,
+      "kunci": "kabupaten"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Membaca letak, arah, dan jarak pada peta",
+      "pertanyaan": "Bagian peta yang menjelaskan arti simbol disebut ....",
+      "skor": 2,
+      "kunci": "legenda"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Membedakan cuaca dan iklim serta menjelaskan perubahan iklim",
+      "pertanyaan": "Iklim suatu daerah biasanya dihitung dari data cuaca selama ... tahun.",
+      "skor": 2,
+      "kunci": "30"
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menjelaskan sumber dan perubahan bentuk energi",
+      "pertanyaan": "Penanak nasi listrik dipakai setiap hari. Tulis perubahan energinya, manfaatnya, dan satu cara memakainya dengan hemat.",
+      "skor": 3,
+      "kunci": "Energi listrik berubah menjadi energi panas. Manfaatnya, nasi matang tanpa membakar kayu atau gas di rumah. Cara hemat: menanak secukupnya dan mencabut alatnya setelah nasi dipindahkan.",
+      "pedomanSkor": [
+        "1: perubahan energinya benar",
+        "1: manfaatnya sesuai",
+        "1: cara hematnya masuk akal"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menjelaskan jenis gaya dan pengaruhnya",
+      "pertanyaan": "Sol sepatu olahraga dibuat bergerigi. Jelaskan alasannya dengan kata \"gaya gesek\". Apa yang bisa terjadi kalau solnya halus di lantai basah?",
+      "skor": 3,
+      "kunci": "Sol bergerigi membantu sepatu mencengkeram lantai, sehingga gaya geseknya cukup besar dan kita tidak mudah tergelincir. Kalau solnya halus di lantai basah, gaya geseknya kecil dan orang mudah terpeleset.",
+      "pedomanSkor": [
+        "1: menghubungkan sol bergerigi dengan gaya gesek yang lebih besar",
+        "1: menjelaskan manfaatnya, yaitu tidak mudah tergelincir",
+        "1: menjelaskan akibat sol halus di lantai basah"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Mengenali letak daerah tempat tinggal",
+      "pertanyaan": "Tulis nama kabupaten atau kota dan provinsi tempat tinggalmu. Tulis satu daerah atau laut yang berbatasan dengannya beserta arahnya. Lalu sebutkan satu bentang alam di sana.",
+      "skor": 3,
+      "kunci": "Jawaban diperiksa dengan peta daerah murid.",
+      "pedomanSkor": [
+        "1: nama kabupaten atau kota dan provinsinya tepat",
+        "1: satu batas dan arahnya tepat",
+        "1: satu bentang alam yang memang ada di daerahnya"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Membedakan cuaca dan iklim serta menjelaskan perubahan iklim",
+      "pertanyaan": "Jelaskan bagaimana banyaknya kendaraan berbahan bakar bensin bisa membuat suhu bumi naik. Tulis urutannya.",
+      "skor": 3,
+      "kunci": "Bensin dibakar di mesin dan menghasilkan karbon dioksida. Jumlah gas itu bertambah di udara dan menahan lebih banyak panas. Suhu rata-rata bumi pelan-pelan naik.",
+      "pedomanSkor": [
+        "1: menyebut pembakaran bensin menghasilkan karbon dioksida",
+        "1: menyebut gas itu menahan panas",
+        "1: menyimpulkan suhu rata-rata bumi naik, dengan urutan yang benar"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Mengusulkan aksi untuk mengurangi penyebab perubahan iklim",
+      "pertanyaan": "Usulkan satu aksi hemat listrik di kelasmu. Tulis siapa yang melakukannya, apa yang dilakukan, dan bagaimana cara mengetahui aksinya berhasil.",
+      "skor": 3,
+      "kunci": "Contoh: petugas piket mematikan lampu dan kipas saat istirahat. Setiap hari ketua kelas mencatat berapa kali ruangan kosong dengan lampu menyala. Aksinya berhasil kalau catatannya berkurang.",
+      "pedomanSkor": [
+        "1: ada pelaku dan tindakan yang jelas",
+        "1: aksinya memang mengurangi pemakaian listrik",
+        "1: ada cara memeriksa hasil"
+      ]
+    }
+  ]
+}

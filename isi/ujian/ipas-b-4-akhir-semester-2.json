@@ -1,0 +1,349 @@
+{
+  "id": "ipas-b-4-akhir-semester-2",
+  "judul": "IPAS akhir semester 2",
+  "jenis": "akhir-semester",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "menit": 90,
+  "status": "contoh",
+  "penulis": "Agent",
+  "peninjau": null,
+  "modul": [
+    "ipas-b-4-air-subak",
+    "ipas-b-4-siapa-peduli-keran",
+    "ipas-b-4-cerita-sasi",
+    "ipas-b-4-aksi-bungkus-bijak"
+  ],
+  "rujukan": [
+    {
+      "judul": "Lubuk larangan",
+      "dari": 10,
+      "sampai": 11,
+      "isi": "Di beberapa daerah di Sumatera ada bagian sungai yang disebut lubuk larangan. Warga sepakat tidak mengambil ikan di sana sampai waktu yang ditentukan. Selama itu ikan bisa tumbuh dan berkembang biak. Pada hari yang disepakati, lubuk dibuka dan warga menangkap ikan bersama-sama."
+    },
+    {
+      "judul": "Sampah kantin dalam satu hari",
+      "dari": 13,
+      "sampai": 15,
+      "tabel": {
+        "kepala": [
+          "Jenis sampah",
+          "Sebelum aksi",
+          "Sesudah aksi"
+        ],
+        "baris": [
+          [
+            "Kemasan plastik",
+            "40 buah",
+            "25 buah"
+          ],
+          [
+            "Gelas plastik",
+            "30 buah",
+            "20 buah"
+          ],
+          [
+            "Kertas",
+            "20 buah",
+            "18 buah"
+          ]
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menghubungkan bentang alam, makhluk hidup, dan pekerjaan",
+      "pertanyaan": "Teh banyak ditanam di dataran tinggi karena ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "airnya asin",
+        "B": "udaranya sejuk",
+        "C": "tanahnya selalu berpasir",
+        "D": "letaknya dekat pelabuhan"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menghubungkan bentang alam, makhluk hidup, dan pekerjaan",
+      "pertanyaan": "Pekerjaan yang paling memerlukan air laut dan panas matahari adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "pemetik teh",
+        "B": "peternak sapi perah",
+        "C": "penjaga hutan",
+        "D": "petani garam"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menghubungkan bentang alam, makhluk hidup, dan pekerjaan",
+      "pertanyaan": "Sawah di lereng dibuat berundak-undak supaya ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "padi bisa ditanam tanpa air",
+        "B": "sinar matahari terhalang",
+        "C": "air dan tanah tidak cepat hanyut",
+        "D": "jalan mobil menjadi lebih mudah"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menghubungkan bentang alam, makhluk hidup, dan pekerjaan",
+      "pertanyaan": "Pasangan bentang alam dan makhluk hidup yang sesuai adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "pantai dan bakau",
+        "B": "puncak gunung dan kepiting",
+        "C": "sawah dan terumbu karang",
+        "D": "laut dalam dan pohon teh"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan peran, tugas, dan tanggung jawab",
+      "pertanyaan": "Mengurus pendataan warga di lingkungan terkecil dan membantu urusan mereka termasuk tugas ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "penjaga sekolah",
+        "B": "petani",
+        "C": "ketua RT",
+        "D": "pedagang pasar"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan peran, tugas, dan tanggung jawab",
+      "pertanyaan": "Minumanmu tumpah di lantai kelas. Sikap yang bertanggung jawab adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "menunggu petugas kebersihan datang",
+        "B": "mengepelnya sendiri sampai kering",
+        "C": "menutupinya dengan kertas lalu pergi",
+        "D": "meminta teman lain yang membersihkan"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengenali interaksi sosial dan menyelesaikan perbedaan",
+      "pertanyaan": "Dua regu berlomba lari estafet dengan aturan yang sama. Bentuk interaksinya adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "pertentangan",
+        "B": "persaingan",
+        "C": "kerja sama antarregu",
+        "D": "permusuhan"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengenali interaksi sosial dan menyelesaikan perbedaan",
+      "pertanyaan": "Dua kelompok ingin memakai alat peraga yang sama. Penyelesaian yang paling adil adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "memberikannya kepada kelompok yang paling keras bersuara",
+        "B": "membiarkan kelompok yang lebih cepat mengambilnya",
+        "C": "menyimpan alatnya supaya tidak ada yang memakai",
+        "D": "menyepakati giliran dengan waktu yang sama"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan budaya dan kearifan lokal",
+      "pertanyaan": "Contoh budaya yang bukan kesenian adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "cara menyapa orang tua",
+        "B": "tarian penyambut tamu",
+        "C": "musik gamelan",
+        "D": "seni ukir kayu"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan budaya dan kearifan lokal",
+      "pertanyaan": "Tujuan utama aturan lubuk larangan adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "melarang warga datang ke sungai selamanya",
+        "B": "membuat harga ikan menjadi mahal",
+        "C": "memberi waktu bagi ikan untuk tumbuh",
+        "D": "menjadikan sungai milik satu orang"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan budaya dan kearifan lokal",
+      "pertanyaan": "Kearifan lokal lain yang tujuannya mirip dengan lubuk larangan adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "noken di Papua",
+        "B": "sasi di Maluku",
+        "C": "kapal pinisi di Bulukumba",
+        "D": "smong di Simeulue"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan dan merencanakan aksi menjaga lingkungan",
+      "pertanyaan": "Contoh memakai ulang adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "mengisi kembali botol minum",
+        "B": "membeli air dalam gelas plastik",
+        "C": "membakar botol bekas",
+        "D": "membuang botol ke sungai"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyelidiki masalah lingkungan dengan data",
+      "pertanyaan": "Jenis sampah yang jumlahnya paling banyak berkurang adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "gelas plastik",
+        "B": "kertas",
+        "C": "semuanya berkurang sama banyak",
+        "D": "kemasan plastik"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyelidiki masalah lingkungan dengan data",
+      "pertanyaan": "Jumlah semua sampah sesudah aksi adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "90 buah",
+        "B": "53 buah",
+        "C": "63 buah",
+        "D": "27 buah"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyelidiki masalah lingkungan dengan data",
+      "pertanyaan": "Kesimpulan yang paling hati-hati adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Sampah berkurang, tetapi perlu dihitung lagi.",
+        "B": "Masalah sampah di kantin sudah selesai selamanya.",
+        "C": "Aksi itu gagal karena masih ada sampah.",
+        "D": "Sampah kertas paling banyak berkurang."
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menghubungkan bentang alam, makhluk hidup, dan pekerjaan",
+      "pertanyaan": "Beragamnya makhluk hidup di suatu tempat disebut ....",
+      "skor": 2,
+      "kunci": "keanekaragaman hayati"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menjelaskan budaya dan kearifan lokal",
+      "pertanyaan": "Kumpulan petani di Bali yang mengatur pembagian air sawah lewat musyawarah disebut ....",
+      "skor": 2,
+      "kunci": "subak"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menjelaskan dan merencanakan aksi menjaga lingkungan",
+      "pertanyaan": "Tindakan mengurangi penyebab perubahan iklim disebut ....",
+      "skor": 2,
+      "kunci": "mitigasi"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menjelaskan dan merencanakan aksi menjaga lingkungan",
+      "pertanyaan": "Sisa makanan yang menumpuk dan membusuk tanpa udara menghasilkan gas ....",
+      "skor": 2,
+      "kunci": "metana"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menjelaskan budaya dan kearifan lokal",
+      "pertanyaan": "Pengetahuan dan kebiasaan masyarakat setempat untuk hidup baik dengan sesama dan alam disebut ....",
+      "skor": 2,
+      "kunci": "kearifan lokal"
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menghubungkan bentang alam, makhluk hidup, dan pekerjaan",
+      "pertanyaan": "Pilih satu bentang alam di daerahmu. Jelaskan satu makhluk hidup dan satu pekerjaan yang berhubungan dengannya, beserta alasannya.",
+      "skor": 3,
+      "kunci": "Contoh: di sungai dekat rumah ada ikan nila. Beberapa warga membuat keramba karena airnya mengalir dan cukup dalam. Isinya disesuaikan dengan daerah murid.",
+      "pedomanSkor": [
+        "1: bentang alam dan makhluk hidupnya sesuai",
+        "1: pekerjaannya sesuai",
+        "1: alasannya menghubungkan ketiganya"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menjelaskan peran, tugas, dan tanggung jawab",
+      "pertanyaan": "Tiga anak bertugas piket, tetapi satu anak sakit. Apa yang sebaiknya dilakukan dua anak lainnya? Jelaskan perbedaan tugas dan tanggung jawab dari kejadian ini.",
+      "skor": 3,
+      "kunci": "Mereka membagi ulang pekerjaan atau meminta bantuan teman. Tugasnya adalah membersihkan kelas. Tanggung jawabnya adalah memastikan pekerjaan itu selesai walaupun ada yang tidak masuk.",
+      "pedomanSkor": [
+        "1: ada cara yang adil supaya piket tetap selesai",
+        "1: menyebut tugasnya",
+        "1: menjelaskan tanggung jawabnya"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menjelaskan budaya dan kearifan lokal",
+      "pertanyaan": "Ceritakan satu budaya di daerahmu. Tulis namanya, manfaat atau artinya bagi warga, dan satu cara melestarikannya.",
+      "skor": 3,
+      "kunci": "Contoh: di kampungku ada gotong royong membersihkan saluran air sebelum musim hujan. Manfaatnya, kampung tidak mudah banjir dan warga saling mengenal. Cara melestarikannya, anak-anak diajak ikut.",
+      "pedomanSkor": [
+        "1: nama budayanya jelas",
+        "1: manfaat atau artinya sesuai",
+        "1: cara melestarikannya masuk akal"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menjelaskan dan merencanakan aksi menjaga lingkungan",
+      "pertanyaan": "Seorang teman membuang sampah plastik dengan cara membakarnya. Jelaskan dua alasan mengapa itu tidak baik, lalu usulkan cara lain.",
+      "skor": 3,
+      "kunci": "Asapnya berbahaya bagi pernapasan. Pembakarannya juga menghasilkan gas yang menahan panas bumi. Cara lain: mengurangi kemasan, memakai ulang, atau menyetorkannya ke bank sampah.",
+      "pedomanSkor": [
+        "2: dua alasan yang benar, masing-masing 1",
+        "1: ada cara lain yang lebih baik"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menjelaskan dan merencanakan aksi menjaga lingkungan",
+      "pertanyaan": "Rancang aksi sepekan untuk mengurangi sampah kemasan di kelasmu. Tulis siapa yang melakukan, apa yang dilakukan, dan apa yang dihitung untuk melihat hasilnya.",
+      "skor": 3,
+      "kunci": "Contoh: semua murid membawa bekal dengan wadah pakai ulang selama lima hari. Petugas piket menghitung kemasan di tempat sampah setiap siang. Jumlah hari pertama dibandingkan dengan hari kelima.",
+      "pedomanSkor": [
+        "1: pelaku dan waktunya jelas",
+        "1: tindakannya mengurangi kemasan",
+        "1: ada yang dihitung dan dibandingkan"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "id": "mat-b-4-akhir-semester-1",
+  "judul": "Matematika akhir semester 1",
+  "jenis": "akhir-semester",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "menit": 90,
+  "status": "contoh",
+  "penulis": "Agent",
+  "peninjau": null,
+  "modul": [
+    "mat-b-4-nilai-tempat",
+    "mat-b-4-tambah-kurang",
+    "mat-b-4-kali-bagi-faktor",
+    "mat-b-4-pecahan-senilai",
+    "mat-b-4-pola"
+  ],
+  "rujukan": [
+    {
+      "judul": "Pengunjung taman bacaan",
+      "dari": 8,
+      "sampai": 9,
+      "tabel": {
+        "kepala": [
+          "Bulan",
+          "Pengunjung"
+        ],
+        "baris": [
+          [
+            "Januari",
+            "325 orang"
+          ],
+          [
+            "Februari",
+            "278 orang"
+          ],
+          [
+            "Maret",
+            "194 orang"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Pola segitiga dari batang korek",
+      "dari": 19,
+      "sampai": 19,
+      "gambar": {
+        "berkas": "pola-segitiga-batang.svg",
+        "alt": "Tiga gambar deretan segitiga dari batang. Gambar ke-1 memakai 3 batang, gambar ke-2 memakai 5 batang, dan gambar ke-3 memakai 7 batang.",
+        "sumber": "Dibuat untuk repositori ini",
+        "lisensi": "CC BY-SA 4.0"
+      }
+    }
+  ],
+  "soal": [
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menentukan nilai tempat bilangan sampai 10.000",
+      "pertanyaan": "Nilai angka 6 pada bilangan 4.685 adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "6",
+        "B": "600",
+        "C": "60",
+        "D": "6.000"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menentukan nilai tempat bilangan sampai 10.000",
+      "pertanyaan": "Tujuh ribu empat puluh lima ditulis ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "7.405",
+        "B": "7.450",
+        "C": "745",
+        "D": "7.045"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membandingkan, mengurutkan, menyusun, dan mengurai bilangan sampai 10.000",
+      "pertanyaan": "Bilangan yang paling besar adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "8.290",
+        "B": "8.029",
+        "C": "2.980",
+        "D": "8.209"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membandingkan, mengurutkan, menyusun, dan mengurai bilangan sampai 10.000",
+      "pertanyaan": "3.000 + 500 + 8 = ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "3.580",
+        "B": "3.058",
+        "C": "3.508",
+        "D": "3.850"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membandingkan, mengurutkan, menyusun, dan mengurai bilangan sampai 10.000",
+      "pertanyaan": "Urutan bilangan dari yang terkecil adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "5.160, 5.016, 5.610",
+        "B": "5.016, 5.160, 5.610",
+        "C": "5.610, 5.160, 5.016",
+        "D": "5.016, 5.610, 5.160"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menghitung penjumlahan dan pengurangan sampai 1.000",
+      "pertanyaan": "Harga topi 398 rupiah dan pita 205 rupiah pada permainan pasar kelas. Taksiran yang paling dekat untuk jumlahnya adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "600",
+        "B": "500",
+        "C": "700",
+        "D": "800"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menghitung penjumlahan dan pengurangan sampai 1.000",
+      "pertanyaan": "Hasil 456 + 278 adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "624",
+        "B": "724",
+        "C": "634",
+        "D": "734"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menghitung penjumlahan dan pengurangan sampai 1.000",
+      "pertanyaan": "Berapa selisih pengunjung bulan Januari dan Maret?",
+      "skor": 1,
+      "pilihan": {
+        "A": "271 orang",
+        "B": "231 orang",
+        "C": "131 orang",
+        "D": "121 orang"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menghitung penjumlahan dan pengurangan sampai 1.000",
+      "pertanyaan": "Berapa jumlah pengunjung selama tiga bulan?",
+      "skor": 1,
+      "pilihan": {
+        "A": "797 orang",
+        "B": "687 orang",
+        "C": "697 orang",
+        "D": "787 orang"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyelesaikan masalah perkalian, pembagian, faktor, dan kelipatan",
+      "pertanyaan": "Hasil 6 x 9 sama dengan hasil ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "(6 x 5) + 4",
+        "B": "(6 x 5) + (6 x 4)",
+        "C": "(6 + 5) x 4",
+        "D": "(6 x 4) + (6 x 4)"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyelesaikan masalah perkalian, pembagian, faktor, dan kelipatan",
+      "pertanyaan": "Sebanyak 50 anak akan naik mobil. Setiap mobil memuat paling banyak 8 anak. Mobil yang dibutuhkan paling sedikit ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "6 mobil",
+        "B": "8 mobil",
+        "C": "5 mobil",
+        "D": "7 mobil"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyelesaikan masalah perkalian, pembagian, faktor, dan kelipatan",
+      "pertanyaan": "Semua faktor dari 28 adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "1, 2, 7, 28",
+        "B": "2, 4, 7, 14",
+        "C": "1, 2, 4, 7, 14, 28",
+        "D": "1, 2, 4, 6, 7, 28"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengenali pecahan senilai",
+      "pertanyaan": "Pecahan yang senilai dengan 3/5 adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "6/10",
+        "B": "5/7",
+        "C": "3/10",
+        "D": "6/5"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membandingkan pecahan",
+      "pertanyaan": "Empat roti sama besar dipotong dengan cara berbeda. Potongan yang paling besar adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "1/4 roti",
+        "B": "1/6 roti",
+        "C": "1/3 roti",
+        "D": "1/8 roti"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menghubungkan pecahan, desimal, dan persen",
+      "pertanyaan": "0,7 sama dengan ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "7/100",
+        "B": "7/10",
+        "C": "1/7",
+        "D": "10/7"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menyelesaikan masalah perkalian, pembagian, faktor, dan kelipatan",
+      "pertanyaan": "Lampu merah berkedip setiap 4 detik dan lampu biru setiap 6 detik. Keduanya baru saja berkedip bersama. Berapa detik lagi keduanya berkedip bersama?",
+      "skor": 2,
+      "kunci": "12 detik"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Mengenali pecahan senilai",
+      "pertanyaan": "Lengkapi: 2/5 = .../20",
+      "skor": 2,
+      "kunci": "8"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Mengenali dan mengembangkan pola",
+      "pertanyaan": "Lanjutkan pola ini: 95, 88, 81, 74, ....",
+      "skor": 2,
+      "kunci": "67"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Mengenali dan mengembangkan pola",
+      "pertanyaan": "Berapa batang yang diperlukan untuk gambar ke-6?",
+      "skor": 2,
+      "kunci": "13 batang"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menghubungkan pecahan, desimal, dan persen",
+      "pertanyaan": "Sebuah kotak dibagi menjadi 100 petak sama besar. Sebanyak 25 petak diwarnai. Berapa persen yang diwarnai?",
+      "skor": 2,
+      "kunci": "25%"
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Membandingkan, mengurutkan, menyusun, dan mengurai bilangan sampai 10.000",
+      "pertanyaan": "Kamu punya kartu angka 3, 0, 7, dan 5. Susun bilangan empat angka yang paling besar dan yang paling kecil. Jelaskan mengapa 0 tidak boleh ditaruh paling depan.",
+      "skor": 3,
+      "kunci": "Paling besar 7.530 dan paling kecil 3.057. Kalau 0 di depan, bilangannya hanya punya tiga angka, yaitu 357.",
+      "pedomanSkor": [
+        "1: menulis 7.530",
+        "1: menulis 3.057",
+        "1: menjelaskan bahwa 0 di depan membuatnya bukan bilangan empat angka"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menghitung penjumlahan dan pengurangan sampai 1.000",
+      "pertanyaan": "Sebuah toko punya 640 butir telur. Terjual 375 butir, lalu datang lagi 120 butir. Berapa butir telur sekarang? Tulis langkahnya.",
+      "skor": 3,
+      "kunci": "640 - 375 = 265. Lalu 265 + 120 = 385. Sekarang ada 385 butir telur.",
+      "pedomanSkor": [
+        "1: memilih mengurangi lalu menjumlahkan",
+        "1: menghitung 640 - 375 = 265",
+        "1: menghitung 265 + 120 = 385"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menyelesaikan masalah perkalian, pembagian, faktor, dan kelipatan",
+      "pertanyaan": "Ibu Lestari membuat 45 kue. Setiap kotak diisi 6 kue. Berapa kotak yang terisi penuh? Berapa kue yang tersisa? Berapa kue lagi supaya sisanya juga menjadi satu kotak penuh?",
+      "skor": 3,
+      "kunci": "45 : 6 = 7 sisa 3. Ada 7 kotak penuh dan 3 kue tersisa. Perlu 6 - 3 = 3 kue lagi.",
+      "pedomanSkor": [
+        "1: menentukan 7 kotak penuh",
+        "1: menentukan sisa 3 kue",
+        "1: menentukan perlu 3 kue lagi"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Mengenali pecahan senilai",
+      "pertanyaan": "Dua botol sama besar berisi penuh. Sinta minum 2/6 isi botolnya, dan Dodi minum 1/3 isi botolnya. Siapa yang minum lebih banyak? Jelaskan dengan gambar atau hitungan.",
+      "skor": 3,
+      "kunci": "Keduanya minum sama banyak. 1/3 = 2/6 karena pembilang dan penyebutnya sama-sama dikali 2.",
+      "pedomanSkor": [
+        "1: menyatakan sama banyak",
+        "2: menunjukkan 1/3 = 2/6 dengan gambar atau hitungan yang benar"
+      ],
+      "jawab": "gambar"
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Mengenali dan mengembangkan pola",
+      "pertanyaan": "Buat pola bilangan yang mulai dari 5 dan selalu bertambah 6. Tulis lima bilangan pertamanya. Apakah 41 termasuk pola itu? Jelaskan.",
+      "skor": 3,
+      "kunci": "5, 11, 17, 23, 29. Kalau dilanjutkan: 35, 41. Jadi 41 termasuk pola itu, sebagai bilangan ketujuh.",
+      "pedomanSkor": [
+        "1: menulis lima bilangan pertama dengan benar",
+        "1: menyatakan 41 termasuk pola",
+        "1: menunjukkan alasannya"
+      ]
+    }
+  ]
+}

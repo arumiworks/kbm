@@ -10,6 +10,7 @@ declare global {
 const berkas = <T,>(b: Record<string, unknown>) => Object.values(b) as T[]
 const meta = berkas<{ id: string; topik: string[] }>(import.meta.glob('../isi/modul/*/modul.json', { eager: true, import: 'default' }))
 const isiModul = berkas<any>(import.meta.glob('../isi/modul/*/versi/1.0.0.json', { eager: true, import: 'default' }))
+const jumlahUjian = Object.keys(import.meta.glob('../isi/ujian/*.json')).length
 const jumlahRiset = Object.keys(import.meta.glob('../isi/riset/artikel/*.json')).length
 
 const ambil = async (jalur: string) => {
@@ -121,8 +122,10 @@ it('memberi riset menurut tema beserta modul pemakainya', async () => {
 
 it('memberi paket ujian lengkap dengan kunci', async () => {
   const { isi } = await ambil('/ujian')
-  expect(isi.ujian[0]).toMatchObject({ id: 'mat-b-4-ulangan-pecahan', jumlahSoal: 5 })
-  expect(isi.ujian[0].soal).toBeUndefined()
+  expect(isi.ujian.find((u: any) => u.id === 'mat-b-4-ulangan-pecahan')).toMatchObject({ jumlahSoal: 5 })
+  for (const u of isi.ujian) expect(u).not.toHaveProperty('soal')
+  for (const u of isi.ujian) expect(u).not.toHaveProperty('rujukan')
+  expect((await ambil('/ujian/mat-b-4-akhir-semester-2')).isi.rujukan[0].gambar.berkas).toBe('enam-bangun-bernomor.svg')
   expect((await ambil('/ujian/mat-b-4-ulangan-pecahan')).isi.soal[0].kunci).toBe('B')
   expect((await ambil('/ujian/tidak-ada')).r.status).toBe(404)
 })
@@ -216,7 +219,7 @@ describe('sinkronisasi', () => {
   it('mendaftar semua isi dengan sidik yang bisa diperiksa penerima', async () => {
     const { r, isi } = await ambil('/sinkron')
     expect(r.headers.get('Cache-Control')).toBe('public, max-age=60')
-    expect(isi.isi.map((b: any) => b.jenis)).toEqual([...meta.map(() => 'modul'), 'speaking', 'speaking', 'ujian'])
+    expect(isi.isi.map((b: any) => b.jenis)).toEqual([...meta.map(() => 'modul'), 'speaking', 'speaking', ...Array.from({ length: jumlahUjian }, () => 'ujian')])
     for (const b of isi.isi) {
       const { isi: balasan } = await ambil(b.alamat.replace('/api/v1', ''))
       expect(await cerna(b.jenis === 'modul' ? balasan.isi : balasan), b.id).toBe(b.sidik)

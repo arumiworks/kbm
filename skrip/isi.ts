@@ -216,6 +216,7 @@ export function bacaIsi(akar: string): Isi {
     if (!u) continue
     if (nama !== `${u.id}.json`) salah.push(`${berkas}: nama berkas berbeda dari id ${u.id}`)
     for (const id of u.modul) if (!modul.some((m) => m.meta.id === id)) salah.push(`${berkas}: modul ${id} tidak ada`)
+    for (const { gambar: g } of u.rujukan) if (g && !existsSync(join(folderBahan, g.berkas))) salah.push(`${berkas}: gambar ${g.berkas} tidak ada di ${folderBahan}`)
     ujian.push(u)
   }
   const speaking: Speaking[] = []

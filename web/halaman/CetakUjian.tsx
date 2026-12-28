@@ -8,6 +8,7 @@ import { useApi } from '../data.ts'
 import { HasilPdf, IsianIdentitas, useIdentitas, usePdf } from '../komponen/Cetakan.tsx'
 import { Keadaan, Memuat } from '../komponen/Dasar.tsx'
 import { Pilih } from '../komponen/Pilih.tsx'
+import { siapkanGambar } from '../pdf/buat.ts'
 import { susunUjianPdf } from '../pdf/ujian.ts'
 
 export function CetakUjian() {
@@ -22,7 +23,8 @@ export function CetakUjian() {
   const f = Object.hasOwn(CETAK_UJIAN, jenis) ? CETAK_UJIAN[kode] : undefined
   const nama = u && f ? `${f.nama} ${u.judul} kelas ${u.kelas}` : ''
   useEffect(() => { document.title = `${nama || 'Cetak ujian'} | Pusat Modul` }, [nama])
-  const pdf = usePdf(useMemo(() => (u && f ? async () => susunUjianPdf(u, kode, jawab, identitas, kertas) : undefined), [u, f, kode, jawab, identitas, kertas, ulang]))
+  const gambar = useMemo(() => (u ? siapkanGambar({ gambar: u.rujukan.flatMap((r) => r.gambar ?? []) }) : undefined), [u, ulang])
+  const pdf = usePdf(useMemo(() => (u && f && gambar ? async () => susunUjianPdf(u, kode, jawab, identitas, kertas, await gambar) : undefined), [u, f, kode, jawab, identitas, kertas, gambar]))
 
   if (!f || galat?.status === 404)
     return <><h1>Dokumen tidak ditemukan. <span className="dua">Alamatnya mungkin salah.</span></h1><p style={{ marginTop: 24 }}><Link to="/ujian">Buka daftar ujian</Link></p></>

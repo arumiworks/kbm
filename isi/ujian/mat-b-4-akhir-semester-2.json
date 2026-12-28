@@ -1,0 +1,366 @@
+{
+  "id": "mat-b-4-akhir-semester-2",
+  "judul": "Matematika akhir semester 2",
+  "jenis": "akhir-semester",
+  "mapel": "mat",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "menit": 90,
+  "status": "contoh",
+  "penulis": "Agent",
+  "peninjau": null,
+  "modul": [
+    "mat-b-4-luas-volume",
+    "mat-b-4-bangun-datar",
+    "mat-b-4-piktogram-batang"
+  ],
+  "rujukan": [
+    {
+      "judul": "Enam bangun",
+      "dari": 8,
+      "sampai": 9,
+      "gambar": {
+        "berkas": "enam-bangun-bernomor.svg",
+        "alt": "Enam bangun bernomor. Nomor 1 persegi, 2 segitiga, 3 trapesium, 4 segi lima, 5 jajargenjang, dan 6 lingkaran.",
+        "sumber": "Dibuat untuk repositori ini",
+        "lisensi": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "judul": "Banyak buku yang dibaca pada bulan Mei",
+      "dari": 12,
+      "sampai": 14,
+      "gambar": {
+        "berkas": "buku-dibaca-mei.svg",
+        "alt": "Diagram batang banyak buku yang dibaca. Sari 7, Budi 4, Made 9, dan Togar 6 buku.",
+        "sumber": "Dibuat untuk repositori ini",
+        "lisensi": "CC BY-SA 4.0"
+      }
+    },
+    {
+      "judul": "Olahraga kesukaan murid kelas 4",
+      "dari": 25,
+      "sampai": 25,
+      "tabel": {
+        "kepala": [
+          "Olahraga",
+          "Banyak murid"
+        ],
+        "baris": [
+          [
+            "Sepak bola",
+            "10"
+          ],
+          [
+            "Bulu tangkis",
+            "8"
+          ],
+          [
+            "Lari",
+            "6"
+          ],
+          [
+            "Renang",
+            "4"
+          ]
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengukur dan mengestimasi luas",
+      "pertanyaan": "Satuan yang tepat untuk menyatakan luas sampul buku tulis adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "cm",
+        "B": "cm²",
+        "C": "cm³",
+        "D": "gram"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengukur dan mengestimasi luas",
+      "pertanyaan": "Sebuah persegi panjang tersusun dari 5 baris petak. Setiap baris berisi 8 petak berukuran 1 cm². Luasnya ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "40 cm²",
+        "B": "13 cm²",
+        "C": "26 cm²",
+        "D": "45 cm²"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menentukan hubungan antarsatuan luas",
+      "pertanyaan": "1 m² sama dengan ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "10 dm²",
+        "B": "1.000 dm²",
+        "C": "10.000 dm²",
+        "D": "100 dm²"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengukur dan mengestimasi luas",
+      "pertanyaan": "Perkiraan yang paling masuk akal untuk luas lantai ruang kelas adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "56 cm²",
+        "B": "56 dm²",
+        "C": "56 m²",
+        "D": "5.600 m²"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengukur dan mengestimasi volume",
+      "pertanyaan": "Balok disusun dari kubus 1 cm³. Panjangnya 5 kubus, lebarnya 3 kubus, dan tingginya 2 kubus. Volumenya ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "30 cm³",
+        "B": "10 cm³",
+        "C": "15 cm³",
+        "D": "31 cm³"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengukur dan mengestimasi volume",
+      "pertanyaan": "Satu ember terisi penuh oleh 12 gayung air. Satu gentong terisi penuh oleh 4 ember. Berapa gayung untuk mengisi gentong itu?",
+      "skor": 1,
+      "pilihan": {
+        "A": "16 gayung",
+        "B": "48 gayung",
+        "C": "36 gayung",
+        "D": "8 gayung"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mendeskripsikan ciri bangun datar",
+      "pertanyaan": "Segiempat yang hanya punya sepasang sisi sejajar adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "jajargenjang",
+        "B": "persegi",
+        "C": "belah ketupat",
+        "D": "trapesium"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengelompokkan bangun datar",
+      "pertanyaan": "Bangun yang termasuk segiempat adalah nomor ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "1, 2, dan 3",
+        "B": "3, 4, dan 5",
+        "C": "1, 3, dan 5",
+        "D": "1, 4, dan 5"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Mengelompokkan bangun datar",
+      "pertanyaan": "Bangun nomor 6 tidak termasuk segi banyak. Alasannya adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "sisinya tidak lurus",
+        "B": "ukurannya paling besar",
+        "C": "sudutnya terlalu banyak",
+        "D": "sisinya tidak sama panjang"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyusun dan mengurai bangun datar",
+      "pertanyaan": "Dua segitiga siku-siku yang sama besar ditempelkan pada sisi yang sama panjang. Bangun yang tidak mungkin terbentuk adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "persegi panjang",
+        "B": "jajargenjang",
+        "C": "segi lima",
+        "D": "segitiga"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menyusun dan mengurai bangun datar",
+      "pertanyaan": "Segi enam beraturan dipotong dari titik tengah ke setiap titik sudutnya. Hasilnya ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "3 segitiga",
+        "B": "6 segitiga",
+        "C": "4 segitiga",
+        "D": "12 segitiga"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membaca dan membandingkan data pada diagram batang",
+      "pertanyaan": "Siapa yang membaca buku paling banyak?",
+      "skor": 1,
+      "pilihan": {
+        "A": "Sari",
+        "B": "Made",
+        "C": "Budi",
+        "D": "Togar"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membaca dan membandingkan data pada diagram batang",
+      "pertanyaan": "Berapa selisih buku yang dibaca Made dan Budi?",
+      "skor": 1,
+      "pilihan": {
+        "A": "2 buku",
+        "B": "3 buku",
+        "C": "13 buku",
+        "D": "5 buku"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membaca dan membandingkan data pada diagram batang",
+      "pertanyaan": "Pernyataan yang benar adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Sari membaca 1 buku lebih banyak daripada Togar.",
+        "B": "Budi membaca lebih banyak buku daripada Togar.",
+        "C": "Sari dan Made membaca sama banyak buku.",
+        "D": "Semua buku yang dibaca berjumlah 25."
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membaca piktogram",
+      "pertanyaan": "Pada piktogram, satu gambar mewakili 5 ekor ayam. Pak Rahmat punya 35 ekor ayam. Banyak gambar yang diperlukan ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "5 gambar",
+        "B": "30 gambar",
+        "C": "7 gambar",
+        "D": "40 gambar"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menentukan hubungan antarsatuan luas",
+      "pertanyaan": "Lengkapi: 3 dm² = ... cm²",
+      "skor": 2,
+      "kunci": "300"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Mengukur dan mengestimasi volume",
+      "pertanyaan": "Sebuah kotak berukuran panjang 6 cm, lebar 2 cm, dan tinggi 4 cm. Berapa kubus 1 cm³ yang bisa mengisinya sampai penuh?",
+      "skor": 2,
+      "kunci": "48 kubus"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Mendeskripsikan ciri bangun datar",
+      "pertanyaan": "Jajargenjang punya berapa pasang sisi sejajar?",
+      "skor": 2,
+      "kunci": "2 pasang"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menyusun dan mengurai bangun datar",
+      "pertanyaan": "Sebuah persegi panjang dipotong lurus dari satu titik sudut ke titik sudut di seberangnya. Dua bangun apa yang terbentuk?",
+      "skor": 2,
+      "kunci": "Dua segitiga, atau dua segitiga siku-siku"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Membaca piktogram",
+      "pertanyaan": "Satu gambar pada piktogram mewakili 4 anak. Ada 5 gambar di baris \"jalan kaki\". Berapa anak yang berjalan kaki?",
+      "skor": 2,
+      "kunci": "20 anak"
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menyelesaikan masalah luas dan volume",
+      "pertanyaan": "Kebun berbentuk persegi panjang berukuran 9 m x 6 m. Di dalamnya ada kolam berukuran 3 m x 2 m. Berapa luas kebun yang bisa ditanami?",
+      "skor": 3,
+      "kunci": "Luas kebun 9 x 6 = 54 m². Luas kolam 3 x 2 = 6 m². Yang bisa ditanami 54 - 6 = 48 m².",
+      "pedomanSkor": [
+        "1: menghitung luas kebun 54 m²",
+        "1: menghitung luas kolam 6 m²",
+        "1: mengurangkan dan menulis 48 m²"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menyelesaikan masalah luas dan volume",
+      "pertanyaan": "Sebuah kotak berukuran 5 cm x 4 cm x 3 cm. Kotak itu sudah diisi kubus 1 cm³ setinggi 2 lapis penuh. Berapa kubus lagi supaya kotak penuh? Jelaskan.",
+      "skor": 3,
+      "kunci": "Satu lapis berisi 5 x 4 = 20 kubus. Kotak penuh berisi 3 lapis, yaitu 60 kubus. Sudah terisi 40, jadi perlu 20 kubus lagi.",
+      "pedomanSkor": [
+        "1: menghitung satu lapis 20 kubus",
+        "1: menentukan masih kurang satu lapis, atau 60 - 40",
+        "1: menjawab 20 kubus"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Mendeskripsikan ciri bangun datar",
+      "pertanyaan": "Tulis dua persamaan dan satu perbedaan antara persegi dan persegi panjang yang bukan persegi.",
+      "skor": 3,
+      "kunci": "Persamaan: sama-sama punya empat sudut siku-siku, dan sisi yang berhadapan sejajar serta sama panjang. Perbedaan: keempat sisi persegi sama panjang, sedangkan persegi panjang itu punya sisi panjang dan sisi pendek.",
+      "pedomanSkor": [
+        "2: dua persamaan yang benar, masing-masing 1",
+        "1: satu perbedaan yang benar"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menyusun dan mengurai bangun datar",
+      "pertanyaan": "Gambarlah bangun rumah: sebuah persegi dengan segitiga di atasnya. Bagilah bangun itu menjadi bangun yang lebih sederhana dengan dua cara berbeda. Tulis nama bangun yang terbentuk.",
+      "skor": 3,
+      "kunci": "Contoh cara 1: satu persegi dan satu segitiga. Contoh cara 2: garis tegak dari puncak ke tengah alas menghasilkan dua trapesium. Cara lain boleh kalau potongannya tepat.",
+      "pedomanSkor": [
+        "1: cara pertama benar beserta nama bangunnya",
+        "1: cara kedua berbeda dan benar",
+        "1: nama bangun pada cara kedua tepat"
+      ],
+      "jawab": "gambar"
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menyajikan data dalam diagram",
+      "pertanyaan": "Buat diagram batang dari data di atas. Lalu tulis satu kesimpulan yang memakai bilangan.",
+      "skor": 3,
+      "kunci": "Tinggi batang: sepak bola 10, bulu tangkis 8, lari 6, dan renang 4. Contoh kesimpulan: peminat sepak bola 6 orang lebih banyak daripada peminat renang.",
+      "pedomanSkor": [
+        "1: sumbu dan nama olahraga ditulis jelas",
+        "1: tinggi semua batang tepat",
+        "1: kesimpulan sesuai data dan memakai bilangan"
+      ],
+      "jawab": "gambar"
+    }
+  ]
+}

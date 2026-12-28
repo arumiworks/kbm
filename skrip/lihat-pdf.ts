@@ -36,21 +36,27 @@ export async function jadikanPdf(dd: TDocumentDefinitions): Promise<Buffer> {
   return pdfmake.createPdf(dd).getBuffer()
 }
 
+async function bacaGambar(akar: string, berkas: string[]): Promise<GambarPdf> {
+  const hasil: GambarPdf = {}
+  for (const b of berkas) hasil[b] = `data:image/png;base64,${(await sharp(readFileSync(`${akar}/bahan/${b}`), { density: 150 }).resize({ width: 1200, withoutEnlargement: true }).png().toBuffer()).toString('base64')}`
+  return hasil
+}
+export const gambarUjian = ({ ujian }: Isi, akar: string, id: string) => bacaGambar(akar, ujian.find((u) => u.id === id)?.rujukan.flatMap((r) => r.gambar?.berkas ?? []) ?? [])
+
 export async function susunModul(isi: Isi, akar: string, id: string, kode: KodeFormat, kertas: KodeKertas, d: Identitas = {}) {
   const m = isi.modul.find((x) => x.meta.id === id)
   if (!m) throw new Error(`Modul ${id} tidak ada`)
   const v = m.versi.find((x) => x.versi === m.meta.versiTerbit)!
-  const gambar: GambarPdf = {}
-  for (const g of v.isi.gambar) gambar[g.berkas] = `data:image/png;base64,${(await sharp(readFileSync(`${akar}/bahan/${g.berkas}`), { density: 150 }).resize({ width: 1200, withoutEnlargement: true }).png().toBuffer()).toString('base64')}`
+  const gambar = await bacaGambar(akar, v.isi.gambar.map((g) => g.berkas))
   const acuan = v.isi.acuan.map((a) => isi.acuan.find((x) => x.id === a)!)
   return susunPdf({ id, versi: v.versi, status: m.meta.status, isi: v.isi, acuan }, kode, d, kertas, gambar)
 }
 export const pdfModul = async (...a: Parameters<typeof susunModul>) => jadikanPdf(await susunModul(...a))
 
-export function susunUjian({ ujian }: Isi, id: string, kode: KodeCetakUjian, kertas: KodeKertas, jawab: TempatJawab = 'lembar') {
+export function susunUjian({ ujian }: Isi, id: string, kode: KodeCetakUjian, kertas: KodeKertas, jawab: TempatJawab = 'lembar', gambar: GambarPdf = {}) {
   const u = ujian.find((x) => x.id === id)
   if (!u) throw new Error(`Ujian ${id} tidak ada`)
-  return susunUjianPdf(u, kode, jawab, {}, kertas)
+  return susunUjianPdf(u, kode, jawab, {}, kertas, gambar)
 }
 
 export function susunRencanaKelas({ peta, capaian }: Isi, id: string, kode: KodeRencana, kertas: KodeKertas, semester: Semester = 1, cabang?: string) {
@@ -74,7 +80,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const berkas = `.pdf/${kode}-${id}-${kertas}${rencana ? `-${semester}` : ''}`
   const isi = bacaIsi('isi')
   const dd = rencana ? susunRencanaKelas(isi, id, kode as KodeRencana, kertas as KodeKertas, Number(semester) as Semester, cabang)
-    : ujian ? susunUjian(isi, id, kode as KodeCetakUjian, kertas as KodeKertas)
+    : ujian ? susunUjian(isi, id, kode as KodeCetakUjian, kertas as KodeKertas, 'lembar', await gambarUjian(isi, 'isi', id))
     : await susunModul(isi, 'isi', id, kode as KodeFormat, kertas as KodeKertas)
   writeFileSync(`${berkas}.docx`, Buffer.from(await (await buatWord(dd)).arrayBuffer()))
   writeFileSync(`${berkas}.pdf`, await jadikanPdf(dd))

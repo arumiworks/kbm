@@ -60,7 +60,10 @@ main { padding-block: 64px 80px; }
 .kunci { margin-top: 6px; padding: 10px 14px; border-left: 2px solid var(--line-strong); background: var(--surface-muted); white-space: pre-line; }
 .kunci b, .kata b { font-weight: 500; }
 .soal > li + li { margin-top: 20px; }
-.soal.ujian { margin-top: 40px; padding-left: 20px; }
+.soal.ujian { margin-top: 20px; padding-left: 28px; }
+.kumpulan { margin-top: 40px; }
+.kumpulan .rujukan { padding: 20px; border: 1px solid var(--line); border-radius: 8px; }
+.kumpulan .rujukan h2 { margin: 2px 0 8px; }
 .opsi { list-style: none; padding-left: 0; margin-top: 6px; }
 .komik { list-style: none; padding: 0 !important; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 12px; margin-top: 16px; }
 .komik > li { margin: 0 !important; padding: 16px; border: 1.5px solid var(--primary); border-radius: 4px; }
