@@ -86,7 +86,9 @@ describe('ujian', () => {
     const u = isi.ujian.find((x) => x.id === id)!
     const dd = susunUjian(isi, id, 'soal', 'a4', 'lembar', await gambarUjian(isi, 'isi', id))
     const teks = tulisan(dd.content).join('\n')
+    const tanpa = tulisan(susunUjian(isi, id, 'soal', 'a4').content).join('\n')
     for (const r of u.rujukan) {
+      if (r.gambar) expect(tanpa).not.toContain(r.gambar.alt)
       expect(teks.indexOf(r.judul)).toBeGreaterThan(-1)
       expect(teks.indexOf(r.judul)).toBeLessThan(teks.indexOf(u.soal[r.dari - 1]!.pertanyaan))
     }

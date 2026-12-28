@@ -76,7 +76,7 @@ export function susunUjianPdf(u: Ujian, jenis: KodeCetakUjian, jawab: TempatJawa
     // Bait puisi dan paragraf dipisah baris kosong di isinya.
     ...(r.isi?.split('\n\n').map((t): Content => ({ text: t, margin: [0, 0, 0, 6] })) ?? []),
     ...(r.tabel ? [tabel(r.tabel.kepala, r.tabel.baris, r.tabel.kepala.map(() => 'auto'))] : []),
-    ...(r.gambar ? [gambar[r.gambar.berkas] ? { image: gambar[r.gambar.berkas]!, fit: [ruang, 62 * MM], margin: [0, 2, 0, 4] } as Content : { text: `Gambar: ${r.gambar.alt}`, style: 'kecil' } as Content] : []),
+    ...(r.gambar ? [gambar[r.gambar.berkas] ? { image: gambar[r.gambar.berkas]!, fit: [ruang, 62 * MM], margin: [0, 2, 0, 4] } as Content : /* Keterangan gambarnya bisa memuat jawaban. */ { text: 'Gambarnya belum termuat. Muat ulang halaman sebelum mencetak.', style: 'kecil' } as Content] : []),
   ], margin: [0, 0, 0, 8] }))
   /** Rujukan selalu sehalaman dengan soal pertamanya. */
   const berujukan = (no: number, isi: Content, awal: boolean): Content => {
