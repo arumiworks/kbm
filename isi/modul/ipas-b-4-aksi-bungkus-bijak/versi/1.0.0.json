@@ -1,0 +1,625 @@
+{
+  "judul": "Bungkus bijak, sampah menyusut",
+  "ringkasan": "Murid meneliti sampah kelasnya, belajar dari bungkus daun jati, lalu menjalankan proyek kecil dan memeriksa hasilnya.",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Menghasilkan solusi untuk masalah yang berkaitan dengan pelestarian sumber daya alam sebagai upaya mitigasi perubahan iklim.\nMengklasifikasikan ragam bentang alam dan keterkaitannya dengan profesi masyarakat, ragam budaya serta upaya untuk melestarikannya.\nDengan panduan pendidik, murid membuat rencana dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan.\nMurid melakukan observasi menggunakan alat bantu pengukuran sederhana.\nDengan panduan pendidik, murid mengorganisasikan data dalam bentuk turus dan diagram gambar untuk menyajikan dan mengidentifikasi pola.\nMurid melakukan refleksi terhadap penyelidikan yang sudah dilakukan.\nMurid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-06",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menunjukkan sikap peduli dengan mengenali dan menyelidiki masalah lingkungan di sekitarnya."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menjalankan aksi sederhana untuk mengurangi penyebab perubahan iklim dan memeriksa hasilnya."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid memakai atau mengenalkan satu kearifan lokal yang membantu menjaga lingkungan."
+      }
+    ],
+    "prasyarat": [
+      "Murid tahu bahwa gas rumah kaca menahan panas.",
+      "Murid bisa membuat turus dan diagram gambar."
+    ],
+    "karakteristikMateri": "Mitigasi berarti mengurangi penyebab perubahan iklim. Aksi yang baik dimulai dari data, bisa dikerjakan, dan hasilnya diperiksa.",
+    "miskonsepsi": [
+      {
+        "keliru": "Membuang sampah di tempatnya sudah menyelesaikan masalah.",
+        "luruskan": "Sampah itu hanya berpindah ke tempat lain. Mengurangi sampah sejak awal lebih baik."
+      },
+      {
+        "keliru": "Membakar sampah membuat lingkungan bersih.",
+        "luruskan": "Asapnya berbahaya bagi napas, dan pembakarannya menghasilkan gas rumah kaca."
+      },
+      {
+        "keliru": "Bahan alami pasti ramah lingkungan.",
+        "luruskan": "Daun atau bambu juga harus dipetik secukupnya, dipakai dengan bijak, dan dikomposkan sesudahnya."
+      }
+    ],
+    "asesmenAwal": [
+      "Minta murid menebak jenis sampah yang paling banyak di kelas.",
+      "Tanyakan ke mana sampah pergi sesudah diangkut."
+    ],
+    "dimensi": [
+      "kewargaan",
+      "kolaborasi",
+      "kreativitas"
+    ],
+    "praktikPedagogis": "Belajar berbasis proyek. Murid mengumpulkan data, memilih masalah, bertindak selama sepekan, lalu menilai hasilnya.",
+    "kemitraan": "Pedagang kantin, orang tua, dan petugas kebersihan dimintai pendapat sebelum rencana ditetapkan. Bekal dari rumah tidak dinilai atau dibandingkan.",
+    "lingkungan": "Kelas, kantin, dan tempat sampah sekolah. Murid memakai sarung tangan atau penjepit, dan tidak menyentuh kaca, jarum, atau sampah kamar mandi.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Bacaan dan LKPD",
+      "Sarung tangan, penjepit, dan alas",
+      "Empat wadah pilah",
+      "Daun pisang atau pembungkus lain yang biasa dipakai di daerah",
+      "Kertas untuk poster"
+    ],
+    "lintasDisiplin": "Matematika: turus dan diagram gambar. Pendidikan Pancasila: gotong royong."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-proyek",
+      "budaya-lokal"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Data dikumpulkan dari tempat sampah sungguhan, dan aksinya dilakukan langsung."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Papan tulis dan kertas cukup untuk diagram bersama."
+    },
+    "konteksLokal": {
+      "provinsi": "Jawa Barat",
+      "kabupaten": "Kabupaten Cirebon",
+      "budaya": "Daun jati sebagai pembungkus nasi jamblang",
+      "kaitan": "Bahan dari sekitar dipakai sebagai pembungkus yang bisa membusuk. Murid menilai kelebihan dan batasnya.",
+      "padanan": "Daun pisang, daun simpur, besek bambu, noken, rantang, atau wadah pakai ulang di daerah murid."
+    },
+    "riset": [
+      {
+        "id": "peduli-lingkungan-cibadak-2026",
+        "dipakaiUntuk": "Memberi waktu bagi kebiasaan setiap hari, bukan hanya satu kali kerja bakti."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Detektif tempat sampah",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Murid menebak tiga jenis sampah terbanyak dan menuliskannya di kertas tertutup.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid membaca aturan aman di LKPD 1. Mereka membahas masalah lingkungan di sekolah: sampah, air, listrik, atau tanaman.",
+          "dibantu": "Pakai foto tempat di sekolah.",
+          "menantang": "Pilih masalah yang penyebabnya bisa diselidiki.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok memilah sampah kering dari kelas atau kantin di atas alas, lalu mencatat turus di LKPD 1 bagian A. Sampah basah dihitung guru.",
+          "dibantu": "Catat dua jenis sampah.",
+          "menantang": "Catat juga dari mana sampah itu berasal.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan hasil dengan tebakannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Semua mencuci tangan dengan sabun. Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Data yang berbicara",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menunjukkan \"Diagram sampah kelas contoh\" tanpa keterangan. Murid menebak artinya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca keterangan diagram: satu gambar mewakili 6 buah. Mereka menghitung dan membandingkan jenis sampahnya.",
+          "dibantu": "Hitung melompat enam-enam.",
+          "menantang": "Pilih nilai gambar yang cocok untuk data kelas.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok membuat diagram dari data mereka di LKPD 1 bagian B, lalu mengusulkan satu penyebab yang mungkin.",
+          "dibantu": "Pakai satu gambar untuk 2 buah.",
+          "menantang": "Tulis data tambahan yang diperlukan untuk membuktikan penyebabnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu kesimpulan yang didukung data.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Belajar dari daun jati",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid meraba daun pisang dan plastik kemasan bersih, lalu membandingkan rasanya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Nasi di atas daun jati\" dan bagian \"Dari sampah ke perubahan iklim\". Mereka membahas kelebihan dan batas pembungkus daun.",
+          "dibantu": "Isi tabel dua kolom.",
+          "menantang": "Jelaskan kapan wadah pakai ulang lebih baik daripada daun.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mewawancarai warga sekolah atau mengingat kebiasaan keluarga tentang wadah, bungkus, atau cara mengolah sisa makanan. Mereka memilih satu kearifan yang masih cocok dipakai.",
+          "dibantu": "Pilih dari tiga contoh.",
+          "menantang": "Usulkan penyesuaian supaya kebiasaan itu bersih dan praktis.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis pengetahuan lama yang ternyata berguna sekarang.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Rencana yang bisa dikerjakan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok mengubah usul \"Selamatkan bumi!\" menjadi kalimat yang jelas: siapa, melakukan apa, kapan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelas menilai usul dengan tiga pertanyaan: apakah aman, apakah bisa dikerjakan murid, dan apakah hasilnya bisa dihitung?",
+          "dibantu": "Nilai satu usul bersama.",
+          "menantang": "Pikirkan siapa yang mungkin dirugikan, misalnya pedagang kantin.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyusun rencana di LKPD 2 bagian A dan meminta masukan dari orang yang terlibat. Aksinya bisa berupa hari tanpa kemasan, wadah pakai ulang, kompos daun, atau tim pemadam lampu.",
+          "dibantu": "Pakai rencana yang sudah terisi sebagian.",
+          "menantang": "Tentukan apa yang dilakukan kalau rencananya macet.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis perannya dalam rencana.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Aksi dimulai keesokan harinya dan berjalan lima hari sekolah."
+        }
+      ]
+    },
+    {
+      "judul": "Di tengah perjalanan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok membawa catatan hari pertama sampai ketiga dan menceritakan satu kejutan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Kelas membaca data sementara. Mereka membedakan rencana yang belum berhasil dari rencana yang belum dijalankan.",
+          "dibantu": "Baca turus bersama.",
+          "menantang": "Duga hasil hari kelima dari polanya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Kelompok memperbaiki satu hal, lalu membuat poster, lagu pendek, atau peragaan untuk mengajak warga sekolah. Ajakannya ramah dan tidak menyalahkan.",
+          "dibantu": "Pakai kerangka \"Ayo ... supaya ...\".",
+          "menantang": "Buat ajakan untuk adik kelas yang belum lancar membaca.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis apa yang membuat orang mau berubah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Aksi diteruskan sampai lima hari."
+        }
+      ]
+    },
+    {
+      "judul": "Apakah berhasil?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Kelompok menempelkan data sebelum dan sesudah aksi berdampingan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Kelompok menghitung perubahan di LKPD 2 bagian B. Mereka membahas hal lain yang mungkin memengaruhi hasil, misalnya ada kelas yang libur.",
+          "dibantu": "Bandingkan dua angka.",
+          "menantang": "Jelaskan mengapa data satu pekan belum memastikan perubahan bertahan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok menyampaikan masalah, aksi, data, dan rencana berikutnya kepada tamu atau kelas lain. Sesudah itu murid mengerjakan soal nomor 4 dan 5 secara mandiri.",
+          "dibantu": "Sampaikan dengan tiga kalimat.",
+          "menantang": "Jawab satu pertanyaan kritis dari penonton.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kebiasaan yang ingin ia teruskan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih penjaga kebiasaan untuk bulan berikutnya."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan bukti di balik setiap usul.",
+      "Amati peran murid selama aksi, bukan hanya hasil posternya."
+    ],
+    "observasi": [
+      "Memakai sarung tangan dan mencuci tangan",
+      "Menjalankan peran selama lima hari",
+      "Mengajak dengan ramah",
+      "Melaporkan hasil apa adanya"
+    ],
+    "remedial": [
+      "Baca lagi diagram contoh dengan menghitung melompat enam-enam.",
+      "Ceritakan satu aksi memakai kalimat \"Aku melakukan ... supaya ...\"."
+    ],
+    "pengayaan": [
+      "Bandingkan sampah pada hari biasa dan hari olahraga.",
+      "Tulis surat usulan kepada kepala sekolah dengan data kelompok."
+    ],
+    "refleksiGuru": [
+      "Apakah aksinya bisa bertahan tanpa hadiah?",
+      "Apakah ada keluarga atau pedagang yang terbebani?"
+    ],
+    "refleksiMurid": [
+      "Apa bukti bahwa aksiku berpengaruh?",
+      "Kebiasaan apa yang akan kuteruskan?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Sebutkan satu masalah lingkungan di sekolahmu, tempatnya, dan bukti yang kamu lihat atau hitung.",
+        "kunci": "Contoh: sampah kemasan di dekat kantin, ada 30 buah dalam satu hari. Skor 1 untuk masalah, 1 untuk tempat, dan 1 untuk bukti."
+      },
+      {
+        "tujuan": "T1",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Lihat Diagram sampah kelas contoh. Satu gambar mewakili 6 buah. Berapa plastik kemasan dan berapa semua sampahnya? Masalah mana yang kamu pilih lebih dulu? Mengapa?",
+        "kunci": "Plastik kemasan 5 x 6 = 30 buah. Semua sampah 24 + 30 + 12 + 18 = 84 buah. Contoh pilihan: plastik kemasan karena jumlahnya paling banyak. Pilihan lain boleh kalau alasannya masuk akal."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Tulis satu kelebihan dan satu batas pembungkus daun. Lalu sebutkan satu kearifan lokal di daerahmu yang membantu menjaga lingkungan.",
+        "kunci": "Contoh kelebihan: bisa membusuk dan dijadikan kompos. Contoh batas: tidak cocok untuk makanan berkuah atau harus dipetik secukupnya. Kearifan lokalnya disesuaikan dengan daerah murid. Skor 1 untuk kelebihan, 1 untuk batas, dan 2 untuk kearifan beserta manfaatnya."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Bagaimana mengomposkan sisa makanan dan mematikan lampu bisa membantu mengurangi penyebab perubahan iklim?",
+        "kunci": "Sisa makanan yang menumpuk dan membusuk tanpa udara menghasilkan gas metana. Kompos yang cukup udara menghasilkan jauh lebih sedikit metana. Mematikan lampu menghemat listrik, sehingga bahan bakar yang dibakar di pembangkit berkurang. Skor 2 untuk setiap penjelasan."
+      },
+      {
+        "tujuan": "T2",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Sebelum aksi ada 30 plastik kemasan setiap hari. Sesudah sepekan tinggal 18. Berapa berkurangnya? Bisakah kita yakin aksinya berhasil? Apa yang harus dilakukan berikutnya?",
+        "kunci": "Berkurang 30 - 18 = 12 buah. Hasilnya menjanjikan, tetapi belum pasti, karena mungkin jumlah murid atau dagangan kantin juga berubah. Berikutnya, aksi diteruskan dan dihitung lagi pada pekan lain. Skor 1 untuk hitungan, 2 untuk penilaian, dan 2 untuk langkah berikutnya."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Menyelidiki masalah (T1)",
+        "perluBantuan": "Menyebut masalah tanpa bukti",
+        "cukup": "Menunjukkan masalah dengan data",
+        "mahir": "Memakai data untuk memilih masalah"
+      },
+      {
+        "kriteria": "Aksi dan hasil (T2)",
+        "perluBantuan": "Ikut kalau diajak",
+        "cukup": "Menjalankan peran dan mencatat",
+        "mahir": "Memperbaiki aksi dan menilai hasil dengan hati-hati"
+      },
+      {
+        "kriteria": "Kearifan lokal (T3)",
+        "perluBantuan": "Menyebut nama kebiasaan",
+        "cukup": "Menjelaskan manfaatnya",
+        "mahir": "Menyesuaikan kebiasaan dengan keadaan sekarang"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 membaca diagram dengan benda nyata."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Dari sampah ke perubahan iklim",
+      "jenis": "materi",
+      "isi": "Membuat, mengangkut, dan membakar barang memerlukan energi. Banyak energi itu berasal dari bahan bakar yang menghasilkan gas rumah kaca.\n\nSisa makanan yang menumpuk dan membusuk tanpa udara menghasilkan metana, gas yang juga menahan panas. Kompos yang diaduk dan cukup udara mengurangi masalah ini.\n\nUrutannya: kurangi dulu, pakai ulang, baru daur ulang. Jangan membakar sampah.",
+      "tabel": {
+        "kepala": [
+          "Aksi",
+          "Yang dikurangi",
+          "Cara menghitungnya"
+        ],
+        "baris": [
+          [
+            "Membawa wadah pakai ulang",
+            "Kemasan sekali pakai",
+            "Turus kemasan setiap hari"
+          ],
+          [
+            "Mengambil makanan secukupnya",
+            "Sisa makanan",
+            "Timbang sisa makanan"
+          ],
+          [
+            "Mematikan lampu ruang kosong",
+            "Pemakaian listrik",
+            "Hitung lampu yang menyala saat istirahat"
+          ],
+          [
+            "Membuat kompos daun",
+            "Daun yang dibakar atau dibuang",
+            "Hitung ember daun"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Diagram sampah kelas contoh",
+      "jenis": "media",
+      "isi": "Data ini dibuat untuk latihan. Satu gambar mewakili 6 buah sampah dalam satu hari."
+    },
+    {
+      "judul": "Nasi di atas daun jati",
+      "jenis": "bacaan",
+      "isi": "Di sebuah warung di Cirebon, Jawa Barat, piring tidak langsung terlihat. Yang datang lebih dulu adalah selembar daun jati yang lebar.\n\n\"Nasinya di situ, Nak,\" kata penjual sambil menaruh dua kepal kecil nasi. Hangatnya bertemu daun, dan tercium bau yang tidak ada di kotak plastik mana pun.\n\nIni nasi jamblang. Namanya berasal dari Jamblang, sebuah daerah di Kabupaten Cirebon. Dulu nasi bungkus ini dibagikan kepada para pekerja yang berangkat pagi sekali. Daun jati dipilih karena lebar, kuat, dan mudah ditemukan.\n\nSesudah makan, daunnya bisa menjadi kompos. Tetapi Tari, yang duduk di dekat pintu, punya pertanyaan. \"Kalau semua orang memakai daun, apa pohonnya tidak gundul?\"\n\nPenjual itu tertawa, lalu mengangguk. \"Makanya dipetik secukupnya. Dan kuahnya jangan banyak-banyak.\"\n\nTari memandangi daunnya yang sudah kosong. Orang dulu tidak punya kata \"sekali pakai\". Mereka hanya memakai yang ada, secukupnya, lalu mengembalikannya ke tanah."
+    },
+    {
+      "judul": "LKPD 1: Membaca tempat sampah",
+      "jenis": "lkpd",
+      "isi": "Aturan aman: pakai sarung tangan atau penjepit. Jangan menyentuh kaca, jarum, masker, popok, atau sampah kamar mandi. Panggil guru kalau menemukannya. Cuci tangan dengan sabun sesudahnya.\n\nBagian A. Isi turus.\n\nBagian B.\n1. Jenis apa yang paling banyak?\n2. Buat diagram gambar. Satu gambar mewakili ... buah.\n3. Dari mana sampah itu berasal? Apa buktinya?\n4. Masalah apa yang ingin kelompokmu kurangi?",
+      "tabel": {
+        "kepala": [
+          "Jenis sampah",
+          "Turus",
+          "Jumlah"
+        ],
+        "baris": [
+          [
+            "Plastik kemasan",
+            "",
+            ""
+          ],
+          [
+            "Botol dan gelas plastik",
+            "",
+            ""
+          ],
+          [
+            "Kertas",
+            "",
+            ""
+          ],
+          [
+            "Sisa makanan (dihitung guru)",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Jawaban sesuai data kelas. Periksa apakah jumlah turus sama dengan angka, keterangan gambar tertulis, dan penyebabnya didukung pengamatan."
+    },
+    {
+      "judul": "LKPD 2: Proyek sepekan",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Rencana.\nMasalah kami: ...\nAksi kami: siapa ..., melakukan ..., kapan ...\nKearifan lokal yang kami pakai: ...\nOrang yang kami mintai pendapat: ...\n\nBagian B. Hasil.\n1. Berapa jumlah sebelum aksi? Berapa pada hari kelima?\n2. Berapa perubahannya?\n3. Hal lain apa yang mungkin memengaruhi hasil?\n4. Apa yang diteruskan, diubah, atau dihentikan?",
+      "tabel": {
+        "kepala": [
+          "Hari",
+          "Yang dilakukan",
+          "Jumlah yang dihitung",
+          "Catatan"
+        ],
+        "baris": [
+          [
+            "Sebelum aksi",
+            "",
+            "",
+            ""
+          ],
+          [
+            "1",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Jawaban sesuai proyek. Rencana yang baik menyebut pelaku, tindakan, dan waktu. Hasil yang tidak turun tetap bernilai kalau kelompok bisa menjelaskan dan memperbaikinya."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "sampah-kelas-contoh.svg",
+      "untuk": {
+        "bahan": "Diagram sampah kelas contoh"
+      },
+      "alt": "Diagram gambar sampah. Satu gambar mewakili 6 buah. Sisa makanan 4 gambar, plastik kemasan 5 gambar, botol dan gelas plastik 2 gambar, dan kertas 3 gambar.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks dan gambar dibuat untuk repositori ini. Belum ditinjau guru.",
+    "Asal nasi jamblang dibandingkan di detikJabar dan Good News From Indonesia."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

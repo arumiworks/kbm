@@ -1,0 +1,17 @@
+{
+  "id": "ipas-b-4-detektif-iklim",
+  "status": "contoh",
+  "versiTerbit": "1.0.0",
+  "topik": [
+    "SIGRAK-SD-2026-R1-IPAS-K4-04"
+  ],
+  "perubahan": [
+    {
+      "versi": "1.0.0",
+      "tanggal": "2026-12-28",
+      "catatan": "Versi pertama.",
+      "penulis": "Agent",
+      "peninjau": null
+    }
+  ]
+}

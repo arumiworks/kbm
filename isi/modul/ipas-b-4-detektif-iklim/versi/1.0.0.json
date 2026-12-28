@@ -1,0 +1,630 @@
+{
+  "judul": "Detektif iklim",
+  "ringkasan": "Murid membedakan cuaca dan iklim, membaca data hujan, mencari penyebab perubahan iklim, lalu mengusulkan aksi yang masuk akal.",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Menghasilkan solusi untuk masalah yang berkaitan dengan pelestarian sumber daya alam sebagai upaya mitigasi perubahan iklim.\nMurid mengamati fenomena dan peristiwa secara sederhana dan dapat mencatat hasil pengamatannya.\nDengan panduan pendidik, murid mengorganisasikan data dalam bentuk turus dan diagram gambar untuk menyajikan dan mengidentifikasi pola.\nMurid membandingkan antara hasil pengamatan dengan prediksi dan memberikan penjelasan.\nMurid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid membedakan cuaca, musim, dan iklim berdasarkan pengamatan dan data."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menjelaskan penyebab perubahan iklim dengan bahasa sendiri."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menjelaskan dampak perubahan iklim dan masalah yang ditimbulkannya."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid mengusulkan solusi yang bisa dilakukan di sekolah atau rumah beserta alasannya."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa membaca diagram gambar dan diagram batang sederhana.",
+      "Murid tahu musim hujan dan musim kemarau."
+    ],
+    "karakteristikMateri": "Cuaca berubah dalam hitungan jam atau hari. Iklim adalah kebiasaan cuaca di suatu daerah dalam waktu yang panjang, biasanya dihitung selama 30 tahun.",
+    "miskonsepsi": [
+      {
+        "keliru": "Hari ini panas sekali, jadi itu bukti perubahan iklim.",
+        "luruskan": "Satu hari hanya menunjukkan cuaca. Perubahan iklim terlihat dari data bertahun-tahun."
+      },
+      {
+        "keliru": "Bumi memanas karena ada lubang di lapisan ozon.",
+        "luruskan": "Penyebab utamanya adalah bertambahnya gas yang menahan panas, terutama dari pembakaran batu bara, minyak, dan gas."
+      },
+      {
+        "keliru": "Gas rumah kaca selalu buruk.",
+        "luruskan": "Tanpa gas rumah kaca, bumi terlalu dingin untuk kita. Masalahnya muncul karena jumlahnya bertambah terlalu banyak."
+      }
+    ],
+    "asesmenAwal": [
+      "Tanyakan bedanya \"hari ini hujan\" dan \"di sini sering hujan\".",
+      "Minta murid menggambar cuaca kemarin dan hari ini."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kewargaan",
+      "komunikasi"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah. Murid mengumpulkan petunjuk seperti detektif, lalu mengusulkan tindakan.",
+    "kemitraan": "Petani, nelayan, atau orang yang bekerja di luar ruangan menceritakan perubahan musim yang mereka rasakan. Ceritanya dibandingkan dengan data.",
+    "lingkungan": "Halaman untuk mengamati cuaca. Saat ada petir, semua kegiatan pindah ke dalam.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Bacaan dan LKPD",
+      "Dua gelas bening yang sama, plastik bening, karet, dan dua termometer ruang tanpa raksa",
+      "Kertas untuk kalender cuaca",
+      "Pensil warna"
+    ],
+    "lintasDisiplin": "Matematika: membaca dan membuat diagram. Bahasa Indonesia: menulis usul dengan alasan."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-masalah"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Murid mengamati langit sungguhan dan mencatatnya sendiri setiap hari."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Data dan modelnya cukup dengan kertas dan dua gelas."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Cuaca hari ini",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid keluar kelas selama tiga menit, lalu mencatat awan, angin, dan suhu yang dirasakan. Mereka tidak menatap matahari.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Cuaca, musim, dan iklim\". Mereka memilah kartu kalimat menjadi cuaca, musim, atau iklim.",
+          "dibantu": "Cari petunjuk waktu: hari ini, bulan ini, atau bertahun-tahun.",
+          "menantang": "Tulis kalimat yang sering salah dimengerti orang.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok membuat simbol dan mulai mengisi kalender cuaca di LKPD 1 bagian A. Pengamatan dilanjutkan pada jam yang sama setiap hari sekolah.",
+          "dibantu": "Pakai empat simbol dari guru.",
+          "menantang": "Tambahkan pengamatan arah angin dengan pita.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis mengapa jam pengamatannya harus sama.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Membaca hujan setahun",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak bulan yang paling sering hujan di Kota Contoh sebelum diagramnya dibuka.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Diagram hari hujan Kota Contoh\". Mereka mencari nilai tertinggi, terendah, dan pola naik turunnya.",
+          "dibantu": "Tutup sebagian diagram dan baca per tiga bulan.",
+          "menantang": "Duga mengapa satu tahun belum cukup untuk menyebut iklim.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengerjakan LKPD 1 bagian B. Mereka membandingkan kebiasaan hujan di kota itu dengan pengalaman di daerahnya, karena pola hujan di Indonesia berbeda-beda.",
+          "dibantu": "Hitung selisih dua bulan.",
+          "menantang": "Buat pertanyaan baru yang bisa dijawab dari diagram.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal yang tidak bisa diketahui dari diagram.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Selimut bumi",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Murid membandingkan rasanya memakai selimut tipis dan selimut tebal.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok memasang dua gelas di bawah sinar matahari selama 15 menit. Satu gelas ditutup plastik bening. Mereka menduga lalu membaca suhunya. Guru memegang termometer kaca.",
+          "dibantu": "Bacakan angka termometer bersama.",
+          "menantang": "Sebutkan apa saja yang dibuat sama.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid membaca \"Selimut yang makin tebal\", mengamati gambarnya, lalu mengerjakan LKPD 2 bagian A. Kelas membahas bahwa gelas ini hanya model. Plastik menahan udara hangat, sedangkan gas di udara menyerap panas lalu memancarkannya lagi.",
+          "dibantu": "Susun kartu urutan sebab.",
+          "menantang": "Tulis persamaan dan perbedaan model dengan bumi.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menjelaskan arti \"selimut makin tebal\" kepada pasangannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas menyimpan data suhunya."
+        }
+      ]
+    },
+    {
+      "judul": "Dari mana gasnya?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak kegiatan mana yang menghasilkan gas penahan panas: menyapu, mengendarai motor bensin, bersepeda, atau membakar sampah.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid melacak sebab dari kegiatan sehari-hari sampai ke gas rumah kaca: listrik dari batu bara, kendaraan berbahan bakar, hutan yang ditebang, dan sampah makanan yang menumpuk.",
+          "dibantu": "Lacak satu kegiatan dengan tiga kartu.",
+          "menantang": "Jelaskan peran pohon.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyusun rantai sebab-akibat dan memamerkannya. Pengunjung mencari mata rantai yang hilang.",
+          "dibantu": "Pakai kata \"maka\" dan \"akibatnya\".",
+          "menantang": "Buat dua rantai yang bertemu di satu akibat.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis bagian yang masih ingin ditanyakan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Siapa yang merasakan?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru membacakan tiga kesaksian dari \"Tiga suara\". Murid menebak pekerjaannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Tiga suara\", lalu mencatat perubahan, masalah, dan cara mereka menyesuaikan diri. Kelas mengingat bahwa satu cerita belum cukup menjadi bukti.",
+          "dibantu": "Pilih satu suara.",
+          "menantang": "Tentukan data yang dibutuhkan untuk memeriksa cerita itu.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengisi LKPD 2 bagian B tentang dampak dan orang yang bisa membantu. Bahasannya tenang dan diakhiri dengan apa yang sudah dilakukan orang.",
+          "dibantu": "Pakai gambar banjir, kekeringan, dan gagal panen.",
+          "menantang": "Bedakan mengurangi penyebab dan menyesuaikan diri.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis perasaan dan satu hal yang membuatnya berharap.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Aksi yang masuk akal",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelas membaca kalender cuacanya dan menghitung hari cerah, berawan, dan hujan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid menilai lima usul: mudah dilakukan, aman, dan ada pengaruhnya. Mereka membedakan tugas anak, sekolah, dan pemerintah.",
+          "dibantu": "Nilai dua usul bersama.",
+          "menantang": "Cari usul yang terdengar bagus tetapi pengaruhnya kecil.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid menulis usul aksi dengan alasan, lalu menyampaikannya kepada kelas. Setelah itu mereka mengerjakan soal nomor 5 secara mandiri.",
+          "dibantu": "Pakai kerangka \"Aku mengusulkan ... karena ...\".",
+          "menantang": "Tulis cara mengetahui aksinya berhasil.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis apa yang berubah dari pikirannya sejak pertemuan pertama.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memilih satu aksi untuk dicoba selama sepekan."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Dengarkan apakah murid memakai satu hari panas sebagai bukti.",
+      "Perhatikan murid yang cemas. Ingatkan bahwa banyak orang sedang bekerja memperbaikinya."
+    ],
+    "observasi": [
+      "Mengamati pada jam yang sama",
+      "Membaca angka sebelum menyimpulkan",
+      "Mendengarkan pengalaman orang lain",
+      "Mengusulkan aksi yang aman"
+    ],
+    "remedial": [
+      "Urutkan kartu waktu: hari ini, tiga bulan, dan 30 tahun. Pasangkan dengan cuaca, musim, dan iklim.",
+      "Susun kembali rantai sebab dari empat gambar."
+    ],
+    "pengayaan": [
+      "Bandingkan kalender cuaca kelas dengan prakiraan cuaca BMKG.",
+      "Wawancarai dua orang yang berbeda usia tentang musim hujan masa kecilnya."
+    ],
+    "refleksiGuru": [
+      "Apakah bahasannya membuat murid berdaya, atau justru takut?",
+      "Apakah murid mengerti batas model dua gelas?"
+    ],
+    "refleksiMurid": [
+      "Pertanyaan apa yang masih kupikirkan?",
+      "Aksi mana yang benar-benar bisa kulakukan?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Tulis cuaca, musim, atau iklim: \"Sore ini turun hujan deras\", \"Daerah ini hangat dan sering hujan selama puluhan tahun\", dan \"Beberapa bulan ini jarang hujan\".",
+        "kunci": "Berurutan: cuaca, iklim, dan musim."
+      },
+      {
+        "tujuan": "T1",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Lihat diagram Kota Contoh. Bulan apa yang paling banyak dan paling sedikit hari hujannya? Berapa selisihnya? Mengapa data satu tahun belum cukup untuk menjelaskan iklim?",
+        "kunci": "Paling banyak Januari, 20 hari. Paling sedikit Agustus, 2 hari. Selisihnya 18 hari. Iklim dilihat dari data yang panjang, biasanya 30 tahun, karena satu tahun bisa berbeda dari biasanya."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Jelaskan bagaimana membakar batu bara untuk listrik bisa membuat bumi menghangat.",
+        "kunci": "Pembakaran batu bara menghasilkan karbon dioksida. Gas ini menahan sebagian panas bumi. Kalau jumlahnya terus bertambah, lebih banyak panas tertahan dan suhu rata-rata bumi naik."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis dua dampak perubahan iklim dan satu masalah yang ditimbulkan oleh setiap dampak.",
+        "kunci": "Contoh: hujan lebat lebih sering, sehingga banjir merusak rumah. Kemarau lebih kering, sehingga petani kekurangan air. Dua pasangan dampak dan masalah yang masuk akal sudah cukup."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Usulkan satu aksi untuk sekolahmu. Jelaskan penyebab yang dikurangi, siapa yang melakukan, dan cara mengetahui aksinya berhasil.",
+        "kunci": "Contoh: sisa makanan dijadikan kompos supaya tidak menumpuk dan menghasilkan gas metana. Petugas piket menimbang sisa makanan setiap Jumat. Berhasil kalau sampah makanan yang dibuang berkurang. Skor 2 untuk aksi dan penyebabnya, 1 untuk pelaku, dan 2 untuk cara memeriksa hasil."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Cuaca, musim, dan iklim (T1)",
+        "perluBantuan": "Ketiganya masih tertukar",
+        "cukup": "Membedakan ketiganya dengan contoh",
+        "mahir": "Menjelaskan perlunya data yang panjang"
+      },
+      {
+        "kriteria": "Penyebab (T2)",
+        "perluBantuan": "Menyebut \"polusi\" tanpa penjelasan",
+        "cukup": "Menyebut kegiatan dan gasnya",
+        "mahir": "Menjelaskan rantai sebab sampai suhu naik"
+      },
+      {
+        "kriteria": "Dampak (T3)",
+        "perluBantuan": "Menyebut dampak tanpa masalahnya",
+        "cukup": "Menghubungkan dampak dan masalah",
+        "mahir": "Membahas orang yang terdampak dan cara menyesuaikan diri"
+      },
+      {
+        "kriteria": "Solusi (T4)",
+        "perluBantuan": "Usul terlalu umum",
+        "cukup": "Usul bisa dilakukan",
+        "mahir": "Usul punya alasan dan cara memeriksa hasil"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 3 menyusun ulang kartu rantai sebab bersama teman."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Cuaca, musim, dan iklim",
+      "jenis": "materi",
+      "isi": "Cuaca adalah keadaan udara di suatu tempat dalam waktu singkat. Cuaca bisa berubah dari pagi ke siang.\n\nMusim berlangsung beberapa bulan. Di banyak daerah Indonesia ada musim hujan dan musim kemarau, tetapi waktunya tidak sama di semua tempat.\n\nIklim adalah rata-rata cuaca dalam waktu yang panjang, biasanya 30 tahun.\n\nPerubahan iklim berarti kebiasaan itu bergeser. Menurut BMKG, 2024 adalah tahun terpanas yang pernah tercatat di Indonesia. Suhu rata-ratanya 27,52 derajat Celsius.",
+      "tabel": {
+        "kepala": [
+          "Kata",
+          "Lamanya",
+          "Contoh kalimat"
+        ],
+        "baris": [
+          [
+            "Cuaca",
+            "Jam sampai hari",
+            "Siang ini berawan."
+          ],
+          [
+            "Musim",
+            "Beberapa bulan",
+            "Sekarang musim kemarau."
+          ],
+          [
+            "Iklim",
+            "Puluhan tahun",
+            "Daerah pegunungan ini sejuk dan lembap."
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Diagram hari hujan Kota Contoh",
+      "jenis": "media",
+      "isi": "Kota Contoh adalah kota rekaan. Datanya dibuat untuk latihan. Tinggi batang menunjukkan banyak hari hujan dalam satu bulan."
+    },
+    {
+      "judul": "Selimut yang makin tebal",
+      "jenis": "bacaan",
+      "isi": "Setiap hari matahari menghangatkan bumi. Pada malam hari, sebagian panas itu kembali ke angkasa. Sebagian lagi ditahan oleh gas di udara. Gas ini disebut gas rumah kaca. Kerjanya mirip selimut.\n\nSelimut itu sebenarnya sahabat kita. Tanpanya, bumi akan membeku.\n\nLalu apa masalahnya? Kita terus menebalkannya. Saat batu bara, minyak, dan gas dibakar untuk listrik, pabrik, dan kendaraan, keluarlah karbon dioksida. Saat hutan ditebang, pohon yang menyerap gas itu berkurang. Saat sampah makanan membusuk di tumpukan, keluar gas metana.\n\nSelimut yang makin tebal menahan lebih banyak panas. Suhu rata-rata bumi pelan-pelan naik. Kenaikannya terdengar kecil, kurang dari satu derajat dalam puluhan tahun. Tetapi bumi itu besar. Untuk menghangatkannya sedikit saja, dibutuhkan panas yang luar biasa banyak.\n\nKabar baiknya, kita tahu penyebabnya. Karena itu, kita juga tahu dari mana harus mulai."
+    },
+    {
+      "judul": "Tiga suara",
+      "jenis": "bacaan",
+      "isi": "Suara pertama. \"Dulu ayah saya menanam padi begitu hujan pertama turun. Sekarang hujan pertama kadang disusul dua pekan tanpa air. Saya jadi melihat prakiraan BMKG dulu sebelum menyebar benih.\"\n\nSuara kedua. \"Angin sekarang sulit ditebak. Kalau ombak tinggi, perahu saya ikat. Hari itu saya memperbaiki jaring, dan istri saya menjual ikan asin.\"\n\nSuara ketiga. \"Setiap hujan lebat, selokan di jalan ini meluap. Kami membersihkannya bersama tiap bulan. Airnya masih naik, tetapi lebih cepat surut.\"\n\nKetiga tokoh ini rekaan. Cerita mereka mirip dengan pengalaman banyak orang, tetapi satu cerita belum membuktikan perubahan iklim. Untuk itu diperlukan catatan bertahun-tahun."
+    },
+    {
+      "judul": "LKPD 1: Buku catatan detektif",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Amati cuaca pada jam yang sama selama lima hari sekolah. Isi tabel, lalu hitung setiap jenis cuaca dengan turus.\n\nBagian B. Lihat Diagram hari hujan Kota Contoh.\n1. Berapa hari hujan pada bulan April?\n2. Bulan apa saja yang punya kurang dari 6 hari hujan?\n3. Berapa jumlah hari hujan dari Januari sampai Maret?\n4. Kapan kira-kira musim hujan di kota ini?\n5. Apakah pola hujan di daerahmu sama? Bagaimana cara mengetahuinya?",
+      "tabel": {
+        "kepala": [
+          "Hari",
+          "Jam",
+          "Langit dan hujan",
+          "Angin",
+          "Terasa"
+        ],
+        "baris": [
+          [
+            "1",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "5",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Bagian A sesuai pengamatan.\n\nBagian B.\n1. 12 hari.\n2. Juni, Juli, Agustus, dan September.\n3. 20 + 18 + 16 = 54 hari.\n4. Kira-kira Oktober sampai April, karena hari hujannya 10 atau lebih.\n5. Jawaban beragam. Caranya dengan melihat data hujan daerah dari BMKG atau mencatat sendiri."
+    },
+    {
+      "judul": "LKPD 2: Papan petunjuk",
+      "jenis": "lkpd",
+      "isi": "Bagian A.\n1. Suhu gelas terbuka sesudah 15 menit: ... Suhu gelas tertutup: ...\n2. Mana yang lebih hangat? Apakah sesuai dugaanmu?\n3. Urutkan: suhu rata-rata naik, batu bara dibakar, lebih banyak panas tertahan, karbon dioksida bertambah.\n4. Mengapa gelas ini hanya model, bukan bumi yang sebenarnya?\n\nBagian B. Lengkapi tabel dampak.",
+      "tabel": {
+        "kepala": [
+          "Dampak",
+          "Masalahnya",
+          "Siapa yang bisa membantu?"
+        ],
+        "baris": [
+          [
+            "Hujan lebat lebih sering",
+            "",
+            ""
+          ],
+          [
+            "Kemarau lebih kering",
+            "",
+            ""
+          ],
+          [
+            "Permukaan laut naik",
+            "",
+            ""
+          ],
+          [
+            "Musim sulit ditebak",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Bagian A.\n1. Sesuai hasil ukur.\n2. Biasanya gelas tertutup lebih hangat. Kalau tidak, periksa bayangan, angin, dan letak termometernya.\n3. Batu bara dibakar, karbon dioksida bertambah, lebih banyak panas tertahan, suhu rata-rata naik.\n4. Plastik menahan udara hangat di dalam gelas. Di bumi, gas menyerap panas dan memancarkannya lagi. Ukuran dan prosesnya berbeda.\n\nBagian B, contoh: banjir, dibantu warga dan pemerintah daerah. Kekurangan air, dibantu kelompok tani dan dinas pengairan. Rumah di pesisir tergenang, dibantu pemerintah dan warga yang menjaga bakau. Petani salah waktu tanam, dibantu BMKG dan penyuluh pertanian."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "hari-hujan-kota-contoh.svg",
+      "untuk": {
+        "bahan": "Diagram hari hujan Kota Contoh"
+      },
+      "alt": "Diagram batang hari hujan Kota Contoh dari Januari sampai Desember: 20, 18, 16, 12, 8, 5, 3, 2, 4, 10, 15, dan 19 hari.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "selimut-gas-rumah-kaca.svg",
+      "untuk": {
+        "bahan": "Selimut yang makin tebal"
+      },
+      "alt": "Dua gambar bumi. Di kiri lapisan gasnya tipis dan banyak panas keluar. Di kanan lapisan gasnya tebal dan lebih banyak panas tertahan.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks dan gambar dibuat untuk repositori ini. Belum ditinjau guru.",
+    "Suhu Indonesia tahun 2024 dari siaran pers BMKG, 6 Mei 2025."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

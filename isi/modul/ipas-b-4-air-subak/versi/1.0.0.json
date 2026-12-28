@@ -1,0 +1,625 @@
+{
+  "judul": "Satu air, banyak sawah",
+  "ringkasan": "Murid mempelajari sawah berundak di Bali, menguji tanah miring dan tanah berundak, lalu meneliti hubungan alam, makhluk hidup, dan pekerjaan di daerahnya.",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Mengklasifikasikan ragam bentang alam dan keterkaitannya dengan profesi masyarakat, ragam budaya serta upaya untuk melestarikannya.\nMurid mengamati fenomena dan peristiwa secara sederhana dan dapat mencatat hasil pengamatannya.\nDengan panduan pendidik, murid membuat rencana dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan.\nMurid melakukan observasi menggunakan alat bantu pengukuran sederhana.\nDengan panduan pendidik, murid mengorganisasikan data dalam bentuk turus dan diagram gambar untuk menyajikan dan mengidentifikasi pola.\nMurid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid mengelompokkan bentang alam dan makhluk hidup yang ditemukan di sana."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menjelaskan hubungan bentang alam dengan pekerjaan masyarakat."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyelidiki cara masyarakat menyesuaikan diri dengan bentang alam."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menganalisis kekhasan daerahnya dan mengusulkan cara menjaganya."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal gunung, dataran, sungai, dan pantai.",
+      "Murid bisa mencatat hasil wawancara singkat."
+    ],
+    "karakteristikMateri": "Bentang alam memengaruhi air, tanah, dan suhu. Karena itu, makhluk hidup dan pekerjaan yang banyak ditemukan juga berbeda. Manusia juga mengubah alam, jadi hubungannya berjalan dua arah.",
+    "miskonsepsi": [
+      {
+        "keliru": "Semua orang di pantai bekerja sebagai nelayan.",
+        "luruskan": "Di pantai ada juga pedagang, petani garam, guru, pembuat perahu, dan banyak pekerjaan lain. Alam memberi peluang, tetapi tidak menentukan semuanya."
+      },
+      {
+        "keliru": "Keanekaragaman hayati hanya ada di hutan.",
+        "luruskan": "Sawah, kebun, selokan, dan halaman sekolah juga dihuni banyak jenis tumbuhan dan hewan."
+      }
+    ],
+    "asesmenAwal": [
+      "Minta murid menyebut tumbuhan, hewan, dan pekerjaan yang paling sering dilihat di sekitar rumah.",
+      "Tunjukkan gambar pantai dan pegunungan. Tanyakan baju dan pekerjaan yang cocok, lalu alasannya."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kolaborasi",
+      "kewargaan"
+    ],
+    "praktikPedagogis": "Belajar lewat penyelidikan. Murid mulai dari satu contoh daerah, lalu memakai cara berpikir yang sama untuk daerahnya sendiri.",
+    "kemitraan": "Petani, nelayan, pedagang, perajin, atau orang tua murid menceritakan pekerjaannya. Pertanyaan tidak menyentuh penghasilan.",
+    "lingkungan": "Halaman sekolah untuk mencari makhluk hidup dan menguji tanah. Murid mencuci tangan sesudah memegang tanah.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Bacaan dan LKPD",
+      "Dua nampan, tanah lembap, dua wadah bening, dan botol air berlubang kecil",
+      "60 kancing atau biji sebagai gelas air",
+      "Kertas karton untuk kartu khas daerah"
+    ],
+    "lintasDisiplin": "Matematika: menghitung pembagian air. Pendidikan Pancasila: musyawarah."
+  },
+  "strategi": {
+    "pendekatan": [
+      "etnosains",
+      "budaya-lokal"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Tanah, air, dan pembagian giliran dicoba langsung."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Pengamatan halaman dan wawancara lebih penting daripada layar."
+    },
+    "konteksLokal": {
+      "provinsi": "Bali",
+      "kabupaten": "Kabupaten Tabanan",
+      "budaya": "Subak dan sawah berundak Jatiluwih",
+      "kaitan": "Lereng, mata air, tanaman padi, dan musyawarah petani saling berhubungan. Murid melihat bagaimana bentang alam memengaruhi pekerjaan dan aturan bersama.",
+      "padanan": "Lebak lebung di rawa, tambak garam, kebun teh, ladang, keramba, atau cara mengatur air di daerah murid."
+    },
+    "riset": [
+      {
+        "id": "etnopedagogi-ipas-sukabumi-2026",
+        "dipakaiUntuk": "Memulai dari pengetahuan warga setempat, lalu membandingkannya dengan pengamatan murid."
+      },
+      {
+        "id": "e-lkpd-etnosains-bengkalis-2026",
+        "dipakaiUntuk": "Menyusun LKPD dari satu contoh budaya setempat."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Dari gunung sampai laut",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid berbaris dari \"gunung\" sampai \"laut\" sesuai kartu yang diterima: awan, teh, sawah, pasar, bakau, dan ikan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid mengamati Gambar penampang di \"Dari gunung sampai laut\". Mereka menandai perubahan suhu, tanaman, dan air dari tempat tinggi ke tempat rendah.",
+          "dibantu": "Mulai dari gunung dan pantai saja.",
+          "menantang": "Jelaskan mengapa teh ditanam di tempat yang sejuk.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mencocokkan kartu makhluk hidup dan pekerjaan dengan bentang alamnya di LKPD 1 bagian A. Satu kartu boleh cocok di beberapa tempat kalau ada alasannya.",
+          "dibantu": "Pakai dua pilihan untuk setiap kartu.",
+          "menantang": "Cari kartu yang bisa ada di semua tempat.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu pasangan yang diperdebatkan kelompoknya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Sawah yang naik ke langit",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid melihat garis berundak dan menebak: tangga, lapangan, atau sawah?",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Giliran air di Jatiluwih\". Mereka menandai bentang alam, makhluk hidup, pekerjaan, dan aturan bersama dengan empat warna.",
+          "dibantu": "Baca bersama dan tandai dua hal dulu.",
+          "menantang": "Cari dua sebab yang membuat petani harus bekerja sama.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan membuat bagan panah dari bacaan: mata air di lereng, sawah berundak, padi, petani, dan musyawarah. Mereka menulis kata penghubung di setiap panah.",
+          "dibantu": "Pakai kata \"karena\" dan \"sehingga\".",
+          "menantang": "Tambahkan akibatnya kalau hutan di atas sawah hilang.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal yang ingin ditanyakan kepada petani subak.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Miring atau berundak?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Murid menuang sedikit air ke papan miring dan mengamati lajunya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Kelompok membuat dua lereng tanah di nampan. Satu dibiarkan miring, dan satu dibentuk berundak. Tanah, kemiringan, dan airnya dibuat sama.",
+          "dibantu": "Sediakan contoh bentuk undakan.",
+          "menantang": "Duga apa yang terjadi kalau undakannya ditanami rumput.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok menuang air dari botol berlubang, menampung air yang keluar, lalu membandingkan kekeruhannya di LKPD 1 bagian B.",
+          "dibantu": "Bandingkan warna air di atas kertas putih.",
+          "menantang": "Ulangi dengan air lebih banyak dan catat batas kekuatan undakan.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan hasil dengan dugaan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3. Semua mencuci tangan."
+        }
+      ]
+    },
+    {
+      "judul": "Musyawarah air",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Guru meletakkan 10 kancing sebagai air untuk satu pekan. Ketiga kelompok sawah meminta 6 kancing masing-masing.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Kelas membaca aturan di LKPD 2 bagian A. Mereka menemukan bahwa airnya tidak cukup kalau semua mengolah tanah pada pekan yang sama.",
+          "dibantu": "Hitung kebutuhan pekan pertama dengan kancing.",
+          "menantang": "Cari berapa air yang kurang.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 40,
+          "kegiatan": "Kelompok hulu, tengah, dan hilir bermusyawarah menyusun giliran empat pekan. Mereka mencoba rencananya dengan kancing.",
+          "dibantu": "Sediakan jadwal pekan pertama.",
+          "menantang": "Pertimbangkan hama: petani lebih mudah menekan hama kalau waktu tanamnya tidak terpaut jauh.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis perasaannya saat berada di hilir dan harus menunggu.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Peneliti kampung halaman",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mengamati halaman selama lima menit dan menghitung jenis tumbuhan serta hewan. Hewan tidak ditangkap.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Kelas menyusun tiga pertanyaan wawancara: apa pekerjaannya, apa hubungannya dengan alam, dan apa yang berubah. Mereka berlatih meminta izin.",
+          "dibantu": "Pakai kartu pertanyaan.",
+          "menantang": "Buat pertanyaan lanjutan dari jawaban temannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok mewawancarai satu narasumber yang diundang atau warga sekolah, lalu mengisi LKPD 2 bagian B.",
+          "dibantu": "Bagi tugas bertanya dan mencatat.",
+          "menantang": "Bandingkan jawaban dua narasumber.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis informasi yang masih perlu diperiksa.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid mengucapkan terima kasih kepada narasumber."
+        }
+      ]
+    },
+    {
+      "judul": "Kartu khas daerahku",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Kelas bermain \"Benar atau perlu bukti?\" dengan lima pernyataan tentang daerahnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Kelompok memilih satu kekhasan daerah dan memeriksa hubungannya: bentang alam, makhluk hidup, pekerjaan, dan hal yang perlu dijaga.",
+          "dibantu": "Lengkapi bagan empat kotak.",
+          "menantang": "Jelaskan apa yang mungkin hilang kalau alamnya rusak.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok membuat kartu besar dan memamerkannya. Pengunjung menempelkan satu pertanyaan. Sesudah itu murid mengerjakan soal nomor 5 secara mandiri.",
+          "dibantu": "Pakai gambar dan kalimat pendek.",
+          "menantang": "Tulis satu usul yang bisa dimulai pekan ini.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kebiasaan warga yang membuatnya bangga dan satu yang perlu diperbaiki.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kartu dikumpulkan menjadi buku kelas."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan \"apa hubungannya?\" setiap kali murid memasangkan alam dan pekerjaan.",
+      "Periksa apakah kedua lereng dibuat dengan kemiringan yang sama."
+    ],
+    "observasi": [
+      "Mendengarkan kelompok hilir",
+      "Meminta izin sebelum wawancara",
+      "Mengamati hewan tanpa menyakitinya",
+      "Memeriksa informasi sebelum menulis"
+    ],
+    "remedial": [
+      "Pasangkan empat gambar bentang alam dengan empat pekerjaan, lalu jelaskan secara lisan.",
+      "Ulangi uji lereng sebagai peragaan guru."
+    ],
+    "pengayaan": [
+      "Cari sistem pengaturan air di daerah lain dan bandingkan dengan subak.",
+      "Buat jadwal air kalau tersedia 8 gelas setiap pekan."
+    ],
+    "refleksiGuru": [
+      "Apakah contoh Bali membantu murid melihat daerahnya, atau justru mengalihkan?",
+      "Siapa warga setempat yang bisa diundang lagi?"
+    ],
+    "refleksiMurid": [
+      "Apa yang membuat daerahku berbeda?",
+      "Apa yang ingin kujaga?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis satu tumbuhan atau hewan dan satu pekerjaan yang banyak ditemukan di pantai dan di dataran tinggi yang sejuk.",
+        "kunci": "Contoh pantai: bakau atau kepiting, nelayan atau petani garam. Contoh dataran tinggi: teh atau kol, pekebun atau pemetik teh. Skor 1 untuk setiap jawaban yang sesuai."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 3,
+        "pertanyaan": "Mengapa banyak petani di Jatiluwih membuat sawah berundak? Mengapa mereka perlu bermusyawarah?",
+        "kunci": "Tanahnya berlereng, jadi undakan menahan air dan tanah. Airnya dipakai bersama dari sumber yang sama, jadi gilirannya harus disepakati."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Pada uji tanah, air dari lereng miring lebih keruh daripada air dari lereng berundak. Apa artinya? Mengapa kemiringan dan banyak airnya harus sama?",
+        "kunci": "Air yang lebih keruh membawa lebih banyak tanah. Undakan memperlambat air sehingga tanah tidak banyak hanyut. Kemiringan dan air dibuat sama supaya perbedaannya hanya karena bentuk lereng."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Rudi berkata, \"Semua orang yang tinggal di pantai pasti nelayan.\" Setujukah kamu? Beri dua alasan.",
+        "kunci": "Tidak setuju. Pantai memberi peluang menjadi nelayan, tetapi ada juga pedagang, petani garam, dan guru. Orang juga memilih pekerjaan karena keterampilan dan kebutuhan. Dua alasan yang masuk akal sudah cukup."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Pilih satu kekhasan daerahmu. Jelaskan hubungannya dengan bentang alam, makhluk hidup, dan pekerjaan warga. Usulkan satu cara menjaganya.",
+        "kunci": "Skor 1 untuk kekhasan, 2 untuk hubungan yang jelas dengan bentang alam dan makhluk hidup, 1 untuk pekerjaan, dan 1 untuk usul yang bisa dilakukan. Isinya diperiksa sesuai daerah murid."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Bentang alam dan makhluk hidup (T1)",
+        "perluBantuan": "Pasangannya belum sesuai",
+        "cukup": "Pasangannya sesuai",
+        "mahir": "Menjelaskan alasan setiap pasangan"
+      },
+      {
+        "kriteria": "Alam dan pekerjaan (T2)",
+        "perluBantuan": "Menganggap semua orang bekerja sama",
+        "cukup": "Menjelaskan peluang dari alam",
+        "mahir": "Menjelaskan alam dan sebab lain"
+      },
+      {
+        "kriteria": "Menyelidiki lereng (T3)",
+        "perluBantuan": "Mencatat hasil saja",
+        "cukup": "Membandingkan dua lereng dengan adil",
+        "mahir": "Menghubungkan hasil dengan cara petani bekerja"
+      },
+      {
+        "kriteria": "Khas daerah (T4)",
+        "perluBantuan": "Menyebut nama kekhasan",
+        "cukup": "Menjelaskan hubungan dengan alam",
+        "mahir": "Menambahkan usul menjaga yang masuk akal"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 3 mengamati lagi kedua nampan dan menjelaskan warna airnya."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Dari gunung sampai laut",
+      "jenis": "materi",
+      "isi": "Semakin tinggi suatu tempat, udaranya semakin sejuk. Air mengalir dari tempat tinggi ke sungai, lalu ke laut.\n\nKeanekaragaman hayati berarti beragamnya makhluk hidup di suatu tempat. Setiap tempat punya makhluk hidup yang cocok dengan air, tanah, dan suhunya.\n\nAlam memberi peluang pekerjaan. Namun pekerjaan orang juga dipengaruhi pendidikan, keterampilan, jalan, pasar, dan pilihannya sendiri.",
+      "tabel": {
+        "kepala": [
+          "Bentang alam",
+          "Makhluk hidup",
+          "Contoh pekerjaan"
+        ],
+        "baris": [
+          [
+            "Pegunungan",
+            "Pinus, anggrek, burung",
+            "Penjaga hutan, pemandu"
+          ],
+          [
+            "Dataran tinggi",
+            "Teh, kol, sapi perah",
+            "Pekebun, peternak"
+          ],
+          [
+            "Dataran rendah",
+            "Padi, katak, belut",
+            "Petani, pedagang, pekerja pabrik"
+          ],
+          [
+            "Pantai dan laut",
+            "Bakau, kepiting, ikan",
+            "Nelayan, petani garam"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Giliran air di Jatiluwih",
+      "jenis": "bacaan",
+      "isi": "Di lereng Gunung Batukaru, Kabupaten Tabanan, Bali, sawah tersusun seperti tangga raksasa. Setiap anak tangganya berisi air, lumpur, padi, dan kehidupan kecil: katak, capung, belut.\n\nMenanam padi di lereng tidak mudah. Air ingin cepat turun dan membawa tanah bersamanya. Undakan membuat air berhenti sebentar di setiap petak, lalu mengalir ke petak di bawahnya.\n\nBerarti petani di bawah bergantung pada petani di atas. Bagaimana kalau yang di atas mengambil semua air?\n\nOrang Bali punya subak. Subak adalah kumpulan petani yang memakai sumber air yang sama. Mereka bermusyawarah tentang giliran air, waktu tanam, dan perbaikan saluran. Pemimpinnya disebut pekaseh. Doa dan upacara di pura air juga menjadi bagian dari subak.\n\nCara ini sudah berumur sekitar seribu tahun. Pada 2012, UNESCO memasukkan bentang budaya subak ke daftar Warisan Dunia.\n\nDi pematang, seorang petani menggeser sepotong kayu penahan air. Gerakannya kecil saja. Di bawah sana, sawah orang lain mulai terisi."
+    },
+    {
+      "judul": "LKPD 1: Alam dan cara manusia hidup",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Cocokkan kartu ini dengan bentang alamnya: bakau, teh, padi, kepiting, pemetik teh, nelayan, petani padi, dan pedagang.\n\nBagian B. Uji lereng.\n1. Mana yang berubah di antara kedua nampan? Apa saja yang dibuat sama?\n2. Tulis hasilnya di tabel.\n3. Dari lereng mana tanah lebih banyak hanyut? Apa buktinya?\n4. Apa hubungannya dengan sawah berundak?",
+      "tabel": {
+        "kepala": [
+          "Yang diamati",
+          "Lereng miring",
+          "Lereng berundak"
+        ],
+        "baris": [
+          [
+            "Dugaan kekeruhan air",
+            "",
+            ""
+          ],
+          [
+            "Warna air yang tertampung",
+            "",
+            ""
+          ],
+          [
+            "Kecepatan air: cepat atau lambat",
+            "",
+            ""
+          ],
+          [
+            "Bentuk tanah sesudah diuji",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Bagian A. Pantai: bakau, kepiting, nelayan. Dataran tinggi: teh, pemetik teh. Dataran rendah: padi, petani padi. Pedagang bisa ada di semua tempat. Padi juga ditanam di lereng, seperti di Jatiluwih.\n\nBagian B.\n1. Yang berubah adalah bentuk lereng. Tanah, kemiringan, dan air dibuat sama.\n2. Sesuai pengamatan.\n3. Biasanya lereng miring, karena airnya lebih keruh. Kalau undakannya runtuh, tuang air lebih pelan dan padatkan tanahnya.\n4. Undakan memperlambat air dan menahan tanah."
+    },
+    {
+      "judul": "LKPD 2: Giliran air dan peneliti daerah",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Ada tiga kelompok sawah: hulu, tengah, dan hilir. Setiap pekan tersedia 10 gelas air. Pekan pertama mengolah tanah butuh 6 gelas. Sesudah itu setiap kelompok butuh 2 gelas per pekan. Angka ini dibuat untuk permainan.\n1. Berapa air yang dibutuhkan kalau semua mulai pada pekan 1? Cukupkah?\n2. Susun giliran di tabel supaya air selalu cukup.\n3. Mengapa giliran yang terlalu jauh juga tidak baik?\n\nBagian B. Catatan wawancara.\n4. Apa pekerjaan narasumber? Apa hubungannya dengan alam?\n5. Apa yang berubah dari dulu sampai sekarang?\n6. Apa yang ingin ia jaga?",
+      "tabel": {
+        "kepala": [
+          "Pekan",
+          "Hulu",
+          "Tengah",
+          "Hilir",
+          "Jumlah"
+        ],
+        "baris": [
+          [
+            "1",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "4",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. 3 x 6 = 18 gelas. Tidak cukup, kurang 8 gelas.\n2. Contoh: pekan 1 hulu 6, jumlahnya 6. Pekan 2 hulu 2 dan tengah 6, jumlahnya 8. Pekan 3 hulu 2, tengah 2, dan hilir 6, jumlahnya 10. Pekan 4 masing-masing 2, jumlahnya 6. Urutan kelompoknya boleh berbeda.\n3. Kalau waktu tanam terpaut jauh, hama selalu menemukan padi di salah satu sawah. 4 sampai 6 sesuai hasil wawancara."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "penampang-bentang-alam.svg",
+      "untuk": {
+        "bahan": "Dari gunung sampai laut"
+      },
+      "alt": "Penampang bentang alam dari kiri ke kanan: pegunungan, dataran tinggi, sawah berundak, dataran rendah, pantai, dan laut.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks dan gambar dibuat untuk repositori ini. Belum ditinjau guru.",
+    "Fakta subak dibaca di laman Pusat Warisan Dunia UNESCO tentang bentang budaya Provinsi Bali."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

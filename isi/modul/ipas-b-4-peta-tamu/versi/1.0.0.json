@@ -1,0 +1,626 @@
+{
+  "judul": "Peta untuk tamu yang tersesat",
+  "ringkasan": "Murid belajar membaca peta kabupaten contoh, menemukan letak daerahnya sendiri, lalu membuat peta sederhana untuk tamu.",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Mengenali letak kabupaten/kota dan provinsi tempat tinggalnya dengan menggunakan peta konvensional/digital.\nMengklasifikasikan ragam bentang alam dan keterkaitannya dengan profesi masyarakat, ragam budaya serta upaya untuk melestarikannya.\nMurid mengamati fenomena dan peristiwa secara sederhana dan dapat mencatat hasil pengamatannya.\nMurid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan arti judul, legenda, skala, dan arah mata angin pada peta."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menentukan letak, arah, dan perkiraan jarak tempat di peta."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menunjukkan letak kabupaten atau kota dan provinsi tempat tinggalnya beserta batas-batasnya."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menjelaskan bentang alam di daerahnya dan menyajikannya dalam peta sederhana."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal kiri, kanan, depan, dan belakang.",
+      "Murid bisa mengalikan dan menjumlahkan puluhan."
+    ],
+    "karakteristikMateri": "Peta adalah gambar permukaan bumi yang dilihat dari atas dan diperkecil. Simbol dan warnanya punya arti yang dijelaskan di legenda.",
+    "miskonsepsi": [
+      {
+        "keliru": "Utara selalu berarti ke atas atau ke depan.",
+        "luruskan": "Pada banyak peta, utara digambar di bagian atas. Di tempat sebenarnya, utara adalah arah yang tetap, ke mana pun kita menghadap."
+      },
+      {
+        "keliru": "Sungai mengalir ke bagian bawah peta.",
+        "luruskan": "Sungai mengalir dari tempat tinggi ke tempat yang lebih rendah. Arahnya bisa ke mana saja di peta."
+      },
+      {
+        "keliru": "Kabupaten lebih besar daripada provinsi.",
+        "luruskan": "Satu provinsi terbagi menjadi beberapa kabupaten dan kota."
+      }
+    ],
+    "asesmenAwal": [
+      "Minta murid menggambar jalan dari gerbang ke kelas. Perhatikan apakah gambarnya dilihat dari atas.",
+      "Tanyakan nama desa atau kelurahan, kecamatan, kabupaten atau kota, dan provinsi sekolah."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "komunikasi",
+      "kolaborasi"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah. Murid membantu tamu yang tersesat, jadi petanya harus bisa dipakai orang lain.",
+    "kemitraan": "Perangkat desa atau kelurahan bisa meminjamkan peta wilayah. Murid tidak menulis alamat rumah di karya yang dipajang.",
+    "lingkungan": "Kelas dan halaman. Pengamatan di luar pagar hanya dilakukan bersama pendamping.",
+    "teknologi": "Peta digital di papan interaktif atau proyektor untuk pertemuan 4. Peta cetak bisa menggantikannya.",
+    "alatBahan": [
+      "Bacaan, peta contoh, dan LKPD",
+      "Peta provinsi dan peta kabupaten atau kota tempat sekolah berada",
+      "Kompas kalau ada",
+      "Kertas, penggaris, benang, dan pensil warna"
+    ],
+    "lintasDisiplin": "Matematika: skala sederhana dan jarak. Bahasa Indonesia: menulis petunjuk arah."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-masalah"
+    ],
+    "mode": {
+      "pilihan": "campuran",
+      "alasan": "Peta kertas dipakai untuk mengukur. Peta digital membantu saat memperbesar dari provinsi ke sekitar sekolah."
+    },
+    "ifp": {
+      "pilihan": "pendukung",
+      "alasan": "Peta digital di layar besar bisa diperbesar bersama, dan murid menunjuk langsung daerahnya.",
+      "cadangan": "Pakai peta provinsi dan peta kabupaten cetak. Tutup dengan kertas berlubang, lalu perbesar lubangnya sedikit demi sedikit."
+    },
+    "riset": [
+      {
+        "id": "ifp-kompetensi-guru-sd-2026",
+        "dipakaiUntuk": "Membatasi papan interaktif pada satu kegiatan dan menyiapkan cadangan."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Tamu yang tersesat",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dua murid memerankan awal bacaan \"Belok di pohon besar\". Kelas menebak mengapa Pak Raka tersesat.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Belok di pohon besar\" dan menandai petunjuk yang membingungkan. Mereka memilih informasi yang seharusnya ada di peta.",
+          "dibantu": "Tandai dua petunjuk yang tidak jelas.",
+          "menantang": "Tulis ulang satu petunjuk supaya tidak bisa salah dimengerti.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan membandingkan petunjuk lisan, denah, dan peta. Mereka membaca \"Bagian-bagian peta\", lalu mencari judul, legenda, skala, dan penunjuk arah di \"Peta Kabupaten Tirta\".",
+          "dibantu": "Pakai kartu nama bagian peta.",
+          "menantang": "Jelaskan akibatnya kalau satu bagian dihapus.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis bagian peta yang paling menolong Pak Raka.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Arah yang tetap",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid berdiri menghadap arah matahari terbit, lalu merentangkan tangan. Guru membantu menunjukkan utara di sebelah kiri.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelas menandai utara, timur, selatan, dan barat di lantai atau halaman. Kalau ada kompas, hasilnya dibandingkan. Murid tidak menatap matahari.",
+          "dibantu": "Pakai kalimat pengingat arah buatan kelas.",
+          "menantang": "Tentukan timur laut, tenggara, barat daya, dan barat laut.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengerjakan LKPD 1 nomor 1 sampai 4 dengan \"Peta Kabupaten Tirta\". Mereka membaca petak dari huruf lalu angka.",
+          "dibantu": "Tutup petak lain dengan kertas.",
+          "menantang": "Buat satu teka-teki arah untuk pasangan lain.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis mengapa \"belok kiri\" bisa salah, tetapi \"ke timur\" tidak.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Seberapa jauh?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mengukur panjang kelas dengan langkah, lalu menggambarnya sepanjang buku. Mereka membahas arti diperkecil.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca garis skala: 1 bagian di peta sama dengan 10 km di tempat sebenarnya. Mereka memakai benang untuk mengukur.",
+          "dibantu": "Tandai benang setiap satu bagian.",
+          "menantang": "Jelaskan mengapa jarak lewat jalan lebih panjang daripada jarak lurus.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 1 nomor 5 sampai 7. Mereka mencocokkan simbol dengan legenda, lalu menandai bentang alam dari gunung sampai pantai.",
+          "dibantu": "Kerjakan satu jarak bersama guru.",
+          "menantang": "Rancang perjalanan yang melewati tiga bentang alam.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kapan perkiraan jarak sudah cukup.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Di mana kita?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menampilkan peta Indonesia. Murid menunjuk pulau, lalu provinsinya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelas memperbesar peta dari Indonesia, provinsi, kabupaten atau kota, sampai kecamatan sekolah. Di setiap tahap murid menyebut namanya dan daerah tetangganya. Tanpa papan interaktif, pakai peta cetak dengan kertas berlubang.",
+          "dibantu": "Pakai kerangka \"Aku tinggal di ... yang termasuk ...\".",
+          "menantang": "Bandingkan informasi yang muncul dan hilang saat peta diperbesar.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengisi LKPD 2 bagian A dari peta daerahnya. Mereka memeriksa batas utara, timur, selatan, dan barat dengan pasangan lain.",
+          "dibantu": "Mulai dari dua batas.",
+          "menantang": "Cari ibu kota kabupaten dan jarak lurusnya dari sekolah.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis hal baru tentang daerahnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4."
+        }
+      ]
+    },
+    {
+      "judul": "Bentang alam di sekitarku",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak gambar bentang alam dari tiga petunjuk.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membandingkan dataran rendah, dataran tinggi, gunung, sungai, danau, dan pantai. Mereka mencari mana yang ada di daerahnya, termasuk sawah, rawa, atau lereng.",
+          "dibantu": "Pakai gambar dan satu ciri.",
+          "menantang": "Jelaskan bagaimana bentang alam memengaruhi letak jalan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengamati sekitar sekolah atau foto daerahnya, lalu mengisi LKPD 2 bagian B. Mereka memilih simbol untuk peta yang akan dibuat.",
+          "dibantu": "Pilih tiga bentang alam atau tempat penting.",
+          "menantang": "Buat simbol yang tetap jelas tanpa warna.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu tempat yang perlu dijaga dan alasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelompok menyetujui judul dan legenda petanya."
+        }
+      ]
+    },
+    {
+      "judul": "Peta untuk tamu",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Kelas mengingat Pak Raka dan menyusun daftar periksa peta yang baik.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Kelompok memeriksa rancangan: judul, arah utara, legenda, tempat penting, dan bentang alam. Peta dibuat dari sekolah, bukan dari rumah murid.",
+          "dibantu": "Pakai daftar periksa bergambar.",
+          "menantang": "Tambahkan garis skala perkiraan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 40,
+          "kegiatan": "Kelompok menggambar peta, lalu menukarnya. Kelompok lain mencoba memakai peta itu untuk menjawab dua pertanyaan. Sesudah itu murid mengerjakan soal nomor 5 secara mandiri.",
+          "dibantu": "Gambar tiga tempat dan satu jalan.",
+          "menantang": "Tulis petunjuk perjalanan memakai arah mata angin.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid memperbaiki satu bagian yang membuat pembaca bingung.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Peta dipajang tanpa alamat pribadi."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Minta murid menunjuk utara di kelas dan di peta. Keduanya bisa berbeda arah kalau peta diputar.",
+      "Periksa urutan kabupaten atau kota, provinsi, dan negara."
+    ],
+    "observasi": [
+      "Membaca legenda sebelum menebak",
+      "Bergantian mengukur",
+      "Menjaga alamat pribadi",
+      "Memperbaiki peta dari masukan teman"
+    ],
+    "remedial": [
+      "Bermain petak di lantai: guru menyebut huruf dan angka, murid berpindah ke petaknya.",
+      "Berlatih arah dengan empat tempat di sekitar sekolah."
+    ],
+    "pengayaan": [
+      "Bandingkan peta lama dan peta baru daerahmu. Apa yang berubah?",
+      "Buat peta yang ramah bagi pengguna kursi roda: tandai tangga, jalan rusak, dan jalan landai."
+    ],
+    "refleksiGuru": [
+      "Apakah peta daerah yang dipakai masih baru dan jelas?",
+      "Apakah murid membaca peta atau hanya menghafal nama?"
+    ],
+    "refleksiMurid": [
+      "Apa yang dulu tidak kuketahui tentang daerahku?",
+      "Bagian mana dari petaku yang paling jelas?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Apa guna legenda, skala, dan penunjuk arah pada peta?",
+        "kunci": "Legenda menjelaskan arti simbol. Skala membantu memperkirakan jarak sebenarnya. Penunjuk arah menunjukkan letak utara."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Lihat Peta Kabupaten Tirta. Di petak mana letak Gunung Sunyi? Dari Kota Tirta, ke arah mana Desa Lega dan Kampung Nelayan?",
+        "kunci": "Gunung Sunyi ada di petak B1. Desa Lega ada di sebelah timur Kota Tirta, dan Kampung Nelayan ada di sebelah selatannya."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 3,
+        "pertanyaan": "Di peta itu, jarak lurus Kota Tirta ke Desa Lega adalah 3 bagian skala. Setiap bagian sama dengan 10 km. Berapa jaraknya? Mengapa jarak lewat jalan bisa lebih jauh?",
+        "kunci": "3 x 10 km = 30 km. Jalan bisa berbelok, menyeberangi sungai, atau memutari bukit, jadi lebih panjang daripada garis lurus."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis nama kabupaten atau kota dan provinsi tempat tinggalmu. Tulis dua daerah atau perairan yang berbatasan dengannya beserta arahnya.",
+        "kunci": "Jawaban sesuai peta daerah murid. Skor 2 untuk nama yang tepat, dan 2 untuk dua batas dengan arah yang tepat."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 6,
+        "pertanyaan": "Buat peta sederhana dari sekolah ke satu tempat penting. Beri judul, arah utara, legenda, dan sedikitnya satu bentang alam atau tempat hijau. Lalu tulis satu ciri bentang alam di daerahmu.",
+        "kunci": "Skor 1 untuk judul, 1 untuk arah utara, 1 untuk legenda yang cocok, 2 untuk tempat dan jalan yang bisa diikuti, dan 1 untuk ciri bentang alam yang benar."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Bagian peta (T1)",
+        "perluBantuan": "Mengenali judul saja",
+        "cukup": "Menjelaskan legenda, skala, dan arah",
+        "mahir": "Menjelaskan akibatnya kalau satu bagian tidak ada"
+      },
+      {
+        "kriteria": "Letak, arah, dan jarak (T2)",
+        "perluBantuan": "Memakai kiri dan kanan",
+        "cukup": "Memakai petak dan arah mata angin",
+        "mahir": "Menggabungkan arah, petak, dan jarak"
+      },
+      {
+        "kriteria": "Letak daerah (T3)",
+        "perluBantuan": "Masih tertukar antara kabupaten dan provinsi",
+        "cukup": "Menunjukkan daerah dan dua batasnya",
+        "mahir": "Menjelaskan letaknya terhadap daerah lain"
+      },
+      {
+        "kriteria": "Bentang alam dan peta (T4)",
+        "perluBantuan": "Gambar belum dilihat dari atas",
+        "cukup": "Peta punya simbol dan bentang alam",
+        "mahir": "Peta bisa dipakai orang lain tanpa bertanya"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 berlatih arah dan petak di lantai."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Bagian-bagian peta",
+      "jenis": "materi",
+      "isi": "Peta menggambarkan permukaan bumi dari atas dalam ukuran yang diperkecil.\n\nIndonesia terbagi menjadi 38 provinsi. Setiap provinsi terbagi menjadi kabupaten dan kota. Kabupaten dan kota terbagi menjadi kecamatan, lalu desa atau kelurahan. Jakarta punya kabupaten dan kota administrasi.\n\nBentang alam adalah bentuk permukaan bumi. Gunung menjulang tinggi. Dataran tinggi luas dan berhawa sejuk. Dataran rendah letaknya tidak jauh di atas permukaan laut. Sungai mengalirkan air ke tempat yang lebih rendah. Pantai adalah pertemuan darat dan laut.",
+      "tabel": {
+        "kepala": [
+          "Bagian",
+          "Gunanya"
+        ],
+        "baris": [
+          [
+            "Judul",
+            "Memberi tahu daerah yang digambar"
+          ],
+          [
+            "Legenda",
+            "Menjelaskan arti simbol dan warna"
+          ],
+          [
+            "Skala",
+            "Membandingkan jarak di peta dan jarak sebenarnya"
+          ],
+          [
+            "Penunjuk arah",
+            "Menunjukkan utara"
+          ],
+          [
+            "Petak",
+            "Membantu menyebut letak, misalnya C2"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Peta Kabupaten Tirta",
+      "jenis": "media",
+      "isi": "Kabupaten ini rekaan, dibuat untuk latihan. Panjang satu petak sama dengan 10 km. Sebut letak dengan huruf lalu angka."
+    },
+    {
+      "judul": "Belok di pohon besar",
+      "jenis": "bacaan",
+      "isi": "Pak Raka datang membawa buku untuk perpustakaan sekolah. Ia sudah berputar tiga kali.\n\n\"Permisi,\" katanya kepada seorang anak di tepi jalan. \"Di mana sekolahnya?\"\n\n\"Dekat, Pak,\" jawab Nilam. \"Lurus saja. Nanti belok di pohon besar.\"\n\nPak Raka berangkat. Di depan ada pohon besar. Di belakangnya ada pohon yang lebih besar. Di tikungan berikutnya berdiri lima pohon besar.\n\nSepuluh menit kemudian ia kembali ke tempat Nilam. \"Pohon yang mana, ya?\"\n\nNilam menggaruk kepala. Ia mengambil ranting dan menggambar di tanah: garis panjang untuk jalan, kotak untuk masjid, garis berkelok untuk sungai. \"Bapak di sini,\" katanya sambil menaruh kerikil. \"Sekolah di sebelah utara sungai, sesudah jembatan.\"\n\nPak Raka memotret gambar itu. Kali ini ia tiba sebelum bel berbunyi. Di halaman sekolah ia tertawa. Ternyata di sana juga ada pohon besar."
+    },
+    {
+      "judul": "LKPD 1: Menjelajah Kabupaten Tirta",
+      "jenis": "lkpd",
+      "isi": "Pakai Peta Kabupaten Tirta.\n1. Di petak mana letak Kota Tirta, Danau Biru, dan Kampung Nelayan?\n2. Dari Kota Tirta, ke arah mana Desa Lega?\n3. Dari Danau Biru, ke arah mana Gunung Sunyi?\n4. Daerah apa yang berbatasan dengan Kabupaten Tirta di sebelah utara? Apa yang ada di sebelah selatan?\n5. Ukur jarak lurus Kota Tirta ke Kampung Nelayan dan ke Desa Lega.\n6. Sungai Lir mengalir dari mana ke mana?\n7. Isi tabel bentang alam.",
+      "tabel": {
+        "kepala": [
+          "Bentang alam atau tempat",
+          "Petaknya",
+          "Simbolnya"
+        ],
+        "baris": [
+          [
+            "Gunung",
+            "",
+            ""
+          ],
+          [
+            "Danau",
+            "",
+            ""
+          ],
+          [
+            "Hutan",
+            "",
+            ""
+          ],
+          [
+            "Sawah",
+            "",
+            ""
+          ],
+          [
+            "Pantai",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Kota Tirta di C2, Danau Biru di D1, dan Kampung Nelayan di C4.\n2. Ke timur.\n3. Ke barat.\n4. Di utara Kabupaten Arga, dan di selatan Laut Teduh.\n5. Ke Kampung Nelayan 2 petak, jadi 20 km. Ke Desa Lega 3 petak, jadi 30 km.\n6. Dari Danau Biru ke Laut Teduh.\n7. Gunung di B1 berupa segitiga cokelat, danau di D1 berupa bidang biru, hutan di A3 berupa pohon hijau, sawah di E2 berupa garis hijau, dan pantai di sepanjang baris 4 di tepi laut."
+    },
+    {
+      "judul": "LKPD 2: Daerah tempat tinggalku",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Pakai peta kabupaten atau kotamu. Lengkapi tabelnya.\n\nBagian B. Pilih tiga bentang alam atau tempat penting di sekitar sekolah. Tulis cirinya, lalu buat simbol untuk petamu. Jangan menulis alamat rumah.",
+      "tabel": {
+        "kepala": [
+          "Yang dicari",
+          "Jawabanku"
+        ],
+        "baris": [
+          [
+            "Desa atau kelurahan sekolah",
+            ""
+          ],
+          [
+            "Kecamatan",
+            ""
+          ],
+          [
+            "Kabupaten atau kota",
+            ""
+          ],
+          [
+            "Provinsi",
+            ""
+          ],
+          [
+            "Batas utara",
+            ""
+          ],
+          [
+            "Batas timur",
+            ""
+          ],
+          [
+            "Batas selatan",
+            ""
+          ],
+          [
+            "Batas barat",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Jawaban diperiksa dengan peta resmi daerah.\n\nBagian B beragam. Simbol harus sederhana, bisa dibedakan, dan dijelaskan di legenda."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "peta-kabupaten-tirta.svg",
+      "untuk": {
+        "bahan": "Peta Kabupaten Tirta"
+      },
+      "alt": "Peta kabupaten rekaan dengan petak A sampai F dan 1 sampai 4. Gunung Sunyi di B1, Danau Biru di D1, Kota Tirta di C2, sawah di E2, Desa Lega di F2, hutan di A3, dan Kampung Nelayan di C4. Laut Teduh ada di selatan. Satu petak sama dengan 10 km.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks dan gambar dibuat untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}
