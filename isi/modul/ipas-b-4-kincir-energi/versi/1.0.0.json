@@ -1,0 +1,630 @@
+{
+  "judul": "Kincir yang tak pernah minta bensin",
+  "ringkasan": "Murid melacak perubahan bentuk energi di sekitarnya, membuat kincir air, lalu menguji cara membuatnya berputar lebih cepat.",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Menjelaskan sumber dan bentuk energi, serta proses perubahan bentuk energi dalam kehidupan sehari-hari.\nSecara mandiri, murid mengajukan pertanyaan tentang hal-hal yang ingin diketahui saat melakukan pengamatan dan membuat prediksi berdasarkan pengetahuan yang dimiliki sebelumnya.\nDengan panduan pendidik, murid membuat rencana dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan.\nMurid melakukan observasi menggunakan alat bantu pengukuran sederhana.\nMurid membandingkan antara hasil pengamatan dengan prediksi dan memberikan penjelasan.\nMurid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menyebutkan sumber dan bentuk energi yang ada di sekitarnya."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menjelaskan perubahan bentuk energi pada alat dan kejadian sehari-hari."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menyelidiki pengaruh satu perubahan terhadap putaran kincir air dan menjelaskan hasilnya."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menjelaskan manfaat perubahan bentuk energi dan cara memakai energi dengan hemat."
+      }
+    ],
+    "prasyarat": [
+      "Murid pernah melihat atau memakai lampu, kipas, dan senter.",
+      "Murid bisa menghitung putaran dan mencatatnya di tabel."
+    ],
+    "karakteristikMateri": "Energi tidak terlihat, tetapi akibatnya bisa diamati: benda bergerak, menyala, berbunyi, atau menghangat. Satu alat sering menghasilkan lebih dari satu bentuk energi.",
+    "miskonsepsi": [
+      {
+        "keliru": "Energi habis setelah dipakai.",
+        "luruskan": "Energi berubah bentuk. Energi listrik pada kipas berubah menjadi gerak, bunyi, dan sedikit panas. Yang habis adalah persediaannya, misalnya isi baterai."
+      },
+      {
+        "keliru": "Listrik adalah sumber energi yang muncul begitu saja dari stopkontak.",
+        "luruskan": "Listrik dihasilkan di pembangkit dari sumber lain, misalnya air, batu bara, angin, atau cahaya matahari."
+      }
+    ],
+    "asesmenAwal": [
+      "Tanyakan dari mana lampu kelas mendapat energi. Catat jawabannya tanpa dibetulkan dulu.",
+      "Minta murid menggosok kedua telapak tangan, lalu menceritakan yang dirasakan."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kreativitas",
+      "kolaborasi"
+    ],
+    "praktikPedagogis": "Belajar lewat proyek kecil. Murid menduga, membuat, menguji, lalu memperbaiki kincirnya.",
+    "kemitraan": "Keluarga menceritakan alat yang dulu dipakai sebelum ada listrik di rumah, misalnya setrika arang atau lumpang.",
+    "lingkungan": "Uji kincir dilakukan di dekat keran atau di atas baskom di halaman. Lantai yang basah segera dilap.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Bacaan dan LKPD",
+      "Gabus sandal bekas atau kardus tebal berlapis lakban",
+      "8 sendok plastik bekas atau potongan botol yang tepinya sudah dilakban",
+      "Tusuk sate yang ujungnya sudah dipotong guru",
+      "Benang, penjepit kertas, botol air 600 mL, baskom, penggaris, dan penghitung waktu",
+      "Senter dan mainan putar kalau ada"
+    ],
+    "lintasDisiplin": "Matematika: menghitung dan membandingkan putaran. Seni dan Prakarya: membuat model."
+  },
+  "strategi": {
+    "pendekatan": [
+      "stem",
+      "etnosains"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Kincir dibuat dan diuji dengan tangan. Hasilnya langsung terlihat."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Kincir sungguhan lebih kuat pengaruhnya daripada tayangan."
+    },
+    "konteksLokal": {
+      "provinsi": "Sumatera Barat",
+      "kabupaten": "Kabupaten Padang Pariaman",
+      "budaya": "Kincir air penumbuk padi di Tandikat",
+      "kaitan": "Aliran air memutar kincir, lalu kincir mengangkat alu yang menumbuk padi dan tepung. Murid melacak perubahan energinya.",
+      "padanan": "Lumpang, gilingan batu, perahu layar, kincir angin tambak, atau alat lain di daerah murid yang bekerja tanpa listrik."
+    },
+    "riset": [
+      {
+        "id": "etno-stem-tinjauan-2026",
+        "dipakaiUntuk": "Menghubungkan alat tradisional dengan kegiatan merancang dan menguji."
+      },
+      {
+        "id": "flipbook-energi-surabaya-2026",
+        "dipakaiUntuk": "Menyediakan waktu lebih untuk kegiatan penyelidikan, karena di penelitian itu kegiatan ini berjalan lebih lama dari rencana."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Energi di sekitar kita",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menggosok telapak tangan, bertepuk, lalu meniup potongan kertas. Kelas menyebut apa yang berubah: terasa hangat, berbunyi, atau bergerak.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca bagian awal \"Sumber dan bentuk energi\", lalu berkeliling kelas mencari contoh energi gerak, cahaya, panas, bunyi, listrik, dan kimia.",
+          "dibantu": "Cari tiga bentuk dulu: gerak, cahaya, dan bunyi.",
+          "menantang": "Cari satu benda yang memberi dua bentuk energi sekaligus.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengisi LKPD 1 bagian A. Mereka menulis sumber energinya, lalu memilah mana yang selalu tersedia di alam dan mana yang bisa habis.",
+          "dibantu": "Pakai kartu kata sebagai pilihan jawaban.",
+          "menantang": "Lacak energi pada sepiring nasi sampai ke matahari.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu hal yang tadinya tidak ia kira membutuhkan energi.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Berubah menjadi apa?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menyalakan senter. Murid menebak bentuk energi di dalam baterai, di dalam kabel, dan yang keluar dari lampu.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid mengamati Gambar rantai energi di \"Sumber dan bentuk energi\". Mereka membaca tanda panah sebagai \"berubah menjadi\".",
+          "dibantu": "Tunjuk satu panah, lalu baca bersama.",
+          "menantang": "Sebutkan energi yang keluar tetapi tidak kita butuhkan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengerjakan LKPD 1 bagian B dengan kartu panah. Kelompok lain memeriksa apakah ada bentuk energi yang tertinggal. Alat yang tersambung ke stopkontak hanya diamati dari jauh dan dinyalakan oleh guru.",
+          "dibantu": "Mulai dari kipas angin dan setrika.",
+          "menantang": "Buat rantai yang punya tiga panah.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu rantai energi yang ia lakukan tadi pagi.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Suara dari Tandikat",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menirukan bunyi alu, \"tung, tung, tung\", dari pelan sampai cepat. Mereka menebak siapa yang menumbuk.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Alu yang menumbuk sendiri\" dan melihat gambar kincirnya. Mereka menandai sumber energi, bagian yang bergerak, dan manfaatnya bagi warga.",
+          "dibantu": "Baca bersama sambil menunjuk bagian gambar.",
+          "menantang": "Bandingkan kincir dengan penggiling bermesin: apa untung dan ruginya?",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok merancang kincir di LKPD 2 bagian A. Mereka menggambar bentuknya, menentukan jumlah sudu, dan menuliskan dugaan.",
+          "dibantu": "Pakai rancangan dengan empat sudu.",
+          "menantang": "Rancang kincir yang bisa mengangkat penjepit kertas.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis bagian rancangan yang paling ia ragukan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Rancangan diperiksa guru. Bahan yang tajam atau rapuh diganti."
+        }
+      ]
+    },
+    {
+      "judul": "Membuat kincir",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Guru menunjukkan poros yang seret dan poros yang lancar. Murid menduga mana yang lebih mudah berputar.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Murid membaca langkah dan aturan aman di LKPD 2. Guru memotong dan melubangi bahan yang keras.",
+          "dibantu": "Sediakan potongan yang sudah berlubang.",
+          "menantang": "Jelaskan mengapa jarak antarsudu dibuat sama.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 40,
+          "kegiatan": "Kelompok membuat kincir, lalu mencobanya dengan sedikit air di atas baskom. Mereka memperbaiki satu bagian sebelum mencoba lagi.",
+          "dibantu": "Pasang empat sudu dulu.",
+          "menantang": "Ikat benang di poros dan gantungkan satu penjepit kertas.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis apa yang diperbaiki dan alasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelompok menyimpan kincir dan mengelap lantai."
+        }
+      ]
+    },
+    {
+      "judul": "Kincir siapa paling cepat?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Murid mengusulkan hal yang mungkin membuat kincir berputar lebih cepat. Kelas memilih satu untuk diuji: tinggi air dituang.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Kelas menyepakati uji yang adil: kincirnya sama, banyak airnya sama, dan hanya tinggi menuangnya yang diubah.",
+          "dibantu": "Tempelkan daftar \"sama\" dan \"diubah\" di papan.",
+          "menantang": "Jelaskan apa yang terjadi kalau dua hal diubah sekaligus.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok menguji tiga ketinggian di LKPD 2 bagian B, masing-masing dua kali. Satu orang menuang, satu menghitung putaran, satu mengukur, dan satu mencatat.",
+          "dibantu": "Beri tanda warna di satu sudu supaya mudah dihitung.",
+          "menantang": "Uji satu hal lain, misalnya jumlah sudu, dengan aturan yang sama.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 15,
+          "kegiatan": "Murid membandingkan hasil dengan dugaan. Hasil yang berbeda dari dugaan tetap ditulis apa adanya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3 dan 4."
+        }
+      ]
+    },
+    {
+      "judul": "Energi yang kita jaga",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok memamerkan kincir dan membaca satu hasil ujinya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Murid membaca bagian akhir \"Sumber dan bentuk energi\", lalu mendiskusikan apa yang terjadi kalau sumber energi yang bisa habis dipakai terus-menerus.",
+          "dibantu": "Pilih satu alat di kelas dan bahas manfaatnya.",
+          "menantang": "Bandingkan listrik dari air dan listrik dari batu bara.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Murid menulis janji hemat energi yang bisa dikerjakan sendiri, lalu menjawab soal nomor 5 secara mandiri.",
+          "dibantu": "Pilih dari daftar kebiasaan di kelas.",
+          "menantang": "Hitung berapa jam lampu kelas menyala tanpa ada orang dalam sepekan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis perubahan energi yang paling membantu hidupnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Janji kelas ditempel dekat sakelar."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Dengarkan kata \"habis\" dan \"berubah\" saat murid membahas energi.",
+      "Periksa apakah kelompok hanya mengubah tinggi menuang saat uji."
+    ],
+    "observasi": [
+      "Membagi tugas saat menguji",
+      "Mencatat hasil walaupun tidak sesuai dugaan",
+      "Menjaga lantai tetap kering",
+      "Memakai alat dengan aman"
+    ],
+    "remedial": [
+      "Pasangkan kartu alat dengan dua kartu bentuk energi, lalu taruh panah di antaranya.",
+      "Ulangi uji kincir dengan dua ketinggian saja."
+    ],
+    "pengayaan": [
+      "Rancang kincir yang bisa mengangkat lebih banyak penjepit kertas.",
+      "Cari tahu pembangkit listrik yang ada di provinsimu dan sumber energinya."
+    ],
+    "refleksiGuru": [
+      "Apakah murid benar-benar menguji, atau hanya bermain air?",
+      "Bagian mana dari pembuatan kincir yang masih terlalu sulit?"
+    ],
+    "refleksiMurid": [
+      "Dugaanku yang mana yang ternyata berbeda?",
+      "Apa yang akan kuperbaiki dari kincirku?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "unistruktural",
+        "skor": 3,
+        "pertanyaan": "Tulis bentuk energi yang paling jelas terlihat atau terasa dari kejadian ini: bola menggelinding, gendang dipukul, dan air dijemur sampai hangat.",
+        "kunci": "Bola menggelinding: energi gerak. Gendang dipukul: energi bunyi. Air dijemur: energi panas."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis perubahan bentuk energi pada kipas angin dan senter.",
+        "kunci": "Kipas angin: energi listrik menjadi energi gerak, juga bunyi dan sedikit panas. Senter: energi kimia di baterai menjadi energi listrik, lalu menjadi cahaya dan sedikit panas."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Sebuah kelompok ingin tahu apakah tinggi menuang air memengaruhi putaran kincir. Apa yang harus diubah? Tulis dua hal yang harus dibuat sama.",
+        "kunci": "Yang diubah adalah tinggi menuang. Yang dibuat sama misalnya kincirnya, banyak airnya, dan cara menuangnya."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Hasil uji kelompok Rara: dari 10 cm kincir berputar 6 kali, dari 20 cm 9 kali, dan dari 30 cm 13 kali. Apa kesimpulannya? Jelaskan dengan kata \"energi\".",
+        "kunci": "Semakin tinggi air dituang, semakin banyak putarannya. Air yang jatuh dari tempat lebih tinggi bergerak lebih cepat saat mengenai sudu, jadi energi gerak yang diterima kincir lebih besar."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Pilih satu alat di rumahmu. Jelaskan perubahan energinya, manfaatnya, dan satu cara memakainya dengan hemat.",
+        "kunci": "Contoh: lampu mengubah energi listrik menjadi cahaya dan panas. Manfaatnya, kita bisa membaca pada malam hari. Lampu dimatikan saat kamar kosong. Skor 2 untuk perubahan energi, 1 untuk manfaat, dan 2 untuk cara hemat yang masuk akal."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Sumber dan bentuk energi (T1)",
+        "perluBantuan": "Menyebut nama benda, bukan bentuk energinya",
+        "cukup": "Menyebut bentuk energi yang paling jelas",
+        "mahir": "Menyebut bentuk energi beserta sumbernya"
+      },
+      {
+        "kriteria": "Perubahan energi (T2)",
+        "perluBantuan": "Menulis satu bentuk saja",
+        "cukup": "Menulis bentuk awal dan akhir",
+        "mahir": "Menulis juga energi lain yang ikut keluar"
+      },
+      {
+        "kriteria": "Menyelidiki kincir (T3)",
+        "perluBantuan": "Mengubah beberapa hal sekaligus",
+        "cukup": "Mengubah satu hal dan mencatat hasil",
+        "mahir": "Menjelaskan hasil dan membandingkannya dengan dugaan"
+      },
+      {
+        "kriteria": "Manfaat dan hemat energi (T4)",
+        "perluBantuan": "Menyebut manfaat secara umum",
+        "cukup": "Menjelaskan satu manfaat dan satu cara hemat",
+        "mahir": "Menghubungkan cara hemat dengan sumber energinya"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 berlatih lagi dengan kartu panah."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Sumber dan bentuk energi",
+      "jenis": "materi",
+      "isi": "Energi adalah kemampuan untuk melakukan usaha. Karena ada energi, benda bisa bergerak, menyala, berbunyi, atau menjadi panas.\n\nSumber energi ada yang selalu tersedia di alam, misalnya matahari, angin, dan air mengalir. Ada juga yang bisa habis, misalnya minyak bumi, gas alam, dan batu bara.\n\nEnergi bisa berubah bentuk. Tanda panah dibaca \"berubah menjadi\". Pada gambar, energi kimia di baterai berubah menjadi energi listrik, lalu menjadi cahaya. Lampunya juga terasa sedikit hangat, karena sebagian energi berubah menjadi panas.\n\nDi Indonesia, sebagian besar listrik masih dihasilkan dengan membakar bahan yang bisa habis. Mematikan lampu yang tidak dipakai berarti ikut menghemat bahan itu.",
+      "tabel": {
+        "kepala": [
+          "Kejadian",
+          "Sebelum",
+          "Sesudah"
+        ],
+        "baris": [
+          [
+            "Menggosok telapak tangan",
+            "Energi gerak",
+            "Energi panas dan bunyi"
+          ],
+          [
+            "Menyetrika baju",
+            "Energi listrik",
+            "Energi panas"
+          ],
+          [
+            "Tumbuhan membuat makanan",
+            "Energi cahaya",
+            "Energi kimia"
+          ],
+          [
+            "Berlari sesudah makan",
+            "Energi kimia",
+            "Energi gerak dan panas"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Alu yang menumbuk sendiri",
+      "jenis": "bacaan",
+      "isi": "\"Tung ... tung ... tung ...\"\n\nBunyi itu terdengar dari tepi sungai kecil di Tandikat, Kabupaten Padang Pariaman, Sumatera Barat. Padi sedang ditumbuk. Anehnya, tidak ada orang yang memegang alunya.\n\nYang bekerja adalah kincir air. Air sungai mendorong sudu-sudu kayu, dan roda besar itu berputar. Porosnya ikut berputar. Di poros itu ada pasak yang mengangkat alu. Begitu pasaknya lewat, alu jatuh dan menumbuk padi di lesung. Lalu pasak berikutnya datang. \"Tung!\"\n\nDulu kincir seperti ini menemani banyak keluarga petani. Kemudian datang mesin penggiling. Satu demi satu kincir berhenti, dan sungai kembali sunyi. Pada 2026, sebuah kincir di Tandikat diperbaiki lalu diputar lagi, puluhan tahun sesudah bunyinya hampir hilang.\n\nKincir itu tidak memerlukan bensin dan tidak berasap. Ia hanya perlu satu hal: air yang terus mengalir. Karena itu, orang yang ingin mendengar bunyi alu harus menjaga sungainya juga."
+    },
+    {
+      "judul": "LKPD 1: Pelacak energi",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Amati lima kejadian. Tulis bentuk energi yang tampak dan sumber energinya.\n\nBagian B. Tulis rantai energi dengan tanda panah.\n1. Kipas angin\n2. Setrika listrik\n3. Senter\n4. Anak bersepeda\n5. Panel surya yang menyalakan lampu",
+      "tabel": {
+        "kepala": [
+          "Kejadian",
+          "Bentuk energi yang tampak",
+          "Sumber energinya"
+        ],
+        "baris": [
+          [
+            "Lampu kelas menyala",
+            "",
+            ""
+          ],
+          [
+            "Baju kering di jemuran",
+            "",
+            ""
+          ],
+          [
+            "Bel sekolah berbunyi",
+            "",
+            ""
+          ],
+          [
+            "Daun bergoyang",
+            "",
+            ""
+          ],
+          [
+            "Kompor gas menyala",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Bagian A. Lampu: cahaya dan panas, sumbernya listrik. Baju kering: panas, sumbernya matahari. Bel: bunyi, sumbernya listrik, atau tenaga orang kalau dipukul. Daun: gerak, sumbernya angin. Kompor: panas dan cahaya, sumbernya gas.\n\nBagian B.\n1. Listrik menjadi gerak, bunyi, dan sedikit panas.\n2. Listrik menjadi panas.\n3. Kimia menjadi listrik, lalu menjadi cahaya dan panas.\n4. Kimia dari makanan menjadi gerak dan panas.\n5. Cahaya menjadi listrik, lalu menjadi cahaya dan panas."
+    },
+    {
+      "judul": "LKPD 2: Bengkel kincir air",
+      "jenis": "lkpd",
+      "isi": "Aturan aman: guru yang memotong dan melubangi bahan. Tepi botol dilapisi lakban. Kincir diuji di atas baskom, jauh dari stopkontak dan alat listrik. Lantai basah langsung dilap.\n\nBagian A. Rancang dan buat.\n1. Gambar kincirmu. Tulis jumlah sudunya.\n2. Pasang sudu di sekeliling gabus dengan jarak yang sama.\n3. Masukkan tusuk sate ke tengah gabus sebagai poros.\n4. Letakkan poros di dua tangan yang diam atau di tepi baskom. Kincir harus berputar bebas.\n\nBagian B. Uji tinggi menuang.\nPakai air 600 mL setiap kali. Tuang pelan dan ajek. Hitung putarannya sampai air habis. Tulis dugaanmu sebelum menuang.\n\n5. Apa pola yang kamu lihat?\n6. Apakah dugaanmu sesuai? Mengapa?\n7. Tulis rantai energi pada kincirmu.",
+      "tabel": {
+        "kepala": [
+          "Tinggi menuang",
+          "Dugaan",
+          "Putaran uji 1",
+          "Putaran uji 2"
+        ],
+        "baris": [
+          [
+            "10 cm",
+            "",
+            "",
+            ""
+          ],
+          [
+            "20 cm",
+            "",
+            "",
+            ""
+          ],
+          [
+            "30 cm",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Angka setiap kelompok berbeda. Biasanya putaran bertambah saat air dituang dari tempat yang lebih tinggi. Kalau tidak, periksa apakah airnya meleset dari sudu atau porosnya seret. Rantai energi: gerak air menjadi gerak kincir, dengan sedikit bunyi dan panas. Air di tempat tinggi menyimpan energi yang berubah menjadi gerak saat jatuh."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "rantai-energi-senter.svg",
+      "untuk": {
+        "bahan": "Sumber dan bentuk energi"
+      },
+      "alt": "Rantai energi pada senter. Energi kimia di baterai berubah menjadi energi listrik, lalu menjadi energi cahaya dan sedikit energi panas.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    },
+    {
+      "berkas": "kincir-penumbuk-padi.svg",
+      "untuk": {
+        "bahan": "Alu yang menumbuk sendiri"
+      },
+      "alt": "Kincir air penumbuk padi. Air mendorong sudu, roda dan poros berputar, pasak di poros mengangkat alu, lalu alu jatuh ke lesung.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks dan gambar dibuat untuk repositori ini. Belum ditinjau guru.",
+    "Fakta kincir Tandikat dibaca di Good News From Indonesia, 25 Mei 2026."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

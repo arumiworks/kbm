@@ -1,0 +1,673 @@
+{
+  "judul": "Arena tarik, dorong, tempel",
+  "ringkasan": "Murid menemukan pengaruh gaya lewat permainan, menguji gaya gesek, lalu merancang permainan memancing dengan magnet.",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Membedakan jenis gaya dan pengaruhnya terhadap arah, gerak, dan bentuk benda.\nSecara mandiri, murid mengajukan pertanyaan tentang hal-hal yang ingin diketahui saat melakukan pengamatan dan membuat prediksi berdasarkan pengetahuan yang dimiliki sebelumnya.\nDengan panduan pendidik, murid membuat rencana dan melakukan langkah-langkah operasional untuk menjawab pertanyaan yang diajukan.\nMurid melakukan observasi menggunakan alat bantu pengukuran sederhana.\nDengan panduan pendidik, murid mengorganisasikan data dalam bentuk turus dan diagram gambar untuk menyajikan dan mengidentifikasi pola.\nMurid membandingkan antara hasil pengamatan dengan prediksi dan memberikan penjelasan.\nMurid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-04",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan pengaruh gaya terhadap gerak, arah, dan bentuk benda berdasarkan pengamatan."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid membedakan gaya otot, gesek, gravitasi, pegas, dan magnet dalam kegiatan sehari-hari."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menguji pengaruh permukaan terhadap jarak gerak benda dan menyajikan datanya."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menjelaskan sifat magnet dan manfaatnya dalam kehidupan sehari-hari."
+      }
+    ],
+    "prasyarat": [
+      "Murid bisa mengukur panjang dalam sentimeter.",
+      "Murid pernah bermain dengan bola, karet gelang, atau tali."
+    ],
+    "karakteristikMateri": "Gaya adalah tarikan atau dorongan. Gaya tidak terlihat, tetapi pengaruhnya bisa diamati. Pada satu benda bisa bekerja beberapa gaya sekaligus.",
+    "miskonsepsi": [
+      {
+        "keliru": "Permukaan kasar punya gaya gesek yang kecil, dan permukaan licin tidak punya gaya gesek.",
+        "luruskan": "Permukaan kasar biasanya memberi gaya gesek lebih besar. Permukaan licin tetap punya gaya gesek, hanya lebih kecil."
+      },
+      {
+        "keliru": "Benda yang diam tidak dikenai gaya.",
+        "luruskan": "Buku di meja tetap ditarik gravitasi ke bawah dan ditahan meja ke atas. Buku diam karena kedua gaya itu seimbang."
+      },
+      {
+        "keliru": "Magnet menarik semua logam.",
+        "luruskan": "Magnet menarik kuat besi, baja, nikel, dan kobalt. Aluminium, tembaga, dan emas tidak ikut tertarik."
+      }
+    ],
+    "asesmenAwal": [
+      "Minta murid menunjukkan cara memindahkan kursi. Tanyakan mana yang termasuk tarikan dan dorongan.",
+      "Tunjukkan paku, uang logam, dan kertas aluminium. Murid menebak mana yang ditarik magnet."
+    ],
+    "dimensi": [
+      "penalaran-kritis",
+      "kolaborasi",
+      "kreativitas"
+    ],
+    "praktikPedagogis": "Belajar lewat permainan. Setiap permainan diikuti pertanyaan, uji, dan penjelasan.",
+    "kemitraan": "Orang tua atau kakek dan nenek mengajarkan satu permainan lama di daerahnya yang memakai tarikan, dorongan, atau pegas.",
+    "lingkungan": "Halaman yang rata untuk permainan dan lantai kelas untuk uji mobil. Beri jarak antarkelompok.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Bacaan dan LKPD",
+      "Mobil mainan atau botol beroda dari tutup botol",
+      "Papan atau buku tebal untuk bidang miring",
+      "Kardus, kain, dan lantai licin",
+      "Plastisin atau tanah liat, karet gelang, dan bola ringan",
+      "Magnet batang atau magnet speaker bekas yang besar",
+      "Benda kecil dari besi, kayu, plastik, dan aluminium",
+      "Penggaris atau meteran"
+    ],
+    "lintasDisiplin": "Matematika: mengukur dan membaca data. PJOK: permainan tradisional. Bahasa Indonesia: menulis aturan bermain."
+  },
+  "strategi": {
+    "pendekatan": [
+      "permainan",
+      "stem"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Gaya dirasakan langsung oleh tangan dan tubuh murid."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Uji dengan benda nyata sudah cukup dan bisa diulang oleh setiap kelompok."
+    },
+    "riset": [
+      {
+        "id": "miskonsepsi-gaya-gerak-2026",
+        "dipakaiUntuk": "Menyiapkan pertanyaan tentang permukaan kasar dan benda diam, karena jawaban yang keliru muncul di penelitian itu."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Bergerak, berbelok, berubah",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dua murid saling mengoper bola di lantai. Kelas menyebut kapan bola mulai bergerak, berbelok, dan berhenti.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid mencoba empat pos di LKPD 1: mendorong bola, membelokkan bola, menekan plastisin, dan menahan bola. Mereka mencatat apa yang berubah pada benda.",
+          "dibantu": "Pakai tiga kata: bergerak, berbelok, berubah bentuk.",
+          "menantang": "Cari kejadian yang mengubah dua hal sekaligus.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok menyusun hasil keempat pos dan menarik kesimpulan. Mereka membandingkannya dengan bagian awal \"Gaya dan pengaruhnya\".",
+          "dibantu": "Lengkapi kalimat \"Gaya bisa membuat benda ...\".",
+          "menantang": "Gambar panah arah gaya pada setiap pos.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu gaya yang ia pakai sejak bangun tidur.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Gaya apa yang bekerja?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menjatuhkan kapas dan penghapus. Murid menyebut apa yang menarik keduanya ke bawah.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca jenis gaya di \"Gaya dan pengaruhnya\", lalu memeragakan satu contoh untuk setiap jenis.",
+          "dibantu": "Pasangkan kartu nama gaya dengan gambar.",
+          "menantang": "Jelaskan gaya yang bekerja pada buku yang diam di meja.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok bermain \"Tebak gayaku\". Satu orang memeragakan kegiatan, dan yang lain menyebut gaya beserta buktinya. Karet gelang tidak diarahkan ke orang.",
+          "dibantu": "Batasi pada gaya otot, gesek, dan gravitasi.",
+          "menantang": "Peragakan kegiatan yang memakai tiga gaya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis gaya yang paling sulit dibedakan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Balapan tiga lintasan",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Murid menduga mobil akan berhenti di mana kalau meluncur di lantai, kardus, dan kain.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Kelas menyusun uji yang adil: mobil sama, tinggi papan sama, dan mobil dilepas tanpa didorong. Yang diubah hanya permukaan lintasannya.",
+          "dibantu": "Tandai garis lepas di papan.",
+          "menantang": "Sebutkan hal lain yang bisa mengacaukan hasil.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Kelompok menguji setiap lintasan tiga kali di LKPD 2, memilih jarak yang di tengah, lalu membuat diagram gambar.",
+          "dibantu": "Ukur sampai sentimeter terdekat bersama guru.",
+          "menantang": "Tambahkan satu permukaan pilihan kelompok.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid membandingkan hasil dengan dugaan dan menulis penjelasannya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Menempel atau tidak?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menduga benda yang akan ditarik magnet, lalu memisahkannya menjadi dua kelompok.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca aturan aman magnet, lalu menguji benda di \"Kotak rahasia magnet\". Mereka menemukan bahwa tidak semua logam tertarik.",
+          "dibantu": "Uji tiga benda dulu.",
+          "menantang": "Buat aturan baru untuk menduga benda berikutnya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Dengan LKPD 3, kelompok menyelidiki dua hal: apa yang terjadi saat kutub magnet didekatkan, dan berapa lembar kertas yang bisa ditembus tarikan magnet sampai penjepit jatuh.",
+          "dibantu": "Tandai kutub yang sama dengan stiker.",
+          "menantang": "Bandingkan kekuatan bagian ujung dan bagian tengah magnet.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu dugaan yang salah dan apa yang ia pelajari darinya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 4. Magnet dihitung sebelum disimpan."
+        }
+      ]
+    },
+    {
+      "judul": "Merancang pancing magnet",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menunjukkan pengunci tas atau pintu lemari bermagnet. Murid mencari di mana magnetnya.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca manfaat magnet di \"Gaya dan pengaruhnya\", lalu memilih masalah kecil yang bisa dibantu magnet, misalnya mengambil penjepit yang jatuh ke celah.",
+          "dibantu": "Pilih dari tiga masalah.",
+          "menantang": "Pikirkan masalah yang tidak cocok diselesaikan dengan magnet.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok merancang permainan memancing. Ikannya diberi penjepit kertas, dan sebagian umpannya sengaja tidak bisa tertarik. Mereka menulis aturan bermain.",
+          "dibantu": "Pakai contoh aturan tiga langkah.",
+          "menantang": "Beri nilai pada ikan sesuai berat dan kesulitannya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Kelompok mencoba permainannya sendiri dan memperbaiki satu aturan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Permainan disimpan untuk arena kelas."
+        }
+      ]
+    },
+    {
+      "judul": "Hari arena",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Kelas membuka arena: pancing magnet, balap lintasan, dan permainan lama dari rumah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 10,
+          "kegiatan": "Penjaga pos menyiapkan satu pertanyaan tentang gaya. Pengunjung harus menjawabnya sesudah bermain.",
+          "dibantu": "Pakai kartu pertanyaan.",
+          "menantang": "Buat pertanyaan \"bagaimana kalau\".",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 40,
+          "kegiatan": "Murid berkeliling, bermain, dan mencatat gaya di setiap pos. Sesudah itu mereka mengerjakan soal nomor 5 secara mandiri.",
+          "dibantu": "Kunjungi dua pos.",
+          "menantang": "Usulkan perubahan yang membuat satu permainan lebih menantang.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis permainan yang paling membantunya mengerti gaya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas merapikan alat dan menghitung magnet."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Tanyakan \"apa buktinya ada gaya?\" pada setiap permainan.",
+      "Dengarkan apakah murid masih menulis bahwa benda diam tidak punya gaya."
+    ],
+    "observasi": [
+      "Bergantian memakai alat",
+      "Mengukur dari garis yang sama",
+      "Mengikuti aturan aman magnet dan karet",
+      "Mengubah pendapat sesudah melihat bukti"
+    ],
+    "remedial": [
+      "Ulangi empat pos dengan satu pertanyaan: apa yang berubah pada benda?",
+      "Uji lima benda dengan magnet, lalu buat dua kelompok gambar."
+    ],
+    "pengayaan": [
+      "Buat jarum penunjuk arah: gosokkan jarum tumpul ke magnet ke satu arah, taruh di atas gabus, lalu apungkan. Kerjakan bersama guru.",
+      "Rancang sol sepatu dari kardus dan karet yang tidak mudah tergelincir."
+    ],
+    "refleksiGuru": [
+      "Apakah permainan diikuti penjelasan, atau berhenti di keseruan?",
+      "Bagaimana dugaan murid berubah sesudah uji?"
+    ],
+    "refleksiMurid": [
+      "Gaya apa yang paling sering kupakai hari ini?",
+      "Bukti apa yang mengubah pendapatku?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Tulis pengaruh gaya pada kejadian ini: bola diam ditendang, bola yang datang disundul ke samping, dan plastisin diremas.",
+        "kunci": "Bola diam menjadi bergerak. Bola yang disundul berubah arah. Plastisin berubah bentuk."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Sebutkan gaya utama pada kejadian ini: buah jatuh dari pohon, ibu menarik ember, sepeda direm, dan karet ketapel ditarik lalu melontar.",
+        "kunci": "Buah jatuh: gaya gravitasi. Ibu menarik ember: gaya otot. Sepeda direm: gaya gesek. Karet ketapel: gaya pegas."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 5,
+        "pertanyaan": "Mobil mainan meluncur 84 cm di keramik, 61 cm di kardus, dan 27 cm di karpet. Di mana gaya geseknya paling besar? Jelaskan buktinya. Apakah di keramik tidak ada gaya gesek?",
+        "kunci": "Paling besar di karpet, karena mobil paling cepat berhenti, hanya 27 cm. Di keramik tetap ada gaya gesek, tetapi kecil. Buktinya, mobil akhirnya berhenti juga."
+      },
+      {
+        "tujuan": "T4",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Dari paku besi, karet penghapus, sendok plastik, kertas aluminium, dan penjepit kertas dari baja, mana yang ditarik magnet? Apa yang terjadi kalau dua kutub utara didekatkan?",
+        "kunci": "Yang ditarik adalah paku besi dan penjepit kertas dari baja. Dua kutub utara akan saling menolak."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Jarum pentul baja tumpah di lantai dan bercampur dengan manik-manik plastik. Rancang cara aman mengumpulkannya dengan magnet. Jelaskan mengapa caramu berhasil.",
+        "kunci": "Contoh: bungkus magnet dengan plastik, dekatkan ke lantai, angkat jarum yang menempel, lalu buka plastiknya di atas kotak supaya jarum jatuh. Baja ditarik magnet, sedangkan plastik tidak. Gaya magnet tetap bekerja menembus plastik tipis. Skor 2 untuk langkah, 1 untuk keamanan, dan 2 untuk penjelasan."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Pengaruh gaya (T1)",
+        "perluBantuan": "Menyebut kejadian tanpa pengaruhnya",
+        "cukup": "Menyebut pengaruh pada gerak, arah, atau bentuk",
+        "mahir": "Menjelaskan arah gaya dan pengaruhnya"
+      },
+      {
+        "kriteria": "Jenis gaya (T2)",
+        "perluBantuan": "Mengenali satu atau dua jenis",
+        "cukup": "Mengenali sebagian besar jenis",
+        "mahir": "Mengenali beberapa gaya pada satu kejadian"
+      },
+      {
+        "kriteria": "Uji gaya gesek (T3)",
+        "perluBantuan": "Mengukur tanpa cara yang sama",
+        "cukup": "Mengukur dengan cara yang sama",
+        "mahir": "Menjelaskan pola data dan sebabnya"
+      },
+      {
+        "kriteria": "Magnet (T4)",
+        "perluBantuan": "Mengira semua logam ditarik",
+        "cukup": "Mengelompokkan benda dengan tepat",
+        "mahir": "Memakai sifat magnet untuk menyelesaikan masalah"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 3 mengulang uji dengan dua permukaan dan menjelaskan hasilnya secara lisan."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Gaya dan pengaruhnya",
+      "jenis": "materi",
+      "isi": "Gaya adalah tarikan atau dorongan. Gaya bisa membuat benda bergerak, berhenti, berbelok, atau berubah bentuk.\n\nMagnet punya dua kutub, utara dan selatan. Kutub yang berbeda saling menarik. Kutub yang sama saling menolak. Tarikan paling kuat ada di ujung-ujungnya, dan bisa menembus kertas atau plastik tipis.\n\nMagnet dipakai di pintu lemari, pengunci tas, speaker, kompas, dan alat pengangkat besi bekas.\n\nAturan aman: jangan memasukkan magnet ke mulut. Jangan memakai magnet kecil yang sangat kuat. Jauhkan magnet dari ponsel, kartu, dan alat bantu di tubuh orang.",
+      "tabel": {
+        "kepala": [
+          "Jenis gaya",
+          "Artinya",
+          "Contoh"
+        ],
+        "baris": [
+          [
+            "Gaya otot",
+            "Tarikan atau dorongan dari tubuh",
+            "Mendorong meja"
+          ],
+          [
+            "Gaya gesek",
+            "Hambatan saat dua permukaan bersentuhan",
+            "Rem sepeda"
+          ],
+          [
+            "Gaya gravitasi",
+            "Tarikan bumi",
+            "Buah jatuh"
+          ],
+          [
+            "Gaya pegas",
+            "Dorongan atau tarikan benda lentur yang kembali ke bentuk semula",
+            "Karet gelang"
+          ],
+          [
+            "Gaya magnet",
+            "Tarikan atau tolakan magnet",
+            "Pintu lemari es"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Kotak rahasia magnet",
+      "jenis": "bacaan",
+      "isi": "Paman Danu punya kotak kayu tanpa gagang dan tanpa lubang kunci.\n\n\"Bisa kamu buka?\" tanyanya kepada Sari.\n\nSari mendorong tutupnya. Tidak bergerak. Ia menggoyang kotaknya. Terdengar \"klik\" kecil di dalam. Ia menempelkan telinga. Klik lagi, tetapi hanya ketika kotaknya dimiringkan.\n\n\"Ada besi kecil yang bergeser,\" gumamnya.\n\nPaman hanya tersenyum. Di meja ada tiga benda: sendok plastik, uang logam dari aluminium, dan magnet bekas speaker. Sari mendekatkan sendok ke sisi kotak. Tidak terjadi apa-apa. Uang logam pun sama. Lalu ia menggeser magnet pelan-pelan di sisi kanan. Klik! Magnet itu seperti ditarik tangan yang tidak terlihat. Sari menggesernya ke atas, dan tutup kotak terbuka.\n\nDi dalamnya hanya ada secarik kertas. Tulisannya: \"Tidak semua logam bisa membuka kotak ini. Mengapa?\""
+    },
+    {
+      "judul": "LKPD 1: Empat pos gaya",
+      "jenis": "lkpd",
+      "isi": "Kunjungi setiap pos. Lakukan kegiatannya, lalu tulis yang berubah pada benda.\n\nSesudah selesai, jawab:\n1. Tulis tiga hal yang bisa dilakukan gaya pada benda.\n2. Pada pos mana kamu memakai dorongan? Pada pos mana kamu memakai tahanan?\n3. Buku di mejamu diam. Gaya apa yang menariknya ke bawah? Apa yang menahannya?",
+      "tabel": {
+        "kepala": [
+          "Pos",
+          "Yang dilakukan",
+          "Yang berubah pada benda"
+        ],
+        "baris": [
+          [
+            "A",
+            "Mendorong bola yang diam",
+            ""
+          ],
+          [
+            "B",
+            "Menyentuh bola yang bergerak dari samping",
+            ""
+          ],
+          [
+            "C",
+            "Menekan plastisin",
+            ""
+          ],
+          [
+            "D",
+            "Menahan bola yang datang",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Pos A: bola bergerak. Pos B: bola berubah arah. Pos C: plastisin berubah bentuk. Pos D: bola melambat atau berhenti.\n1. Membuat benda bergerak atau berhenti, berubah arah, dan berubah bentuk.\n2. Dorongan ada di pos A, B, dan C. Tahanan ada di pos D.\n3. Gaya gravitasi menarik buku ke bawah, dan meja menahannya."
+    },
+    {
+      "judul": "LKPD 2: Balapan tiga lintasan",
+      "jenis": "lkpd",
+      "isi": "Lepaskan mobil dari garis yang sama tanpa didorong. Ukur dari ujung papan sampai mobil berhenti. Ulangi tiga kali. Urutkan ketiga angkanya, lalu pilih yang di tengah.\n\n1. Di lintasan mana mobil bergerak paling jauh?\n2. Di lintasan mana gaya geseknya paling besar? Apa buktinya?\n3. Buat diagram gambar. Satu gambar roda mewakili 10 cm. Bulatkan jaraknya ke puluhan terdekat.\n4. Kapan gaya gesek yang besar berguna? Kapan merugikan?",
+      "tabel": {
+        "kepala": [
+          "Lintasan",
+          "Dugaan (cm)",
+          "Uji 1",
+          "Uji 2",
+          "Uji 3",
+          "Yang di tengah"
+        ],
+        "baris": [
+          [
+            "Lantai licin",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Kardus",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Kain",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Angka setiap kelompok berbeda.\n1. Biasanya lantai licin.\n2. Biasanya kain, karena mobil paling cepat berhenti.\n3. Contoh: 61 cm dibulatkan menjadi 60 cm, jadi digambar 6 roda.\n4. Berguna untuk rem dan sol sepatu. Merugikan saat mendorong lemari berat atau pada engsel yang seret."
+    },
+    {
+      "judul": "LKPD 3: Uji magnet",
+      "jenis": "lkpd",
+      "isi": "Tulis dugaan dulu, lalu uji. Tambahkan dua benda pilihanmu.\n\n1. Apa persamaan benda-benda yang tertarik?\n2. Dekatkan kutub yang sama, lalu kutub yang berbeda. Apa yang terjadi?\n3. Selipkan kertas satu per satu di antara magnet dan penjepit kertas. Pada lembar keberapa penjepitnya jatuh?",
+      "tabel": {
+        "kepala": [
+          "Benda",
+          "Dugaan",
+          "Hasil uji"
+        ],
+        "baris": [
+          [
+            "Paku besi",
+            "",
+            ""
+          ],
+          [
+            "Uang logam aluminium",
+            "",
+            ""
+          ],
+          [
+            "Penjepit kertas baja",
+            "",
+            ""
+          ],
+          [
+            "Pensil kayu",
+            "",
+            ""
+          ],
+          [
+            "Kertas aluminium",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Paku besi dan penjepit kertas baja tertarik. Uang logam aluminium, pensil kayu, dan kertas aluminium tidak tertarik. Uang logam yang lain harus diuji, karena bahannya berbeda-beda.\n1. Mengandung besi.\n2. Kutub yang sama saling menolak, dan kutub yang berbeda saling menarik.\n3. Jawabannya tergantung kekuatan magnet."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "kutub-magnet.svg",
+      "untuk": {
+        "bahan": "Gaya dan pengaruhnya"
+      },
+      "alt": "Dua pasang magnet batang. Kutub utara dan selatan yang berhadapan saling menarik. Dua kutub utara yang berhadapan saling menolak.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks dan gambar dibuat untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

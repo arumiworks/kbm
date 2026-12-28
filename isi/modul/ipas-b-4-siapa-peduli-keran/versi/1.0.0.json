@@ -1,0 +1,651 @@
+{
+  "judul": "Keran bocor, siapa yang peduli?",
+  "ringkasan": "Murid memecahkan masalah kecil di sekolah untuk memahami peran, tugas, tanggung jawab, dan cara bekerja sama.",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Menjelaskan peran, tugas, dan tanggung jawab serta interaksi sosial yang terjadi di sekitar tempat tinggal dan sekolah.\nMurid mengamati fenomena dan peristiwa secara sederhana dan dapat mencatat hasil pengamatannya.\nDengan panduan pendidik, murid mengorganisasikan data dalam bentuk turus dan diagram gambar untuk menyajikan dan mengidentifikasi pola.\nMurid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-02",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-05",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menjelaskan peran dan tugas orang di sekolah dan masyarakat."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid membedakan tugas dan tanggung jawab dalam kejadian sehari-hari."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid mengenali bentuk interaksi sosial dan menyelesaikan perbedaan dengan santun."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menjalankan satu peran selama sepekan dan menilai hasilnya."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal warga sekolah dan nama tugasnya.",
+      "Murid bisa membuat turus."
+    ],
+    "karakteristikMateri": "Peran adalah kedudukan seseorang dalam kelompok. Tugas adalah pekerjaan yang harus dilakukan. Tanggung jawab adalah kesediaan menyelesaikan tugas dan menerima akibat dari tindakan kita.",
+    "miskonsepsi": [
+      {
+        "keliru": "Menjaga kebersihan hanya tugas petugas kebersihan.",
+        "luruskan": "Petugas punya tugas khusus, tetapi setiap orang bertanggung jawab atas sampahnya sendiri."
+      },
+      {
+        "keliru": "Interaksi sosial selalu berupa kerja sama.",
+        "luruskan": "Orang juga bisa bersaing atau bertentangan. Yang penting, caranya adil dan tidak menyakiti."
+      },
+      {
+        "keliru": "Peran tertentu hanya untuk laki-laki atau perempuan.",
+        "luruskan": "Tugas di kelas dan masyarakat bisa dikerjakan siapa saja yang mau belajar."
+      }
+    ],
+    "asesmenAwal": [
+      "Minta murid menyebut tiga peran yang ia punya hari ini, misalnya murid, adik, dan teman.",
+      "Tanyakan siapa saja yang bekerja supaya kelas siap dipakai pagi ini."
+    ],
+    "dimensi": [
+      "kewargaan",
+      "kolaborasi",
+      "komunikasi"
+    ],
+    "praktikPedagogis": "Belajar berbasis masalah dan bermain peran. Murid memulai dari masalah nyata yang kecil.",
+    "kemitraan": "Ketua RT, kader posyandu, penjaga sekolah, atau petugas kebersihan diwawancarai. Murid tidak diminta menceritakan masalah keluarganya.",
+    "lingkungan": "Kelas dan lingkungan sekolah. Masalah yang dipilih harus aman ditangani murid.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Bacaan, komik, dan LKPD",
+      "Kartu peran",
+      "Bola kertas atau benang wol",
+      "Papan tugas kelas"
+    ],
+    "lintasDisiplin": "Pendidikan Pancasila: musyawarah dan hak serta kewajiban. Bahasa Indonesia: wawancara."
+  },
+  "strategi": {
+    "pendekatan": [
+      "berbasis-masalah",
+      "permainan"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Interaksi dilatih dengan bertemu dan berbicara langsung."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Bermain peran tidak memerlukan layar."
+    },
+    "riset": []
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Topi yang kita pakai",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid berjalan saat musik berbunyi. Saat berhenti, mereka memeragakan peran yang disebut guru.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Peran, tugas, dan tanggung jawab\". Mereka menyebut peran dan tugas warga sekolah, termasuk pekerjaan yang jarang terlihat.",
+          "dibantu": "Pakai foto tempat, lalu tanyakan siapa yang bekerja di sana.",
+          "menantang": "Sebutkan satu orang yang punya beberapa peran.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok bermain jaring benang. Setiap murid memegang kartu peran dan mengulurkan benang kepada orang yang membutuhkannya. Saat satu peran melepas benang, kelas melihat akibatnya.",
+          "dibantu": "Mulai dengan lima peran.",
+          "menantang": "Cari peran yang bisa menggantikan sementara.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu pekerjaan yang baru ia sadari pentingnya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Tes, tes, tes",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Dua murid memerankan komik \"Bukan tugasku\". Kelas menirukan bunyi air menetes saat dialog berhenti.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Ember di bawah keran\" dan mencatat apa yang dilakukan setiap tokoh. Mereka membedakan siapa yang bertugas memperbaiki dan siapa yang ikut bertanggung jawab.",
+          "dibantu": "Isi satu tokoh bersama.",
+          "menantang": "Pikirkan apa yang terjadi kalau semua orang menunggu orang lain.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengerjakan LKPD 1 bagian A. Mereka memilih tindakan yang aman dan orang yang tepat untuk dihubungi.",
+          "dibantu": "Pakai tiga pilihan tindakan.",
+          "menantang": "Tulis pesan laporan yang jelas: apa, di mana, dan sejak kapan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kejadian saat ia pernah menunggu orang lain bertindak.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Bekerja sama, bersaing, berselisih",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid bermain memindahkan bola kertas dengan dua buku. Pertama sendiri, lalu berpasangan.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Kelas membahas tiga bentuk interaksi: kerja sama, persaingan yang adil, dan pertentangan. Mereka mencari contohnya di permainan tadi.",
+          "dibantu": "Pasangkan kejadian dengan nama interaksinya.",
+          "menantang": "Beri contoh persaingan yang berubah menjadi pertentangan.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Kelompok menerima satu situasi: berebut lapangan, piket yang ditinggalkan, atau giliran memakai alat. Mereka memerankan akhir yang santun.",
+          "dibantu": "Pakai kalimat \"Aku merasa ..., aku ingin ...\".",
+          "menantang": "Perankan dari sudut pandang orang yang dianggap salah.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kalimat yang membuat suasana menjadi tenang.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Orang-orang di sekitar kita",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menebak peran narasumber dari tiga benda yang dipakainya bekerja.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelas menyusun pertanyaan tentang tugas, kesulitan, dan bantuan yang dibutuhkan. Mereka berlatih bertanya dengan sopan.",
+          "dibantu": "Pakai lima pertanyaan contoh.",
+          "menantang": "Susun pertanyaan yang tidak bisa dijawab \"ya\" atau \"tidak\".",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mewawancarai narasumber atau warga sekolah, lalu mengisi LKPD 1 bagian B. Mereka merangkum hubungan peran itu dengan orang lain.",
+          "dibantu": "Bagi tugas bertanya, mencatat, dan memotret kalau narasumber mengizinkan.",
+          "menantang": "Bandingkan tugas dua narasumber.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis hal yang membuatnya ingin berterima kasih.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas mengucapkan terima kasih kepada narasumber."
+        }
+      ]
+    },
+    {
+      "judul": "Satu pekan, satu peran",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid berkeliling kelas dan mencatat masalah kecil yang aman mereka tangani.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelas bermusyawarah memilih satu masalah. Mereka mendengar pendapat yang berbeda, lalu menyepakati tanda bahwa masalahnya berkurang.",
+          "dibantu": "Pilih dari tiga masalah.",
+          "menantang": "Pikirkan akibat rencana itu bagi petugas kebersihan atau adik kelas.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mengisi LKPD 2: siapa mengerjakan apa, kapan, dan siapa penggantinya kalau ada yang tidak masuk. Peran dijalankan selama lima hari sekolah.",
+          "dibantu": "Pakai jadwal yang sudah berisi satu contoh.",
+          "menantang": "Rancang cara mencatat hasil dengan turus.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kemungkinan hambatan dan orang yang bisa dimintai tolong.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Jadwal ditempel di kelas."
+        }
+      ]
+    },
+    {
+      "judul": "Berhasilkah kita?",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Kelompok menempelkan turus lima hari di papan.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Kelas membandingkan hari pertama dan hari kelima. Mereka membahas sebabnya tanpa menyebut nama teman yang lupa.",
+          "dibantu": "Baca turus dan hitung bersama.",
+          "menantang": "Cari penjelasan lain selain rencana kelompok.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 30,
+          "kegiatan": "Kelompok memperbaiki jadwal, lalu menulis kartu terima kasih untuk satu orang yang membantu. Sesudah itu murid mengerjakan soal nomor 4 dan 5 secara mandiri.",
+          "dibantu": "Tulis dua kalimat ucapan.",
+          "menantang": "Usulkan cara meneruskan kebiasaan ini tanpa diingatkan guru.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kapan ia bertanggung jawab tanpa disuruh.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas memutuskan peran mana yang diteruskan."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Dengarkan siapa yang belum mendapat giliran bicara saat musyawarah.",
+      "Perhatikan apakah tugas dibagi adil, bukan menurut laki-laki atau perempuan."
+    ],
+    "observasi": [
+      "Menjalankan tugas tanpa menyalahkan teman",
+      "Mencari pengganti saat tidak masuk",
+      "Memakai kalimat yang menenangkan",
+      "Berterima kasih"
+    ],
+    "remedial": [
+      "Pasangkan kartu orang, tugas, dan akibatnya kalau tugas itu tidak dilakukan.",
+      "Latih satu kalimat santun untuk meminta giliran."
+    ],
+    "pengayaan": [
+      "Buat panduan singkat supaya kelas lain bisa mencoba rencana ini.",
+      "Cari satu peran di masyarakat yang dikerjakan secara sukarela."
+    ],
+    "refleksiGuru": [
+      "Apakah masalahnya dipilih murid, atau diarahkan guru?",
+      "Apakah semua murid mendapat peran yang berarti?"
+    ],
+    "refleksiMurid": [
+      "Peran apa yang paling kusukai?",
+      "Apa yang kulakukan saat ada yang berbeda pendapat?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis satu tugas dari setiap orang ini: guru, petugas kebersihan sekolah, ketua RT, dan kader posyandu.",
+        "kunci": "Contoh: guru membimbing murid belajar. Petugas kebersihan merawat kebersihan sekolah. Ketua RT membantu mengatur urusan warga. Kader posyandu membantu penimbangan dan pencatatan balita."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Lampu kamar mandi sekolah menyala terus. Petugas sedang sakit. Apa yang bisa kamu lakukan? Jelaskan perbedaan tugas petugas dan tanggung jawabmu.",
+        "kunci": "Aku bisa mematikan lampu kalau sakelarnya aman dan kering, atau memberi tahu guru. Merawat alat adalah tugas petugas. Memakai dengan hemat dan melapor kalau ada masalah adalah tanggung jawab kita semua."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Tulis bentuk interaksinya: dua kelas berlomba membaca, warga membersihkan selokan bersama, dan dua anak berebut bola sambil marah.",
+        "kunci": "Berurutan: persaingan, kerja sama, dan pertentangan."
+      },
+      {
+        "tujuan": "T3",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Dua kelompok ingin memakai lapangan pada waktu yang sama. Tulis penyelesaian yang adil dan kalimat santun untuk mengusulkannya.",
+        "kunci": "Contoh: lapangan dipakai bergantian, masing-masing 15 menit. \"Kami juga ingin bermain. Bagaimana kalau kita bergantian? Kalian boleh lebih dulu.\" Skor 2 untuk penyelesaian yang adil dan 2 untuk kalimat yang santun."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Turus sampah yang tertinggal di kelas: Senin 14, Selasa 11, Rabu 9, Kamis 10, dan Jumat 5. Berapa perubahan dari Senin ke Jumat? Apa kesimpulanmu? Apa peranmu supaya hasilnya bertahan?",
+        "kunci": "Berkurang 14 - 5 = 9 buah. Sampahnya cenderung berkurang walaupun naik sedikit pada Kamis. Contoh peran: memeriksa laci sebelum pulang dan mengingatkan teman dengan ramah. Skor 1 untuk hitungan, 2 untuk kesimpulan, dan 2 untuk peran."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Peran dan tugas (T1)",
+        "perluBantuan": "Menyebut nama pekerjaan",
+        "cukup": "Menjelaskan tugasnya",
+        "mahir": "Menjelaskan hubungan dengan peran lain"
+      },
+      {
+        "kriteria": "Tugas dan tanggung jawab (T2)",
+        "perluBantuan": "Menunggu orang lain",
+        "cukup": "Membedakan tugas dan tanggung jawab",
+        "mahir": "Memilih tindakan yang aman dan tepat"
+      },
+      {
+        "kriteria": "Interaksi sosial (T3)",
+        "perluBantuan": "Mengenali kerja sama saja",
+        "cukup": "Membedakan tiga bentuk interaksi",
+        "mahir": "Menyelesaikan perbedaan dengan adil"
+      },
+      {
+        "kriteria": "Menjalankan peran (T4)",
+        "perluBantuan": "Perlu sering diingatkan",
+        "cukup": "Menjalankan peran dan mencatat",
+        "mahir": "Menilai hasil dan memperbaiki caranya"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 memerankan lagi kejadian keran dengan tokoh yang berbeda."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Bukan tugasku",
+      "jenis": "komik",
+      "isi": "Komik pembuka untuk diperankan. Berhenti sebentar sesudah setiap panel.",
+      "panel": [
+        {
+          "adegan": "Air menetes dari keran di dekat kantin. Genangan kecil mulai terbentuk.",
+          "dialog": [
+            {
+              "siapa": "Keran",
+              "kata": "Tes. Tes. Tes."
+            }
+          ]
+        },
+        {
+          "adegan": "Rio melompati genangan sambil membawa roti.",
+          "dialog": [
+            {
+              "siapa": "Rio",
+              "kata": "Pasti nanti ada yang memperbaiki."
+            }
+          ]
+        },
+        {
+          "adegan": "Wulan melihat papan bertuliskan \"Petugas sedang sakit\".",
+          "dialog": [
+            {
+              "siapa": "Wulan",
+              "kata": "Kalau yang bertugas sakit, siapa yang tahu keran ini bocor?"
+            }
+          ]
+        },
+        {
+          "adegan": "Genangan sudah sampai ke pintu kantin. Rio dan Wulan saling memandang.",
+          "dialog": [
+            {
+              "siapa": "Rio",
+              "kata": "Wah, sekarang semua orang melompat."
+            },
+            {
+              "siapa": "Wulan",
+              "kata": "Berarti ini urusan semua orang, kan?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "judul": "Peran, tugas, dan tanggung jawab",
+      "jenis": "materi",
+      "isi": "Satu orang bisa punya banyak peran. Di sekolah kamu murid. Di rumah kamu bisa menjadi kakak atau adik. Di lapangan kamu bisa menjadi penjaga gawang.\n\nTugas adalah pekerjaan yang harus dilakukan dalam sebuah peran. Tanggung jawab berarti mau menyelesaikan tugas itu dan memperbaiki kesalahan.\n\nOrang saling berhubungan dengan bermacam cara. Ada kerja sama, ada persaingan yang adil, dan kadang ada pertentangan. Pertentangan diselesaikan dengan berbicara, mendengarkan, dan mencari jalan yang adil. Kalau ada yang menyakiti atau mengancam, segera beri tahu orang dewasa yang dipercaya.",
+      "tabel": {
+        "kepala": [
+          "Peran",
+          "Contoh tugas"
+        ],
+        "baris": [
+          [
+            "Kepala sekolah",
+            "Memimpin dan mengatur kegiatan sekolah"
+          ],
+          [
+            "Penjaga sekolah",
+            "Menjaga dan merawat lingkungan sekolah"
+          ],
+          [
+            "Murid",
+            "Belajar dan menjalankan piket"
+          ],
+          [
+            "Ketua RT",
+            "Membantu mengatur urusan warga"
+          ],
+          [
+            "Petugas pengangkut sampah",
+            "Mengangkut sampah dari permukiman"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Ember di bawah keran",
+      "jenis": "bacaan",
+      "isi": "Wulan tidak bisa memperbaiki keran. Ia tahu itu. Tetapi ia bisa mengambil ember.\n\nEmber itu penuh dalam satu jam. Rio, yang tadi hanya melompat, membawanya ke kebun sekolah. \"Berat juga,\" katanya. Air untuk satu petak cabai, hanya dari satu keran yang menetes.\n\nMereka lalu menemui Bu Ratna di ruang guru. Rio menunjukkan catatan di telapak tangannya: keran dekat kantin, bocor sejak pagi, satu ember setiap jam.\n\n\"Catatanmu lengkap sekali,\" kata Bu Ratna. Ia menelepon Pak Tono, petugas yang sedang sakit. Pak Tono memberi tahu letak keran utama. Bu Ratna menutupnya, lalu memanggil tukang.\n\nSorenya keran sudah diam. Tidak ada yang bertepuk tangan. Hanya saja, keesokan paginya, seseorang menempelkan kertas kecil di dekat keran: \"Kalau bocor, tulis jamnya di sini, lalu beri tahu guru.\"\n\nTulisannya miring, persis tulisan di telapak tangan Rio."
+    },
+    {
+      "judul": "LKPD 1: Siapa melakukan apa?",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Baca \"Ember di bawah keran\".\n1. Isi tabelnya.\n2. Siapa yang bertugas memperbaiki keran? Siapa yang ikut bertanggung jawab?\n3. Mengapa catatan Rio membantu?\n\nBagian B. Wawancarai satu orang.\n4. Apa perannya? Apa tiga tugasnya?\n5. Siapa yang terbantu oleh pekerjaannya?\n6. Apa kesulitannya? Bagaimana kita bisa membantu?",
+      "tabel": {
+        "kepala": [
+          "Tokoh",
+          "Yang dilakukan",
+          "Akibatnya"
+        ],
+        "baris": [
+          [
+            "Wulan",
+            "",
+            ""
+          ],
+          [
+            "Rio",
+            "",
+            ""
+          ],
+          [
+            "Bu Ratna",
+            "",
+            ""
+          ],
+          [
+            "Pak Tono",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Wulan menampung air, sehingga air tidak terbuang. Rio menyiram kebun dan mencatat, sehingga laporannya jelas. Bu Ratna menutup keran utama dan memanggil tukang, sehingga keran diperbaiki. Pak Tono memberi tahu letak keran utama, sehingga air bisa dihentikan.\n2. Yang bertugas merawat adalah Pak Tono, dan tukang memperbaikinya. Semua pemakai ikut bertanggung jawab memakai dengan baik dan melapor.\n3. Karena menjelaskan tempat, waktu, dan banyaknya air. 4 sampai 6 sesuai hasil wawancara."
+    },
+    {
+      "judul": "LKPD 2: Rencana satu pekan",
+      "jenis": "lkpd",
+      "isi": "Masalah yang dipilih: ...\nTanda berhasil: ...\n\nTulis petugas dan penggantinya. Setiap hari, catat hasil dengan turus.\n\n1. Berapa perubahan dari hari pertama ke hari kelima?\n2. Apa yang membantu? Apa yang menghambat?\n3. Apa yang akan diubah kalau rencana ini diteruskan?",
+      "tabel": {
+        "kepala": [
+          "Hari",
+          "Petugas",
+          "Pengganti",
+          "Turus",
+          "Jumlah"
+        ],
+        "baris": [
+          [
+            "Senin",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Selasa",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Rabu",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Kamis",
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "Jumat",
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Jawaban sesuai data kelas. Periksa apakah semua anggota mendapat peran dan jumlahnya cocok dengan turus. Hasil yang tidak berubah tetap ditulis, lalu dicari sebabnya."
+    }
+  ],
+  "gambar": [],
+  "sumber": [
+    "Semua teks dan gambar dibuat untuk repositori ini. Belum ditinjau guru."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}

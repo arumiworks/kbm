@@ -1,0 +1,664 @@
+{
+  "judul": "Ketika laut diberi waktu istirahat",
+  "ringkasan": "Murid mengenal sasi di Haruku lewat komik dan bacaan, lalu mengumpulkan cerita budaya serta kearifan lokal dari daerahnya sendiri.",
+  "mapel": "ipas",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "fase": "B",
+  "alokasi": {
+    "pertemuan": 6,
+    "menitPerPertemuan": 70
+  },
+  "acuan": [
+    "cp-046-2025",
+    "standar-proses-1-2026"
+  ],
+  "perencanaan": {
+    "capaian": "Mengklasifikasikan ragam bentang alam dan keterkaitannya dengan profesi masyarakat, ragam budaya serta upaya untuk melestarikannya.\nMenganalisis sejarah masyarakat di lingkungan tempat tinggal.\nSecara mandiri, murid mengajukan pertanyaan tentang hal-hal yang ingin diketahui saat melakukan pengamatan dan membuat prediksi berdasarkan pengetahuan yang dimiliki sebelumnya.\nMurid mengomunikasikan hasil penyelidikan secara lisan dan tertulis dalam berbagai media.",
+    "kodeCapaian": [
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-01",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-03",
+      "CP-UMUM-SD-BSKAP-046-2025-IPAS-B-07"
+    ],
+    "tujuan": [
+      {
+        "id": "T1",
+        "teks": "Murid menceritakan ragam budaya di daerahnya dan daerah lain dengan hormat."
+      },
+      {
+        "id": "T2",
+        "teks": "Murid menjelaskan arti kearifan lokal dan manfaatnya bagi alam atau masyarakat."
+      },
+      {
+        "id": "T3",
+        "teks": "Murid menggali sejarah satu budaya setempat dari narasumber dan sumber lain."
+      },
+      {
+        "id": "T4",
+        "teks": "Murid menyajikan cerita budaya dan mengusulkan cara melestarikannya."
+      }
+    ],
+    "prasyarat": [
+      "Murid mengenal nama daerah dan bahasa yang dipakai di rumah.",
+      "Murid bisa mengurutkan kejadian."
+    ],
+    "karakteristikMateri": "Budaya adalah cara hidup yang dipelajari dan diteruskan. Kearifan lokal adalah pengetahuan dan kebiasaan masyarakat setempat yang membantu mereka hidup baik dengan sesama dan alam.",
+    "miskonsepsi": [
+      {
+        "keliru": "Budaya hanya tarian, baju, dan rumah adat.",
+        "luruskan": "Budaya juga mencakup makanan, bahasa, permainan, cara bertani, cara menyapa, dan aturan bersama."
+      },
+      {
+        "keliru": "Satu daerah hanya punya satu budaya.",
+        "luruskan": "Dalam satu desa pun bisa ada beberapa bahasa dan kebiasaan. Budaya juga berubah dari waktu ke waktu."
+      },
+      {
+        "keliru": "Kearifan lokal pasti kuno.",
+        "luruskan": "Banyak kearifan lokal masih dipakai dan disesuaikan dengan keadaan sekarang."
+      }
+    ],
+    "asesmenAwal": [
+      "Minta murid menyebut makanan, permainan, atau kata khas dari keluarganya. Murid boleh memilih untuk tidak bercerita.",
+      "Tanyakan aturan lama apa yang masih dipatuhi di lingkungannya."
+    ],
+    "dimensi": [
+      "kewargaan",
+      "komunikasi",
+      "kreativitas"
+    ],
+    "praktikPedagogis": "Belajar lewat cerita. Murid mendengar, bertanya, memeriksa, lalu menceritakan kembali dengan izin.",
+    "kemitraan": "Tetua, seniman, atau keluarga menjadi narasumber. Mereka menentukan bagian cerita yang boleh dibagikan.",
+    "lingkungan": "Kelas dengan sudut cerita. Benda budaya dipinjam dan dirawat bersama.",
+    "teknologi": "Tidak diperlukan.",
+    "alatBahan": [
+      "Bacaan, komik, dan LKPD",
+      "Peta Indonesia",
+      "Kertas untuk komik atau buku cerita",
+      "Benda atau foto dari keluarga kalau diizinkan"
+    ],
+    "lintasDisiplin": "Bahasa Indonesia: wawancara dan bercerita. Seni dan Prakarya: membuat komik."
+  },
+  "strategi": {
+    "pendekatan": [
+      "budaya-lokal",
+      "etnosains"
+    ],
+    "mode": {
+      "pilihan": "unplugged",
+      "alasan": "Cerita dikumpulkan dengan bertemu orang dan ditulis di kertas."
+    },
+    "ifp": {
+      "pilihan": "tidak-perlu",
+      "alasan": "Bertemu narasumber lebih berharga daripada menonton."
+    },
+    "konteksLokal": {
+      "provinsi": "Maluku",
+      "kabupaten": "Kabupaten Maluku Tengah",
+      "budaya": "Sasi ikan lompa di Negeri Haruku",
+      "kaitan": "Ikan tidak boleh ditangkap sampai waktu yang disepakati. Murid melihat hubungan aturan adat, siklus hidup ikan, dan kerja sama warga.",
+      "padanan": "Lubuk larangan, hutan adat, smong, subak, awig-awig, atau aturan bersama di daerah murid."
+    },
+    "riset": [
+      {
+        "id": "komik-digital-purworejo-2026",
+        "dipakaiUntuk": "Memakai komik untuk mengenalkan budaya kepada murid kelas 4."
+      },
+      {
+        "id": "etnopedagogi-ipas-sukabumi-2026",
+        "dipakaiUntuk": "Mengundang warga setempat sebagai narasumber, karena penelitian itu belum mewawancarai mereka."
+      }
+    ]
+  },
+  "pelaksanaan": [
+    {
+      "judul": "Budaya ada di mana saja",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid mengucapkan \"selamat pagi\" dalam bahasa yang mereka kenal. Kelas mencoba menirukannya dengan hormat.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca \"Budaya dan kearifan lokal\". Mereka mengelompokkan contoh menjadi bahasa, makanan, permainan, kesenian, dan aturan bersama.",
+          "dibantu": "Mulai dari benda dan kebiasaan di kelas.",
+          "menantang": "Cari budaya yang berubah karena teknologi.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mewawancarai satu sama lain tentang satu kebiasaan di rumah. Dengan izin, mereka menceritakannya kepada kelompok.",
+          "dibantu": "Pakai tiga pertanyaan.",
+          "menantang": "Bandingkan dua kebiasaan tanpa menilai mana yang lebih baik.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis persamaan yang tidak ia duga.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 1."
+        }
+      ]
+    },
+    {
+      "judul": "Laut sedang istirahat",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru menutupi mangkuk berisi ikan kertas dengan daun. Murid menebak mengapa ikannya belum boleh diambil.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Murid membaca komik \"Belum waktunya\", lalu bacaan \"Sasi di Haruku\". Mereka mengikuti urutannya di gambar kalender sasi.",
+          "dibantu": "Perankan komik dan jelaskan satu panel.",
+          "menantang": "Duga apa yang terjadi kalau satu keluarga melanggar.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok bermain \"Panen sekarang atau nanti\" di LKPD 1 bagian A dengan kancing sebagai ikan.",
+          "dibantu": "Mainkan tiga putaran bersama.",
+          "menantang": "Ubah aturan tambahnya, lalu bandingkan hasilnya.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis perasaannya saat harus menahan diri.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 2."
+        }
+      ]
+    },
+    {
+      "judul": "Kearifan dari berbagai penjuru",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Murid menempelkan nama lima daerah di peta Indonesia.",
+          "prinsip": [
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelompok mempelajari satu contoh dari tabel di \"Budaya dan kearifan lokal\", lalu mengajarkannya kepada kelompok lain.",
+          "dibantu": "Baca satu baris bersama guru.",
+          "menantang": "Kelompokkan contoh yang menjaga alam, keselamatan, atau hubungan warga.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Pasangan mengerjakan LKPD 1 bagian B. Mereka menulis masalah, cara warga menanganinya, dan manfaatnya.",
+          "dibantu": "Pilih dua contoh.",
+          "menantang": "Cari syarat supaya kearifan itu tetap bekerja sekarang.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis kearifan yang ingin ia ceritakan di rumah.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Murid menjawab soal nomor 3."
+        }
+      ]
+    },
+    {
+      "judul": "Mendengar cerita",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 10,
+          "kegiatan": "Guru dan satu murid memeragakan wawancara yang buruk. Kelas memperbaikinya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 20,
+          "kegiatan": "Kelas menyiapkan pertanyaan: sejak kapan, siapa yang mengajarkan, apa artinya, dan apa yang berubah. Mereka berlatih meminta izin untuk mencatat.",
+          "dibantu": "Pakai kartu pertanyaan.",
+          "menantang": "Siapkan pertanyaan untuk memeriksa cerita yang berbeda.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 25,
+          "kegiatan": "Kelompok mewawancarai narasumber dan mengisi LKPD 2 bagian A. Kalau narasumber tidak hadir, murid membawa hasil wawancara keluarga.",
+          "dibantu": "Tulis kata kunci saja.",
+          "menantang": "Cari sumber kedua di perpustakaan atau dari warga lain.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis bagian yang sudah pasti dan yang masih \"menurut cerita\".",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Kelas mengucapkan terima kasih dan menanyakan bagian yang boleh dibagikan."
+        }
+      ]
+    },
+    {
+      "judul": "Ceritaku dalam empat gambar",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Murid mengurutkan empat gambar tanpa kata, lalu menceritakannya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 15,
+          "kegiatan": "Kelompok menyusun awal, masalah, cara warga, dan keadaan sekarang di LKPD 2 bagian B. Mereka memeriksa nama dan urutan kejadian.",
+          "dibantu": "Mulai dari satu kalimat untuk setiap kotak.",
+          "menantang": "Tambahkan dialog dalam bahasa daerah beserta artinya.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 35,
+          "kegiatan": "Murid membuat komik empat panel, buku lipat, atau cerita lisan. Mereka mencantumkan nama narasumber kalau diizinkan.",
+          "dibantu": "Pakai gambar garis sederhana.",
+          "menantang": "Buat satu panel yang memperlihatkan perubahan zaman.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Pasangan memeriksa apakah ceritanya hormat dan jelas.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Karya disimpan untuk pameran."
+        }
+      ]
+    },
+    {
+      "judul": "Pameran cerita",
+      "langkah": [
+        {
+          "tahap": "pembuka",
+          "menit": 5,
+          "kegiatan": "Kelas menyiapkan sudut cerita dan sapaan dari beberapa bahasa.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "memahami",
+          "menit": 5,
+          "kegiatan": "Murid menyepakati cara menjadi pendengar: bertanya, tidak mengejek, dan tidak memotret tanpa izin.",
+          "dibantu": "Latihan membuka cerita dengan satu kalimat.",
+          "menantang": "Siapkan jawaban untuk pertanyaan sulit.",
+          "prinsip": [
+            "bermakna"
+          ]
+        },
+        {
+          "tahap": "mengaplikasi",
+          "menit": 45,
+          "kegiatan": "Setengah kelas bercerita dan setengahnya berkunjung, lalu bertukar. Setelah itu murid mengerjakan soal nomor 4 dan 5 secara mandiri.",
+          "dibantu": "Bercerita berdua.",
+          "menantang": "Hubungkan dua cerita dari daerah yang berbeda.",
+          "prinsip": [
+            "bermakna",
+            "menggembirakan"
+          ]
+        },
+        {
+          "tahap": "merefleksi",
+          "menit": 10,
+          "kegiatan": "Murid menulis satu cara sederhana untuk meneruskan budaya.",
+          "prinsip": [
+            "berkesadaran"
+          ]
+        },
+        {
+          "tahap": "penutup",
+          "menit": 5,
+          "kegiatan": "Karya dikirim kembali kepada narasumber atau dipajang dengan izin."
+        }
+      ]
+    }
+  ],
+  "evaluasi": {
+    "formatif": [
+      "Dengarkan candaan tentang bahasa atau kebiasaan teman. Luruskan saat itu juga.",
+      "Periksa apakah murid menyebut sumber ceritanya."
+    ],
+    "observasi": [
+      "Meminta izin",
+      "Menyimak sampai selesai",
+      "Tidak menilai budaya lebih tinggi atau rendah",
+      "Merawat benda pinjaman"
+    ],
+    "remedial": [
+      "Urutkan empat gambar sasi dan ceritakan kembali.",
+      "Cocokkan tiga kearifan lokal dengan manfaatnya."
+    ],
+    "pengayaan": [
+      "Bandingkan sasi dengan aturan menjaga ikan atau hutan di daerahmu.",
+      "Rekam cerita narasumber dengan izinnya, lalu buat ringkasannya."
+    ],
+    "refleksiGuru": [
+      "Budaya siapa yang belum terdengar di kelas ini?",
+      "Apakah narasumber nyaman dengan cara ceritanya disajikan?"
+    ],
+    "refleksiMurid": [
+      "Cerita siapa yang paling kuingat?",
+      "Apa yang ingin kuteruskan?"
+    ],
+    "soal": [
+      {
+        "tujuan": "T1",
+        "level": "multistruktural",
+        "skor": 3,
+        "pertanyaan": "Tulis tiga contoh budaya selain tarian, baju adat, dan rumah adat.",
+        "kunci": "Contoh: bahasa, makanan, permainan, cara menyapa, upacara, cerita, atau cara bertani. Tiga contoh yang sesuai sudah cukup."
+      },
+      {
+        "tujuan": "T2",
+        "level": "relasional",
+        "skor": 4,
+        "pertanyaan": "Apa yang dilarang saat sasi ditutup? Mengapa warga mau menunggu? Hubungkan jawabanmu dengan ikan muda.",
+        "kunci": "Warga tidak boleh menangkap ikan lompa di tempat dan waktu yang disepakati. Dengan menunggu, ikan muda sempat tumbuh besar. Saat sasi dibuka, hasilnya lebih banyak dan bisa dinikmati bersama."
+      },
+      {
+        "tujuan": "T2",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Pasangkan dan jelaskan manfaatnya: smong dari Simeulue dan subak dari Bali. Pilihannya: mengatur air sawah bersama, dan mengingatkan orang untuk lari ke tempat tinggi saat laut surut sesudah gempa.",
+        "kunci": "Smong mengingatkan orang untuk lari ke tempat tinggi, jadi nyawa bisa selamat dari tsunami. Subak mengatur air sawah bersama, jadi air terbagi dan perselisihan berkurang."
+      },
+      {
+        "tujuan": "T3",
+        "level": "multistruktural",
+        "skor": 4,
+        "pertanyaan": "Tulis satu budaya di daerahmu, siapa yang mengajarkannya, dan satu hal yang berubah dari dulu sampai sekarang.",
+        "kunci": "Isinya sesuai hasil wawancara. Skor 1 untuk nama budaya, 1 untuk cara diteruskan, dan 2 untuk perubahan yang jelas."
+      },
+      {
+        "tujuan": "T4",
+        "level": "abstrak-diperluas",
+        "skor": 5,
+        "pertanyaan": "Anak-anak di suatu desa mulai lupa permainan lama. Usulkan cara melestarikannya supaya mereka mau bermain lagi. Jelaskan mengapa usulmu bisa berhasil dan apa yang harus tetap dihormati.",
+        "kunci": "Contoh: mengadakan hari bermain sebulan sekali bersama kakek dan nenek. Anak belajar langsung, dan aturannya boleh disesuaikan supaya aman. Nama dan asal permainannya tetap diceritakan. Skor 2 untuk usul, 2 untuk alasan, dan 1 untuk sikap hormat."
+      }
+    ],
+    "rubrik": [
+      {
+        "kriteria": "Ragam budaya (T1)",
+        "perluBantuan": "Menyebut kesenian saja",
+        "cukup": "Menyebut beberapa jenis budaya",
+        "mahir": "Menceritakan persamaan dan perbedaan dengan hormat"
+      },
+      {
+        "kriteria": "Kearifan lokal (T2)",
+        "perluBantuan": "Menyebut nama saja",
+        "cukup": "Menjelaskan aturan dan manfaatnya",
+        "mahir": "Menghubungkan aturan dengan alam dan warga"
+      },
+      {
+        "kriteria": "Menggali sejarah (T3)",
+        "perluBantuan": "Menulis tanpa sumber",
+        "cukup": "Menulis cerita narasumber",
+        "mahir": "Membedakan fakta, cerita, dan perubahan"
+      },
+      {
+        "kriteria": "Menyajikan dan melestarikan (T4)",
+        "perluBantuan": "Cerita belum urut",
+        "cukup": "Cerita urut dan jelas",
+        "mahir": "Cerita menarik dan punya usul yang masuk akal"
+      }
+    ],
+    "ketuntasan": "Jumlah skor 20. Nilai = skor : 20 x 100. Angka batas tuntas mengikuti sekolah. Murid yang belum tepat pada nomor 2 menceritakan kembali komik dan menjelaskan panel ketiga."
+  },
+  "bahanAjar": [
+    {
+      "judul": "Belum waktunya",
+      "jenis": "komik",
+      "isi": "Komik pembuka. Tokohnya rekaan, dan aturannya mengikuti tradisi sasi.",
+      "panel": [
+        {
+          "adegan": "Pagi hari di tepi sungai. Ikan-ikan kecil berkilau di air yang jernih. Beni sudah membawa jaring.",
+          "dialog": [
+            {
+              "siapa": "Beni",
+              "kata": "Lihat, banyak sekali! Kita tangkap sekarang!"
+            }
+          ]
+        },
+        {
+          "adegan": "Oma menunjuk tiang kayu yang dililit janur di tepi sungai.",
+          "dialog": [
+            {
+              "siapa": "Oma",
+              "kata": "Tanda itu artinya apa, Beni?"
+            },
+            {
+              "siapa": "Beni",
+              "kata": "Sasi. Belum boleh."
+            }
+          ]
+        },
+        {
+          "adegan": "Beberapa bulan kemudian. Ikan di air sudah jauh lebih besar. Beni menghitung hari di dinding.",
+          "dialog": [
+            {
+              "siapa": "Beni",
+              "kata": "Oma, mereka sudah sebesar tanganku!"
+            }
+          ]
+        },
+        {
+          "adegan": "Fajar. Tifa berbunyi. Seluruh kampung turun ke sungai sambil tertawa.",
+          "dialog": [
+            {
+              "siapa": "Oma",
+              "kata": "Nah, sekarang bawa jaringmu."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "judul": "Budaya dan kearifan lokal",
+      "jenis": "materi",
+      "isi": "Budaya adalah cara hidup yang dipelajari dan diteruskan dalam masyarakat. Bahasa, makanan, permainan, pakaian, kesenian, dan aturan bersama termasuk budaya.\n\nKearifan lokal adalah pengetahuan dan kebiasaan masyarakat setempat untuk hidup baik dengan sesama dan alam.\n\nUntuk menggali sejarah budaya, tanyakan kapan, siapa, mengapa, dan apa yang berubah. Bandingkan lebih dari satu sumber.",
+      "tabel": {
+        "kepala": [
+          "Kearifan lokal",
+          "Daerah",
+          "Manfaatnya"
+        ],
+        "baris": [
+          [
+            "Sasi",
+            "Maluku",
+            "Memberi waktu bagi ikan dan tanaman untuk tumbuh"
+          ],
+          [
+            "Subak",
+            "Bali",
+            "Membagi air sawah lewat musyawarah"
+          ],
+          [
+            "Smong",
+            "Simeulue, Aceh",
+            "Cerita dan syair yang mengingatkan orang untuk lari ke tempat tinggi saat tanda tsunami muncul"
+          ],
+          [
+            "Noken",
+            "Papua",
+            "Tas rajut dari serat alam yang dipakai berulang kali"
+          ],
+          [
+            "Pinisi",
+            "Bulukumba, Sulawesi Selatan",
+            "Pengetahuan membuat kapal kayu yang diteruskan antargenerasi"
+          ]
+        ]
+      }
+    },
+    {
+      "judul": "Sasi di Haruku",
+      "jenis": "bacaan",
+      "isi": "Di Negeri Haruku, Kabupaten Maluku Tengah, ada sungai yang kadang-kadang \"ditutup\". Tidak ada pagar. Tidak ada gembok. Hanya tiang kayu berhias janur. Semua orang mengerti artinya.\n\nSungai itu bernama Learisa Kayeli. Pada siang hari, ikan lompa berkumpul di sana. Malamnya mereka kembali ke laut. Saat ikan-ikan itu masih kecil, warga memulai sasi. Ikan tidak boleh ditangkap. Orang yang lewat dengan perahu motor harus mematikan mesin. Sampah tidak boleh dibuang ke sungai.\n\nPenjaganya disebut kewang. Mereka berkeliling, mengingatkan, dan memimpin upacara.\n\nBulan demi bulan berlalu. Ikan tumbuh. Lalu tibalah hari yang ditunggu. Kewang mengumumkan bahwa sasi akan dibuka. Menjelang pagi, api dinyalakan di muara, dan ikan masuk bersama air pasang. Tifa berbunyi. Orang tua, anak-anak, tamu, semuanya turun ke air.\n\nBesok atau lusa, sungai itu akan sepi lagi. Tiang berjanur dipasang kembali. Laut mendapat waktunya untuk beristirahat."
+    },
+    {
+      "judul": "LKPD 1: Menunggu waktu panen",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Permainan \"Panen sekarang atau nanti\".\nMulai dengan 8 kancing sebagai ikan. Di akhir setiap bulan, ikan yang tersisa bertambah sebanyak jumlahnya. Angka ini hanya aturan permainan.\n\nTim Sekarang mengambil 4 ikan setiap awal bulan. Tim Nanti tidak mengambil ikan sama sekali sampai bulan ketiga selesai.\n1. Lengkapi tabelnya.\n2. Berapa ikan yang sudah diambil Tim Sekarang? Berapa yang masih ada di air?\n3. Berapa ikan Tim Nanti yang bisa diambil kalau 8 ikan ditinggalkan di air?\n4. Mengapa Tim Nanti tetap harus menyisakan ikan?\n\nBagian B. Pilih dua kearifan lokal dari tabel materi.\n5. Masalah apa yang dihadapi warga? Bagaimana caranya? Apa manfaatnya?",
+      "tabel": {
+        "kepala": [
+          "Akhir bulan",
+          "Ikan Tim Sekarang",
+          "Ikan Tim Nanti"
+        ],
+        "baris": [
+          [
+            "Awal",
+            "8",
+            "8"
+          ],
+          [
+            "1",
+            "",
+            ""
+          ],
+          [
+            "2",
+            "",
+            ""
+          ],
+          [
+            "3",
+            "",
+            ""
+          ]
+        ]
+      },
+      "kunci": "1. Tim Sekarang: 8 - 4 = 4, lalu menjadi 8. Setiap akhir bulan jumlahnya 8. Tim Nanti: 16, 32, dan 64.\n2. Diambil 3 x 4 = 12 ikan, dan masih ada 8 ikan di air.\n3. 64 - 8 = 56 ikan.\n4. Supaya ikan bisa berkembang biak lagi. Di alam, ikan tidak terus berlipat karena makanan dan tempatnya terbatas.\n5. Contoh smong: tsunami datang tiba-tiba, warga mengingat syair, dan orang bisa segera menyelamatkan diri."
+    },
+    {
+      "judul": "LKPD 2: Penjaga cerita",
+      "jenis": "lkpd",
+      "isi": "Bagian A. Wawancara.\nSebelum mulai, katakan: \"Bolehkah saya mencatat dan menceritakannya di kelas?\"\n1. Apa nama budaya itu?\n2. Siapa yang mengajarkannya?\n3. Apa artinya bagi warga?\n4. Apa yang berubah dari dulu sampai sekarang?\n5. Bagian mana yang tidak boleh dibagikan?\n\nBagian B. Susun ceritanya.",
+      "tabel": {
+        "kepala": [
+          "Bagian cerita",
+          "Gambar atau kalimat"
+        ],
+        "baris": [
+          [
+            "Awal: siapa dan di mana",
+            ""
+          ],
+          [
+            "Masalah atau kebutuhan",
+            ""
+          ],
+          [
+            "Cara warga",
+            ""
+          ],
+          [
+            "Keadaan sekarang",
+            ""
+          ]
+        ]
+      },
+      "kunci": "Jawaban sesuai narasumber. Periksa izin, nama, urutan, dan sumber ceritanya. Kalau dua sumber berbeda, tulis keduanya dengan jujur."
+    }
+  ],
+  "gambar": [
+    {
+      "berkas": "kalender-sasi.svg",
+      "untuk": {
+        "bahan": "Sasi di Haruku"
+      },
+      "alt": "Empat tahap sasi yang berputar: ikan muda terlihat, sasi ditutup, ikan tumbuh dan dijaga kewang, lalu sasi dibuka dan warga panen bersama.",
+      "sumber": "Dibuat untuk repositori ini",
+      "lisensi": "CC BY-SA 4.0"
+    }
+  ],
+  "sumber": [
+    "Semua teks dan gambar dibuat untuk repositori ini. Belum ditinjau guru.",
+    "Tata cara sasi lompa dibaca di artikel tentang hukum adat sasi ikan lompa di Desa Haruku di Neliti dan laporan ANTARA Ambon."
+  ],
+  "lisensi": "CC BY-SA 4.0"
+}
