@@ -1,0 +1,359 @@
+{
+  "id": "bindo-b-4-akhir-semester-1",
+  "judul": "Bahasa Indonesia akhir semester 1",
+  "jenis": "akhir-semester",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "menit": 90,
+  "status": "contoh",
+  "penulis": "Agent",
+  "peninjau": null,
+  "modul": [
+    "bindo-b-4-surat-tumbuh",
+    "bindo-b-4-tugas-rumah",
+    "bindo-b-4-jalan-aman",
+    "bindo-b-4-pencak-silat"
+  ],
+  "rujukan": [
+    {
+      "judul": "Ayam tidak tahu hujan",
+      "dari": 1,
+      "sampai": 4,
+      "isi": "Dita pulang lebih dulu hari itu. Tadi pagi Ibu berpesan, \"Kalau sampai rumah, angkat jemuran, lalu beri makan ayam.\"\n\nSiang itu langit tiba-tiba gelap. Dita berlari mengangkat jemuran sampai kedua lengannya penuh. Baru setelah semua baju aman di kursi, ia teringat ayam-ayam di belakang rumah. Hujan turun deras.\n\nDita ragu. Lalu ia mengambil payung dan membawa sekaleng jagung ke kandang. Ayam-ayam itu berebut makan. Ujung roknya basah, tetapi Dita tersenyum.\n\nSorenya Ibu melihat payung basah di dekat pintu. \"Kamu ke kandang saat hujan?\"\n\n\"Ayam tidak tahu kalau hujan, Bu,\" jawab Dita. \"Mereka tahunya lapar.\""
+    },
+    {
+      "judul": "Bersepeda ke sekolah",
+      "dari": 9,
+      "sampai": 11,
+      "isi": "Bersepeda ke sekolah punya banyak manfaat. Badan menjadi sehat karena kaki terus bergerak. Udara juga tidak bertambah kotor karena sepeda tidak memakai bensin.\n\nSebelum berangkat, sepeda perlu diperiksa. Pastikan remnya pakem dan bannya tidak kempis. Pakailah helm yang pas di kepala. Di jalan, bersepedalah di sisi kiri dan jangan berjajar sambil mengobrol."
+    },
+    {
+      "judul": "Catatan wawancara",
+      "dari": 25,
+      "sampai": 25,
+      "tabel": {
+        "kepala": [
+          "Pertanyaan",
+          "Catatan"
+        ],
+        "baris": [
+          [
+            "Siapa narasumbernya?",
+            "Pak Jaya, pelatih egrang"
+          ],
+          [
+            "Sejak kapan melatih?",
+            "Tahun 2018"
+          ],
+          [
+            "Kapan latihannya?",
+            "Setiap Sabtu sore"
+          ],
+          [
+            "Apa yang paling sulit?",
+            "Menjaga keseimbangan"
+          ],
+          [
+            "Apa pesannya?",
+            "Berani mencoba lagi sesudah jatuh"
+          ]
+        ]
+      }
+    }
+  ],
+  "soal": [
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan informasi dan pesan teks narasi",
+      "pertanyaan": "Apa yang pertama kali dikerjakan Dita setelah sampai di rumah?",
+      "skor": 1,
+      "pilihan": {
+        "A": "memberi makan ayam",
+        "B": "mengangkat jemuran",
+        "C": "mengambil payung",
+        "D": "menunggu Ibu pulang"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan informasi dan pesan teks narasi",
+      "pertanyaan": "Mengapa Dita sempat ragu?",
+      "skor": 1,
+      "pilihan": {
+        "A": "Jagung untuk ayamnya sudah habis.",
+        "B": "Ibu melarangnya pergi ke kandang di belakang.",
+        "C": "Baju yang diangkatnya masih basah.",
+        "D": "Hujan deras saat ayam harus diberi makan."
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan informasi dan pesan teks narasi",
+      "pertanyaan": "Pesan yang paling sesuai dengan cerita itu adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Tugas diselesaikan walaupun ada halangan.",
+        "B": "Jemuran sebaiknya tidak ditinggal pergi.",
+        "C": "Ayam harus diberi makan jagung.",
+        "D": "Hujan membuat pekerjaan tidak perlu selesai."
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan arti kosakata dan homonim",
+      "pertanyaan": "\"Ayam-ayam itu berebut makan.\" Arti kata berebut adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "berbagi sesuatu dengan sama banyak",
+        "B": "berlari menjauhi sesuatu",
+        "C": "saling mendahului mendapatkan sesuatu",
+        "D": "menunggu giliran mendapatkan sesuatu"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Memakai jenis kalimat dan tanda baca",
+      "pertanyaan": "Kalimat yang memerlukan objek adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Adik tidur di kamar.",
+        "B": "Ayah memperbaiki pagar.",
+        "C": "Burung itu terbang tinggi.",
+        "D": "Kakak tertawa keras."
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Memakai jenis kalimat dan tanda baca",
+      "pertanyaan": "Penulisan tanda baca yang tepat adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "\"Kapan kita berangkat?\" tanya Rio.",
+        "B": "\"Kapan kita berangkat.\" tanya Rio?",
+        "C": "\"Kapan kita berangkat\"? tanya Rio.",
+        "D": "Kapan kita berangkat? \"tanya Rio.\""
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan arti kosakata dan homonim",
+      "pertanyaan": "Kata bisa yang berarti racun ada pada kalimat ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Aku bisa berenang sampai ke tepi.",
+        "B": "Bisa tolong ulangi pertanyaannya?",
+        "C": "Paman tidak bisa datang besok.",
+        "D": "Bisa ular itu sangat berbahaya."
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Memakai kata berimbuhan me- dan ber-",
+      "pertanyaan": "Setiap pagi Raka ... halaman rumahnya. (sapu)",
+      "skor": 1,
+      "pilihan": {
+        "A": "mensapu",
+        "B": "mengsapu",
+        "C": "menyapu",
+        "D": "mesapu"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menemukan ide pokok dan ide pendukung",
+      "pertanyaan": "Ide pokok paragraf pertama adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Bersepeda ke sekolah punya banyak manfaat.",
+        "B": "Kaki harus terus bergerak saat kita bersepeda.",
+        "C": "Sepeda tidak memakai bensin.",
+        "D": "Udara di jalan sudah kotor."
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menemukan ide pokok dan ide pendukung",
+      "pertanyaan": "Ide pendukung pada paragraf kedua adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Badan menjadi sehat karena bergerak.",
+        "B": "Rem dan ban sepeda harus dipastikan baik.",
+        "C": "Sepeda tidak membuat udara kotor.",
+        "D": "Naik sepeda lebih cepat daripada berjalan."
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan arti kosakata dan homonim",
+      "pertanyaan": "Rem yang pakem adalah rem yang ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "berbunyi keras saat ditekan",
+        "B": "baru saja diganti",
+        "C": "terasa longgar",
+        "D": "bekerja dengan baik saat ditekan"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Memakai kata berimbuhan me- dan ber-",
+      "pertanyaan": "Pemakaian awalan ber- yang tepat ada pada kalimat ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Rudi berbaca buku cerita.",
+        "B": "Rudi bermakan roti.",
+        "C": "Rudi bersepeda ke pasar.",
+        "D": "Rudi bertulis surat."
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Berpendapat dan bertanya dengan santun dan jelas",
+      "pertanyaan": "Temanmu mengusulkan jalan pulang yang ramai kendaraan. Tanggapan yang santun dan beralasan adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "\"Jalan itu ramai. Bagaimana kalau kita lewat taman?\"",
+        "B": "\"Usulmu aneh sekali. Pokoknya lewat taman saja.\"",
+        "C": "\"Terserah kamu saja, tetapi aku tidak mau ikut.\"",
+        "D": "\"Kita harus lewat taman. Jangan banyak tanya!\""
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Berpendapat dan bertanya dengan santun dan jelas",
+      "pertanyaan": "Pertanyaan wawancara yang akan menghasilkan jawaban paling lengkap adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Apakah Ibu sudah lama menjadi pelatih tari?",
+        "B": "Latihan gerakannya susah sekali, bukan?",
+        "C": "Bagaimana cara Ibu melatih gerakan yang sulit?",
+        "D": "Ibu melatih anak-anak setiap Sabtu, ya?"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Berpendapat dan bertanya dengan santun dan jelas",
+      "pertanyaan": "Kamu mengumumkan lomba kepada semua murid di lapangan. Cara berbicara yang sesuai adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "pelan supaya tidak mengganggu kelas lain",
+        "B": "lantang, jelas, dan tidak terburu-buru",
+        "C": "cepat supaya pengumuman segera selesai",
+        "D": "berbisik kepada murid di barisan depan"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menjelaskan arah dan rute",
+      "pertanyaan": "Wati berjalan ke utara, lalu belok kanan di pertigaan. Ke arah mana Wati sekarang berjalan?",
+      "skor": 2,
+      "kunci": "Timur"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Memakai kata berimbuhan me- dan ber-",
+      "pertanyaan": "Tambahkan awalan me- yang tepat: Kakak ... bedug saat waktu berbuka. (pukul)",
+      "skor": 2,
+      "kunci": "memukul"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menyusun kalimat berpola SPOK dan kalimat majemuk",
+      "pertanyaan": "Lengkapi dengan kata penghubung yang tepat: Aku ingin bermain, ... tugasku belum selesai.",
+      "skor": 2,
+      "kunci": "tetapi, atau kata lain yang menyatakan pertentangan, misalnya sedangkan atau namun"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menyusun kalimat berpola SPOK dan kalimat majemuk",
+      "pertanyaan": "\"Dita mengangkat jemuran di halaman.\" Tuliskan bagian yang menjadi keterangan.",
+      "skor": 2,
+      "kunci": "di halaman"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Memakai kata berimbuhan me- dan ber-",
+      "pertanyaan": "Tulis kata dasar dari mengangkat.",
+      "skor": 2,
+      "kunci": "angkat"
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menulis surat sederhana",
+      "pertanyaan": "Tulis surat pendek untuk teman yang baru pindah sekolah. Pakai tulisan tegak bersambung. Suratmu harus punya salam pembuka, isi, dan salam penutup.",
+      "skor": 3,
+      "kunci": "Contoh: Untuk sahabatku, Tono. Apa kabarmu di sekolah baru? Di sini kami masih bermain bola setiap Jumat. Ceritakan teman barumu, ya. Salam rindu, Bima.",
+      "pedomanSkor": [
+        "1: ada salam pembuka, isi, salam penutup, dan nama pengirim",
+        "1: isinya jelas dan sesuai tujuan",
+        "1: huruf bersambung terbaca dan tanda bacanya tepat"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menyusun kalimat berpola SPOK dan kalimat majemuk",
+      "pertanyaan": "Tulis paragraf yang menggambarkan ruang kelasmu. Paling sedikit tiga kalimat, dan satu di antaranya kalimat majemuk.",
+      "skor": 3,
+      "kunci": "Contoh: Ruang kelasku terang karena jendelanya besar. Dua puluh meja tersusun rapi menghadap papan tulis. Di sudut belakang ada rak buku berwarna hijau.",
+      "pedomanSkor": [
+        "1: paling sedikit tiga kalimat tentang kelas",
+        "1: ada satu kalimat majemuk yang benar",
+        "1: gambarannya jelas, misalnya menyebut warna, letak, atau jumlah"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menulis pendapat dengan alasan",
+      "pertanyaan": "Setujukah kamu kalau setiap murid membawa botol minum sendiri? Tulis pendapatmu dan dua alasan.",
+      "skor": 3,
+      "kunci": "Contoh: Aku setuju. Pertama, sampah gelas plastik berkurang. Kedua, kita bisa minum kapan saja saat haus. Pendapat tidak setuju juga boleh kalau alasannya masuk akal.",
+      "pedomanSkor": [
+        "1: pendapatnya jelas",
+        "2: dua alasan yang masuk akal, masing-masing 1"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menjelaskan arah dan rute",
+      "pertanyaan": "Tulis petunjuk dari gerbang sekolah ke kelasmu untuk tamu yang baru pertama kali datang. Paling sedikit tiga langkah, dan sebutkan satu benda atau ruang sebagai tanda.",
+      "skor": 3,
+      "kunci": "Contoh: Dari gerbang, jalan lurus sampai tiang bendera. Belok kiri dan lewati perpustakaan. Kelas kami ada di pintu kedua sebelah kanan. Isinya diperiksa sesuai sekolah.",
+      "pedomanSkor": [
+        "1: paling sedikit tiga langkah yang urut",
+        "1: arahnya jelas",
+        "1: ada tanda yang mudah dikenali"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Melaporkan hasil wawancara",
+      "pertanyaan": "Tulis laporan paling sedikit tiga kalimat dari catatan wawancara itu.",
+      "skor": 3,
+      "kunci": "Contoh: Pak Jaya melatih egrang sejak 2018. Latihannya setiap Sabtu sore. Menurut Pak Jaya, bagian tersulit adalah menjaga keseimbangan. Ia berpesan supaya kita berani mencoba lagi sesudah jatuh.",
+      "pedomanSkor": [
+        "1: menyebut narasumber dan perannya",
+        "1: memuat paling sedikit dua informasi lain dengan benar",
+        "1: kalimatnya runtut, bukan daftar jawaban"
+      ]
+    }
+  ]
+}

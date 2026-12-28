@@ -1,0 +1,339 @@
+{
+  "id": "bindo-b-4-akhir-semester-2",
+  "judul": "Bahasa Indonesia akhir semester 2",
+  "jenis": "akhir-semester",
+  "mapel": "bindo",
+  "jenjang": [
+    "sd",
+    "mi"
+  ],
+  "kelas": 4,
+  "menit": 90,
+  "status": "contoh",
+  "penulis": "Agent",
+  "peninjau": null,
+  "modul": [
+    "bindo-b-4-cermat-uang",
+    "bindo-b-4-puisi-danau",
+    "bindo-b-4-asal-usul-lumpia",
+    "bindo-b-4-kabar-sehat"
+  ],
+  "rujukan": [
+    {
+      "judul": "Lima belas jagung",
+      "dari": 1,
+      "sampai": 4,
+      "isi": "Festival sekolah tinggal seminggu. Kelompok Mira akan menjual jagung rebus. Uang kas mereka Rp50.000.\n\n\"Beli tiga puluh jagung sekalian,\" kata Anton. \"Pasti laku!\"\n\nMira membuka buku catatan. Tahun lalu kelasnya membeli terlalu banyak, dan separuhnya tersisa. \"Kita mulai dari lima belas,\" usulnya. \"Kalau habis, kita beli lagi.\"\n\nHarga satu jagung Rp2.000. Mereka membayar Rp30.000, lalu menyimpan sisa uangnya di kaleng.\n\nHari festival tiba. Dalam satu jam semua jagung habis. Anton berlari ke pasar membawa kaleng itu sambil berseru, \"Untung uangnya masih ada!\""
+    },
+    {
+      "judul": "Sungai di belakang rumah",
+      "dari": 7,
+      "sampai": 9,
+      "isi": "Pagi-pagi kau sudah bernyanyi\nmembangunkan batu yang masih mimpi\nDaun kecil kautitipi cerita\nuntuk laut yang belum kujumpa\n\nJangan lelah, sungaiku\naku masih ingin mendengar lagumu"
+    },
+    {
+      "judul": "Tidur yang cukup",
+      "dari": 11,
+      "sampai": 13,
+      "isi": "Anak usia sekolah membutuhkan tidur yang cukup. Anak berumur 6 sampai 12 tahun perlu tidur 9 sampai 12 jam sehari. Kalau kurang tidur, kita mudah mengantuk dan sulit memusatkan perhatian di kelas.\n\nBeberapa kebiasaan membantu kita tidur nyenyak. Layar ponsel dan televisi dimatikan sebelum tidur. Lampu kamar diredupkan. Jam tidur juga dibuat sama setiap malam."
+    },
+    {
+      "judul": "Semangkuk bakso",
+      "dari": 23,
+      "sampai": 23,
+      "isi": "Kata \"bakso\" berasal dari bahasa Hokkien. Dahulu para perantau Tionghoa membawa cara membuat bola daging. Di Indonesia, orang membuatnya dengan daging sapi, lalu menambahkan sambal, kecap, dan bawang goreng. Setiap daerah punya kesukaannya sendiri. Semangkuk bakso hari ini adalah hasil pertemuan banyak dapur."
+    }
+  ],
+  "soal": [
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan informasi dan pesan teks narasi",
+      "pertanyaan": "Berapa uang yang disimpan di dalam kaleng?",
+      "skor": 1,
+      "pilihan": {
+        "A": "Rp30.000",
+        "B": "Rp50.000",
+        "C": "Rp20.000",
+        "D": "Rp2.000"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan informasi dan pesan teks narasi",
+      "pertanyaan": "Mengapa Mira mengusulkan membeli lima belas jagung dulu?",
+      "skor": 1,
+      "pilihan": {
+        "A": "Tahun lalu banyak jagung yang tersisa.",
+        "B": "Harga jagung di pasar terlalu mahal.",
+        "C": "Uang kas mereka hanya cukup untuk itu.",
+        "D": "Anton tidak mau membawa jagung banyak."
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan informasi dan pesan teks narasi",
+      "pertanyaan": "Pesan yang paling sesuai dengan cerita itu adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Barang yang dijual harus dibeli sebanyak mungkin.",
+        "B": "Catatan membantu kita berbelanja dengan bijak.",
+        "C": "Uang kas harus dihabiskan saat festival.",
+        "D": "Usul teman tidak perlu didengarkan."
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan arti kosakata",
+      "pertanyaan": "Arti kata berseru dalam cerita itu adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "berkata sambil berbisik",
+        "B": "berbicara dalam hati",
+        "C": "bertanya dengan ragu",
+        "D": "berkata dengan suara keras"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menulis nilai uang",
+      "pertanyaan": "Rp17.500 ditulis dengan huruf menjadi ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "tujuh belas ribu lima puluh rupiah",
+        "B": "tujuh puluh ribu lima ratus rupiah",
+        "C": "tujuh belas ribu lima ratus rupiah",
+        "D": "tujuhbelas ribu limaratus rupiah"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Memakai kalimat efektif",
+      "pertanyaan": "Kalimat yang efektif adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Semua murid berkumpul di lapangan.",
+        "B": "Semua murid-murid berkumpul di lapangan.",
+        "C": "Para murid-murid berkumpul di lapangan.",
+        "D": "Semua para murid berkumpul di lapangan."
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan makna puisi",
+      "pertanyaan": "Kata bernyanyi dalam puisi itu menggambarkan ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "suara burung di pohon",
+        "B": "orang yang bernyanyi di sungai",
+        "C": "bunyi air yang mengalir",
+        "D": "bunyi batu yang dilempar"
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan makna puisi",
+      "pertanyaan": "Perasaan penyair kepada sungai itu adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "marah",
+        "B": "sayang",
+        "C": "takut",
+        "D": "bosan"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Memakai kata penghubung antarkalimat dan rima",
+      "pertanyaan": "Dua kata yang berima dalam puisi itu adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "bernyanyi dan cerita",
+        "B": "cerita dan kujumpa",
+        "C": "mimpi dan kujumpa",
+        "D": "lelah dan lagumu"
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menjelaskan arti kosakata",
+      "pertanyaan": "Perahu itu tiba di muara. Arti kata muara adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "tempat asal air sungai",
+        "B": "jembatan di atas sungai",
+        "C": "tepi danau yang berpasir",
+        "D": "tempat sungai bertemu laut"
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menemukan ide pokok dan ide pendukung",
+      "pertanyaan": "Ide pokok paragraf pertama adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Anak usia sekolah membutuhkan tidur yang cukup.",
+        "B": "Anak yang mengantuk sulit belajar di kelas.",
+        "C": "Ponsel harus dimatikan sebelum tidur.",
+        "D": "Anak-anak lebih suka tidur larut malam."
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Menemukan ide pokok dan ide pendukung",
+      "pertanyaan": "Ide pendukung pada paragraf kedua adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Kurang tidur membuat kita mengantuk.",
+        "B": "Anak perlu tidur 9 sampai 12 jam.",
+        "C": "Lampu kamar diredupkan.",
+        "D": "Perhatian di kelas menjadi terganggu."
+      },
+      "kunci": "C"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Membedakan fakta dan opini",
+      "pertanyaan": "Kalimat yang berisi opini adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "Anak umur 6 sampai 12 tahun perlu tidur 9 sampai 12 jam.",
+        "B": "Tidur dengan lampu redup terasa paling menyenangkan.",
+        "C": "Orang yang kurang tidur mudah mengantuk.",
+        "D": "Televisi memancarkan cahaya."
+      },
+      "kunci": "B"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Memakai kata penghubung antarkalimat dan rima",
+      "pertanyaan": "Hujan turun sejak pagi. ..., pertandingan tetap berlangsung.",
+      "skor": 1,
+      "pilihan": {
+        "A": "Meskipun demikian",
+        "B": "Oleh karena itu",
+        "C": "Akibatnya",
+        "D": "Misalnya"
+      },
+      "kunci": "A"
+    },
+    {
+      "bentuk": "pilihan-ganda",
+      "tujuan": "Berpendapat dan bertanya dengan santun dan jelas",
+      "pertanyaan": "Temanmu membawa bekal yang baunya asing bagimu. Tanggapan yang paling santun adalah ....",
+      "skor": 1,
+      "pilihan": {
+        "A": "\"Baunya aneh. Makan di luar saja.\"",
+        "B": "\"Makanan di rumahku lebih enak.\"",
+        "C": "\"Kenapa kamu makan itu?\" sambil menutup hidung",
+        "D": "\"Aku belum pernah mencobanya. Terbuat dari apa?\""
+      },
+      "kunci": "D"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Menulis nilai uang",
+      "pertanyaan": "Tulis dengan angka: dua puluh tiga ribu rupiah.",
+      "skor": 2,
+      "kunci": "Rp23.000"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Memakai kalimat efektif",
+      "pertanyaan": "Perbaiki kalimat ini supaya efektif: Kakak turun ke bawah mengambil sandal.",
+      "skor": 2,
+      "kunci": "Kakak turun mengambil sandal."
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Memakai kata penghubung antarkalimat dan rima",
+      "pertanyaan": "Tulis satu kata yang berima dengan kata bulan.",
+      "skor": 2,
+      "kunci": "Kata yang berakhir -an, misalnya jalan, hujan, atau awan"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Membedakan fakta dan opini",
+      "pertanyaan": "Fakta atau opini? \"Satu pekan terdiri dari tujuh hari.\"",
+      "skor": 2,
+      "kunci": "Fakta"
+    },
+    {
+      "bentuk": "isian",
+      "tujuan": "Memahami dan menulis teks prosedur",
+      "pertanyaan": "Urutkan langkah mencuci tangan: (1) keringkan tangan, (2) basahi tangan, (3) gosok dengan sabun, (4) bilas sampai bersih.",
+      "skor": 2,
+      "kunci": "2, 3, 4, 1"
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Memahami dan menulis teks prosedur",
+      "pertanyaan": "Tulis teks prosedur menyiapkan bekal buah. Tulis tujuan, bahan atau alat, dan paling sedikit tiga langkah. Ingatkan pembaca tentang cara yang aman.",
+      "skor": 3,
+      "kunci": "Contoh. Tujuan: menyiapkan bekal buah. Bahan: pisang, jeruk, dan kotak bekal. Langkah: 1. Cuci tangan dan buahnya. 2. Kupas jeruk. Minta bantuan orang dewasa kalau perlu pisau. 3. Masukkan buah ke kotak, lalu tutup rapat.",
+      "pedomanSkor": [
+        "1: ada tujuan serta bahan atau alat",
+        "1: paling sedikit tiga langkah yang urut dengan kata perintah",
+        "1: ada peringatan yang aman"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menulis puisi",
+      "pertanyaan": "Tulis puisi empat baris tentang tempat yang kamu sukai. Paling sedikit dua barisnya berima.",
+      "skor": 3,
+      "kunci": "Contoh: Di bukit belakang rumahku / angin datang menyapaku / Rumput menari pelan-pelan / menunggu turunnya hujan. Isi dan pilihan kata murid beragam.",
+      "pedomanSkor": [
+        "1: empat baris tentang satu tempat",
+        "1: paling sedikit dua baris berima",
+        "1: pilihan katanya menggambarkan suasana atau perasaan"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menceritakan kembali isi teks",
+      "pertanyaan": "Ceritakan kembali bacaan \"Semangkuk bakso\" dengan tiga kalimat buatanmu sendiri. Sebutkan asalnya, perubahannya, dan pesannya.",
+      "skor": 3,
+      "kunci": "Contoh: Bakso awalnya dibawa perantau Tionghoa. Di Indonesia bakso dibuat dari daging sapi dan diberi sambal serta kecap. Makanan ini menunjukkan bahwa budaya bisa bertemu dan menjadi sesuatu yang baru.",
+      "pedomanSkor": [
+        "1: menyebut asalnya dengan benar",
+        "1: menyebut perubahannya",
+        "1: menyebut pesannya dengan kalimat sendiri"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Menulis laporan perjalanan",
+      "pertanyaan": "Tulis laporan perjalanan pendek ke pasar, kebun, atau tempat lain yang pernah kamu datangi. Laporanmu harus punya awal, tengah, dan akhir.",
+      "skor": 3,
+      "kunci": "Contoh: Minggu pagi aku pergi ke pasar bersama Bibi. Di sana kami melihat ikan segar dan membeli tiga ikat bayam. Siangnya kami pulang, dan Bibi memasak sayur bayam. Isi laporan beragam.",
+      "pedomanSkor": [
+        "1: awal menyebut tempat, waktu, atau teman pergi",
+        "1: tengah menceritakan kejadian secara urut",
+        "1: ada bagian akhir"
+      ]
+    },
+    {
+      "bentuk": "uraian",
+      "tujuan": "Membedakan fakta dan opini",
+      "pertanyaan": "Tulis satu fakta dan satu opini tentang sarapan. Lalu tulis satu kalimat ajakan dengan huruf besar dan tanda baca yang tepat.",
+      "skor": 3,
+      "kunci": "Contoh fakta: Nasi mengandung karbohidrat. Contoh opini: Sarapan paling enak adalah nasi goreng. Contoh ajakan: Ayo, sarapan dulu sebelum berangkat sekolah!",
+      "pedomanSkor": [
+        "1: faktanya bisa dibuktikan",
+        "1: opininya berupa pendapat",
+        "1: kalimat ajakan memakai ejaan yang tepat"
+      ]
+    }
+  ]
+}

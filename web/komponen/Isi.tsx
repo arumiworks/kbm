@@ -4,6 +4,17 @@ import type { IsiModul } from '../../skema/modul.ts'
 import { gambarUntuk } from '../../skema/susun.ts'
 import { Gambar } from './Gambar.tsx'
 
+export function Tabel({ judul, t }: { judul: string; t: { kepala: string[]; baris: string[][] } }) {
+  return (
+    <div className="gulir" tabIndex={0} role="region" aria-label={`Tabel ${judul}`}>
+      <table className="sempit">
+        <thead><tr>{t.kepala.map((k) => <th scope="col" key={k}>{k}</th>)}</tr></thead>
+        <tbody>{t.baris.map((r, i) => <tr key={i}>{r.map((s, n) => <td key={n}>{s}</td>)}</tr>)}</tbody>
+      </table>
+    </div>
+  )
+}
+
 export function IsiBahan({ b, isi, teks }: { b: IsiModul['bahanAjar'][number]; isi: IsiModul; teks: ReactNode }) {
   return (
     <>
@@ -19,14 +30,7 @@ export function IsiBahan({ b, isi, teks }: { b: IsiModul['bahanAjar'][number]; i
           ))}
         </ol>
       )}
-      {b.tabel && (
-        <div className="gulir" tabIndex={0} role="region" aria-label={`Tabel ${b.judul}`}>
-          <table className="sempit">
-            <thead><tr>{b.tabel.kepala.map((k) => <th scope="col" key={k}>{k}</th>)}</tr></thead>
-            <tbody>{b.tabel.baris.map((r, i) => <tr key={i}>{r.map((s, n) => <td key={n}>{s}</td>)}</tr>)}</tbody>
-          </table>
-        </div>
-      )}
+      {b.tabel && <Tabel judul={b.judul} t={b.tabel} />}
       {gambarUntuk(isi, b.judul).map((g) => <Gambar key={g.berkas} g={g} />)}
     </>
   )

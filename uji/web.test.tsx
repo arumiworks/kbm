@@ -33,11 +33,11 @@ beforeEach(() => {
     if (url.endsWith('/fase')) return Response.json({ fase: 'B', kelas: [3, 4].map((k) => ({ id: `mtk-${k}`, kelas: k, topik: mtk.topik.filter((t) => t.kelas === k) })) })
     if (url.includes('/peta/')) return Response.json({ ...mat4, jumlah: 6, jamResmi: 180, naskah: ['Naskah uji'], capaian: capaian.find((c) => c.kode === 'MTK')!.capaian.filter((c) => c.fase === 'B'), topik: mat4.topik.map((t, i) => ({ ...t, modul: i === 1 ? [{ id: 'mat-b-4-pecahan-senilai', judul: 'Pecahan senilai', status: 'contoh' }] : [] })) })
     if (url.includes('/riset')) return Response.json({ riset: riset.map((r) => ({ ...r, modul: [] })) })
-    if (url.endsWith('/ujian')) return Response.json({ ujian: ujian.map(({ soal, ...u }) => ({ ...u, jumlahSoal: soal.length })) })
+    if (url.endsWith('/ujian')) return Response.json({ ujian: ujian.map(({ soal, rujukan: _, ...u }) => ({ ...u, jumlahSoal: soal.length })) })
     if (url.endsWith('/speaking')) return Response.json({ speaking: speaking.map((x) => ({ ...x, jumlahBaca: x.baca.length, jumlahJawab: x.jawab.length })) })
     if (url.endsWith('/dengar')) return dengarBalas()
     if (url.includes('/speaking/')) return Response.json(speaking.find((x) => url.endsWith(x.id)))
-    if (url.includes('/ujian/')) return Response.json(ujian[0])
+    if (url.includes('/ujian/')) return Response.json(ujian.find((u) => url.endsWith(u.id)))
     const m = modul.find((x) => url.includes(x.meta.id))
     if (!m) return Response.json({ modul: modul.map(ringkas), jumlah: modul.length, halaman: 1, perHalaman: 24 })
     const catatan = m.meta.perubahan[0]!
@@ -194,6 +194,16 @@ it('menampilkan paket ujian beserta kunci dan pedoman skor', async () => {
   buka('/ujian/mat-b-4-ulangan-pecahan')
   await screen.findByText(/B\. 3\/6/, { selector: '.kunci' })
   screen.getByText(/menyatakan Raka keliru/)
+})
+
+it('menaruh bacaan, tabel, dan gambar ujian di atas soalnya tanpa mengubah nomor', async () => {
+  buka('/ujian/mat-b-4-akhir-semester-2')
+  await screen.findByRole('img', { name: /Enam bangun bernomor/ })
+  const kumpulan = screen.getByRole('region', { name: 'Untuk soal nomor 12 sampai 14' })
+  expect(kumpulan.querySelector('ol')!.start).toBe(12)
+  expect(kumpulan.querySelectorAll('ol.soal > li')).toHaveLength(3)
+  screen.getByRole('region', { name: 'Tabel Olahraga kesukaan murid kelas 4' })
+  expect(document.querySelectorAll('ol.soal > li')).toHaveLength(25)
 })
 
 describe('cetak', () => {

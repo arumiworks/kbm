@@ -135,7 +135,7 @@ v1.get('/riset', async (c) => {
 
 v1.get('/ujian', async (c) => {
   const { results } = await c.env.DB.prepare('SELECT isi FROM ujian ORDER BY kelas, mapel, id').all<{ isi: string }>()
-  return c.json({ ujian: results.map((b) => { const { soal, ...u } = JSON.parse(b.isi) as Ujian; return { ...u, jumlahSoal: soal.length } }) })
+  return c.json({ ujian: results.map((b) => { const { soal, rujukan: _, ...u } = JSON.parse(b.isi) as Ujian; return { ...u, jumlahSoal: soal.length } }) })
 })
 
 v1.get('/ujian/:id', async (c) => {

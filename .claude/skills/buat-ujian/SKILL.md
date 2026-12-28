@@ -17,6 +17,9 @@ description: Membuat atau memperbaiki paket soal ujian, ulangan harian, sumatif 
 - Pengecoh pilihan ganda berasal dari kekeliruan yang wajar, bukan jawaban yang jelas salah.
 - Panjang semua pilihan kira-kira sama, dan letak kuncinya tersebar.
 - Soal uraian punya pedoman skor per langkah, bukan hanya jawaban akhir.
+- Soal yang butuh bacaan, tabel, atau gambar memakai `rujukan`. Tulis bacaan baru, jangan mengambil bacaan dari modul.
+- Ujian akhir semester mencakup semua topik semester itu di `isi/peta`, dan banyak soalnya sebanding dengan jam pelajarannya.
+- Kompetensi yang tidak bisa diukur di kertas, seperti menyimak dan berbicara, disebut di pull request supaya guru menilainya terpisah.
 - Bacaan dan konteks mudah dipahami murid dari daerah mana pun.
 
 Soal dan kunci tampil di aplikasi, dan repositorinya publik. Kalau paketnya untuk ujian yang belum berlangsung, jangan kirim ke GitHub dulu. Katakan hal itu kepada pemintanya.

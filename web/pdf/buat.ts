@@ -52,7 +52,7 @@ async function ubahGambar(berkas: string): Promise<string> {
 }
 
 /** Gambar yang gagal dimuat diganti keterangannya di PDF, jadi dokumennya tetap jadi. */
-export async function siapkanGambar(isi: IsiModul): Promise<GambarPdf> {
+export async function siapkanGambar(isi: { gambar: { berkas: string }[] }): Promise<GambarPdf> {
   const hasil = await Promise.allSettled(isi.gambar.map(async (g) => [g.berkas, await ubahGambar(g.berkas)] as const))
   return Object.fromEntries(hasil.flatMap((h) => (h.status === 'fulfilled' ? [h.value] : [])))
 }

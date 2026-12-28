@@ -5,7 +5,7 @@ import { join } from 'node:path'
 import type { TDocumentDefinitions } from 'pdfmake/interfaces'
 import { afterAll, describe, expect, it } from 'vitest'
 import { bacaIsi } from '../skrip/isi.ts'
-import { jadikanPdf, susunModul, susunRencanaKelas, susunUjian } from '../skrip/lihat-pdf.ts'
+import { gambarUjian, jadikanPdf, susunModul, susunRencanaKelas, susunUjian } from '../skrip/lihat-pdf.ts'
 import { FORMAT } from '../skema/format.ts'
 import type { KodeFormat } from '../skema/format.ts'
 import { CETAK_UJIAN } from '../skema/ujian.ts'
@@ -66,7 +66,7 @@ describe('word', () => {
 })
 
 describe('ujian', () => {
-  const bersih = (kode: KodeCetakUjian, jawab: 'lembar' | 'terpisah' = 'lembar') => tulisan(susunUjian(isi, 'mat-b-4-ulangan-pecahan', kode, 'a4', jawab).content).join('\n')
+  const bersih = (kode: KodeCetakUjian, jawab: 'lembar' | 'terpisah' = 'lembar', id = 'mat-b-4-ulangan-pecahan') => tulisan(susunUjian(isi, id, kode, 'a4', jawab).content).join('\n')
   it('bisa dibuat sebagai PDF dan Word', async () => {
     for (const u of isi.ujian) for (const kode of Object.keys(CETAK_UJIAN) as KodeCetakUjian[]) {
       const dd = susunUjian(isi, u.id, kode, 'f4')
@@ -76,9 +76,21 @@ describe('ujian', () => {
   })
   it('tidak membocorkan kunci di lembar murid', () => {
     for (const u of isi.ujian) for (const s of u.soal) if (s.bentuk === 'uraian') for (const kode of ['soal', 'jawaban'] as const) {
-      expect(bersih(kode)).not.toContain(s.kunci)
-      for (const p of s.pedomanSkor) expect(bersih(kode)).not.toContain(p)
+      const lembar = bersih(kode, 'lembar', u.id)
+      expect(lembar).not.toContain(s.kunci)
+      for (const p of s.pedomanSkor) expect(lembar).not.toContain(p)
     }
+  })
+  it('menaruh rujukan sebelum soal pertamanya, dan gambarnya ikut ke Word', async () => {
+    const id = 'mat-b-4-akhir-semester-2'
+    const u = isi.ujian.find((x) => x.id === id)!
+    const dd = susunUjian(isi, id, 'soal', 'a4', 'lembar', await gambarUjian(isi, 'isi', id))
+    const teks = tulisan(dd.content).join('\n')
+    for (const r of u.rujukan) {
+      expect(teks.indexOf(r.judul)).toBeGreaterThan(-1)
+      expect(teks.indexOf(r.judul)).toBeLessThan(teks.indexOf(u.soal[r.dari - 1]!.pertanyaan))
+    }
+    expect((await xml(dd)).match(/<wp:extent/g)).toHaveLength(u.rujukan.filter((r) => r.gambar).length)
   })
   it('memakai nomor yang sama di soal dan kisi-kisi', () => {
     expect(bersih('kunci')).toContain('1, 2')
