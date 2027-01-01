@@ -22,10 +22,10 @@
     "visual:pasang": "node skrip/visual-pasang.ts"
   },
   "dependencies": {
-    "@fontsource-variable/geist": "^6.0.0",
+    "@fontsource-variable/geist": "^6.0.1",
     "aws4fetch": "^1.0.20",
-    "docx": "^9.21.0",
-    "hono": "^5.0.5",
+    "docx": "^9.22.0",
+    "hono": "^5.0.6",
     "pdfmake": "^0.3.16",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
