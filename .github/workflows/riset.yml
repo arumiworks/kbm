@@ -25,7 +25,7 @@ jobs:
       - run: npm ci
       - name: Cari artikel dua tahun terakhir
         run: node skrip/cari-riset.ts && cat calon-riset.md && cat calon-riset.md >> "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v6
+      - uses: actions/upload-artifact@v7
         if: github.event_name != 'pull_request'
         with:
           name: calon-riset
